@@ -1,7 +1,7 @@
 import { loadRepoState, verifyPin } from "./_lib/github.js";
 import { createToolSession, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
 
-const DEFAULT_GEMINI_MODEL = "gemini-2.5-flash";
+const DEFAULT_GEMINI_MODEL = "gemini-flash-latest";
 
 function buildSystemInstruction(state, activeRecipeSlug) {
   const activeRecipe = activeRecipeSlug
