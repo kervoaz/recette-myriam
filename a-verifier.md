@@ -617,4 +617,4 @@ Sur **129 recettes** extraites :
 - Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).
 
 ### [ ] Cheese Naan (importée depuis un lien web) — *Pâtes, Brioches & Pains*
-- Quantités d'eau tiède et de gruyère râpé non précisées dans la recette d'origine.
+- Quantité d'eau tiède : préciser si tu as un volume habituel ou si on laisse 'au jugé'.

@@ -5311,8 +5311,9 @@
       "1 pincée de sel",
       "5.5 g de levure chimique",
       "1 cuillère à soupe d'huile",
-      "eau tiède",
-      "gruyère râpé"
+      "Eau tiède (selon consistance)",
+      "6 portions de Vache qui rit (1 par naan)",
+      "Gruyère râpé (1 petite poignée par naan)"
     ],
     "recipeInstructions": [
       {
@@ -5329,11 +5330,11 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Parsemer généreusement de fromage râpé et redonner un ou deux tours à la pâte (c'est à dire la replier et la repasser au rouleau)."
+        "text": "Déposer au centre de chaque galette 1 portion de Vache qui rit et 1 petite poignée de gruyère râpé, bien refermer la pâte et redonner un ou deux tours délicats au rouleau."
       },
       {
         "@type": "HowToStep",
-        "text": "Cuire dans une poêle épaisse à revêtement anti-adhésif pendant 3 minutes de chaque côté jusqu'à ce que la galette soit bien gonflée."
+        "text": "Cuire dans une poêle bien chaude (idéalement à fond épais) pendant 3 minutes de chaque côté jusqu'à ce que la galette soit bien gonflée et dorée."
       },
       {
         "@type": "HowToStep",
