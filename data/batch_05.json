@@ -1,440 +1,498 @@
 {
-  "pages": [
+ "pages": [
+  {
+   "page": 109,
+   "image": "images/page-109.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Feuille rose contenant uniquement une liste d'ingrédients sans étapes de préparation. Une version complète mais légèrement différente figure en page 39.",
+   "recipes": [
     {
-      "page": 33,
-      "image": "images/page-33.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Feuille rose contenant uniquement une liste d'ingrédients sans étapes de préparation. Une version complète mais légèrement différente figure en page 39.",
-      "recipes": [
-        {
-          "title": "Cheese cake nutella",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["cheesecake", "nutella", "chocolat", "sans cuisson", "dessert"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "200 g de gaufrettes",
-            "200 g de Nutella",
-            "400 g de fromage neutre",
-            "150 g de Nutella",
-            "50 g de sucre glace",
-            "300 ml de crème fraîche",
-            "100 g de chocolat",
-            "100 ml de crème fraîche",
-            "Déco : Rocher Suchard et cacahuètes"
-          ],
-          "steps": [],
-          "notes": [
-            "Décoration indiquée : Rocher Suchard et cacahuètes."
-          ],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement).",
-            "Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage.",
-            "Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml).",
-            "Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot).",
-            "Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 34,
-      "image": "images/page-34.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Recette non comestible (loisir créatif : pâte à modeler maison).",
-      "recipes": [
-        {
-          "title": "Recette pâte à modeler",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Autre",
-          "tags": ["pâte à modeler", "non comestible", "loisir créatif", "enfants"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "1 tasse de farine",
-            "1/2 tasse de sel fin",
-            "1/2 tasse de maïzena",
-            "2 c. à s. d'huile de tournesol",
-            "1 tasse d'eau",
-            "Colorants alimentaires ou peinture à l'eau"
-          ],
-          "steps": [
-            "Dans une casserole, mélanger la farine, le sel et la maïzena à l'aide d'une cuillère en bois.",
-            "Ajouter l'huile et mélanger.",
-            "Faire cuire à feu doux et sans cesser de remuer.",
-            "Stopper la cuisson lorsque vous avez du mal à tourner la cuillère en bois et qu'il n'y a plus l'aspect mouillé ou liquide.",
-            "Laisser refroidir."
-          ],
-          "notes": [
-            "Recette non alimentaire (pâte à modeler)."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Une ligne est rayée après la première étape (« Diluer quelques gouttes ») et l'incorporation de l'eau ainsi que des colorants/peinture (listés dans les ingrédients) n'est pas mentionnée dans les étapes.",
-            "Répétition manuscrite en début de première étape (« Mélanger ds une casserole, mélanger... »)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 35,
-      "image": "images/page-35.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Navettes",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": ["navettes", "biscuits", "fleur d'oranger", "provence"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "20 min (10 min + 10 min)",
-          "rest_time": null,
-          "temperature": "220°C",
-          "ingredients": [
-            "375 g de farine",
-            "1/2 paquet de levure chimique",
-            "35 g de beurre fondu",
-            "2 œufs battus",
-            "155 g de sucre",
-            "5 c. à s. d'eau de fleur d'oranger",
-            "1 pincée de sel"
-          ],
-          "steps": [
-            "Mettre dans un saladier la farine et la levure, mélanger.",
-            "Faire une fontaine au milieu, verser le beurre fondu, les œufs battus, le sel, le sucre et les 5 c. à s. d'eau de fleur d'oranger.",
-            "Mélanger le tout avec une cuillère en bois puis, quand la pâte a bien pris, mélanger avec les mains.",
-            "Préchauffer le four à 220°C. Si la pâte est collante, ajouter de la farine.",
-            "Quand la pâte est prête, en prendre des morceaux plus ou moins gros comme on veut.",
-            "Mettre au four 10 min, sortir les navettes et refaire l'empreinte avec le trait au milieu.",
-            "Enfourner de nouveau pendant 10 [min]."
-          ],
-          "notes": [
-            "Si la pâte est collante, ajouter un peu de farine."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Fin de la dernière phrase légèrement incomplète : « enfourner de nouveau pendt 10 » (l'unité « min » n'est pas écrite).",
-            "Le façonnage initial en navette et la première entaille au milieu ne sont pas explicitement décrits avant la cuisson, bien qu'il soit demandé de « refaire l'empreinte avec le trait au milieu » après 10 min."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 36,
-      "image": "images/page-36.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page regroupant 5 listes d'ingrédients sans étapes de préparation. L'ordre des ingrédients (liquides puis farine puis levure) suggère des recettes pour machine à pain.",
-      "recipes": [
-        {
-          "title": "Pain au citron et graine de pavot pour 1 kg",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Pâtes, Brioches & Pains",
-          "tags": ["pain", "citron", "pavot", "machine à pain"],
-          "appliance": null,
-          "servings": "1 pain de 1 kg",
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "415 ml d'eau",
-            "2 c. à s. d'huile",
-            "2 1/2 c. à s. de zeste de citron",
-            "3 c. à s. de graines de pavot",
-            "2 c. à c. de sel",
-            "1 c. à s. de sucre",
-            "680 g de farine",
-            "1 1/2 c. à c. de levure"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain).",
-            "Type de levure non précisé (probablement levure sèche de boulanger)."
-          ]
-        },
-        {
-          "title": "Gâteau au cacao",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["gâteau", "cacao", "chocolat", "machine à pain"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "80 ml de lait",
-            "3 œufs",
-            "60 g de beurre mou",
-            "200 g de farine",
-            "1 pincée de sel",
-            "16 g de levure chimique",
-            "150 g de sucre",
-            "95 g de cacao non sucré"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain).",
-            "Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g)."
-          ]
-        },
-        {
-          "title": "Pâte à Pizza",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Pâtes, Brioches & Pains",
-          "tags": ["pâte", "pizza", "machine à pain"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "290 ml d'eau",
-            "2 c. à s. d'huile d'olive",
-            "480 g de farine",
-            "1/2 c. à c. de sel"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain).",
-            "Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza)."
-          ]
-        },
-        {
-          "title": "Fougasse",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Pâtes, Brioches & Pains",
-          "tags": ["fougasse", "pain", "huile d'olive", "machine à pain"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "250 g d'eau",
-            "1 c. à s. d'huile d'olive",
-            "1/2 c. à c. de sel",
-            "2 c. à s. de sucre",
-            "480 g de farine",
-            "1/2 c. à c. de levure"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain).",
-            "Type de levure non précisé (probablement levure sèche de boulanger)."
-          ]
-        },
-        {
-          "title": "Pâte à pâtes",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Pâtes, Brioches & Pains",
-          "tags": ["pâte", "pâtes fraîches", "machine à pain"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "125 ml d'eau",
-            "4 œufs",
-            "500 g de farine",
-            "1/2 c. à c. de sel"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 37,
-      "image": "images/page-37.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Pompe à l'huile",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Pâtes, Brioches & Pains",
-          "tags": ["pompe à l'huile", "provence", "brioche", "huile d'olive", "fleur d'oranger", "noël"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "15 à 20 min",
-          "rest_time": "2 h 10 à 3 h 10 (10 min + 1 h 30 à 2 h + 30 min à 1 h)",
-          "temperature": "180°C",
-          "ingredients": [
-            "500 g de farine T55",
-            "80 à 100 g de sucre (en poudre ou roux)",
-            "8 g de sel",
-            "20 à 30 g de levure fraîche (ou 10 g de levure sèche)",
-            "150 g d'huile d'olive",
-            "20 g de fleur d'oranger",
-            "Zeste d'une demi-orange ou d'un demi-citron",
-            "20 cl d'eau tiède"
-          ],
-          "steps": [
-            "Délayer la levure dans l'eau tiède et la laisser s'activer 10 min.",
-            "Mélanger les autres ingrédients et remuer pour ne pas mettre en contact le sel et la levure.",
-            "Ajouter la levure avec l'eau, mélanger.",
-            "Laisser lever 1 h 30 à 2 h.",
-            "Façonner la pompe, l'entailler puis laisser reposer 30 min à 1 h.",
-            "Badigeonner d'huile d'olive et cuire à 180°C pendant 15 à 20 min."
-          ],
-          "notes": [
-            "Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche."
-          ],
-          "status": "complete",
-          "issues": []
-        }
-      ]
-    },
-    {
-      "page": 38,
-      "image": "images/page-38.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Mention « Magali » en haut à droite.",
-      "recipes": [
-        {
-          "title": "Poivrons Amandes",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": ["poivrons", "amandes", "raisins secs", "sucré-salé", "accompagnement"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "6 poivrons jaunes",
-            "2 gousses d'ail",
-            "20 g de sucre",
-            "30 g d'amandes effilées",
-            "3 c. à s. de vinaigre blanc",
-            "Raisins secs"
-          ],
-          "steps": [
-            "Faire revenir les poivrons dans l'huile d'olive jusqu'à caramélisation.",
-            "Ajouter le sucre, les raisins secs et les amandes.",
-            "Tourner quelques instants puis ajouter le vinaigre et faire évaporer."
-          ],
-          "notes": [
-            "Recette de Magali."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Quantité de raisins secs non précisée.",
-            "L'huile d'olive utilisée dans la première étape n'est pas listée dans les ingrédients (quantité non précisée).",
-            "Les 2 gousses d'ail listées dans les ingrédients ne sont pas mentionnées dans les étapes de préparation.",
-            "Découpe des poivrons et temps de cuisson non précisés."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 39,
-      "image": "images/page-39.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "La toute dernière ligne en bas de la feuille est coupée par le bord inférieur de la photo.",
-      "recipes": [
-        {
-          "title": "Cheese cake Nutella",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["cheesecake", "nutella", "chocolat", "sans cuisson", "dessert"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": "4 h minimum",
-          "temperature": null,
-          "ingredients": [
-            "200 g de gaufrettes chocolat",
-            "200 g de Nutella",
-            "400 g de cream cheese",
-            "300 g de crème fraîche",
-            "100 g de chocolat au lait (pour le glaçage)",
-            "100 g de crème fraîche (pour le glaçage)"
-          ],
-          "steps": [
-            "Mixer les 200 g de gaufrettes chocolat (ajouter 30 g de beurre si trop sec).",
-            "Tasser la préparation puis placer au réfrigérateur.",
-            "Dans un saladier, détendre 400 g de cream cheese au batteur, ajouter le Nutella puis mélanger.",
-            "Monter 300 g de crème fraîche en chantilly.",
-            "Incorporer cette crème délicatement au mélange Nutella-fromage.",
-            "Verser la crème sur la base gaufrettes.",
-            "Placer au frais pendant 4 h minimum.",
-            "Glaçage : faire fondre 100 g de chocolat au lait avec 100 g de crème fraîche, laisser tiédir et verser sur le cheesecake."
-          ],
-          "notes": [
-            "Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).",
-            "Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.",
-            "Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella)."
-          ]
-        }
-      ]
+     "title": "Cheese cake nutella",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "cheesecake",
+      "nutella",
+      "chocolat",
+      "sans cuisson",
+      "dessert"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "200 g de gaufrettes",
+      "200 g de Nutella",
+      "400 g de fromage neutre",
+      "150 g de Nutella",
+      "50 g de sucre glace",
+      "300 ml de crème fraîche",
+      "100 g de chocolat",
+      "100 ml de crème fraîche",
+      "Déco : Rocher Suchard et cacahuètes"
+     ],
+     "steps": [],
+     "notes": [
+      "Décoration indiquée : Rocher Suchard et cacahuètes."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement).",
+      "Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage.",
+      "Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml).",
+      "Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot).",
+      "Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "page": 110,
+   "image": "images/page-110.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Recette non comestible (loisir créatif : pâte à modeler maison).",
+   "recipes": [
+    {
+     "title": "Recette pâte à modeler",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Autre",
+     "tags": [
+      "pâte à modeler",
+      "non comestible",
+      "loisir créatif",
+      "enfants"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 tasse de farine",
+      "1/2 tasse de sel fin",
+      "1/2 tasse de maïzena",
+      "2 c. à s. d'huile de tournesol",
+      "1 tasse d'eau",
+      "Colorants alimentaires ou peinture à l'eau"
+     ],
+     "steps": [
+      "Dans une casserole, mélanger la farine, le sel et la maïzena à l'aide d'une cuillère en bois.",
+      "Ajouter l'huile et mélanger.",
+      "Faire cuire à feu doux et sans cesser de remuer.",
+      "Stopper la cuisson lorsque vous avez du mal à tourner la cuillère en bois et qu'il n'y a plus l'aspect mouillé ou liquide.",
+      "Laisser refroidir."
+     ],
+     "notes": [
+      "Recette non alimentaire (pâte à modeler)."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Une ligne est rayée après la première étape (« Diluer quelques gouttes ») et l'incorporation de l'eau ainsi que des colorants/peinture (listés dans les ingrédients) n'est pas mentionnée dans les étapes.",
+      "Répétition manuscrite en début de première étape (« Mélanger ds une casserole, mélanger... »)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 111,
+   "image": "images/page-111.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Navettes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "navettes",
+      "biscuits",
+      "fleur d'oranger",
+      "provence"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min (10 min + 10 min)",
+     "rest_time": null,
+     "temperature": "220°C",
+     "ingredients": [
+      "375 g de farine",
+      "1/2 paquet de levure chimique",
+      "35 g de beurre fondu",
+      "2 œufs battus",
+      "155 g de sucre",
+      "5 c. à s. d'eau de fleur d'oranger",
+      "1 pincée de sel"
+     ],
+     "steps": [
+      "Mettre dans un saladier la farine et la levure, mélanger.",
+      "Faire une fontaine au milieu, verser le beurre fondu, les œufs battus, le sel, le sucre et les 5 c. à s. d'eau de fleur d'oranger.",
+      "Mélanger le tout avec une cuillère en bois puis, quand la pâte a bien pris, mélanger avec les mains.",
+      "Préchauffer le four à 220°C. Si la pâte est collante, ajouter de la farine.",
+      "Quand la pâte est prête, en prendre des morceaux plus ou moins gros comme on veut.",
+      "Mettre au four 10 min, sortir les navettes et refaire l'empreinte avec le trait au milieu.",
+      "Enfourner de nouveau pendant 10 [min]."
+     ],
+     "notes": [
+      "Si la pâte est collante, ajouter un peu de farine."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Fin de la dernière phrase légèrement incomplète : « enfourner de nouveau pendt 10 » (l'unité « min » n'est pas écrite).",
+      "Le façonnage initial en navette et la première entaille au milieu ne sont pas explicitement décrits avant la cuisson, bien qu'il soit demandé de « refaire l'empreinte avec le trait au milieu » après 10 min."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 112,
+   "image": "images/page-112.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page regroupant 5 listes d'ingrédients sans étapes de préparation. L'ordre des ingrédients (liquides puis farine puis levure) suggère des recettes pour machine à pain.",
+   "recipes": [
+    {
+     "title": "Pain au citron et graine de pavot pour 1 kg",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pain",
+      "citron",
+      "pavot",
+      "machine à pain"
+     ],
+     "appliance": null,
+     "servings": "1 pain de 1 kg",
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "415 ml d'eau",
+      "2 c. à s. d'huile",
+      "2 1/2 c. à s. de zeste de citron",
+      "3 c. à s. de graines de pavot",
+      "2 c. à c. de sel",
+      "1 c. à s. de sucre",
+      "680 g de farine",
+      "1 1/2 c. à c. de levure"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain).",
+      "Type de levure non précisé (probablement levure sèche de boulanger)."
+     ]
+    },
+    {
+     "title": "Gâteau au cacao",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "gâteau",
+      "cacao",
+      "chocolat",
+      "machine à pain"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "80 ml de lait",
+      "3 œufs",
+      "60 g de beurre mou",
+      "200 g de farine",
+      "1 pincée de sel",
+      "16 g de levure chimique",
+      "150 g de sucre",
+      "95 g de cacao non sucré"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain).",
+      "Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g)."
+     ]
+    },
+    {
+     "title": "Pâte à Pizza",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pâte",
+      "pizza",
+      "machine à pain"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "290 ml d'eau",
+      "2 c. à s. d'huile d'olive",
+      "480 g de farine",
+      "1/2 c. à c. de sel"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain).",
+      "Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza)."
+     ]
+    },
+    {
+     "title": "Fougasse",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "fougasse",
+      "pain",
+      "huile d'olive",
+      "machine à pain"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g d'eau",
+      "1 c. à s. d'huile d'olive",
+      "1/2 c. à c. de sel",
+      "2 c. à s. de sucre",
+      "480 g de farine",
+      "1/2 c. à c. de levure"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain).",
+      "Type de levure non précisé (probablement levure sèche de boulanger)."
+     ]
+    },
+    {
+     "title": "Pâte à pâtes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pâte",
+      "pâtes fraîches",
+      "machine à pain"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "125 ml d'eau",
+      "4 œufs",
+      "500 g de farine",
+      "1/2 c. à c. de sel"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 113,
+   "image": "images/page-113.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Pompe à l'huile",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pompe à l'huile",
+      "provence",
+      "brioche",
+      "huile d'olive",
+      "fleur d'oranger",
+      "noël"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 à 20 min",
+     "rest_time": "2 h 10 à 3 h 10 (10 min + 1 h 30 à 2 h + 30 min à 1 h)",
+     "temperature": "180°C",
+     "ingredients": [
+      "500 g de farine T55",
+      "80 à 100 g de sucre (en poudre ou roux)",
+      "8 g de sel",
+      "20 à 30 g de levure fraîche (ou 10 g de levure sèche)",
+      "150 g d'huile d'olive",
+      "20 g de fleur d'oranger",
+      "Zeste d'une demi-orange ou d'un demi-citron",
+      "20 cl d'eau tiède"
+     ],
+     "steps": [
+      "Délayer la levure dans l'eau tiède et la laisser s'activer 10 min.",
+      "Mélanger les autres ingrédients et remuer pour ne pas mettre en contact le sel et la levure.",
+      "Ajouter la levure avec l'eau, mélanger.",
+      "Laisser lever 1 h 30 à 2 h.",
+      "Façonner la pompe, l'entailler puis laisser reposer 30 min à 1 h.",
+      "Badigeonner d'huile d'olive et cuire à 180°C pendant 15 à 20 min."
+     ],
+     "notes": [
+      "Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche."
+     ],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 114,
+   "image": "images/page-114.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Mention « Magali » en haut à droite.",
+   "recipes": [
+    {
+     "title": "Poivrons Amandes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "poivrons",
+      "amandes",
+      "raisins secs",
+      "sucré-salé",
+      "accompagnement"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "6 poivrons jaunes",
+      "2 gousses d'ail",
+      "20 g de sucre",
+      "30 g d'amandes effilées",
+      "3 c. à s. de vinaigre blanc",
+      "Raisins secs"
+     ],
+     "steps": [
+      "Faire revenir les poivrons dans l'huile d'olive jusqu'à caramélisation.",
+      "Ajouter le sucre, les raisins secs et les amandes.",
+      "Tourner quelques instants puis ajouter le vinaigre et faire évaporer."
+     ],
+     "notes": [
+      "Recette de Magali."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Quantité de raisins secs non précisée.",
+      "L'huile d'olive utilisée dans la première étape n'est pas listée dans les ingrédients (quantité non précisée).",
+      "Les 2 gousses d'ail listées dans les ingrédients ne sont pas mentionnées dans les étapes de préparation.",
+      "Découpe des poivrons et temps de cuisson non précisés."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 115,
+   "image": "images/page-115.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "La toute dernière ligne en bas de la feuille est coupée par le bord inférieur de la photo.",
+   "recipes": [
+    {
+     "title": "Cheese cake Nutella",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "cheesecake",
+      "nutella",
+      "chocolat",
+      "sans cuisson",
+      "dessert"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "4 h minimum",
+     "temperature": null,
+     "ingredients": [
+      "200 g de gaufrettes chocolat",
+      "200 g de Nutella",
+      "400 g de cream cheese",
+      "300 g de crème fraîche",
+      "100 g de chocolat au lait (pour le glaçage)",
+      "100 g de crème fraîche (pour le glaçage)"
+     ],
+     "steps": [
+      "Mixer les 200 g de gaufrettes chocolat (ajouter 30 g de beurre si trop sec).",
+      "Tasser la préparation puis placer au réfrigérateur.",
+      "Dans un saladier, détendre 400 g de cream cheese au batteur, ajouter le Nutella puis mélanger.",
+      "Monter 300 g de crème fraîche en chantilly.",
+      "Incorporer cette crème délicatement au mélange Nutella-fromage.",
+      "Verser la crème sur la base gaufrettes.",
+      "Placer au frais pendant 4 h minimum.",
+      "Glaçage : faire fondre 100 g de chocolat au lait avec 100 g de crème fraîche, laisser tiédir et verser sur le cheesecake."
+     ],
+     "notes": [
+      "Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).",
+      "Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.",
+      "Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella)."
+     ]
+    }
+   ]
+  }
+ ]
 }

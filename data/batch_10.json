@@ -1,0 +1,575 @@
+{
+ "pages": [
+  {
+   "page": 46,
+   "image": "images/page-046.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "La page contient deux recettes distinctes (deux encres différentes).",
+   "recipes": [
+    {
+     "title": "Roses des sables",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "chocolat",
+      "nutella",
+      "pétales de maïs",
+      "sans cuisson",
+      "goûter"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "2 à 3 h au frais",
+     "temperature": null,
+     "ingredients": [
+      "100 g de chocolat au lait",
+      "3 grosses c. à s. de Nutella",
+      "Pétales de maïs : 3 ou 4 grosses poignées"
+     ],
+     "steps": [
+      "Faire fondre le chocolat et le Nutella.",
+      "Ajouter les pétales de maïs.",
+      "Remuer et mettre dans un moule à mini muffins ou faire des petits tas sur du papier sulfurisé.",
+      "Mettre au frais 2 ou 3 h."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Un premier titre « Brownies » est barré devant « Rose des sables » (non retenu).",
+      "Dans « chocolat au lait », un mot ou une lettre raturé(e) avant « lait »."
+     ]
+    },
+    {
+     "title": "Sablés au Nutella",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "sablés",
+      "biscuits",
+      "nutella",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "10 min",
+     "rest_time": "1 h au frais",
+     "temperature": "180°C",
+     "ingredients": [
+      "250 g de farine",
+      "150 g de beurre mou",
+      "1 œuf + 1 jaune",
+      "125 g de sucre",
+      "1/2 sachet de levure chimique"
+     ],
+     "steps": [
+      "Mélanger farine, sucre, levure, sel.",
+      "Ajouter le beurre.",
+      "Mélanger du bout des doigts jusqu'à ce que la pâte ait la consistance de gros sable.",
+      "Ajouter l'œuf et le jaune, mélanger.",
+      "Laisser reposer 1 h au frais.",
+      "Étaler 3 mm et découper à l'emporte-pièce.",
+      "Au four chaud 180°C, 10 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Le Nutella du titre n'apparaît ni dans les ingrédients ni dans les étapes (garniture absente de la page).",
+      "Le sel est cité dans les étapes mais absent de la liste d'ingrédients, sans quantité.",
+      "« Étaler 3 mm » : épaisseur probable de la pâte, écrit « 3 mn »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 49,
+   "image": "images/page-049.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Recette au stylo noir sur papier bleu quadrillé. La fin (cuisson) est griffonnée en petits caractères dans le coin inférieur droit. TMP = Thermomix ou machine à pain : le texte parle de « cuve », de « machine » et du programme « pâte seule », typique d'une machine à pain.",
+   "recipes": [
+    {
+     "title": "Gâteau des rois MAP",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "gâteau des rois",
+      "brioche",
+      "fleur d'oranger",
+      "épiphanie",
+      "machine à pain"
+     ],
+     "appliance": "Machine à pain",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "35 min",
+     "rest_time": "1 h four éteint",
+     "temperature": "180°C",
+     "ingredients": [
+      "500 g de farine",
+      "2 c. à c. rases de levure de boulanger (8 g)",
+      "220 ml de lait tiède",
+      "120 g de sucre blond non raffiné",
+      "1 œuf battu",
+      "1 c. à s. de fleur d'oranger",
+      "Zeste d'orange (facultatif)",
+      "60 g de beurre demi-sel mou (mais non fondu)",
+      "1 c. à c. de sel"
+     ],
+     "steps": [
+      "Dans la cuve, mettre lait, sucre, beurre en dés, fleur d'oranger, œuf battu, farine par-dessus ; dans un coin le sel et au centre de la farine, versez la levure déshydratée en mélangeant un peu avec la farine.",
+      "Placer dans votre machine et activer le programme « pâte seule ».",
+      "Pendant ce temps, préparer le zeste d'orange.",
+      "Lorsque la pâte est prête, préchauffer le four à 40°C.",
+      "Bien pétrir la pâte pour éliminer l'air, incorporer le zeste d'orange.",
+      "Faire reposer la pâte four éteint 1 h.",
+      "Préchauffer à 180°C puis 35 min, puis mettre (de l'eau dans le four ?)."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Titre « MAP » : lecture probable (machine à pain), pourrait être « TMP ».",
+      "« beurre demi-sel » : abrégé « 1/2 sel » ou « demi » peu net.",
+      "Mot barré en début de ligne (« l'œuf » ?) et « laisser reposer » barré sous « Lorsque » : non retenus.",
+      "Température de préchauffage « 40° » : premier chiffre peu net (4 ou 6).",
+      "La fin est griffonnée en tout petit : « puis 35 mn puis mettre ... » suivi de mots illisibles (« eau ds le four » ?) et d'une indication en marge (« F° » ?) ; lecture très incertaine.",
+      "Aucune étape de façonnage (couronne), de dorure ni de fève n'est indiquée.",
+      "« ds un coin » : mot « coin » partiellement raturé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 53,
+   "image": "images/page-053.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. Les bribes de texte visibles sur le bord droit (« ...rez », « ...rax. », « four ») appartiennent à une fiche placée dessous, pas à cette page.",
+   "recipes": [
+    {
+     "title": "Pain de Gênes à la fleur d'oranger",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "amandes",
+      "fleur d'oranger",
+      "pain de gênes",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": "30 min",
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "250 g d'amandes en poudre",
+      "280 g de sucre",
+      "4 œufs",
+      "60 g de fécule de pomme de terre",
+      "125 g de beurre",
+      "1/2 c. à c. d'arôme de fleur d'oranger"
+     ],
+     "steps": [
+      "Mélangez la poudre d'amandes, le sucre et les œufs.",
+      "Travaillez à la spatule quelques minutes.",
+      "Ajoutez la fécule, la fleur d'oranger et le beurre fondu.",
+      "Tapissez un moule à bord cannelé d'un papier sulfurisé et beurrez les côtés.",
+      "Mettez au four 200°C pendant 20 min."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "« 280 g de sucre » : le dernier caractère après « sucre » est une petite rature, sans incidence."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 54,
+   "image": "images/page-054.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Recette qui se termine au verso, page 55 (imbibage des biscuits et cacao).",
+   "recipes": [
+    {
+     "title": "Millethé au chocolat noir",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "chocolat",
+      "biscuits thé",
+      "noisettes",
+      "café",
+      "sans cuisson"
+     ],
+     "appliance": null,
+     "servings": "4 personnes",
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "16 biscuits Thé de Lu",
+      "2 tasses de café",
+      "100 g de chocolat noir à 70 %",
+      "50 g de poudre de noisettes",
+      "40 g de sucre glace",
+      "30 g de beurre",
+      "2 c. à s. de lait",
+      "2 cuillères à soupe de fleur d'oranger",
+      "Cacao"
+     ],
+     "steps": [
+      "Dans un saladier, mélanger le sucre glace et la poudre de noisettes.",
+      "Faire fondre le chocolat avec le lait au bain-marie.",
+      "Ajouter le beurre ramolli, la fleur d'oranger, bien mélanger le tout.",
+      "Incorporer le chocolat au mélange noisettes-sucre et bien mélanger à nouveau."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Fin de ligne barrée « le chocolat au mélange » (réécrite à la ligne suivante), non retenue."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 55,
+   "image": "images/page-055.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Verso de la page 54 : fin de la recette « Millethé au chocolat noir ». Le reste de la page est vierge.",
+   "recipes": [
+    {
+     "title": "Millethé au chocolat noir",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "chocolat",
+      "biscuits thé",
+      "noisettes",
+      "café",
+      "sans cuisson"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [],
+     "steps": [
+      "Imbiber les biscuits (de café), déposer puis couvrir avec la préparation ...... saupoudrer de cacao."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Le café n'est pas nommé dans l'étape mais c'est le seul liquide prévu pour imbiber les biscuits (ingrédients page 54).",
+      "Les points de suspension du manuscrit laissent entendre une alternance de couches non détaillée (nombre de couches, temps au frais non précisés)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 56,
+   "image": "images/page-056.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux listes d'ingrédients sans aucune étape de préparation ; les pages voisines (55 : fin du Millethé, 57 : Cookies) ne contiennent pas la suite.",
+   "recipes": [
+    {
+     "title": "Brioche",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "brioche",
+      "boulangerie"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "500 g de farine",
+      "25 cl de lait",
+      "1 œuf",
+      "60 g de beurre à température ambiante",
+      "70 g de sucre en poudre",
+      "2 c. à c. de sel",
+      "20 g de levure de boulanger",
+      "Dorure"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape, temps de pousse, temps ni température de cuisson.",
+      "Sucre : « 70 g » écrit en surcharge sur « 60 g ».",
+      "Beurre : « 60 g » ou « 50 g » (premier chiffre empâté)."
+     ]
+    },
+    {
+     "title": "Saucisson brioché",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "saucisson",
+      "brioche",
+      "salé"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g de farine",
+      "1 œuf + 1 jaune",
+      "1/2 c. à c. de sel",
+      "12,5 cl de lait",
+      "25 g de beurre",
+      "1 saucisson à cuire",
+      "1 sachet de levure briochin"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape, temps ni température de cuisson.",
+      "« 1 œuf » écrit en surcharge (sur « 2 » ?).",
+      "« levure briochin » : nom de levure spéciale brioche, lecture probable."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 57,
+   "image": "images/page-057.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Recette interrompue après « Tamisez la farine » ; la page suivante (58) est une autre recette.",
+   "recipes": [
+    {
+     "title": "Cookies",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "cookies",
+      "chocolat",
+      "miel",
+      "biscuits"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "100 g de chocolat",
+      "60 g de sucre",
+      "20 ml de miel",
+      "1 sachet de levure",
+      "130 g de farine",
+      "130 g de beurre",
+      "1 jaune d'œuf",
+      "Sel"
+     ],
+     "steps": [
+      "Faire ramollir le beurre jusqu'à l'obtention d'une consistance crémeuse.",
+      "Ajoutez le sucre, le sel et le miel puis l'œuf.",
+      "Tamisez la farine."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "La recette s'arrête après « Tamisez la farine » : incorporation de la farine, de la levure et du chocolat, façonnage, temps et température de cuisson absents.",
+      "Miel : « 20 ml » probable (premier chiffre peu net, 2 ou 6).",
+      "Beurre : écrit « 1 30 g », lu 130 g.",
+      "Ressemble à « Cookies NY » (page 102) : à comparer."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 58,
+   "image": "images/page-058.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, encre violette.",
+   "recipes": [
+    {
+     "title": "Canard à l'ananas",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "canard",
+      "magret",
+      "ananas",
+      "sauce soja",
+      "asiatique"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "30 min (marinade)",
+     "temperature": null,
+     "ingredients": [
+      "Canard (magret)",
+      "Ananas en boîte avec jus",
+      "2 c. à s. de fécule",
+      "2 c. à s. de soja",
+      "2 gousses d'ail",
+      "1/4 de c. à c. de gingembre",
+      "1 c. à s. de porto blanc",
+      "1 c. à c. de vinaigre"
+     ],
+     "steps": [
+      "Faire mariner le canard en lamelles avec 1 c. à s. de fécule, avec soja, gingembre 30 min.",
+      "Dans une casserole, 1 c. à s. de fécule, vinaigre, porto blanc, sel, 1/2 verre de jus d'ananas.",
+      "Laisser épaissir.",
+      "Sortir le magret, faire cuire avec l'ail écrasé, l'ananas ; faire dorer puis ajouter la sauce."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 1/2 v de jus d'ananas » : « v » lu comme « verre ».",
+      "Le sel est cité dans les étapes mais absent de la liste, sans quantité.",
+      "Quantité de magret et d'ananas non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 59,
+   "image": "images/page-059.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. Le titre est écrit « Chunos », lu « Churros » (le texte dit « churros » plus bas).",
+   "recipes": [
+    {
+     "title": "Churros",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "churros",
+      "pâte",
+      "goûter",
+      "friture"
+     ],
+     "appliance": null,
+     "servings": "4 personnes",
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "2 tasses de farine = 250 g",
+      "2 tasses d'eau = 250 g",
+      "2 pincées de sel"
+     ],
+     "steps": [
+      "Faire bouillir l'eau avec le sel.",
+      "Mettre la farine dans le récipient où l'on va faire la pâte.",
+      "Versez l'eau bouillante et remuez le mélange jusqu'à ce qu'il ne reste plus de farine sèche, moins de 30 secondes.",
+      "Les grumeaux n'ont pas d'importance, ils vont disparaître avec la pression à l'intérieur du réservoir.",
+      "La pâte doit avoir une consistance épaisse, jamais molle ni liquide."
+     ],
+     "notes": [
+      "Des churros plus raffinés : changer l'eau par le lait. On peut aussi ajouter du beurre ou des œufs."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de cuisson (friture, température de l'huile) ni de façonnage ; le « réservoir » suggère une poche ou un appareil à churros non précisé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 60,
+   "image": "images/page-060.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, encre rose ; le titre est écrit à l'encre orange très pâle.",
+   "recipes": [
+    {
+     "title": "Biscuits à la cannelle",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "cannelle",
+      "muscade",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "18 biscuits",
+     "prep_time": null,
+     "cook_time": "15 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "500 g de farine",
+      "300 g de sucre en poudre",
+      "1 pincée de sel",
+      "6 c. à c. de cannelle",
+      "1 c. à c. de noix de muscade",
+      "3 œufs entiers",
+      "300 g de beurre"
+     ],
+     "steps": [
+      "Mélanger dans un saladier la farine avec le beurre, le sel, la cannelle, la noix de muscade et le beurre.",
+      "Mélanger jusqu'à obtenir une pâte « sablée ».",
+      "Ajouter les œufs entiers et pétrir.",
+      "Versez la pâte dans les moules.",
+      "Enfournez pendant 15 min à 200°C."
+     ],
+     "notes": [
+      "Difficulté : facile.",
+      "Temps : 40 min."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Titre pâle : « Biscuit à la cannelle (maison Disney ?) », la parenthèse est presque illisible.",
+      "Le beurre est cité deux fois dans la première étape et le sucre jamais : le premier « beurre » est probablement « sucre » (à vérifier).",
+      "Mot raturé avant « œufs » dans « Ajouter les œufs » (« les » ou « 3 » en surcharge).",
+      "« 6 c. à c. de cannelle » : le 6 est assez net mais la quantité paraît forte.",
+      "« Temps : 40 min » indiqué en haut de page (temps total)."
+     ]
+    }
+   ]
+  }
+ ]
+}

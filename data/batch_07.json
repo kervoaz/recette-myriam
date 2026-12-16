@@ -1,0 +1,627 @@
+{
+ "pages": [
+  {
+   "page": 11,
+   "image": "images/page-011.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. Ombre portée sur la page mais texte lisible. Aucune quantité indiquée.",
+   "recipes": [
+    {
+     "title": "Nems",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "nems",
+      "vietnamien",
+      "vermicelles de riz",
+      "galettes de riz",
+      "friture"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Petit salé ou crevettes",
+      "Viande hachée",
+      "Vermicelles de riz",
+      "Oignon",
+      "Menthe",
+      "Galettes de riz vietnamiennes",
+      "Sel glutamate",
+      "Sel, poivre",
+      "Nuoc-mâm",
+      "Sucre"
+     ],
+     "steps": [
+      "Cuire les vermicelles dans l'eau puis reposer 5 min.",
+      "Faire revenir la viande, ajouter l'oignon.",
+      "Assaisonner de sel, poivre, persil, ail, puis 1 c. à s. de sucre.",
+      "Ajouter la sauce nuoc-mâm, rajouter le sel glutamate puis laisser cuire un peu."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune quantité n'est indiquée pour les ingrédients (sauf 1 c. à s. de sucre).",
+      "Le persil et l'ail cités dans les étapes ne figurent pas dans la liste d'ingrédients.",
+      "La menthe et les galettes de riz sont listées mais leur utilisation (roulage des nems, cuisson finale ou friture) n'est pas décrite : la recette s'arrête après la préparation de la farce.",
+      "Les vermicelles ne sont pas réintégrés explicitement dans la farce.",
+      "Temps de repos des vermicelles lu « 5 min » (« 5 mn » abrégé)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "image": "images/page-012.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page.",
+   "recipes": [
+    {
+     "title": "Mousse au chocolat",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "mousse",
+      "chocolat",
+      "dessert",
+      "bain-marie"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "300 g de chocolat noir",
+      "4 œufs",
+      "100 g de sucre semoule",
+      "4 dl de crème fraîche liquide"
+     ],
+     "steps": [
+      "Casse le chocolat en petits morceaux. Fais-le fondre au bain-marie.",
+      "Dès qu'il est fondu, retire la casserole du feu. Ajoute les jaunes d'œufs et mélange bien.",
+      "Monte les blancs en neige ferme. Ajoute le sucre et continue à battre.",
+      "Fouette la crème fraîche liquide jusqu'à ce qu'elle tienne dans le fouet.",
+      "Mélange le chocolat, la crème battue et les blancs d'œufs.",
+      "Tu peux servir la mousse dans des verres, un gros saladier ou des coupes. Laisse la mousse au frais."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« tienne à batt[re] dans le fouet » : le mot « à batt... » semble barré ou raturé avant « ds le fouet » ; non repris.",
+      "Durée du passage au frais non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "image": "images/page-013.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page.",
+   "recipes": [
+    {
+     "title": "Sablés à la confiture",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "sablés",
+      "confiture",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "6 sablés",
+     "prep_time": null,
+     "cook_time": "15 min",
+     "rest_time": "1 h",
+     "temperature": "180°C (th. 6)",
+     "ingredients": [
+      "120 g de farine",
+      "60 g de beurre",
+      "Sel",
+      "60 g de sucre",
+      "2 jaunes d'œufs",
+      "40 g de sucre glace",
+      "150 g de confiture"
+     ],
+     "steps": [
+      "Prépare la pâte sablée : travaille rapidement la farine avec le beurre bien froid coupé en morceaux, le sel et le sucre.",
+      "Passe le mélange entre tes mains en le frottant jusqu'à ce qu'il prenne l'aspect de sable fin.",
+      "Incorpore les jaunes d'œufs. Fais une boule avec la pâte. Emballe-la dans un film étirable et réserve-la au moins 1 heure au frais.",
+      "Étale la pâte. Découpe 12 ronds. Évide-en 6 en utilisant un emporte-pièce plus petit.",
+      "Fais-les cuire 15 min à 180°C (th. 6).",
+      "Une fois froids, étale la confiture. Saupoudre les sablés de sucre glace."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 60 g de beurre » écrit « 60 g de babeurre » (lapsus probable : les étapes parlent de beurre bien froid coupé en morceaux)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "image": "images/page-014.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page.",
+   "recipes": [
+    {
+     "title": "Polenta douce",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "semoule",
+      "polenta",
+      "citron",
+      "dessert"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "1 nuit",
+     "temperature": null,
+     "ingredients": [
+      "1 l de lait (2 bols)",
+      "8 sucres",
+      "Semoule de blé moyenne",
+      "2 œufs",
+      "1 pincée de sel",
+      "Citron (1/2 environ)"
+     ],
+     "steps": [
+      "Faire bouillir le lait sucré.",
+      "Ajouter la semoule en pluie fine pour éviter les grumeaux, le sel, les œufs entiers, en dehors du feu.",
+      "Remettre le tout sur le feu. À ce moment-là, ajouter le citron. Bien mélanger. On obtient une pâte de la consistance d'un gâteau de semoule.",
+      "Vider dans un bol. Le lendemain, découper en tranches et faire cuire."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Quantité de semoule non indiquée.",
+      "« 8 sucres » : probablement 8 morceaux de sucre (unité non précisée).",
+      "Forme du citron non précisée (jus ou zeste).",
+      "Mode de cuisson final des tranches non précisé (poêle, beurre ?)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "image": "images/page-015.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page. Sous-titre « Servir chaud ».",
+   "recipes": [
+    {
+     "title": "Biscuits au babeurre",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "babeurre",
+      "biscuits",
+      "scones",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "10 à 12 min",
+     "rest_time": null,
+     "temperature": "230°C",
+     "ingredients": [
+      "Farine",
+      "1 pincée de sel",
+      "2 c. à c. de levure",
+      "1 c. à c. de sucre en poudre",
+      "1 pincée de bicarbonate de soude",
+      "75 g de margarine",
+      "20 cl de babeurre"
+     ],
+     "steps": [
+      "Tamiser la farine, le sel, la levure, le sucre et le bicarbonate.",
+      "Incorporer la margarine jusqu'à obtention d'une préparation grumeleuse.",
+      "Ajouter suffisamment de babeurre pour obtenir une pâte molle.",
+      "Sur un plan de travail fariné, pétrissez soigneusement la pâte. Roulez la pâte en une abaisse de 2 cm.",
+      "Avec un moule de 6 cm, découpez des ronds de pâte.",
+      "Déposez les ronds sur une plaque graissée en les espaçant. Faites cuire 10 à 12 min au four à 230°C."
+     ],
+     "notes": [
+      "Servir chaud."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "La farine est utilisée dans les étapes mais absente de la liste d'ingrédients : quantité inconnue.",
+      "Température lue « 230°C » (le premier chiffre pourrait aussi se lire 2 ou 8 ; 230°C est le plus plausible).",
+      "Épaisseur de l'abaisse lue « 2 cm »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "image": "images/page-016.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page. Un trou de perforation et une tache au bas de la page.",
+   "recipes": [
+    {
+     "title": "Sablés « express » au sucre",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "sablés",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "6 personnes",
+     "prep_time": null,
+     "cook_time": "10 min",
+     "rest_time": "2 h",
+     "temperature": "180°C (th. 6)",
+     "ingredients": [
+      "200 g de beurre",
+      "3 œufs",
+      "100 g de sucre",
+      "300 g de farine",
+      "Sucre en poudre"
+     ],
+     "steps": [
+      "Sors le beurre et les œufs du réfrigérateur environ 1 heure à l'avance.",
+      "Coupe le beurre en morceaux et travaille-le avec le sucre jusqu'à obtenir un mélange bien homogène.",
+      "Ajoute deux œufs entiers puis la farine. Travaille l'ensemble très rapidement.",
+      "Rassemble le tout en boule puis donne-lui la forme d'un long boudin. Laisse reposer 2 heures au frais.",
+      "Casse le dernier œuf et sépare le blanc du jaune. Utilise ce dernier pour dorer le boudin de pâte. Passe-le dans le sucre.",
+      "Découpe des rondelles. Dispose-les sur une tôle beurrée. Cuis-les à 180°C (th. 6) pendant 10 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Mot barré après « Coupe le beurre » (lu « à l »), non repris.",
+      "Une accolade relie « 200 g de beurre » et « 3 œufs » dans la liste (sans doute pour indiquer de les sortir du réfrigérateur).",
+      "Un petit mot devant « 10 mn » est masqué par une tache ou le trou de perforation (probablement « environ » ou rature) ; non repris."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 17,
+   "image": "images/page-017.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, complète sur la page.",
+   "recipes": [
+    {
+     "title": "Meringues aux amandes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "meringue",
+      "amandes",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "10 personnes",
+     "prep_time": null,
+     "cook_time": "45 min",
+     "rest_time": null,
+     "temperature": "150°C (th. 5)",
+     "ingredients": [
+      "4 œufs",
+      "100 g de sucre semoule",
+      "15 g de farine",
+      "80 g d'amandes en poudre",
+      "10 g de beurre",
+      "Sucre glace"
+     ],
+     "steps": [
+      "Sépare les blancs. Mélange-les en une mousse ferme puis incorpore le sucre.",
+      "Mélange à la farine et aux amandes. Mélange encore.",
+      "Graisse très légèrement une feuille de papier sulfurisé avec le beurre. Dépose les meringues.",
+      "Saupoudre de sucre glace et enfourne au four à 150°C (th. 5) pendant 45 min en laissant la porte légèrement entrouverte."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« Mélange en une mousse ferme » : probablement « monte en une mousse ferme ».",
+      "Les jaunes d'œufs ne sont pas utilisés.",
+      "Durée lue « 45 min » (chiffre 4 un peu ambigu)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 18,
+   "image": "images/page-018.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur fiche rose. Doublon de la recette « Croquants fondants » de la page 10 (mêmes ingrédients, rédaction légèrement différente).",
+   "recipes": [
+    {
+     "title": "Croquants fondants",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "corn flakes",
+      "chocolat",
+      "miel",
+      "sans cuisson"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "1 h",
+     "temperature": null,
+     "ingredients": [
+      "1 paquet de corn flakes",
+      "50 g de beurre",
+      "1 cuillère de miel liquide",
+      "80 g de sucre",
+      "250 g de chocolat à cuire"
+     ],
+     "steps": [
+      "Mettre le miel et le beurre dans une grande casserole et mélanger à feu doux.",
+      "Ajouter le chocolat cassé en carrés avec un peu d'eau, laisser fondre. Mettre le sucre et mélanger.",
+      "Quand tout est bien fondu, verser la moitié de la boîte de corn flakes et remuer délicatement avec une cuillère en bois jusqu'à ce qu'ils soient bien enrobés.",
+      "Prendre un peu du mélange avec une écumoire et le poser doucement sur un plat. Faire ainsi des petits tas.",
+      "Laisser refroidir 1 heure au réfrigérateur."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Unité du sucre « 80 g » partiellement masquée (lu « 80 g »).",
+      "Début de la dernière ligne peu lisible (« Tu les laisseras refroidir » probable).",
+      "Doublon de la page 10 (où le miel est indiqué « 1 c. à c. »)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 19,
+   "image": "images/page-019.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux recettes distinctes à l'encre rouge (titres) et noire.",
+   "recipes": [
+    {
+     "title": "Sirop de sucre",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Sauces, Confitures & Bases",
+     "tags": [
+      "sirop",
+      "sucre",
+      "base"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "425 g de sucre en morceaux",
+      "1/2 l d'eau"
+     ],
+     "steps": [
+      "Faire chauffer le sucre et l'eau.",
+      "Lorsque le sucre a fondu, filtrer le tout avec un filtre à café."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Quantité lue « 425 g » (pourrait être 4,25 avec une virgule parasite ; 425 g le plus plausible)."
+     ]
+    },
+    {
+     "title": "Biscuits à l'anis",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "anis",
+      "biscuits",
+      "vin blanc",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "10 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "500 g de farine",
+      "200 g de sucre en poudre",
+      "2 œufs",
+      "1 verre de vin blanc",
+      "1/2 verre d'huile",
+      "3 cuillères d'anis (grain)",
+      "1 sachet de sucre vanillé",
+      "1 sachet de levure"
+     ],
+     "steps": [
+      "Mélanger le tout, étaler la pâte (épaisseur 1/2 cm).",
+      "Laisser cuire au four 10 min à 200°C."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 1 sachet de vanille » : sucre vanillé probable.",
+      "« 1 levure » : 1 sachet de levure chimique probable.",
+      "Forme de découpe des biscuits non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 20,
+   "image": "images/page-020.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. Titre sur deux lignes « Blanc en neige / Meringue ».",
+   "recipes": [
+    {
+     "title": "Meringue",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "meringue",
+      "blancs en neige",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "1 h",
+     "rest_time": "1 h (four éteint)",
+     "temperature": "100°C",
+     "ingredients": [
+      "2 œufs (blancs)",
+      "120 g de sucre en poudre"
+     ],
+     "steps": [
+      "Préchauffer le four à 100°C.",
+      "Battre les blancs en neige puis incorporer le sucre en 2 fois.",
+      "Mettre les blancs en neige sur une plaque du four sur un papier sulfurisé.",
+      "1 heure au four à 100°C puis éteindre le four et laisser les meringues encore une heure sans ouvrir la porte du four."
+     ],
+     "notes": [
+      "Titre complet : « Blanc en neige, Meringue »."
+     ],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 21,
+   "image": "images/page-021.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux recettes distinctes (titres à l'encre orange). Ombre portée sur la page.",
+   "recipes": [
+    {
+     "title": "Langoustes à l'armoricaine",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "langouste",
+      "armoricaine",
+      "cognac",
+      "vin blanc",
+      "fruits de mer"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "3/4 h environ",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Langoustes",
+      "Beurre",
+      "Cognac",
+      "Vin blanc",
+      "Oignons",
+      "Tomates",
+      "Ail",
+      "Persil",
+      "Très peu de céleri",
+      "1 bouquet garni",
+      "Sel, poivre",
+      "Piment"
+     ],
+     "steps": [
+      "Faire revenir les langoustes dans du beurre (1/4 h).",
+      "Les flamber au cognac.",
+      "Ajouter du vin blanc et le laisser réduire (1 doigt).",
+      "Sauce : oignons bien roussis, tomates, ail, persil, très peu de céleri, un bouquet garni, sel, poivre, piment. Faire bouillir très fort.",
+      "Passer la sauce et l'ajouter aux langoustes.",
+      "Laisser cuire pendant 3/4 d'heure environ."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Aucune quantité indiquée.",
+      "« (1/4 A) » après « beurre » : lu « 1/4 h » probable (durée), lecture incertaine.",
+      "Quantité de piment illisible (trou ou tache sur « 1 ou 2 » / « tout »).",
+      "Titre écrit « Langoustes Armoricaines »."
+     ]
+    },
+    {
+     "title": "Gigot",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "gigot",
+      "agneau",
+      "ail",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "2 tranches de gigot",
+      "Tranches de mie de pain",
+      "Beurre",
+      "1 gousse d'ail",
+      "Sel, poivre"
+     ],
+     "steps": [
+      "Beurrer le pot et les tranches.",
+      "Mettre une gousse d'ail dans la tranche de gigot, sel, poivre et beurre.",
+      "Mettre au four 20 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Température du four non précisée.",
+      "Rôle de la mie de pain non précisé (lit des tranches de gigot ?).",
+      "« le pot » : récipient de cuisson (lecture probable)."
+     ]
+    }
+   ]
+  }
+ ]
+}

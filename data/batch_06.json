@@ -1,0 +1,688 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "image": "images/page-001.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, titre à l'encre rouge. Ombre de la main sur la moitié gauche, texte lisible.",
+   "recipes": [
+    {
+     "title": "Olives vertes cassées",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Autre",
+     "tags": [
+      "olives",
+      "conserve",
+      "saumure",
+      "apéritif"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "7 à 10 jours de trempage, puis environ 2 jours d'infusion",
+     "temperature": null,
+     "ingredients": [
+      "Olives vertes",
+      "Eau",
+      "Fenouil",
+      "Sel",
+      "Graines de coriandre",
+      "Fenouil vert",
+      "Laurier (peu)",
+      "Écorce d'orange (peu)",
+      "Thym",
+      "Poivre cassé (très peu)",
+      "Sel (beaucoup)"
+     ],
+     "steps": [
+      "Casser les olives.",
+      "Les laisser tremper pendant 7 à 10 jours.",
+      "Faire bouillir de l'eau, du fenouil et du sel, laisser refroidir et les plonger.",
+      "Dans l'eau bouillante, laisser infuser pendant 2 jours environ : graines de coriandre, fenouil vert, laurier (peu), écorce d'orange (peu), thym, poivre cassé (très peu), sel (beaucoup).",
+      "Puis plonger les olives."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Durée d'infusion « pendant 2 jours environ » : le chiffre est mal formé, lecture « 2 » la plus probable.",
+      "Le liquide de trempage des olives (7 à 10 jours) n'est pas précisé, ni s'il faut le renouveler.",
+      "Deux étapes successives semblent décrire deux saumures (eau, fenouil et sel refroidie, puis infusion d'aromates) : l'enchaînement exact n'est pas clair.",
+      "Aucune quantité indiquée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "image": "images/page-002.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux recettes : « Gâteau Thé Brum » (titre rouge) puis « Flan aux œufs » (titre rouge pâle). Taches d'encre bleue délavée et tache jaune dans la moitié inférieure.",
+   "recipes": [
+    {
+     "title": "Gâteau Thé Brun",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "gâteau",
+      "galettes",
+      "café",
+      "sans cuisson",
+      "beurre",
+      "thé brun"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g de beurre",
+      "28 c. à c. de sucre ou 150 g",
+      "4 jaunes d'œufs",
+      "Les blancs d'œufs (battus en neige)",
+      "4 paquets de galettes",
+      "Café bien fort"
+     ],
+     "steps": [
+      "Mélanger le beurre, le sucre et les jaunes d'œufs.",
+      "Battre les blancs en neige et les mélanger à la pâte.",
+      "Prendre 4 paquets de galettes, les tremper dans le café bien fort.",
+      "Étendre une couche de galette, une couche de crème..."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Titre écrit « Gâteau Thé Brum » sur la fiche : il s'agit du gâteau aux biscuits LU Thé Brun (les « galettes » de la recette).",
+      "Quantité de sucre lue « 28 c. à c. » : chiffre à confirmer (« 28 » ou « 8 »).",
+      "Une quantité barrée (probablement « 250 g ») après « ou » est remplacée par « 150 g » ajouté à droite.",
+      "Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes).",
+      "La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits.",
+      "Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles."
+     ]
+    },
+    {
+     "title": "Flan aux œufs",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "flan",
+      "œufs",
+      "vanille",
+      "dessert",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "30 min",
+     "rest_time": null,
+     "temperature": "four moyen",
+     "ingredients": [
+      "1 L de lait",
+      "1 bâton de vanille",
+      "6 œufs entiers",
+      "1 verre de sucre"
+     ],
+     "steps": [
+      "Faire bouillir 1 L de lait avec 1 bâton de vanille.",
+      "Dans un saladier, mettre 6 œufs entiers et 1 verre de sucre. Battre.",
+      "Puis verser le lait bouillant dessus en tournant.",
+      "Passer au four moyen 1/2 heure."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« dessus » partiellement masqué par une tache (lecture « des... » puis lettres effacées).",
+      "« moyen » partiellement masqué par une tache, lecture probable.",
+      "Ni moule, ni caramel, ni bain-marie mentionnés."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "image": "images/page-003.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Trois préparations d'olives. En haut, la carte « Olives vertes cassées » (page 1) est visible à l'envers. La dernière recette n'a qu'une liste d'ingrédients.",
+   "recipes": [
+    {
+     "title": "Olives noires",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Autre",
+     "tags": [
+      "olives",
+      "conserve",
+      "apéritif"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Olives noires",
+      "Sel",
+      "Quelques feuilles de laurier"
+     ],
+     "steps": [
+      "Les saler et les laisser reposer avec quelques feuilles de laurier."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Ni quantités ni durée de repos indiquées."
+     ]
+    },
+    {
+     "title": "Olives vertes (ail et menthe)",
+     "title_inferred": true,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Autre",
+     "tags": [
+      "olives",
+      "ail",
+      "menthe",
+      "apéritif"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Olives vertes",
+      "Gousses d'ail écrasées",
+      "Menthe (1 feuille)",
+      "Sel"
+     ],
+     "steps": [
+      "Les casser, ajouter les gousses d'ail écrasées et la menthe (1 feuille), saler."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Préparation écrite à la suite des olives noires, introduite par « Olives vertes : » (pas de titre séparé) ; titre complété « (ail et menthe) » pour la distinguer.",
+      "« écrasées » porte une surcharge sur la fin du mot.",
+      "Nombre de gousses d'ail et durée de macération non indiqués."
+     ]
+    },
+    {
+     "title": "Olives vertes avec oignons",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Autre",
+     "tags": [
+      "olives",
+      "oignons",
+      "épices",
+      "apéritif"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Huile d'olive",
+      "Ail haché",
+      "Curry, cumin",
+      "Épices de Provence",
+      "Herbes de Provence"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Seule la liste d'ingrédients est écrite : aucune étape.",
+      "Les oignons du titre ne figurent pas dans la liste ; les olives non plus.",
+      "Aucune quantité."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "image": "images/page-004.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur papier bleu quadrillé. Ombre portée sur la moitié inférieure, sans texte masqué.",
+   "recipes": [
+    {
+     "title": "Cake surprise",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "cake salé",
+      "apéritif",
+      "olives",
+      "fromage",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "1 h",
+     "rest_time": null,
+     "temperature": "150 à 180°C (th. 5/6)",
+     "ingredients": [
+      "3 verres de farine",
+      "1 verre de lait",
+      "1 verre d'huile",
+      "3 œufs",
+      "1 paquet de levure chimique",
+      "Sel, poivre",
+      "Garniture au choix : olives, fromage, gruyère, roquefort, champignons"
+     ],
+     "steps": [
+      "Mélanger farine, lait, huile, œufs, levure, sel, poivre. Bien mélanger.",
+      "Verser dans un moule à cake beurré en incorporant la garniture choisie.",
+      "Faire cuire 1 h à four moyen (th. 5/6, 150° à 180°)."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "image": "images/page-005.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Trois recettes sur papier rose : « Croquants », « Monté Kail », « Galette aux noix ».",
+   "recipes": [
+    {
+     "title": "Croquants",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "croquants",
+      "amandes",
+      "miel",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min + 1 h de séchage",
+     "rest_time": null,
+     "temperature": "180°C (th. 5), puis th. 1 (30°C)",
+     "ingredients": [
+      "3 tasses de farine",
+      "2 tasses de sucre",
+      "1 c. à c. de levure Alsa",
+      "1 tasse de lait",
+      "1 œuf",
+      "3 c. à s. de miel liquide",
+      "1 bol d'amandes"
+     ],
+     "steps": [
+      "Mélanger le tout et mettre au four thermostat 5 (180°C) pendant 15 min.",
+      "Les couper tièdes et les faire sécher au four th. 1 (30°C), 1 heure environ (à surveiller)."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Titre écrit « Croquanto. », lu « Croquants ».",
+      "Tache d'encre devant « 1 œuf » : quantité lue « 1 ».",
+      "Séchage noté « th 1 : 30°C » : lecture probable th. 1 = 30°C, à confirmer.",
+      "Forme des amandes (entières, hachées) et façonnage (boudins, plaque) non précisés."
+     ]
+    },
+    {
+     "title": "Monté Kail",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "mantecaos",
+      "saindoux",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "1 kg de farine",
+      "1/2 de saindoux",
+      "1/2 de sucre semoule"
+     ],
+     "steps": [
+      "Bien malaxer et mettre au four à 200°, 1/4 d'heure."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Titre lu « Monté Kail » (probablement les mantecaos / montecaos), orthographe du manuscrit conservée.",
+      "Unité des « 1/2 » de saindoux et de sucre non écrite (1/2 kg ? 1/2 livre ?).",
+      "Façonnage des biscuits non décrit."
+     ]
+    },
+    {
+     "title": "Galette aux noix",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "noix",
+      "pâte brisée",
+      "goûter"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 pâte brisée ronde non surgelée",
+      "Sucre semoule",
+      "Noix",
+      "Sucre glace"
+     ],
+     "steps": [
+      "Saupoudrer la pâte de sucre semoule.",
+      "Couper la pâte ronde en 8 morceaux, les rouler avec une noix.",
+      "Les faire cuire à feu doux. Quand c'est doré, les sortir et les saupoudrer de sucre glace."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« à feu doux » : mode de cuisson (four doux ?) et durée non précisés.",
+      "Nombre de noix non indiqué (une par morceau d'après le texte, soit 8)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "image": "images/page-006.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Feuille volante déchirée aux perforations, sans titre : brouillon de la recette des « Nems », recopiée au propre page 11. En haut, la carte « Blanquette » (page 7) est visible à l'envers.",
+   "recipes": [
+    {
+     "title": "Nems",
+     "title_inferred": true,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "nems",
+      "vietnamien",
+      "vermicelles de riz",
+      "porc",
+      "brouillon"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Petit salé ou crevettes",
+      "Viande hachée (3 steaks)",
+      "2 paquets moyens ou 1 grand de vermicelles de riz",
+      "1 oignon",
+      "Menthe",
+      "Galettes de riz vietnamiennes",
+      "Sel glutamate",
+      "Sel, poivre",
+      "Nuoc mam et sauce soja",
+      "Sauce aigre-douce froide",
+      "Sucre",
+      "Chop suey",
+      "Légumes à la vietnamienne",
+      "Gingembre",
+      "2 ou 3 gousses d'ail",
+      "Persil"
+     ],
+     "steps": [
+      "Faire cuire les vermicelles dans l'eau 1 min puis reposer 5 min dans l'eau.",
+      "Faire revenir le petit salé, 2 ou 3 gousses d'ail.",
+      "Puis à part les steaks hachés, puis ajouter l'oignon.",
+      "Assaisonner de sel, poivre, persil, ail puis 1 c. à s. de sucre.",
+      "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Pas de titre sur la page : titre « Nems » repris de la version au propre (page 11).",
+      "Un mot barré avant « Nuoc mam » (premier essai d'écriture de « nuoc mam »), non repris.",
+      "« 2 paquets moyens » : le chiffre ressemble à un « 2 » mal formé.",
+      "Persil et ail apparaissent seulement dans les étapes.",
+      "Rôle de la sauce aigre-douce, du chop suey, des légumes et du gingembre non précisé.",
+      "Le roulage dans les galettes de riz et la cuisson des nems ne sont pas décrits."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "image": "images/page-007.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur papier rose, titre rouge.",
+   "recipes": [
+    {
+     "title": "Blanquette",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "blanquette",
+      "viande",
+      "olives",
+      "vin blanc",
+      "plat mijoté"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "30 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Viande",
+      "Un peu d'oignons",
+      "Sel, poivre",
+      "Laurier",
+      "Thym",
+      "Ail",
+      "Persil",
+      "Olives",
+      "Vin blanc ou eau",
+      "1 jaune d'œuf",
+      "1 citron",
+      "Maïzena"
+     ],
+     "steps": [
+      "Faire cuire la viande puis un peu d'oignons.",
+      "Mettre du sel, du poivre, du laurier, du thym, de l'ail, du persil et des olives. Recouvrir de vin blanc ou d'eau.",
+      "Laisser cuire 1/2 h puis épaissir la sauce avec un jaune d'œuf, un citron, de la maïzena.",
+      "Une fois délayé, le mettre doucement à chauffer pour épaissir."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Type de viande non précisé.",
+      "Aucune quantité indiquée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "image": "images/page-008.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur papier rose, titre rouge. La recette s'arrête après le repos de la pâte ; la page suivante (9) est une autre recette.",
+   "recipes": [
+    {
+     "title": "Chichi",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "chichi",
+      "beignets",
+      "levure de boulanger",
+      "agrumes"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "3 h",
+     "temperature": null,
+     "ingredients": [
+      "1 kg de farine",
+      "1 zeste de citron et d'orange",
+      "1 pincée de sel",
+      "200 g de sucre semoule",
+      "40 g de levure de boulanger",
+      "3/4 de litre de lait froid"
+     ],
+     "steps": [
+      "Mettre dans le lait froid le zeste d'orange et de citron, la levure, le sel, le sucre, puis incorporer la farine petit à petit.",
+      "Laisser reposer la pâte 3 h."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "image": "images/page-009.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur papier rose. Ombre sur une diagonale, sans texte masqué.",
+   "recipes": [
+    {
+     "title": "Croquettes aux amandes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "croquants",
+      "amandes",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": "th. 7 (250 à 280°C)",
+     "ingredients": [
+      "3 œufs",
+      "300 g de sucre",
+      "250 g d'amandes entières",
+      "500 g de farine",
+      "1 paquet de levure",
+      "1 pincée de sel"
+     ],
+     "steps": [
+      "Mélanger le tout pour obtenir une pâte (éventuellement ajouter un peu d'eau).",
+      "Faire des boudins de 2 cm de diamètre.",
+      "Cuire 20 min à four chaud th. 7 (250°-280°).",
+      "Couper dès la sortie du four."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Températures notées « 250°-280° » pour th. 7 : lecture du « 250 » incertaine (chiffre surchargé), et valeurs élevées pour un th. 7.",
+      "Durée « 20 mn » : le « 20 » est surchargé, lecture probable."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "image": "images/page-010.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette sur papier bleu. Ombre de la main sur la partie gauche, texte lisible.",
+   "recipes": [
+    {
+     "title": "Croquants fondants",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "corn flakes",
+      "chocolat",
+      "sans cuisson au four",
+      "goûter",
+      "enfants"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "1 h au frais",
+     "temperature": null,
+     "ingredients": [
+      "1 paquet de corn flakes",
+      "50 g de beurre",
+      "1 c. à c. de miel liquide",
+      "80 g de sucre",
+      "250 g de chocolat à cuire"
+     ],
+     "steps": [
+      "Mets le miel et le beurre dans une grande casserole et mélange à feu doux.",
+      "Ajoute le chocolat cassé en morceaux avec un peu d'eau. Laisse fondre, mettre le sucre et mélanger.",
+      "Quand tout est fondu, verse la moitié de la boîte de corn flakes, remue jusqu'à ce qu'ils soient bien enrobés.",
+      "Prends un peu du mélange avec une écumoire et pose-le doucement sur un plat.",
+      "Laisse refroidir une heure au frais."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Ingrédient « 1 paquet » de corn flakes mais l'étape dit « la moitié de la boîte » : quantité réellement utilisée à confirmer.",
+      "« 1 c. à c. » de miel : abréviation lue « càc », à confirmer."
+     ]
+    }
+   ]
+  }
+ ]
+}

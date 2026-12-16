@@ -1,398 +1,398 @@
 {
-  "pages": [
+ "pages": [
+  {
+   "page": 93,
+   "image": "images/page-093.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
     {
-      "page": 17,
-      "image": "images/page-17.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Muesli Maison",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": [
-            "muesli",
-            "barres de céréales",
-            "petit-déjeuner",
-            "avoine",
-            "miel"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "15-20 min",
-          "rest_time": null,
-          "temperature": "140°C",
-          "ingredients": [
-            "300 g flocons d'avoine",
-            "4 c. à s. huile neutre",
-            "10 c. à s. de miel",
-            "Noix hachées ou amandes (quantité non précisée)",
-            "Pépites, raisins... (facultatif, quantité non précisée)"
-          ],
-          "steps": [
-            "Mélanger les ingrédients.",
-            "Pour faire des barres de céréales : mettre dans des petits moules rectangulaires puis cuire à 140°C (écrit « 14°C » sur la fiche) pendant 15 à 20 min.",
-            "Ou, pour du muesli petit-déjeuner : mettre sur une plaque et cuire 15 à 20 min à 140°C.",
-            "Laisser refroidir puis découper en morceaux. Ajouter pépites, raisins..."
-          ],
-          "notes": [
-            "Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Température écrite « 14°C » par étourderie pour la version barres de céréales (probablement 140°C comme indiqué deux lignes plus bas pour la version muesli).",
-            "Quantités non précisées pour les noix hachées, amandes, pépites et raisins."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 18,
-      "image": "images/page-18.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Feuille à petits carreaux présentant deux variantes en colonnes (séparées par « ou ») pour la crème au citron.",
-      "recipes": [
-        {
-          "title": "Gâteau / Bouchées au citron",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": [
-            "citron",
-            "gâteau",
-            "bouchées",
-            "crème au citron"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "10 min (pâte seule)",
-          "rest_time": null,
-          "temperature": "180°C",
-          "ingredients": [
-            "Pâte : 250 g (ou 200 g) farine",
-            "Pâte : 75 g sucre",
-            "Pâte : 175 g beurre ramolli",
-            "Crème (variante 1) : 3 œufs",
-            "Crème (variante 1) : 300 g sucre",
-            "Crème (variante 1) : 3 c. à s. farine",
-            "Crème (variante 1) : 4 c. à s. jus de citron",
-            "Crème (variante 1) : 5 c. à s. de sucre glace (pour le décor)",
-            "Crème (variante 2) : 4 œufs",
-            "Crème (variante 2) : 300 g sucre en poudre",
-            "Crème (variante 2) : 3 c. à s. farine",
-            "Crème (variante 2) : 1 c. à c. fécule de maïs",
-            "Crème (variante 2) : 20 cl jus de citron",
-            "Crème (variante 2) : sucre glace"
-          ],
-          "steps": [
-            "Cuisson de la pâte à 180°C pendant 10 min.",
-            "Puis mettre la crème [suite raturée : « et recuire »]."
-          ],
-          "notes": [
-            "Deux variantes de crème sont proposées côte à côte séparées par « ou »."
-          ],
-          "status": "incomplete",
-          "issues": [
-            "La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème.",
-            "Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule.",
-            "Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu).",
-            "Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 19,
-      "image": "images/page-19.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Croquant aux amandes (Gisèle)",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": [
-            "croquants",
-            "amandes",
-            "biscuits"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "15 min + repassage au four",
-          "rest_time": null,
-          "temperature": "200°C",
-          "ingredients": [
-            "1 kg de farine",
-            "450 g de sucre",
-            "6 œufs",
-            "250 g de beurre",
-            "2 sachets de levure",
-            "2 sachets de vanille",
-            "500 g d'amandes"
-          ],
-          "steps": [
-            "Bien mélanger tous les ingrédients.",
-            "Cuire 15 min au four à 200°C.",
-            "Découper et repasser au four pour dorer."
-          ],
-          "notes": [
-            "Recette attribuée à Gisèle."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Le façonnage avant la première cuisson (ex. boudins ou pâte étalée) n'est pas précisé.",
-            "La durée de la deuxième cuisson pour dorer après découpe n'est pas indiquée.",
-            "« 2 sachets de vanille » désigne probablement du sucre vanillé ; l'état du beurre (mou ou fondu) et des amandes (entières, émondées ou non) n'est pas précisé."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 20,
-      "image": "images/page-20.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Soupe de Champagne",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Boissons",
-          "tags": [
-            "cocktail",
-            "apéritif",
-            "pétillant",
-            "pêche",
-            "amaretto"
-          ],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "1 verre crème de pêche",
-            "5 l de Blanc de Blanc pétillant",
-            "1 verre Amaretto",
-            "Sucre liquide de canne selon goût"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Aucune étape de préparation ni consigne de service (ex. temps de macération ou service frais) n'est inscrite.",
-            "« 1 verre » devant la crème de pêche a été ajouté en surcharge dans la marge gauche, et la contenance du « verre » n'est pas précisée.",
-            "Proportions à vérifier : 5 litres de Blanc de Blanc pétillant pour 1 verre de crème de pêche et 1 verre d'Amaretto."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 21,
-      "image": "images/page-21.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Meringue",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": [
-            "meringue",
-            "meringue italienne",
-            "base"
-          ],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": "117°C (sirop)",
-          "ingredients": [
-            "4 blancs d'œufs",
-            "250 g de sucre",
-            "1 pincée de sel",
-            "10 cl d'eau"
-          ],
-          "steps": [
-            "Cuire l'eau et le sucre à 117°C."
-          ],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.).",
-            "Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 22,
-      "image": "images/page-22.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Flèche en bas à droite indiquant que la recette continue sur la page suivante (page 23).",
-      "recipes": [
-        {
-          "title": "Manti",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": true,
-          "category": "Plats salés",
-          "tags": [
-            "arménien",
-            "raviolis",
-            "bœuf",
-            "pâte maison"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "15 min",
-          "rest_time": "1 h",
-          "temperature": "180°C",
-          "ingredients": [
-            "La pâte : 1 kg de farine",
-            "La pâte : 3 œufs",
-            "La pâte : 2 verres d'eau tiède",
-            "La pâte : 1 c. à c. de sel",
-            "La farce : 1 kg de bœuf haché",
-            "La farce : 400 g d'oignons hachés fins",
-            "La farce : 1 bouquet de persil haché",
-            "La farce : sel, poivre",
-            "Beurre (pour le plat et le dessus, quantité non précisée)"
-          ],
-          "steps": [
-            "Mélanger les œufs, le sel, l'eau tiède et la farine. Laisser reposer 1 h.",
-            "Mélanger les ingrédients de la farce.",
-            "Abaisser la pâte à 2 mm d'épaisseur.",
-            "Faire des carrés de 3 cm environ. Déposer la farce et faire des petites barquettes.",
-            "Beurrer un plat, y déposer les barquettes, mettre du beurre dessus et cuire à 180°C pendant 15 min."
-          ],
-          "notes": [
-            "Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23."
-          ],
-          "status": "complete",
-          "issues": [
-            "La quantité de beurre pour le plat et le dessus n'est pas précisée, ni la contenance des « verres » d'eau."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 23,
-      "image": "images/page-23.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Suite de la recette des Manti de la page 22.",
-      "recipes": [
-        {
-          "title": "[Manti - Préparation du bouillon]",
-          "title_inferred": true,
-          "continuation_of_previous": true,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": [
-            "arménien",
-            "manti",
-            "bouillon",
-            "tomate"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "5 min (au four)",
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "1 oignon",
-            "2 tomates râpées",
-            "1 l d'eau",
-            "1 bouillon de poule ou de bœuf"
-          ],
-          "steps": [
-            "Faire revenir 1 oignon, ajouter 2 tomates râpées et laisser revenir le temps de faire fondre les tomates.",
-            "Ajouter 1 l d'eau et 1 bouillon de poule ou de bœuf, laisser cuire à feu doux.",
-            "Mettre un fond de bouillon dans les mantis et cuire encore 5 min au four."
-          ],
-          "notes": [],
-          "status": "complete",
-          "issues": [
-            "Durée de cuisson du bouillon à feu doux non précisée.",
-            "Matière grasse pour faire revenir l'oignon non mentionnée."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 24,
-      "image": "images/page-24.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "",
-      "recipes": [
-        {
-          "title": "Gatas (biscuits roulés arméniens)",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": [
-            "arménien",
-            "biscuits",
-            "roulés",
-            "cannelle"
-          ],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "18-20 min",
-          "rest_time": null,
-          "temperature": "180°C",
-          "ingredients": [
-            "Pâte : 1 œuf",
-            "Pâte : 200 g de beurre mou",
-            "Pâte : 250 g de crème fraîche épaisse",
-            "Pâte : 450 à 480 g de farine",
-            "Pâte : 1 sachet de levure chimique",
-            "Pâte : 1 pincée de sel",
-            "Farce : 150 g de farine",
-            "Farce : 100 g de beurre fondu",
-            "Farce : 200 g de sucre",
-            "Farce : 1 sachet de sucre vanillé",
-            "Farce : 1 c. à s. de cannelle",
-            "Dorure : œuf pour la dorure"
-          ],
-          "steps": [
-            "Dans le bol, mélanger le beurre et la farine.",
-            "Ajouter le sel, l'œuf, la levure et la crème fraîche. Bien mélanger.",
-            "Façonner puis cuire 18 à 20 min à 180°C."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Surcharge sur la quantité de farine pour la farce : chiffre corrigé qui semble indiquer « 150 g » (à confirmer).",
-            "La préparation de la farce et le mode de façonnage (étalage, garnissage, roulage, découpe, dorure à l'œuf) ne sont pas détaillés."
-          ]
-        }
-      ]
+     "title": "Muesli Maison",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "muesli",
+      "barres de céréales",
+      "petit-déjeuner",
+      "avoine",
+      "miel"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15-20 min",
+     "rest_time": null,
+     "temperature": "140°C",
+     "ingredients": [
+      "300 g flocons d'avoine",
+      "4 c. à s. huile neutre",
+      "10 c. à s. de miel",
+      "Noix hachées ou amandes (quantité non précisée)",
+      "Pépites, raisins... (facultatif, quantité non précisée)"
+     ],
+     "steps": [
+      "Mélanger les ingrédients.",
+      "Pour faire des barres de céréales : mettre dans des petits moules rectangulaires puis cuire à 140°C (écrit « 14°C » sur la fiche) pendant 15 à 20 min.",
+      "Ou, pour du muesli petit-déjeuner : mettre sur une plaque et cuire 15 à 20 min à 140°C.",
+      "Laisser refroidir puis découper en morceaux. Ajouter pépites, raisins..."
+     ],
+     "notes": [
+      "Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Température écrite « 14°C » par étourderie pour la version barres de céréales (probablement 140°C comme indiqué deux lignes plus bas pour la version muesli).",
+      "Quantités non précisées pour les noix hachées, amandes, pépites et raisins."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "page": 94,
+   "image": "images/page-094.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Feuille à petits carreaux présentant deux variantes en colonnes (séparées par « ou ») pour la crème au citron.",
+   "recipes": [
+    {
+     "title": "Gâteau / Bouchées au citron",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "citron",
+      "gâteau",
+      "bouchées",
+      "crème au citron"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "10 min (pâte seule)",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "Pâte : 250 g (ou 200 g) farine",
+      "Pâte : 75 g sucre",
+      "Pâte : 175 g beurre ramolli",
+      "Crème (variante 1) : 3 œufs",
+      "Crème (variante 1) : 300 g sucre",
+      "Crème (variante 1) : 3 c. à s. farine",
+      "Crème (variante 1) : 4 c. à s. jus de citron",
+      "Crème (variante 1) : 5 c. à s. de sucre glace (pour le décor)",
+      "Crème (variante 2) : 4 œufs",
+      "Crème (variante 2) : 300 g sucre en poudre",
+      "Crème (variante 2) : 3 c. à s. farine",
+      "Crème (variante 2) : 1 c. à c. fécule de maïs",
+      "Crème (variante 2) : 20 cl jus de citron",
+      "Crème (variante 2) : sucre glace"
+     ],
+     "steps": [
+      "Cuisson de la pâte à 180°C pendant 10 min.",
+      "Puis mettre la crème [suite raturée : « et recuire »]."
+     ],
+     "notes": [
+      "Deux variantes de crème sont proposées côte à côte séparées par « ou »."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème.",
+      "Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule.",
+      "Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu).",
+      "Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 95,
+   "image": "images/page-095.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Croquant aux amandes (Gisèle)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "croquants",
+      "amandes",
+      "biscuits"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min + repassage au four",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "1 kg de farine",
+      "450 g de sucre",
+      "6 œufs",
+      "250 g de beurre",
+      "2 sachets de levure",
+      "2 sachets de vanille",
+      "500 g d'amandes"
+     ],
+     "steps": [
+      "Bien mélanger tous les ingrédients.",
+      "Cuire 15 min au four à 200°C.",
+      "Découper et repasser au four pour dorer."
+     ],
+     "notes": [
+      "Recette attribuée à Gisèle."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Le façonnage avant la première cuisson (ex. boudins ou pâte étalée) n'est pas précisé.",
+      "La durée de la deuxième cuisson pour dorer après découpe n'est pas indiquée.",
+      "« 2 sachets de vanille » désigne probablement du sucre vanillé ; l'état du beurre (mou ou fondu) et des amandes (entières, émondées ou non) n'est pas précisé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 96,
+   "image": "images/page-096.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Soupe de Champagne",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Boissons",
+     "tags": [
+      "cocktail",
+      "apéritif",
+      "pétillant",
+      "pêche",
+      "amaretto"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 verre crème de pêche",
+      "5 l de Blanc de Blanc pétillant",
+      "1 verre Amaretto",
+      "Sucre liquide de canne selon goût"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Aucune étape de préparation ni consigne de service (ex. temps de macération ou service frais) n'est inscrite.",
+      "« 1 verre » devant la crème de pêche a été ajouté en surcharge dans la marge gauche, et la contenance du « verre » n'est pas précisée.",
+      "Proportions à vérifier : 5 litres de Blanc de Blanc pétillant pour 1 verre de crème de pêche et 1 verre d'Amaretto."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 97,
+   "image": "images/page-097.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Meringue",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "meringue",
+      "meringue italienne",
+      "base"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": "117°C (sirop)",
+     "ingredients": [
+      "4 blancs d'œufs",
+      "250 g de sucre",
+      "1 pincée de sel",
+      "10 cl d'eau"
+     ],
+     "steps": [
+      "Cuire l'eau et le sucre à 117°C."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.).",
+      "Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 98,
+   "image": "images/page-098.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Flèche en bas à droite indiquant que la recette continue sur la page suivante (page 23).",
+   "recipes": [
+    {
+     "title": "Manti",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Plats salés",
+     "tags": [
+      "arménien",
+      "raviolis",
+      "bœuf",
+      "pâte maison"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min",
+     "rest_time": "1 h",
+     "temperature": "180°C",
+     "ingredients": [
+      "La pâte : 1 kg de farine",
+      "La pâte : 3 œufs",
+      "La pâte : 2 verres d'eau tiède",
+      "La pâte : 1 c. à c. de sel",
+      "La farce : 1 kg de bœuf haché",
+      "La farce : 400 g d'oignons hachés fins",
+      "La farce : 1 bouquet de persil haché",
+      "La farce : sel, poivre",
+      "Beurre (pour le plat et le dessus, quantité non précisée)"
+     ],
+     "steps": [
+      "Mélanger les œufs, le sel, l'eau tiède et la farine. Laisser reposer 1 h.",
+      "Mélanger les ingrédients de la farce.",
+      "Abaisser la pâte à 2 mm d'épaisseur.",
+      "Faire des carrés de 3 cm environ. Déposer la farce et faire des petites barquettes.",
+      "Beurrer un plat, y déposer les barquettes, mettre du beurre dessus et cuire à 180°C pendant 15 min."
+     ],
+     "notes": [
+      "Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23."
+     ],
+     "status": "complete",
+     "issues": [
+      "La quantité de beurre pour le plat et le dessus n'est pas précisée, ni la contenance des « verres » d'eau."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 99,
+   "image": "images/page-099.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Suite de la recette des Manti de la page 22.",
+   "recipes": [
+    {
+     "title": "[Manti - Préparation du bouillon]",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "arménien",
+      "manti",
+      "bouillon",
+      "tomate"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "5 min (au four)",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 oignon",
+      "2 tomates râpées",
+      "1 l d'eau",
+      "1 bouillon de poule ou de bœuf"
+     ],
+     "steps": [
+      "Faire revenir 1 oignon, ajouter 2 tomates râpées et laisser revenir le temps de faire fondre les tomates.",
+      "Ajouter 1 l d'eau et 1 bouillon de poule ou de bœuf, laisser cuire à feu doux.",
+      "Mettre un fond de bouillon dans les mantis et cuire encore 5 min au four."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Durée de cuisson du bouillon à feu doux non précisée.",
+      "Matière grasse pour faire revenir l'oignon non mentionnée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 100,
+   "image": "images/page-100.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "",
+   "recipes": [
+    {
+     "title": "Gatas (biscuits roulés arméniens)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "arménien",
+      "biscuits",
+      "roulés",
+      "cannelle"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "18-20 min",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "Pâte : 1 œuf",
+      "Pâte : 200 g de beurre mou",
+      "Pâte : 250 g de crème fraîche épaisse",
+      "Pâte : 450 à 480 g de farine",
+      "Pâte : 1 sachet de levure chimique",
+      "Pâte : 1 pincée de sel",
+      "Farce : 150 g de farine",
+      "Farce : 100 g de beurre fondu",
+      "Farce : 200 g de sucre",
+      "Farce : 1 sachet de sucre vanillé",
+      "Farce : 1 c. à s. de cannelle",
+      "Dorure : œuf pour la dorure"
+     ],
+     "steps": [
+      "Dans le bol, mélanger le beurre et la farine.",
+      "Ajouter le sel, l'œuf, la levure et la crème fraîche. Bien mélanger.",
+      "Façonner puis cuire 18 à 20 min à 180°C."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Surcharge sur la quantité de farine pour la farce : chiffre corrigé qui semble indiquer « 150 g » (à confirmer).",
+      "La préparation de la farce et le mode de façonnage (étalage, garnissage, roulage, découpe, dorure à l'œuf) ne sont pas détaillés."
+     ]
+    }
+   ]
+  }
+ ]
 }

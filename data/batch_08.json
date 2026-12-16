@@ -1,0 +1,736 @@
+{
+ "pages": [
+  {
+   "page": 22,
+   "image": "images/page-022.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. La fiche semble prolongée par un second morceau de papier (bas de la photo), le texte se suit sans rupture.",
+   "recipes": [
+    {
+     "title": "Papet de poireaux",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "poireaux",
+      "pommes de terre",
+      "saucisses fumées",
+      "cocotte",
+      "plat complet"
+     ],
+     "appliance": null,
+     "servings": "4 à 6 personnes",
+     "prep_time": null,
+     "cook_time": "2 h",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 kg de poireaux",
+      "750 g de pommes de terre",
+      "2 saucisses fumées d'environ 300 g chacune",
+      "2 dl de vin blanc",
+      "50 g de beurre",
+      "Sel et poivre"
+     ],
+     "steps": [
+      "Préparation : nettoyez les poireaux et coupez-les en tronçons de 2 cm environ.",
+      "Pelez les pommes de terre et coupez-les en dés.",
+      "Piquez les saucisses pour qu'elles n'éclatent pas à la cuisson.",
+      "Cuisson : faites fondre le beurre dans une cocotte. Jetez-y les poireaux, couvrez et laissez-les fondre à feu doux pendant 30 min.",
+      "Ajoutez les pommes de terre, salez légèrement, poivrez, mouillez avec le vin blanc, et laissez cuire à couvert encore 30 min.",
+      "Posez alors les saucisses par-dessus les légumes et laissez cuire 1 heure à feu doux et à couvert.",
+      "Finition : mettez les légumes dans un plat creux, et disposez par-dessus les saucisses découpées en larges tranches."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 23,
+   "image": "images/page-023.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, liste d'ingrédients et temps de cuisson seulement. Au second plan à droite, bords d'une autre fiche (non lisible, hors sujet).",
+   "recipes": [
+    {
+     "title": "Coujdes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "pâtisserie",
+      "huile d'olive",
+      "vin blanc",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "25 min",
+     "rest_time": null,
+     "temperature": "Thermostat 6",
+     "ingredients": [
+      "1 kg de farine",
+      "1 verre d'huile d'olive",
+      "1 verre d'huile d'arachide",
+      "2 paquets de levure",
+      "1 pincée de sel",
+      "2 verres de vin blanc",
+      "150 g de sucre"
+     ],
+     "steps": [
+      "Cuire 25 min sur thermostat 6."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).",
+      "Aucune étape de préparation (mélange, façonnage) n'est écrite : seule la cuisson est indiquée.",
+      "« 2 v de vin blanc » interprété comme 2 verres.",
+      "Type de levure non précisé (« 2 paquet de levures »)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 24,
+   "image": "images/page-024.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette.",
+   "recipes": [
+    {
+     "title": "Pain aux noix",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pain",
+      "noix",
+      "levure de boulangerie",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "30 min",
+     "rest_time": "15 min + 1 h de levée",
+     "temperature": "240°C",
+     "ingredients": [
+      "400 g de farine",
+      "1 c. à c. de sel",
+      "2 sachets de levure de boulangerie « malité » (mot incertain)",
+      "1/2 c. à c. de sucre",
+      "70 g de cerneaux de noix « malité » hachés grossièrement",
+      "1/4 l d'eau tiède",
+      "1 jaune d'œuf"
+     ],
+     "steps": [
+      "Mélanger peu à peu sel, sucre, levure, jaune d'œuf, farine, eau tiède.",
+      "Quand tout est bien amalgamé, pétrir la pâte sur un plan de travail fariné 10 min. Ajouter les noix.",
+      "Couvrir et laisser reposer 15 min.",
+      "Former une miche ronde et laisser lever pendant 1 heure. Préchauffer le four à 240°C.",
+      "Entailler la surface du pain au couteau et faire cuire 30 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Le mot « malité » apparaît deux fois (après « levure de boulangerie » et après « cerneaux de noix ») : sens incertain (peut-être « maltée » ou « moitié »), transcrit tel quel.",
+      "Début du mot « cerneaux » raturé puis réécrit.",
+      "Température lue 240°C (lecture possible 210°C)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 25,
+   "image": "images/page-025.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette.",
+   "recipes": [
+    {
+     "title": "Pains au lait",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pain au lait",
+      "viennoiserie",
+      "levure de boulangerie",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "6 petits pains",
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": "15 min + 40 min de levée",
+     "temperature": "220°C",
+     "ingredients": [
+      "250 g de farine",
+      "1 sachet de levure de boulangerie « malité » (mot incertain)",
+      "1 c. à c. de sucre",
+      "1/2 c. à c. de sel",
+      "1 petit œuf + 1 jaune",
+      "1/10 l de lait tiède",
+      "50 g de beurre"
+     ],
+     "steps": [
+      "Mélanger peu à peu farine, sucre, sel, levure, l'œuf et le jaune d'œuf avec le lait tiède.",
+      "Quand tout est bien amalgamé, pétrir la pâte sur un plan de travail fariné, 10 min.",
+      "Ajouter le beurre par petits morceaux tout en continuant à pétrir. Couvrir et laisser reposer 15 min.",
+      "Rebattre la pâte et diviser en 6 petits pains allongés. Couvrir et laisser lever 40 min.",
+      "Préchauffer le four à 220°C. Dorer les pains au jaune d'œuf dilué dans un peu d'eau et les faire cuire 20 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Même mot incertain « malité » après « levure de boulangerie » qu'en page 24 (peut-être « maltée »).",
+      "Le jaune d'œuf pour dorer n'est pas compté dans la liste d'ingrédients (le jaune listé est utilisé dans la pâte).",
+      "Durée de cuisson lue 20 min (chiffre un peu empâté)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 26,
+   "image": "images/page-026.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette. En haut à droite, le mot « coulis » dépasse d'une autre fiche (hors de cette recette).",
+   "recipes": [
+    {
+     "title": "Thon en sauce piquante",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "thon",
+      "poisson",
+      "câpres",
+      "anchois",
+      "sauce"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min dans la sauce",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Thon",
+      "Huile",
+      "Oignon",
+      "Ail",
+      "Persil",
+      "Coulis (de tomate, présumé)",
+      "1 c. à s. de câpres",
+      "2 anchois",
+      "1 cuillère de farine",
+      "1 verre d'eau",
+      "Sel, poivre",
+      "1 feuille de laurier"
+     ],
+     "steps": [
+      "Faire frire le thon dans l'huile.",
+      "Une fois le thon frit, l'enlever, faire revenir l'oignon, l'ail et le persil hachés.",
+      "Ajouter le coulis délayé dans l'eau.",
+      "Ensuite hacher une cuillère à soupe de câpres et 2 anchois ; une fois frits, ajouter une cuillère de farine, délayer ; une fois épaissi, ajouter un verre d'eau, du sel, poivre et une feuille de laurier.",
+      "Faire cuire le thon 1/4 d'heure dans la sauce."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Pas de liste d'ingrédients ni de quantités pour le thon, l'oignon, l'ail, le persil et le coulis : ingrédients reconstitués depuis le texte.",
+      "« coulis » : le manuscrit ne précise pas de quel coulis il s'agit (tomate probable, non écrit).",
+      "Quantité d'eau pour délayer le coulis non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 27,
+   "image": "images/page-027.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, terminée par « => suite » : la suite n'est pas en page 28 (qui porte une autre recette titrée « Encornets farcis »). Elle est probablement au dos de la fiche, non photographié.",
+   "recipes": [
+    {
+     "title": "Encornets ou supions",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "encornets",
+      "supions",
+      "calamars",
+      "fruits de mer",
+      "câpres"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "3/4 de kg d'encornets ou supions",
+      "Huile",
+      "Câpres",
+      "Ail",
+      "Persil",
+      "Oignons",
+      "Sel et poivre"
+     ],
+     "steps": [
+      "Ouvrir en 2, enlever la tête, les vider complètement.",
+      "Couper tout le blanc en morceaux.",
+      "Bien les faire revenir dans l'huile à feu doux.",
+      "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "La fiche se termine par « => suite » : la suite de la recette manque (non trouvée en page 28).",
+      "Quantités absentes sauf « 3/4 de kg » (rapporté aux encornets).",
+      "Titre écrit « soupions » : orthographe courante « supions »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 28,
+   "image": "images/page-028.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette, sans lien avec la page 27 malgré le même produit (titre différent). Au-dessus du titre, quelques mots d'une autre fiche, illisibles. Le bas de la fiche sort peut-être du cadre de la photo.",
+   "recipes": [
+    {
+     "title": "Encornets farcis",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "encornets",
+      "farcis",
+      "chair à saucisse",
+      "riz",
+      "flambé"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Encornets",
+      "Viande hachée",
+      "Chair à saucisse",
+      "Oignon",
+      "Ail",
+      "Persil",
+      "1 ou 2 œufs",
+      "Sel, poivre",
+      "Riz cru",
+      "Tomates ou coulis"
+     ],
+     "steps": [
+      "Les nettoyer, vider la poche. Hacher les pattes, les mettre de côté.",
+      "Viande hachée, chair à saucisse, oignon, ail, persil hachés, 1 œuf ou 2, salé, poivré et riz cru. Mélanger.",
+      "Remplir la poche et coucher (les encornets), faire revenir dans la poêle.",
+      "Ajouter ail, persil, oignon.",
+      "Quand tout est revenu, faire flamber et mettre tomates ou coulis."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Aucune quantité ni temps de cuisson indiqués.",
+      "Alcool pour flamber non précisé.",
+      "Utilisation des pattes hachées mises de côté non précisée ensuite.",
+      "Le texte s'arrête en bas de la photo : une suite éventuelle (cuisson) n'est pas visible.",
+      "Titre écrit « Encornets fançis » : lu « farcis »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 29,
+   "image": "images/page-029.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une seule recette.",
+   "recipes": [
+    {
+     "title": "Mousse au chocolat Anne Laure",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "mousse",
+      "chocolat",
+      "dessert",
+      "sans cuisson"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "4 c. à s. de sucre",
+      "2 tablettes de chocolat noir",
+      "6 œufs",
+      "50 g de beurre"
+     ],
+     "steps": [
+      "Séparer les blancs des jaunes.",
+      "Faire fondre le chocolat, incorporer les jaunes que tu as au préalable mélangés avec le sucre.",
+      "Puis ajouter le beurre fondu. Bien mélanger.",
+      "Puis monter les blancs en neige et les incorporer au mélange au chocolat."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Poids des tablettes de chocolat non précisé (2 tablettes)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 30,
+   "image": "images/page-030.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux recettes distinctes.",
+   "recipes": [
+    {
+     "title": "Courgettes salade (basilic)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "courgettes",
+      "basilic",
+      "salade",
+      "froid"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "5 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1,5 kg de courgettes",
+      "100 g (ingrédient non nommé, voir issues)",
+      "Basilic haché, 1 pied",
+      "2 g (ou 2 gousses) d'ail",
+      "3 c. à s. d'huile",
+      "2 c. à s. de vinaigre",
+      "Sel, poivre"
+     ],
+     "steps": [
+      "Faire cuire les courgettes 5 min, pas trop, puis égoutter.",
+      "Ajouter le reste et passer au frigo."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Ligne « 100 g » suivie de « Basilic haché . 1 pied. » : on ne sait pas si les 100 g se rapportent au basilic ou à un autre ingrédient non écrit.",
+      "« 2g aiP » : 2 g d'ail ou 2 gousses d'ail (abréviation probable).",
+      "Fin du titre masquée par l'anneau du classeur : « (Basil...) », lu « (Basilic) ».",
+      "Titre écrit « Courgettes Salades »."
+     ]
+    },
+    {
+     "title": "Flan aux aubergines",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "aubergines",
+      "flan",
+      "bain-marie",
+      "basilic"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Aubergines (1 par personne)",
+      "1 gousse d'ail par aubergine",
+      "1 œuf entier par aubergine",
+      "Sel, poivre",
+      "Huile (pour le moule)",
+      "Coulis au basilic",
+      "Feuilles de basilic"
+     ],
+     "steps": [
+      "Éplucher les aubergines (1 par personne), les mettre dans la cocotte (faire revenir) avec 1 gousse d'ail par aubergine.",
+      "Faire fondre, les mixer jusqu'à obtenir une pommade.",
+      "Ajouter 1 œuf entier par aubergine et tourner. Saler et poivrer.",
+      "Huiler un moule, cuire au bain-marie sur le feu (piquer au couteau pour vérifier).",
+      "Passer au frigo. Préparer un coulis au basilic.",
+      "Démouler le flan, verser autour la sauce froide, piquer une feuille de basilic."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Recette du coulis au basilic non donnée (peut-être la salade de courgettes au-dessus ou une autre fiche).",
+      "Temps de cuisson au bain-marie non indiqué.",
+      "« avec » ajouté pour la lisibilité : le manuscrit écrit « (faire revenir) 1 gousse d'ail par aubergine »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 31,
+   "image": "images/page-031.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Deux recettes de pâte à pizza. Taches d'eau/encre diluée effaçant plusieurs mots, surtout dans la seconde recette, qui s'arrête en bas de fiche en milieu de phrase.",
+   "recipes": [
+    {
+     "title": "Pâte à pizza Thermomix",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pizza",
+      "pâte",
+      "thermomix",
+      "levure"
+     ],
+     "appliance": "Thermomix",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "15 min",
+     "temperature": null,
+     "ingredients": [
+      "1 dose d'eau tiède",
+      "1/2 cube de levure fraîche (lecture incertaine) ou 1 sachet de levure de boulanger",
+      "1 pincée de sel",
+      "1 filet d'huile d'olive",
+      "5 à 6 doses de farine (350 g)",
+      "1 gobelet d'eau tiède"
+     ],
+     "steps": [
+      "Mettre 1 dose d'eau tiède et la levure : vitesse 1 quelques secondes.",
+      "Ajouter 1 pincée de sel, 1 filet d'huile d'olive, 5 à 6 doses de farine (350 g), 1 gobelet d'eau tiède sur la farine.",
+      "Vitesse 8 et regarder.",
+      "Laisser reposer 15 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 1/2 c[...]é frais de levure » : mot partiellement effacé par une tache, lu « cube frais » (ou « carré »).",
+      "« ou 1 sachet de le[vure de bou]langer » : fin de ligne effacée par une tache d'encre, reconstruite d'après les lettres visibles.",
+      "« 1 filet d'huile d'olive » : « de » effacé par une tache.",
+      "« sur la farine » : « sur » partiellement effacé.",
+      "Mention « (350 g) » ajoutée dans une autre encre.",
+      "Durée de pétrissage à vitesse 8 non indiquée (« regarder »).",
+      "Étape 1 reformulée : le manuscrit place simplement « Vitesse 1 quelques secondes » après la première ligne d'ingrédients."
+     ]
+    },
+    {
+     "title": "Pâte à pizza Sylvie",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pizza",
+      "pâte",
+      "levure",
+      "lait"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g de farine",
+      "1 œuf entier",
+      "1/2 cube de levure",
+      "1/8 (l) de lait",
+      "1 c. à c. de sel",
+      "30 g de beurre",
+      "1 c. à s. d'huile d'olive"
+     ],
+     "steps": [
+      "Mettre dans [un] plat [...] 1/2 cube de levure, le délayer avec [un] peu de lait tiède.",
+      "Puis ajouter [...] et petit à petit [...]"
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Plusieurs mots effacés par une tache d'eau dans les instructions : après « Mettre ds », après « avec », après « Puis ajouter ».",
+      "Les instructions s'arrêtent en bas de fiche en milieu de phrase (« et petit à petit ») : suite manquante (pétrissage, levée, cuisson).",
+      "« 1/8 de lait » : unité non écrite (probablement 1/8 de litre).",
+      "Titre écrit « Patte à pizza »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 32,
+   "image": "images/page-032.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Trois recettes sur la fiche. En haut, à l'envers, on voit le titre « Pâte à pizza Thermomix » de la fiche précédente (page 31).",
+   "recipes": [
+    {
+     "title": "Lapin ou poulet grillé",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "lapin",
+      "poulet",
+      "grillé",
+      "marinade"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "24 h de marinade au moins",
+     "temperature": null,
+     "ingredients": [
+      "Lapin ou poulet",
+      "Oignons",
+      "Ail",
+      "Persil",
+      "Carottes",
+      "Herbes de Provence",
+      "Sel, poivre",
+      "Huile et vinaigre de vin"
+     ],
+     "steps": [
+      "Marinade : 24 h au moins avec oignons, ail, persil, carottes, herbes de Provence ; salez, poivrez ; huile et vinaigre de vin."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Seule la marinade est décrite : aucune indication de cuisson (grill, temps).",
+      "Aucune quantité."
+     ]
+    },
+    {
+     "title": "Le civet",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "civet",
+      "lapin",
+      "petit salé",
+      "vin",
+      "mijoté"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Petit salé",
+      "Lapin en morceaux",
+      "Oignon",
+      "Foie (du lapin)",
+      "Vin",
+      "Bouquet garni",
+      "Poivre, sel",
+      "Ail, persil",
+      "Farine + eau (pour épaissir)"
+     ],
+     "steps": [
+      "Faire roussir le petit salé puis l'enlever.",
+      "Faire roussir les morceaux de lapin, ajouter l'oignon. Presque à la fin mettre le foie.",
+      "Mettre le vin, le bouquet garni, poivre, sel, ail, persil.",
+      "Presque à la fin épaissir la sauce (farine + eau)."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Aucune quantité ni temps de cuisson.",
+      "Type de vin non précisé.",
+      "« Presque à la fin mettre le foie » est écrit avant l'ajout du vin : ordre conservé tel quel, le foie s'ajoute sans doute en fin de cuisson.",
+      "Retour du petit salé dans la cocotte non précisé."
+     ]
+    },
+    {
+     "title": "Gras double",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "gras double",
+      "tripes",
+      "pied de veau",
+      "petit salé",
+      "mijoté"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "4 à 5 h",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Gras double",
+      "Pieds de veau",
+      "Petit salé",
+      "Oignon",
+      "Coulis",
+      "1 tête d'ail",
+      "Persil",
+      "Vin blanc",
+      "Laurier",
+      "Sel, poivre"
+     ],
+     "steps": [
+      "Faire blanchir le gras double 10 min environ.",
+      "Faire roussir le petit salé, oignon et coulis.",
+      "Ajouter le gras double avec 1 tête d'ail, du persil, du vin blanc.",
+      "Au bout d'1 heure mettre les pieds de veau, du laurier, sel, poivre.",
+      "Laisser 4 ou 5 heures."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Aucune quantité.",
+      "« Laisser 4 ou 5 heures » : sous-entendu cuire à feu doux, durée totale ambiguë (après l'ajout des pieds ou au total).",
+      "« coulis » non précisé (tomate probable)."
+     ]
+    }
+   ]
+  }
+ ]
+}

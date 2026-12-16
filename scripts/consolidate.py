@@ -36,6 +36,42 @@ def first_non_empty(*vals):
     return None
 
 
+STATUS_RANK = {"complete": 0, "a_verifier": 1, "incomplete": 2}
+
+
+def worst_status(statuses):
+    statuses = [s for s in statuses if s in STATUS_RANK] or ["a_verifier"]
+    return max(statuses, key=STATUS_RANK.get)
+
+
+# (page, titre ou None) -> note de renvoi vers une variante/doublon
+CROSS_REFS = {
+    (109, None): "Voir aussi la version quasi complète en page 115 (Cheese cake Nutella).",
+    (115, None): "Voir aussi la variante (liste d'ingrédients) en page 109.",
+    (83, None): "Voir aussi la version dédiée noix de coco en page 106.",
+    (106, None): "Voir aussi la version aux amandes (variante noix de coco) en page 83.",
+    (2, "Flan aux œufs"): "Voir aussi autre version du Flan aux œufs en page 90 (Flan aux œufs).",
+    (90, "Flan aux œufs"): "Voir aussi autre version du Flan aux œufs en page 2 (Flan aux œufs).",
+    (6, "Nems"): "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems).",
+    (11, "Nems"): "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 6 (Nems).",
+    (10, "Croquants fondants"): "Voir aussi même recette de Croquants fondants recopiée en page 18 (Croquants fondants).",
+    (18, "Croquants fondants"): "Voir aussi même recette de Croquants fondants recopiée en page 10 (Croquants fondants).",
+    (14, "Polenta douce"): "Voir aussi autre version de la polenta douce en page 108 (Poulenta Douce mamy Gaby).",
+    (108, "Poulenta Douce mamy Gaby"): "Voir aussi autre version de la polenta douce en page 14 (Polenta douce).",
+    (20, "Meringue"): "Voir aussi autre recette de meringue en page 97 (Meringue).",
+    (97, "Meringue"): "Voir aussi autre recette de meringue en page 20 (Meringue).",
+    (49, "Gâteau des rois MAP"): "Voir aussi autre version du gâteau des rois en page 63 (Gâteau des Rois).",
+    (63, "Gâteau des Rois"): "Voir aussi autre version du gâteau des rois en page 49 (Gâteau des rois MAP).",
+    (57, "Cookies"): "Voir aussi autre recette de cookies en page 102 (Cookies NY).",
+    (102, "Cookies NY"): "Voir aussi autre recette de cookies en page 57 (Cookies).",
+    (68, "Navettes provençales"): "Voir aussi autre recette de navettes en page 111 (Navettes).",
+    (111, "Navettes"): "Voir aussi autre recette de navettes en page 68 (Navettes provençales).",
+    (5, "Croquants"): "Voir aussi recette proche de croquants en page 95 (Croquant aux amandes (Gisèle)).",
+    (95, "Croquant aux amandes (Gisèle)"): "Voir aussi recette proche de croquants en page 5 (Croquants). Voir aussi recette proche de croquants aux amandes en page 9 (Croquettes aux amandes).",
+    (9, "Croquettes aux amandes"): "Voir aussi recette proche de croquants aux amandes en page 95 (Croquant aux amandes (Gisèle)).",
+}
+
+
 def main():
     with open(os.path.join(DATA_DIR, "pages.json"), encoding="utf-8") as f:
         pages_meta = {p["page"]: p for p in json.load(f)}
@@ -47,30 +83,41 @@ def main():
         for p in d["pages"]:
             raw_pages[p["page"]] = p
 
-    assert len(raw_pages) == 39, f"Expected 39 pages, got {len(raw_pages)}"
+    assert len(raw_pages) == len(pages_meta), (
+        f"{len(pages_meta)} pages attendues, {len(raw_pages)} transcrites : "
+        f"manquantes {sorted(set(pages_meta) - set(raw_pages))}")
 
     # Flatten (page, idx, recipe)
     entries = {}
     ordered_keys = []
-    for page_num in range(1, 40):
+    for page_num in sorted(raw_pages):
         p = raw_pages[page_num]
         for idx, r in enumerate(p["recipes"]):
             key = (page_num, idx)
             entries[key] = r
             ordered_keys.append(key)
 
-    # Multi-page merges: anchor_key -> list of continuation keys
-    merges = {
-        (8, 0): [(9, 0), (10, 0)],
-        (22, 0): [(23, 0)],
-        (28, 0): [(29, 0)],
-    }
+    # Multi-page merges, deduced from "continuation_of_previous": the continuation
+    # is attached to the last recipe of the closest previous page with recipes.
+    merges = {}
+    owner = {}
+    prev_last = None
+    for page_num in sorted(raw_pages):
+        recs = raw_pages[page_num]["recipes"]
+        for idx, r in enumerate(recs):
+            key = (page_num, idx)
+            if r.get("continuation_of_previous") and prev_last is not None:
+                anchor = owner.get(prev_last, prev_last)
+                merges.setdefault(anchor, []).append(key)
+                owner[key] = anchor
+        if recs:
+            prev_last = (page_num, len(recs) - 1)
     absorbed = {k for conts in merges.values() for k in conts}
 
     def filter_split_issues(issues, anchor_page):
         """Remove issues that were only caused by a recipe being split across pages."""
         drop_patterns = []
-        if anchor_page == 8:
+        if anchor_page == 84:
             drop_patterns = [
                 "aucune étape",
                 "sans titre",
@@ -81,7 +128,7 @@ def main():
                 "page suivante",
                 "recette continue",
             ]
-        elif anchor_page == 28:
+        elif anchor_page == 104:
             drop_patterns = [
                 "page suivante",
                 "page précédente",
@@ -131,15 +178,15 @@ def main():
                     "original_file": meta["original_file"],
                 })
 
-            if g_idx > 0 and page_num == 22:
+            if g_idx > 0 and page_num == 98:
                 if r.get("ingredients"):
-                    ingredients.append("— Pour le bouillon —")
+                    ingredients.append("## Pour le bouillon")
                 if r.get("steps"):
                     steps.append("Préparation du bouillon :")
-            elif g_idx == 1 and page_num == 8:
+            elif g_idx == 1 and page_num == 84:
                 if r.get("steps"):
                     steps.append("Préparation des coques de macarons :")
-            elif g_idx == 2 and page_num == 8:
+            elif g_idx == 2 and page_num == 84:
                 if r.get("steps"):
                     steps.append("Préparation de la ganache ivoire :")
 
@@ -149,19 +196,37 @@ def main():
             tags.extend(r.get("tags") or [])
             issues.extend(r.get("issues") or [])
 
-        issues = dedup_list(filter_split_issues(issues, page_num))
+        issues = filter_split_issues(issues, page_num)
+        if len(group) > 1:
+            # Points qui ne decrivent que la coupure de page (la suite est fusionnee)
+            other_pages = {f"page {k[0]}" for k in group_keys}
+            split_words = ("continu", "suite", "début de la recette", "ingrédients laissés vides")
+            issues = [i for i in issues
+                      if not (any(pg in i.lower() for pg in other_pages)
+                              and any(w in i.lower() for w in split_words))]
+        issues = dedup_list(issues)
         notes = dedup_list(notes)
         tags = dedup_list([t.lower() for t in tags])
 
         # Determine merged status
-        if page_num == 8:
+        if page_num == 84:
             status = "a_verifier" if issues else "complete"
-        elif page_num == 22:
+        elif page_num == 98:
             status = "complete" if not issues else "a_verifier"
-        elif page_num == 28:
+        elif page_num == 104:
             status = "a_verifier" if issues else "complete"
         else:
-            status = base.get("status", "a_verifier")
+            parts = []
+            for r in group:
+                st = r.get("status")
+                # Une partie "incomplete" uniquement parce qu'elle est coupee : la suite est fusionnee
+                if len(group) > 1 and st == "incomplete" and not any(
+                        w in i.lower() for i in issues for w in ("incomplet", "manque", "s'arrête", "aucune étape")):
+                    st = "a_verifier"
+                parts.append(st)
+            status = worst_status(parts)
+            if status == "a_verifier" and not issues:
+                status = "complete"
 
         title = base["title"].strip()
         base_slug = slugify(title)
@@ -169,14 +234,9 @@ def main():
         slug = base_slug if used_slugs[base_slug] == 1 else f"{base_slug}-{used_slugs[base_slug]}"
 
         # Cross-reference note for duplicate/variant recipes
-        if page_num == 33:
-            notes.append("Voir aussi la version quasi complète en page 39 (Cheese cake Nutella).")
-        elif page_num == 39:
-            notes.append("Voir aussi la variante (liste d'ingrédients) en page 33.")
-        elif page_num == 7:
-            notes.append("Voir aussi la version dédiée noix de coco en page 30.")
-        elif page_num == 30:
-            notes.append("Voir aussi la version aux amandes (variante noix de coco) en page 7.")
+        for (ref_page, ref_title), note in CROSS_REFS.items():
+            if ref_page == page_num and (ref_title is None or ref_title == title):
+                notes.append(note)
 
         recipe_obj = {
             "id": f"r-{len(recipes) + 1:02d}",
@@ -224,7 +284,7 @@ def main():
             "recipeCategory": [r["category"]],
             "keywords": ", ".join(r["tags"]),
             "recipeYield": r["servings"] or "",
-            "recipeIngredient": [i for i in r["ingredients"] if not i.startswith("—")],
+            "recipeIngredient": [i for i in r["ingredients"] if not i.startswith("## ")],
             "recipeInstructions": [
                 {"@type": "HowToStep", "text": s} for s in r["steps"]
             ],
@@ -241,9 +301,9 @@ def main():
     complete = [r for r in recipes if r["status"] == "complete"]
 
     lines = [
-        "# Carnet de recettes de Myriam — Points à vérifier",
+        "# Carnet de recettes de Myriam : points à vérifier",
         "",
-        f"Analyse réalisée sur **39 pages manuscrites** → **{len(recipes)} recettes** identifiées :",
+        f"Analyse réalisée sur **{len(raw_pages)} pages manuscrites** : **{len(recipes)} recettes** identifiées :",
         f"- 🔴 **{len(incomplete)} recettes incomplètes** (étapes, ingrédients ou suite manquants)",
         f"- 🟠 **{len(to_check)} recettes à vérifier** (doute de lecture, rature, titre ou détail manquant)",
         f"- 🟢 **{len(complete)} recettes complètes** (prêtes à cuisiner)",
@@ -256,7 +316,7 @@ def main():
 
     for r in incomplete:
         pages_lbl = ", ".join(f"p.{p['page']:02d}" for p in r["source_pages"])
-        lines.append(f"### {r['title']} ({pages_lbl} — *{r['category']}*)")
+        lines.append(f"### {r['title']} ({pages_lbl}, *{r['category']}*)")
         for iss in r["issues"]:
             lines.append(f"- [ ] {iss}")
         lines.append("")
@@ -270,7 +330,7 @@ def main():
 
     for r in to_check:
         pages_lbl = ", ".join(f"p.{p['page']:02d}" for p in r["source_pages"])
-        lines.append(f"### {r['title']} ({pages_lbl} — *{r['category']}*)")
+        lines.append(f"### {r['title']} ({pages_lbl}, *{r['category']}*)")
         for iss in r["issues"]:
             lines.append(f"- [ ] {iss}")
         lines.append("")
@@ -283,7 +343,7 @@ def main():
     ])
     for r in complete:
         pages_lbl = ", ".join(f"p.{p['page']:02d}" for p in r["source_pages"])
-        lines.append(f"- **{r['title']}** ({pages_lbl} — *{r['category']}*)")
+        lines.append(f"- **{r['title']}** ({pages_lbl}, *{r['category']}*)")
     lines.append("")
 
     report_path = os.path.join(ROOT, "a-verifier.md")

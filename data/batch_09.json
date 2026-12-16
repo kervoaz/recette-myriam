@@ -1,0 +1,543 @@
+{
+ "pages": [
+  {
+   "page": 33,
+   "image": "images/page-033.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Liste d'ingrédients seule (deux proportions séparées par « ou »), sans étapes. Bas de page vide. Sans lien avec la page 32.",
+   "recipes": [
+    {
+     "title": "Pâte Magalie",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": ["pâte", "semoule", "pâtes fraîches"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Version 1 : 1 kg de semoule extra fine",
+      "Version 1 : 2 c. à c. de sel",
+      "Version 1 : 300 g d'eau, à ajuster selon la texture",
+      "Version 2 (ou) : 250 g de semoule",
+      "Version 2 (ou) : 1/2 sel",
+      "Version 2 (ou) : 75 g d'eau"
+     ],
+     "steps": [],
+     "notes": ["Deux proportions équivalentes proposées, séparées par « ou »."],
+     "status": "incomplete",
+     "issues": [
+      "Titre lu « Pâte Magalie » (écrit « Pâti Magalie ») : pourrait aussi être « Pâté », mais les ingrédients (semoule, sel, eau) évoquent une pâte.",
+      "Aucune étape de préparation ni de cuisson sur la page.",
+      "Version 2 : « 1/2 sel » sans unité (probablement 1/2 c. à c. de sel, par proportion avec la version 1, non écrit)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 34,
+   "image": "images/page-034.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, sans liste d'ingrédients séparée ni quantités.",
+   "recipes": [
+    {
+     "title": "Le Farci",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": ["légumes farcis", "courgettes", "tomates", "chair à saucisse"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Courgettes",
+      "Tomates",
+      "Oignons",
+      "Chair à saucisse",
+      "1 œuf entier",
+      "Râpure de pain (ou biscottes)",
+      "Gruyère râpé",
+      "Sel, poivre",
+      "Beurre"
+     ],
+     "steps": [
+      "Trier les courgettes, tomates, les creuser. Faire roussir à la poêle.",
+      "Farce : hacher le restant des courgettes, tomates.",
+      "Hacher 5 oignons environ et les faire revenir.",
+      "Une fois les oignons roussis, ajouter de la chair à saucisse et faire revenir le tout.",
+      "À part, faire revenir le hachis de courgette et de tomate.",
+      "Mélanger le tout, mettre un œuf entier, de la râpure de pain (ou biscottes), du gruyère râpé, saler, poivrer.",
+      "Mettre la farce dans le creux des courgettes et des tomates.",
+      "Rajouter un petit morceau de beurre sur chaque pièce du farci."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« Hacher 5 oignons environ » : chiffre lu « 5 », collé au mot (« 5oignons »).",
+      "Aucune quantité pour les légumes, la chair à saucisse, le pain, le gruyère.",
+      "Pas de cuisson finale indiquée (four, temps, température) après la mise en place du beurre.",
+      "« Trier » est peut-être pour « Tailler » ou « Étêter » ; transcrit tel quel."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 35,
+   "image": "images/page-035.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette complète.",
+   "recipes": [
+    {
+     "title": "Sablés à la pistache",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": ["sablés", "pistache", "croissants", "biscuits"],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "150 g de farine",
+      "125 g de beurre mou",
+      "50 g de sucre en poudre",
+      "2 c. à c. d'extrait de vanille",
+      "100 g de pistaches non salées",
+      "Sucre glace"
+     ],
+     "steps": [
+      "Allumer le four à 180°.",
+      "Dans un saladier, battre le sucre, la vanille et le beurre mou, puis incorporer la farine et les pistaches. Bien mélanger.",
+      "Sur la plaque du four, poser une feuille de papier sulfurisé et avec vos mains façonner des petits boudins, puis plier en croissant.",
+      "Mettre à cuire 20 min puis mettre du sucre glace dessus."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 36,
+   "image": "images/page-036.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "La recette s'arrête après le second pétrissage, sans pousse, façonnage, finition ni cuisson. La page 37 est une autre recette (Pancake américain) : la suite n'est pas dans les pages voisines.",
+   "recipes": [
+    {
+     "title": "Fougasse Aigues-Mortes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": ["fougasse", "brioche", "fleur d'oranger", "Aigues-Mortes", "viennoiserie"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "10 min (levure)",
+     "temperature": null,
+     "ingredients": [
+      "500 g de farine",
+      "3 œufs",
+      "80 g de sucre + 80 g pour la finition",
+      "100 g de beurre + 50 g pour la finition",
+      "20 g de levure fraîche (ou 2 c. à c. de levure sèche)",
+      "5 c. à s. de fleur d'oranger",
+      "150 g de lait",
+      "1,5 c. à c. de sel"
+     ],
+     "steps": [
+      "Tiédir le lait et y émietter la levure. Ajouter une pincée de sucre. Mélanger puis laisser reposer 10 min jusqu'à ce que des bulles apparaissent.",
+      "Dans un saladier, mélanger la farine avec les 80 g de sucre et le sel.",
+      "Dans un autre récipient, battre les œufs puis ajouter le mélange levure-lait.",
+      "Couper 100 g de beurre en morceaux et à température ambiante.",
+      "Ajouter le mélange liquide à la farine. Pétrir 10 min. Incorporer ensuite le beurre puis repétrir 10 min."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Recette interrompue : pas de pousse, de façonnage, d'utilisation des 80 g de sucre et 50 g de beurre de finition, ni de cuisson (temps, température).",
+      "La fleur d'oranger figure dans les ingrédients mais n'apparaît dans aucune étape.",
+      "Quantité de sucre : le premier chiffre est repassé à l'encre rose (6 corrigé en 8 ?), lu « 80 g », cohérent avec « les 80 g de sucre » dans les étapes.",
+      "Mots barrés non repris : « 10 mn » après « Mélanger », « farine » dans « mélange farine liquide », un mot remplacé par « puis » au-dessus de la ligne (« battre les œufs puis ajouter »)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 37,
+   "image": "images/page-037.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; la dernière ligne est écrite en petit au bas de la page.",
+   "recipes": [
+    {
+     "title": "Pancake américain",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": ["pancakes", "petit-déjeuner", "farine de maïs", "poêle"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "1 nuit au réfrigérateur",
+     "temperature": null,
+     "ingredients": [
+      "2 œufs",
+      "1/2 tasse de sucre (tasse d'environ 180 ml) ; ajout en marge : 320 g",
+      "1/4 de farine de maïs fine",
+      "2,5 tasses de farine de blé",
+      "1/2 tasse d'huile de tournesol",
+      "2 tasses de lait",
+      "1 pincée de sel",
+      "1 sachet de levure"
+     ],
+     "steps": [
+      "Battre les œufs dans un saladier avec le sucre.",
+      "Ajouter la farine de maïs et puis l'huile.",
+      "Mêler la farine, la levure et le sel.",
+      "Ajouter à la préparation le mélange farine, sel, levure et le lait en alternant.",
+      "Travailler la pâte jusqu'à ce qu'elle soit bien homogène.",
+      "Couvrir et entreposer au réfrigérateur et attendre le lendemain.",
+      "Dans une poêle huilée bien chaude, faire cuire. Dès que des bulles se forment, retourner le pancake."
+     ],
+     "notes": ["La tasse de référence fait environ 180 ml."],
+     "status": "a_verifier",
+     "issues": [
+      "Nombre d'œufs : chiffre peu net, lu « 2 » (« 2oeufs »).",
+      "« 320 g » ajouté à l'encre bleue en bout de ligne du sucre : on ne sait pas s'il s'applique au sucre (1/2 tasse de 180 ml pèse bien moins) ou à la farine.",
+      "« 1/4 de farine de maïs fine » : unité absente (probablement 1/4 de tasse, non écrit)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 38,
+   "image": "images/page-038.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Liste d'ingrédients et une seule indication, sans quantités ni cuisson. La sauce de la page 39 (« pour salade chinoise (David) ») vient de la même source.",
+   "recipes": [
+    {
+     "title": "Poulet chinois (David)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": ["poulet", "chinois", "cuisine asiatique", "miel", "sésame"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Ail",
+      "Sel",
+      "Anisette",
+      "Sauce soja",
+      "Poulet en petits cubes",
+      "Graines de sésame",
+      "5 épices",
+      "Miel"
+     ],
+     "steps": [
+      "Écraser l'ail avec le sel au pilon."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune quantité ni mode de cuisson : seule la première étape (écraser l'ail avec le sel au pilon) est écrite, le reste est une liste.",
+      "« graine sejane » lu « graines de sésame »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 39,
+   "image": "images/page-039.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Photo très floue : texte déchiffré avec agrandissement, lecture à confirmer sur l'original. Proche de la page 38 (même mention « David »).",
+   "recipes": [
+    {
+     "title": "Sauce vinaigrette pour salade chinoise (David)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Sauces, Confitures & Bases",
+     "tags": ["vinaigrette", "sauce", "salade", "chinois"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 c. à s. de sucre",
+      "2 c. à s. de vinaigre",
+      "5 c. à s. d'huile",
+      "1 c. à s. de moutarde",
+      "1 c. à s. d'eau",
+      "Sel",
+      "Poivre"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Image très floue : toutes les quantités et le titre sont à vérifier sur l'original.",
+      "Titre : « pour salade chinoise » lu sous le flou (« pour » à moitié dans l'ombre).",
+      "Aucune étape (sans doute simplement mélanger, non écrit)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 40,
+   "image": "images/page-040.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette. En haut, on voit à l'envers le titre d'une fiche voisine (« ... au citron », probablement « Gâteau au citron », page 41).",
+   "recipes": [
+    {
+     "title": "Glace italienne",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": ["glace", "vanille", "sorbetière", "dessert"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "3 jaunes d'œufs",
+      "100 g de sucre semoule",
+      "10 g de sucre vanillé (2 sachets)",
+      "25 cl de lait",
+      "20 cl de crème fraîche liquide"
+     ],
+     "steps": [
+      "Versez les jaunes d'œufs, le sucre semoule et le sucre vanillé dans un saladier et battez jusqu'à ce que le mélange blanchisse.",
+      "Ajoutez le lait en continuant de battre.",
+      "Fouettez la crème jusqu'à obtention d'une consistance ferme.",
+      "Ajoutez la crème fouettée.",
+      "Mettez le tout dans la sorbetière."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 41,
+   "image": "images/page-041.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette (biscuits découpés à l'emporte-pièce malgré le titre « gâteau »). Même source « Kheira » que la page 44.",
+   "recipes": [
+    {
+     "title": "Gâteau au citron Kheira",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": ["citron", "biscuits", "emporte-pièce", "sésame", "sucre glace"],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "toute la nuit (séchage après trempage)",
+     "temperature": "250°C",
+     "ingredients": [
+      "250 g de beurre",
+      "7 c. à s. de sucre",
+      "450 g de farine",
+      "Un zeste de citron",
+      "2 sachets de sucre vanillé",
+      "1 sachet de levure chimique",
+      "5 c. à s. d'épices",
+      "Graines de sésame mixées",
+      "Jus de citron",
+      "Sucre glace"
+     ],
+     "steps": [
+      "Mélangez le tout, étaler à la main et faire des formes avec emporte-pièces.",
+      "Cuisson 250°, très peu doré.",
+      "Après la cuisson, tremper dans du jus de citron. Laisser sécher toute la nuit puis les rouler dans le sucre glace."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 5 c. à s. d'épices » : quantité élevée et épices non précisées ; lecture « épices » à confirmer.",
+      "« 450 g de farine » : le 4 ressemble aussi à un L, lecture probable 450 g.",
+      "Durée de cuisson non indiquée (seulement « très peu doré »).",
+      "Jus de citron et sucre glace ne sont cités que dans les étapes, sans quantité."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 42,
+   "image": "images/page-042.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Feuille insérée à l'envers dans le classeur (trous en bas) mais la photo est lisible. On voit par transparence l'écriture du verso (non transcrite). La recette s'arrête sur « Salé poivrer ... » sans assemblage ni cuisson.",
+   "recipes": [
+    {
+     "title": "Lasagne Francine",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": ["lasagnes", "viande hachée", "légumes", "gratin"],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1,5 kg de viande hachée",
+      "1 aubergine",
+      "2 courgettes",
+      "1 petit poivron vert et un rouge",
+      "150 g de céleri-rave",
+      "5 carottes",
+      "1 poireau",
+      "1 petite branche de céleri",
+      "1/4 de fenouil",
+      "4 gousses d'ail",
+      "2 boîtes de tomates pelées de 1 kg",
+      "Gruyère",
+      "3 grosses cuillères de crème fraîche",
+      "Vin blanc",
+      "Persil, thym, laurier"
+     ],
+     "steps": [
+      "Faire revenir les oignons puis la viande, ajouter les légumes, laisser cuire.",
+      "Puis ajouter le vin blanc, les tomates, le thym, laurier, persil, ail. Saler, poivrer..."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Les étapes s'arrêtent après la sauce (« Salé poivrer ---- ») : pas de montage des lasagnes, pas de pâtes à lasagne, pas d'utilisation du gruyère et de la crème, pas de cuisson.",
+      "Les oignons sont cités dans les étapes mais absents de la liste (aucune quantité).",
+      "« 1 poireau » : fin du mot raturée (« poireaux » ?).",
+      "« 2 boîtes de tomate pelée 1 kg » : on ne sait pas si 1 kg est le poids par boîte ou total."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 43,
+   "image": "images/page-043.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette. La ligne « 200 g de farine » est très pâle (encre effacée ou décolorée), mais lisible.",
+   "recipes": [
+    {
+     "title": "Génoise",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": ["génoise", "biscuit", "fleur d'oranger", "base"],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "25 min environ",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "4 œufs",
+      "200 g de sucre + 3 c. à s. d'eau",
+      "1 sachet de levure",
+      "7 c. à s. de lait",
+      "7 c. à s. d'huile",
+      "Fleur d'oranger ou citron ou ...",
+      "200 g de farine"
+     ],
+     "steps": [
+      "Préchauffer le four à 180°.",
+      "Mélanger les jaunes, le sucre et l'eau jusqu'à ce que le mélange blanchisse.",
+      "Ajouter le lait et l'huile, mélanger.",
+      "Ajouter la farine, la levure et la fleur d'oranger.",
+      "Monter les blancs en neige puis les incorporer au mélange.",
+      "Mettre au four à 180° environ 25 min. Vérifier au couteau."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "« 200 g de farine » : ligne très pâle, presque effacée ; quantité à confirmer.",
+      "« 1s levure » lu « 1 sachet de levure »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 44,
+   "image": "images/page-044.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette complète. Même source « Kheira » que la page 41.",
+   "recipes": [
+    {
+     "title": "Petits gâteaux aux cacahuètes (Kheira)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": ["cacahuètes", "biscuits", "emporte-pièce", "sucre glace"],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min à peu près",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "250 g de farine",
+      "125 g de sucre",
+      "125 g de beurre mou",
+      "1 verre moyen de cacahuètes",
+      "Sucre glace"
+     ],
+     "steps": [
+      "Griller les cacahuètes à la poêle puis les concasser.",
+      "Ajouter le sucre et le beurre mou. Bien mélanger.",
+      "Incorporer la farine.",
+      "Étaler la pâte à la main puis découper à l'emporte-pièce.",
+      "Mettre au four à 200° 15 min à peu près.",
+      "Une fois froids, les rouler dans du sucre glace."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "« concasser » : début du mot repassé, lecture sûre d'après le contexte."
+     ]
+    }
+   ]
+  }
+ ]
+}

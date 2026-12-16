@@ -1,376 +1,431 @@
 {
-  "pages": [
+ "pages": [
+  {
+   "page": 101,
+   "image": "images/page-101.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite à petits carreaux. Les deux premiers ingrédients (extrait d'amande amère et amandes entières) sont ajoutés au crayon gris en haut de la liste.",
+   "recipes": [
     {
-      "page": 25,
-      "image": "images/page-25.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite à petits carreaux. Les deux premiers ingrédients (extrait d'amande amère et amandes entières) sont ajoutés au crayon gris en haut de la liste.",
-      "recipes": [
-        {
-          "title": "Frangipane Thermomix",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Sauces, Confitures & Bases",
-          "tags": ["frangipane", "amande", "thermomix", "garniture", "galette"],
-          "appliance": "Thermomix",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "4 min",
-          "rest_time": null,
-          "temperature": "100°C",
-          "ingredients": [
-            "Extrait d'amande amère",
-            "2 grosses poignées d'amandes entières",
-            "1 càs de farine",
-            "1 œuf + 1 jaune",
-            "2 càc de sucre vanillé",
-            "1/2 gobelet de sucre",
-            "2 gobelets 1/2 de lait",
-            "1 pincée de sel"
-          ],
-          "steps": [
-            "Mettre tous les ingrédients dans le bol : 4 min à 100°C, vitesse 1.",
-            "Ajouter les amandes et l'extrait d'amande et mixer vitesse 12."
-          ],
-          "notes": [
-            "Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Doute de lecture sur la durée de cuisson : « 4 mn » probable mais le chiffre est ambigu.",
-            "Quantité d'extrait d'amande amère non précisée et poids approximatif pour « 2 grosses poignées d'amandes entières ».",
-            "Durée du mixage final à vitesse 12 non indiquée (et l'ordre d'ajout des amandes / de l'extrait par rapport à « tous les ingrédients » est à clarifier).",
-            "Vitesse 12 surchargée à l'écriture (compatible TM21, mais à adapter si modèle plus récent plafonné à vitesse 10)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 26,
-      "image": "images/page-26.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite à petits carreaux contenant deux recettes distinctes.",
-      "recipes": [
-        {
-          "title": "Crevettes sauté à l'ail",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": ["crevettes", "ail", "gingembre", "sauce soja", "miel", "asiatique"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "50 g de miel",
-            "30 ml de sauce soja",
-            "1 càs d'ail haché",
-            "1 càs de gingembre haché",
-            "500 g de crevettes crues",
-            "2 càc d'huile d'olive"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement)."
-          ]
-        },
-        {
-          "title": "Cookies NY",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": ["cookies", "chocolat", "goûter", "biscuits"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "340 g de farine",
-            "1 càc de levure chimique",
-            "1/2 càc de bicarbonate de soude",
-            "1/2 càc de sel",
-            "40 g de sucre blanc",
-            "220 g de sucre roux",
-            "170 g de beurre froid",
-            "1 œuf + 1 jaune",
-            "300 g de pépites de chocolat"
-          ],
-          "steps": [
-            "Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."
-          ],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Température du four, temps de cuisson et façonnage des cookies manquants.",
-            "Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 27,
-      "image": "images/page-27.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite à petits carreaux contenant uniquement la liste des ingrédients.",
-      "recipes": [
-        {
-          "title": "Cheese Cake au Spéculos",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["cheesecake", "spéculoos", "mascarpone", "saint-moret", "dessert"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "250 g de biscuits",
-            "100 g de beurre",
-            "100 g de crème liquide",
-            "100 g de sucre glace",
-            "300 g de St Moret",
-            "200 g de mascarpone",
-            "Extrait de vanille",
-            "Pot de crème spéculos"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement).",
-            "Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés.",
-            "Type de biscuits non précisé (probablement des spéculoos)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 28,
-      "image": "images/page-28.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Fiche recette imprimée « Ma fiche Recette Zôdio » (recto : titre et liste des ingrédients). Les étapes figurent sur la page 29.",
-      "recipes": [
-        {
-          "title": "Tarte au Citron",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": true,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["tarte", "citron", "meringue", "pâte sucrée", "zôdio"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "Pâte sucrée : 125 g de beurre",
-            "Pâte sucrée : 115 g de sucre glace",
-            "Pâte sucrée : 100 g de jaune d'œuf",
-            "Pâte sucrée : 300 g de farine T55",
-            "Appareil au citron : 170 g de jus de citron",
-            "Appareil au citron : 75 g de sucre",
-            "Appareil au citron : 15 g de maïzena",
-            "Appareil au citron : 1 œuf",
-            "Appareil au citron : 50 g de beurre doux",
-            "Appareil au citron : 1 feuille de gélatine",
-            "Meringue française : 60 g de blancs d'œufs",
-            "Meringue française : 120 g de sucre"
-          ],
-          "steps": [],
-          "notes": [
-            "Fiche recette Zôdio (http://www.zodio.fr/recette)."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Les champs Temps et Difficulté sont laissés vides sur la fiche imprimée.",
-            "Les étapes de préparation se trouvent sur la page suivante (page 29).",
-            "Le zeste de citron mentionné dans les étapes (page 29) est absent de la liste des ingrédients."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 29,
-      "image": "images/page-29.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Verso de la fiche imprimée Zôdio (étapes de la Tarte au Citron de la page 28). Encart « Le + du chef : » vide.",
-      "recipes": [
-        {
-          "title": "[Tarte au Citron (suite)]",
-          "title_inferred": true,
-          "continuation_of_previous": true,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["tarte", "citron", "meringue", "pâte sucrée", "zôdio"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": "160°C",
-          "ingredients": [],
-          "steps": [
-            "Pâte sucrée : Crémer le beurre et le sucre sans l'émulsionner pour obtenir une masse homogène. Ajouter les jaunes d'œufs un à un. Incorporer la farine tamisée sans trop travailler la masse. Débarrasser, filmer et mettre au frais. Abaisser et foncer la pâte à la taille voulue puis précuire le fond de tarte à 160°C.",
-            "Crème citron : Mettre la feuille de gélatine à tremper dans l'eau froide. Blanchir ensemble l'œuf, le sucre et la maïzena. Faire chauffer le jus de citron avec le zeste. À ébullition, verser sur le mélange œuf-sucre-maïzena et remettre l'ensemble à feu doux. Quand ça bout, ajouter la gélatine essorée et bien mélanger puis ajouter le beurre coupé en petits morceaux. Bien mélanger et enlever du feu.",
-            "Meringue française : Mettre les blancs d'œufs et le sucre dans un batteur et monter les blancs en neige jusqu'à obtention du bec d'oiseau."
-          ],
-          "notes": [
-            "Suite de la fiche recette Zôdio de la page 28."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Suite de la page 28 (les ingrédients sont listés sur la page 28).",
-            "Temps de repos au frais et durée de précuisson du fond de tarte à 160°C non précisés.",
-            "Étapes de montage final (garnissage, pochage et cuisson/coloration de la meringue) absentes.",
-            "Le zeste de citron est mentionné dans la préparation de la crème citron mais ne figure pas dans la liste d'ingrédients en page 28."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 30,
-      "image": "images/page-30.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite à l'encre rouge/bordeaux. Une rature mineure (« la mach » barré et remplacé par « un bol »).",
-      "recipes": [
-        {
-          "title": "Recettes biscuit noix de coco",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": ["biscuits", "noix de coco", "kitchenaid", "presse à biscuits", "goûter"],
-          "appliance": "KitchenAid",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "5 min",
-          "rest_time": "1 nuit",
-          "temperature": "200°C",
-          "ingredients": [
-            "250 g de beurre pommade",
-            "200 g de sucre",
-            "1 sachet de sucre vanillé",
-            "2 œufs",
-            "400 g de farine",
-            "1 sachet de levure",
-            "200 g de noix de coco"
-          ],
-          "steps": [
-            "Dans le bol du KitchenAid, mettre le beurre pommade. Mettre le robot à tourner puis incorporer dans l'ordre les autres ingrédients.",
-            "Mettre dans un bol, recouvrir d'un film et laisser au frigo une nuit.",
-            "Mettre dans la presse à biscuits puis cuire 5 min à 200°C."
-          ],
-          "notes": [],
-          "status": "complete",
-          "issues": []
-        }
-      ]
-    },
-    {
-      "page": 31,
-      "image": "images/page-31.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite contenant uniquement le titre, le rendement et la liste des ingrédients sur deux colonnes.",
-      "recipes": [
-        {
-          "title": "Donuts au four",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Biscuits & Goûters",
-          "tags": ["donuts", "four", "goûter", "cannelle", "levure boulangère"],
-          "appliance": "Four",
-          "servings": "18 donuts",
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "1 œuf",
-            "1 sachet de levure boulangère",
-            "450 g de farine",
-            "50 g de sucre",
-            "1 pincée de cannelle",
-            "1 pincée de noix de muscade",
-            "1 pincée de sel",
-            "90 g de beurre",
-            "20 cl de lait",
-            "Sucre glace"
-          ],
-          "steps": [],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement).",
-            "Quantité de sucre glace non précisée."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 32,
-      "image": "images/page-32.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page manuscrite sur feuille rose.",
-      "recipes": [
-        {
-          "title": "Poulenta Douce mamy Gaby",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Crèmes, Glaces & Desserts",
-          "tags": ["polenta", "semoule", "dessert", "citron", "frit", "recette de famille"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": "1 nuit (jusqu'au lendemain)",
-          "temperature": null,
-          "ingredients": [
-            "1 l de lait",
-            "8 sucres",
-            "200 g de semoule de blé moyenne",
-            "2 œufs",
-            "1 pincée de sel",
-            "1/2 citron"
-          ],
-          "steps": [
-            "Faire bouillir le lait sucré, ajouter la semoule en pluie, ajouter le sel, puis les œufs entiers en dehors du feu.",
-            "Remettre sur le feu, ajouter le citron et bien mélanger.",
-            "Plus tard (le lendemain), découper en tranches et faire frire."
-          ],
-          "notes": [
-            "Recette de Mamy Gaby."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Non précisé s'il faut utiliser le jus ou le zeste du demi-citron.",
-            "Temps de cuisson de la semoule et matière grasse pour faire frire les tranches non indiqués.",
-            "Unité de « 8 sucres » non précisée (probablement 8 morceaux de sucre)."
-          ]
-        }
-      ]
+     "title": "Frangipane Thermomix",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Sauces, Confitures & Bases",
+     "tags": [
+      "frangipane",
+      "amande",
+      "thermomix",
+      "garniture",
+      "galette"
+     ],
+     "appliance": "Thermomix",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "4 min",
+     "rest_time": null,
+     "temperature": "100°C",
+     "ingredients": [
+      "Extrait d'amande amère",
+      "2 grosses poignées d'amandes entières",
+      "1 càs de farine",
+      "1 œuf + 1 jaune",
+      "2 càc de sucre vanillé",
+      "1/2 gobelet de sucre",
+      "2 gobelets 1/2 de lait",
+      "1 pincée de sel"
+     ],
+     "steps": [
+      "Mettre tous les ingrédients dans le bol : 4 min à 100°C, vitesse 1.",
+      "Ajouter les amandes et l'extrait d'amande et mixer vitesse 12."
+     ],
+     "notes": [
+      "Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Doute de lecture sur la durée de cuisson : « 4 mn » probable mais le chiffre est ambigu.",
+      "Quantité d'extrait d'amande amère non précisée et poids approximatif pour « 2 grosses poignées d'amandes entières ».",
+      "Durée du mixage final à vitesse 12 non indiquée (et l'ordre d'ajout des amandes / de l'extrait par rapport à « tous les ingrédients » est à clarifier).",
+      "Vitesse 12 surchargée à l'écriture (compatible TM21, mais à adapter si modèle plus récent plafonné à vitesse 10)."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "page": 102,
+   "image": "images/page-102.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite à petits carreaux contenant deux recettes distinctes.",
+   "recipes": [
+    {
+     "title": "Crevettes sauté à l'ail",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "crevettes",
+      "ail",
+      "gingembre",
+      "sauce soja",
+      "miel",
+      "asiatique"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "50 g de miel",
+      "30 ml de sauce soja",
+      "1 càs d'ail haché",
+      "1 càs de gingembre haché",
+      "500 g de crevettes crues",
+      "2 càc d'huile d'olive"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement)."
+     ]
+    },
+    {
+     "title": "Cookies NY",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "cookies",
+      "chocolat",
+      "goûter",
+      "biscuits"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "340 g de farine",
+      "1 càc de levure chimique",
+      "1/2 càc de bicarbonate de soude",
+      "1/2 càc de sel",
+      "40 g de sucre blanc",
+      "220 g de sucre roux",
+      "170 g de beurre froid",
+      "1 œuf + 1 jaune",
+      "300 g de pépites de chocolat"
+     ],
+     "steps": [
+      "Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Température du four, temps de cuisson et façonnage des cookies manquants.",
+      "Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 103,
+   "image": "images/page-103.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite à petits carreaux contenant uniquement la liste des ingrédients.",
+   "recipes": [
+    {
+     "title": "Cheese Cake au Spéculos",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "cheesecake",
+      "spéculoos",
+      "mascarpone",
+      "saint-moret",
+      "dessert"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g de biscuits",
+      "100 g de beurre",
+      "100 g de crème liquide",
+      "100 g de sucre glace",
+      "300 g de St Moret",
+      "200 g de mascarpone",
+      "Extrait de vanille",
+      "Pot de crème spéculos"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement).",
+      "Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés.",
+      "Type de biscuits non précisé (probablement des spéculoos)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 104,
+   "image": "images/page-104.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Fiche recette imprimée « Ma fiche Recette Zôdio » (recto : titre et liste des ingrédients). Les étapes figurent sur la page 29.",
+   "recipes": [
+    {
+     "title": "Tarte au Citron",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "tarte",
+      "citron",
+      "meringue",
+      "pâte sucrée",
+      "zôdio"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Pâte sucrée : 125 g de beurre",
+      "Pâte sucrée : 115 g de sucre glace",
+      "Pâte sucrée : 100 g de jaune d'œuf",
+      "Pâte sucrée : 300 g de farine T55",
+      "Appareil au citron : 170 g de jus de citron",
+      "Appareil au citron : 75 g de sucre",
+      "Appareil au citron : 15 g de maïzena",
+      "Appareil au citron : 1 œuf",
+      "Appareil au citron : 50 g de beurre doux",
+      "Appareil au citron : 1 feuille de gélatine",
+      "Meringue française : 60 g de blancs d'œufs",
+      "Meringue française : 120 g de sucre"
+     ],
+     "steps": [],
+     "notes": [
+      "Fiche recette Zôdio (http://www.zodio.fr/recette)."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Les champs Temps et Difficulté sont laissés vides sur la fiche imprimée.",
+      "Les étapes de préparation se trouvent sur la page suivante (page 29).",
+      "Le zeste de citron mentionné dans les étapes (page 29) est absent de la liste des ingrédients."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 105,
+   "image": "images/page-105.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Verso de la fiche imprimée Zôdio (étapes de la Tarte au Citron de la page 28). Encart « Le + du chef : » vide.",
+   "recipes": [
+    {
+     "title": "[Tarte au Citron (suite)]",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "tarte",
+      "citron",
+      "meringue",
+      "pâte sucrée",
+      "zôdio"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": "160°C",
+     "ingredients": [],
+     "steps": [
+      "Pâte sucrée : Crémer le beurre et le sucre sans l'émulsionner pour obtenir une masse homogène. Ajouter les jaunes d'œufs un à un. Incorporer la farine tamisée sans trop travailler la masse. Débarrasser, filmer et mettre au frais. Abaisser et foncer la pâte à la taille voulue puis précuire le fond de tarte à 160°C.",
+      "Crème citron : Mettre la feuille de gélatine à tremper dans l'eau froide. Blanchir ensemble l'œuf, le sucre et la maïzena. Faire chauffer le jus de citron avec le zeste. À ébullition, verser sur le mélange œuf-sucre-maïzena et remettre l'ensemble à feu doux. Quand ça bout, ajouter la gélatine essorée et bien mélanger puis ajouter le beurre coupé en petits morceaux. Bien mélanger et enlever du feu.",
+      "Meringue française : Mettre les blancs d'œufs et le sucre dans un batteur et monter les blancs en neige jusqu'à obtention du bec d'oiseau."
+     ],
+     "notes": [
+      "Suite de la fiche recette Zôdio de la page 28."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Suite de la page 28 (les ingrédients sont listés sur la page 28).",
+      "Temps de repos au frais et durée de précuisson du fond de tarte à 160°C non précisés.",
+      "Étapes de montage final (garnissage, pochage et cuisson/coloration de la meringue) absentes.",
+      "Le zeste de citron est mentionné dans la préparation de la crème citron mais ne figure pas dans la liste d'ingrédients en page 28."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 106,
+   "image": "images/page-106.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite à l'encre rouge/bordeaux. Une rature mineure (« la mach » barré et remplacé par « un bol »).",
+   "recipes": [
+    {
+     "title": "Recettes biscuit noix de coco",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "biscuits",
+      "noix de coco",
+      "kitchenaid",
+      "presse à biscuits",
+      "goûter"
+     ],
+     "appliance": "KitchenAid",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "5 min",
+     "rest_time": "1 nuit",
+     "temperature": "200°C",
+     "ingredients": [
+      "250 g de beurre pommade",
+      "200 g de sucre",
+      "1 sachet de sucre vanillé",
+      "2 œufs",
+      "400 g de farine",
+      "1 sachet de levure",
+      "200 g de noix de coco"
+     ],
+     "steps": [
+      "Dans le bol du KitchenAid, mettre le beurre pommade. Mettre le robot à tourner puis incorporer dans l'ordre les autres ingrédients.",
+      "Mettre dans un bol, recouvrir d'un film et laisser au frigo une nuit.",
+      "Mettre dans la presse à biscuits puis cuire 5 min à 200°C."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": []
+    }
+   ]
+  },
+  {
+   "page": 107,
+   "image": "images/page-107.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite contenant uniquement le titre, le rendement et la liste des ingrédients sur deux colonnes.",
+   "recipes": [
+    {
+     "title": "Donuts au four",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "donuts",
+      "four",
+      "goûter",
+      "cannelle",
+      "levure boulangère"
+     ],
+     "appliance": "Four",
+     "servings": "18 donuts",
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 œuf",
+      "1 sachet de levure boulangère",
+      "450 g de farine",
+      "50 g de sucre",
+      "1 pincée de cannelle",
+      "1 pincée de noix de muscade",
+      "1 pincée de sel",
+      "90 g de beurre",
+      "20 cl de lait",
+      "Sucre glace"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement).",
+      "Quantité de sucre glace non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 108,
+   "image": "images/page-108.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page manuscrite sur feuille rose.",
+   "recipes": [
+    {
+     "title": "Poulenta Douce mamy Gaby",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "polenta",
+      "semoule",
+      "dessert",
+      "citron",
+      "frit",
+      "recette de famille"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "1 nuit (jusqu'au lendemain)",
+     "temperature": null,
+     "ingredients": [
+      "1 l de lait",
+      "8 sucres",
+      "200 g de semoule de blé moyenne",
+      "2 œufs",
+      "1 pincée de sel",
+      "1/2 citron"
+     ],
+     "steps": [
+      "Faire bouillir le lait sucré, ajouter la semoule en pluie, ajouter le sel, puis les œufs entiers en dehors du feu.",
+      "Remettre sur le feu, ajouter le citron et bien mélanger.",
+      "Plus tard (le lendemain), découper en tranches et faire frire."
+     ],
+     "notes": [
+      "Recette de Mamy Gaby."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Non précisé s'il faut utiliser le jus ou le zeste du demi-citron.",
+      "Temps de cuisson de la semoule et matière grasse pour faire frire les tranches non indiqués.",
+      "Unité de « 8 sucres » non précisée (probablement 8 morceaux de sucre)."
+     ]
+    }
+   ]
+  }
+ ]
 }

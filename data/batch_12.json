@@ -1,0 +1,575 @@
+{
+ "pages": [
+  {
+   "page": 72,
+   "image": "images/page-072.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page sans titre : suite et fin de la recette « Poulet Vallée d'Auge » commencée page 71 (titre, 4 personnes, ingrédients et début de la préparation sur la page 71).",
+   "recipes": [
+    {
+     "title": "Poulet Vallée d'Auge",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "poulet",
+      "calvados",
+      "cidre",
+      "champignons",
+      "crème",
+      "normand"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "40 min + 10 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [],
+     "steps": [
+      "Quand ils sont rissolés, arrosez avec le calvados chaud et flambez.",
+      "Mouillez alors avec le cidre, ajoutez le bouquet garni, couvrez et laissez mijoter 40 min sur feu doux.",
+      "Pendant ce temps, épluchez les champignons, émincez-les et faites-les étuver dans une casserole avec le reste de beurre, à couvert.",
+      "Introduisez les champignons dans la cocotte, poursuivez la cuisson 10 min.",
+      "Retirez les morceaux de poulet et les champignons de la cocotte et dressez-les dans un plat creux chaud. Tenez-le au chaud.",
+      "Ôtez le bouquet garni. Dégraissez la sauce si nécessaire.",
+      "Dans un bol, fouettez la crème fraîche et les jaunes d'œufs.",
+      "Hors du feu, versez le mélange dans la cocotte et fouettez vigoureusement pour lier la sauce jusqu'à obtention d'une consistance veloutée.",
+      "Rectifiez l'assaisonnement.",
+      "Pour servir, nappez le poulet de sauce et servez."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Ingrédients et début de la recette sur la page 71 (ingrédients laissés vides ici).",
+      "« plat creux bien chaud » : le mot « bien » semble barré ou surchargé, non repris.",
+      "« les œufs le jaune » écrit sur le manuscrit, compris comme « les jaunes d'œufs » (2 jaunes dans la liste de la page 71).",
+      "Durée de mijotage lue « 40 mn » (premier chiffre légèrement ambigu, 40 ou 10) ; seconde cuisson lue « 10 mn »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 73,
+   "image": "images/page-073.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; la dernière phrase (refroidissement avant démoulage) est sur la page 74.",
+   "recipes": [
+    {
+     "title": "Banana nut bread",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "banane",
+      "noix",
+      "cake",
+      "four",
+      "goûter"
+     ],
+     "appliance": "Four",
+     "servings": "4 personnes",
+     "prep_time": null,
+     "cook_time": "50 min à 1 h",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "3 bananes très mûres",
+      "2 œufs",
+      "200 g de sucre en poudre",
+      "3 c. à s. de lait",
+      "10 cl d'huile",
+      "400 g de farine tamisée + 1 c. à s. pour le moule",
+      "1 sachet de levure chimique",
+      "1 grosse pincée de sel",
+      "Les graines d'une gousse de vanille",
+      "100 g de cerneaux de noix",
+      "1 noisette de beurre pour le moule"
+     ],
+     "steps": [
+      "Préchauffez le four à 180°C.",
+      "Pelez les bananes et écrasez-les à la fourchette. Hachez grossièrement les noix au couteau ou au hachoir.",
+      "Mélangez les bananes au sucre puis aux œufs. Ajoutez le lait et l'huile.",
+      "Travaillez bien la pâte. Tamisez la farine avec la levure chimique et le sel. Ajoutez la farine petit à petit dans le mélange de banane.",
+      "Lorsque la pâte est homogène, ajoutez les noix.",
+      "Beurrez et farinez le moule, versez la pâte et faites cuire au four 50 min à 1 h. Piquez à la pointe d'un couteau pour vérifier la cuisson.",
+      "Laissez refroidir le cake avant de le démouler (page 74)."
+     ],
+     "notes": [
+      "On peut remplacer les noix par des noix de pécan, des pistaches..."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Titre écrit « Banana nut Bread ».",
+      "Mots barrés non repris : « par » et « noix de » dans la phrase sur le remplacement des noix, et « Petite astuce si vous » avant « Tamisez ».",
+      "La vanille n'est pas mentionnée dans les étapes.",
+      "« dans le mélange de banane » : mot « banane » surchargé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 74,
+   "image": "images/page-074.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page presque vide : une seule ligne en haut, fin de la recette « Banana nut bread » de la page 73.",
+   "recipes": [
+    {
+     "title": "Banana nut bread",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "banane",
+      "noix",
+      "cake"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [],
+     "steps": [
+      "Laissez refroidir le cake avant de le démouler."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Suite de la page 73 (une seule ligne)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 75,
+   "image": "images/page-075.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; titre très pâle (écrit à l'encre argentée/effacée, seul « Re » repassé en noir).",
+   "recipes": [
+    {
+     "title": "Pop cakes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "pop cakes",
+      "chocolat",
+      "goûter",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "15 min",
+     "rest_time": null,
+     "temperature": "180°C",
+     "ingredients": [
+      "90 g de beurre",
+      "90 g de chocolat noir",
+      "2 œufs",
+      "90 g de sucre roux",
+      "50 g de farine",
+      "1 sachet de sucre vanillé",
+      "Pour la déco : 1 tablette de chocolat blanc",
+      "Déco au choix"
+     ],
+     "steps": [
+      "Préchauffer le four à 180°C.",
+      "Faire fondre le chocolat noir et le beurre au bain-marie.",
+      "Battre les œufs et les sucres jusqu'à obtention d'une texture mousseuse. Ajouter la farine tamisée, puis mélanger.",
+      "Incorporer enfin le chocolat fondu à la pâte.",
+      "Verser la pâte dans le bas du moule à ras bord. Enfourner et laisser cuire 15 min."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Titre « Recette Pop Cakes » presque effacé, lu au zoom.",
+      "« dans le bas du moule à ras bord » : lecture incertaine (« bas » pourrait être un autre mot), type de moule non précisé.",
+      "Aucune étape pour le montage et la décoration au chocolat blanc (bâtonnets, enrobage) : la recette s'arrête après la cuisson."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 76,
+   "image": "images/page-076.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, liste d'ingrédients seule (encre rouge), sans quantités ni étapes.",
+   "recipes": [
+    {
+     "title": "Sauce pour thon",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Sauces, Confitures & Bases",
+     "tags": [
+      "sauce",
+      "thon",
+      "poisson",
+      "citron vert",
+      "herbes"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Huile d'olive",
+      "Thym (beaucoup)",
+      "Ail",
+      "Persil",
+      "Citron vert (beaucoup)",
+      "Sel et poivre"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune quantité ni étape de préparation sur la page.",
+      "« Persyl » écrit pour persil."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 77,
+   "image": "images/page-077.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette (pâte et sauce) ; mention ajoutée à l'encre rouge sur les pâtons.",
+   "recipes": [
+    {
+     "title": "Pizza Tony",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "pizza",
+      "pâte à pizza",
+      "sauce tomate"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Pâte : 1 kg de farine type 55",
+      "Pâte : 1/8 de carré de levure de boulanger",
+      "Pâte : 20 g de sel",
+      "Pâte : 1/2 verre d'huile",
+      "Pâte : 1/2 litre d'eau tiède",
+      "Sauce : 1 grosse boîte de tomates concassées",
+      "Sauce : 50 g de sel",
+      "Sauce : 1 c. à c. de poivre",
+      "Sauce : 30 g d'ail (à mixer)",
+      "Sauce : 2 c. à s. rases d'herbes de Provence",
+      "Sauce : 3 morceaux de sucre"
+     ],
+     "steps": [
+      "Pâte : faire des pâtons de 350 à 400 g.",
+      "Sauce : il est préférable de tout mixer pour un mélange parfait."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Titre écrit « Recette pizza Tony ».",
+      "Aucune étape pour la pâte (pétrissage, levée), ni pour la garniture et la cuisson (temps, température).",
+      "« 1/8 carré de levure » : fraction lue 1/8 (pourrait être 1/2).",
+      "Mention rouge « Faire des p...es de 350.400 g » : mot lu « pâtons » ou « pâtes » (lecture incertaine), 350 à 400 g.",
+      "« 50 g de sel » pour la sauce : quantité très élevée mais bien écrite ainsi, à vérifier (5 g ?)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 78,
+   "image": "images/page-078.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; dernières lignes serrées en bas de page près des anneaux, avec un mot barré.",
+   "recipes": [
+    {
+     "title": "Focaccia",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "focaccia",
+      "pain",
+      "huile d'olive",
+      "romarin",
+      "italien",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": "10 min + 10 min + 20 min + 20 min",
+     "temperature": "200°C",
+     "ingredients": [
+      "500 g de farine",
+      "10 g de levure de boulanger",
+      "8 g de sel",
+      "15 g d'huile d'olive",
+      "300 g d'eau tiède",
+      "Pour l'émulsion : 30 g d'eau",
+      "Pour l'émulsion : 30 g d'huile d'olive",
+      "Pour l'émulsion : 1 c. à c. de sel",
+      "Pour l'émulsion : romarin"
+     ],
+     "steps": [
+      "Dans le robot, émiettez la levure et mélangez-la à l'eau tiède.",
+      "Ajoutez la farine puis l'huile et le sel.",
+      "Pétrissez longuement puis incorporez (romarin, olive...).",
+      "Mettez la pâte en boule, huilez-la légèrement et déposez-la dans un saladier, puis couvrez et laissez reposer 10 min.",
+      "Posez la pâte sur la plaque du four sur papier sulfurisé et laissez reposer 10 min.",
+      "Étalez puis laissez reposer 20 min.",
+      "Faites l'émulsion, faites des trous dans la pâte puis étalez l'émulsion, 20 min.",
+      "Cuire à 200°C, 20 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Fin de la recette écrite en petit en bas de page, partiellement masquée par les anneaux.",
+      "« repos 20 mn » : chiffre surchargé (20 probable).",
+      "Un mot barré avant « 20 mn » dans « étaler l'émulsion ... 20 mn » (sans doute « pose » ou « repos ») : non repris, le sens de ces 20 min (repos) reste à confirmer.",
+      "« Dans le robot » : type de robot non précisé.",
+      "Huile et eau en grammes (15 g, 300 g, 30 g) comme sur le manuscrit."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 79,
+   "image": "images/page-079.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; en haut de l'image, à l'envers, le titre de la fiche voisine « Risotto Cèpes (Thermomix) » (page 80).",
+   "recipes": [
+    {
+     "title": "Pâtes aux légumes",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "pâtes",
+      "légumes",
+      "potiron",
+      "courgette",
+      "épinards",
+      "végétarien"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "3 min + 7 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "350 g de pâtes",
+      "100 g de potiron",
+      "100 g de courgettes",
+      "80 g d'épinards",
+      "10 g d'oignon",
+      "Huile d'olive",
+      "1 carotte",
+      "Persil"
+     ],
+     "steps": [
+      "Blanchir les courgettes, le potiron et les épinards dans l'eau bouillante 3 min.",
+      "Entre-temps, faire revenir l'oignon et la carotte dans l'huile. Saler et poivrer, puis verser les légumes et laisser cuire 7 min.",
+      "Cuire les pâtes, ajouter les légumes et parsemer de persil."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Titre écrit « Pâte aux légumes ».",
+      "« 10 g d'oignon » : quantité faible, lecture du chiffre à vérifier.",
+      "Sel et poivre utilisés dans les étapes mais absents de la liste."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 80,
+   "image": "images/page-080.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette Thermomix.",
+   "recipes": [
+    {
+     "title": "Risotto aux cèpes (Thermomix)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "risotto",
+      "cèpes",
+      "champignons",
+      "riz",
+      "thermomix",
+      "parmesan"
+     ],
+     "appliance": "Thermomix",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "5 min + 20 min",
+     "rest_time": null,
+     "temperature": "100°C",
+     "ingredients": [
+      "Crème fraîche",
+      "40 g de parmesan",
+      "1 échalote (env. 30 g)",
+      "40 g de beurre",
+      "10 g d'huile d'olive",
+      "320 g de riz spécial risotto",
+      "60 g de vin blanc sec",
+      "720 g d'eau",
+      "1 cube de bouillon viande ou légume",
+      "1 c. à c. de sel",
+      "Cèpes ou ..."
+     ],
+     "steps": [
+      "Éplucher l'échalote, la mettre dans le bol et mixer 3 s/vitesse 5.",
+      "Verser l'huile et le riz et cuire 5 min/Varoma/vitesse 1.",
+      "Ajouter le vin, le cube, l'eau et le sel. Programmer 20 min/100°C/vitesse 1.",
+      "Pendant ce temps, chauffer une poêle antiadhésive, faire fondre du beurre et y faire revenir rapidement les cèpes, puis les incorporer avant la fin dans le bol.",
+      "À la sonnerie, ajouter le parmesan et de la crème fraîche."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Titre écrit « Risotto Cèpes (Thermomix) ».",
+      "Quantités de crème fraîche et de cèpes non précisées (« Cèpes ou .... » : autre champignon au choix).",
+      "« 320 g » de riz : chiffre surchargé, 320 probable.",
+      "Le sens inverse n'est pas mentionné pour les cuissons au Thermomix (non ajouté)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 81,
+   "image": "images/page-081.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette ; la page s'arrête au second repos, sans cuisson. La page 82 commence une autre recette.",
+   "recipes": [
+    {
+     "title": "Gaufres de Liège",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "gaufres",
+      "Liège",
+      "sucre perlé",
+      "brioche",
+      "goûter"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "jusqu'à doublement du volume + 15 min",
+     "temperature": null,
+     "ingredients": [
+      "20 cl de lait",
+      "20 g de levure fraîche",
+      "500 g de farine",
+      "2 œufs",
+      "75 g de cassonade",
+      "Sel",
+      "225 g de sucre en grains",
+      "300 g de beurre pommade"
+     ],
+     "steps": [
+      "Mélanger dans l'ordre tout sauf le sucre en grains et le beurre.",
+      "À la fin du mélange, incorporer le beurre. Mélanger puis laisser reposer jusqu'à doubler de volume.",
+      "Ensuite dégazer, puis incorporer le sucre en grains avec un peu de farine.",
+      "Former des petites boules et laisser encore reposer 15 min."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Titre écrit « Gaufre de Liège ».",
+      "Aucune étape de cuisson (gaufrier, temps) sur la page.",
+      "Quantité de sel illisible : texte effacé/bavé après « sel ».",
+      "« 75 g de cassonade » : premier chiffre légèrement ambigu (75 ou 95).",
+      "Encre bavée sur « levure » et « farine », lecture néanmoins sûre."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 82,
+   "image": "images/page-082.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette avec deux versions de quantités (la seconde séparée par « ou »).",
+   "recipes": [
+    {
+     "title": "Sablés à la presse, biscuits chocolat",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "sablés",
+      "chocolat",
+      "cacao",
+      "presse à biscuits",
+      "biscuits"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "200 g de farine",
+      "175 g de beurre mou demi-sel",
+      "100 g de sucre",
+      "5 c. à c. de cacao",
+      "1 jaune d'œuf"
+     ],
+     "steps": [
+      "Dans le bol, mélanger le beurre, le sel, le sucre, ajouter le cacao puis le jaune d'œuf.",
+      "Incorporer la farine petit à petit."
+     ],
+     "notes": [
+      "Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé).",
+      "« 5 c. à c. » : un mot barré après « c. à c. » (illisible), le 5 est surchargé.",
+      "Dans la seconde version, un mot ou nombre barré après « beurre mou 1/2 sel » (non repris).",
+      "Aucun temps ni température de cuisson, ni façonnage à la presse indiqué."
+     ]
+    }
+   ]
+  }
+ ]
+}

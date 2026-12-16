@@ -755,7 +755,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         if (r.servings) metaBits.push(esc(r.servings));
 
         const ingPreview = (r.ingredients || [])
-          .filter(i => !i.startsWith("—"))
+          .filter(i => !i.startsWith("## "))
           .slice(0, 5)
           .join(" · ");
 
@@ -771,7 +771,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             ${metaBits.length ? `<div class="card-meta">${metaBits.map(m => `<span>${m}</span>`).join("")}</div>` : ""}
             <p class="card-preview">${esc(ingPreview || "Voir la fiche manuscrite")}</p>
             <div class="card-footer">
-              <span>${r.ingredients.filter(i => !i.startsWith("—")).length} ingr. · ${r.steps.length} étape${r.steps.length > 1 ? "s" : ""} · ${pagesLabel}</span>
+              <span>${r.ingredients.filter(i => !i.startsWith("## ")).length} ingr. · ${r.steps.length} étape${r.steps.length > 1 ? "s" : ""} · ${pagesLabel}</span>
               ${r.appliance ? `<span class="appliance-tag">${esc(r.appliance)}</span>` : ""}
             </div>
           </article>
@@ -834,8 +834,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <h3 class="section-title">Ingrédients</h3>
         <ul class="ingredients-list">
           ${r.ingredients.map((item, idx) => {
-            if (item.startsWith("—")) {
-              return `<li class="subhead">${esc(item)}</li>`;
+            if (item.startsWith("## ")) {
+              return `<li class="subhead">${esc(item.slice(3))}</li>`;
             }
             return `<li>
               <input type="checkbox" id="ing-${idx}" />

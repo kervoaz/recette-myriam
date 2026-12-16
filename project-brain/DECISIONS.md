@@ -106,3 +106,20 @@ Publier le dépôt sur le compte GitHub personnel `kervoaz` (`kervoaz/recette-my
 - URL publique permanente et HTTPS automatique.
 - Chaque `git push` sur `main`/`master` met le site à jour automatiquement en ~20 secondes.
 
+
+---
+
+## [ADR-006] Renumérotation des pages dans l'ordre chronologique des photos
+- **Date** : 2026-12-16
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+76 photos manquantes ont été ajoutées (115 au total), avec des horodatages intercalés entre les 39 premières. Garder les anciens numéros et ajouter les nouveaux à la suite aurait cassé l'ordre du classeur et la détection des recettes à cheval sur deux photos.
+
+### 2. Décision Prise
+Numéroter toutes les pages selon l'ordre des noms de fichiers (horodatage = ordre du classeur), sur 3 chiffres (`docs/images/page-NNN.jpg`). `scripts/prepare_images.py` renomme les images existantes, prépare les nouvelles (EXIF + corrections de `data/rotations.json`) et renumérote les `data/batch_*.json` ; la correspondance ancien/nouveau est dans `data/page_renumbering.json`. `scripts/consolidate.py` déduit désormais les fusions multi-pages du champ `continuation_of_previous` et les renvois entre doublons de `CROSS_REFS`.
+
+### 3. Conséquences & Impacts
+- Les numéros de page de la passe 1 ont changé (ex. ancienne p. 1 = p. 45).
+- Ajouter d'autres photos plus tard : relancer `prepare_images.py`, transcrire les pages `"processed": false` dans un nouveau `batch_NN.json`, puis `consolidate.py` et `build_site.py`.

@@ -1,0 +1,598 @@
+{
+ "pages": [
+  {
+   "page": 61,
+   "image": "images/page-061.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, encre violette pailletée. Ombre portée sur la moitié gauche.",
+   "recipes": [
+    {
+     "title": "Biscuits au miel (moule Disney)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "biscuits",
+      "miel",
+      "cannelle",
+      "moule silicone",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "18 biscuits",
+     "prep_time": "60 min",
+     "cook_time": "15 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "2 c. à c. de cannelle",
+      "1 c. à c. de levure chimique",
+      "150 g de miel",
+      "200 g de beurre",
+      "500 g de farine",
+      "100 ml de lait",
+      "170 g de sucre roux"
+     ],
+     "steps": [
+      "Incorporez au beurre le sucre, le miel, le lait et la cannelle, mélangez.",
+      "Ajoutez la farine et la levure.",
+      "Pétrissez bien le mélange.",
+      "Enveloppez la pâte dans un film transparent et laissez-la reposer au réfrigérateur pour qu'elle prenne une bonne consistance.",
+      "Étalez la pâte, remplissez le moule en silicone, enfournez pendant 15 min à 200°C.",
+      "Recommencez avec le restant de pâte."
+     ],
+     "notes": [
+      "Difficulté : facile.",
+      "Temps indiqué : 60 min.",
+      "Moule en silicone Disney."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Fin de la première étape (« mélangez ») rognée au bord droit de la page.",
+      "Durée de repos au réfrigérateur non précisée.",
+      "« Temps : 60 min » indiqué sans préciser s'il s'agit du temps total ou de préparation."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 62,
+   "image": "images/page-062.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, encre rose fuchsia, titre surligné en jaune fluo. Ombre portée à gauche.",
+   "recipes": [
+    {
+     "title": "Pain de viande (avec moule Disney)",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "viande hachée",
+      "pain de viande",
+      "carotte",
+      "gruyère",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "4 personnes",
+     "prep_time": "60 min",
+     "cook_time": "35 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "2 gousses d'ail",
+      "1 kg de viande hachée",
+      "25 g d'oignons",
+      "150 g de chapelure",
+      "60 g de gruyère râpé",
+      "1 carotte",
+      "1 pincée de sel et poivre"
+     ],
+     "steps": [
+      "Mettez la viande dans un saladier avec l'oignon et l'ail finement hachés, râpez la carotte, l'ajouter, salez, poivrez, incorporez la chapelure et le gruyère.",
+      "Mélangez à la main tous les ingrédients jusqu'à obtenir une pâte consistante.",
+      "Préchauffez le four à température maxi 5 à 6 min.",
+      "Versez la préparation dans un moule et enfournez pendant 35 min à 200°C.",
+      "Laissez complètement refroidir et démoulez."
+     ],
+     "notes": [
+      "Difficulté : facile.",
+      "Temps de préparation indiqué : 60 min."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "« 25 g d'oignons » : quantité lisible mais faible pour 1 kg de viande (peut-être 250 g, ou erreur de copie) ; à confirmer.",
+      "« 1 k de viande hachée » lu comme 1 kg."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 63,
+   "image": "images/page-063.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Début de la recette du Gâteau des Rois, suite et fin page 64.",
+   "recipes": [
+    {
+     "title": "Gâteau des Rois",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "gâteau des rois",
+      "brioche",
+      "fruits confits",
+      "orange",
+      "levain",
+      "épiphanie",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "4 gâteaux",
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": "3 à 4 h + une nuit au frigo + 3 h",
+     "temperature": "180°C (th. 5)",
+     "ingredients": [
+      "1 cube de levure de boulanger",
+      "1 kg de farine type 55",
+      "10 g de sel",
+      "200 à 250 g de sucre fin",
+      "5 œufs entiers",
+      "2 oranges (pour le zeste)",
+      "250 g de beurre",
+      "200 g de fruits confits en morceaux"
+     ],
+     "steps": [
+      "Préparer le levain avec 300 g de farine, 1 cube de levure et 200 g d'eau.",
+      "Pendant qu'il lève, peser les autres ingrédients et commencer le pétrissage en tenant la pâte assez ferme.",
+      "Ajouter le levain en dernier lieu. Pétrir jusqu'à ce que la pâte se décolle du saladier. Recouvrir la pâte d'un linge et la placer dans un endroit tiède (20-22°C), la laisser monter 3 à 4 h.",
+      "Lorsqu'elle a fait une bonne pousse, rompre la pâte, la remettre dans le saladier, la recouvrir d'un linge et la laisser passer la nuit dans un endroit frais, au frigo.",
+      "Le lendemain, la partager en 4, former des couronnes en ajoutant à chacune, au fur et à mesure, les fruits confits. Les mettre sur des plaques beurrées et farinées. Recouvrir à nouveau d'un linge et laisser à nouveau lever environ 3 h dans un endroit tiède.",
+      "Faire cuire 20 min à four tiède, thermostat 5 (180°C), en prenant soin de glisser dans le four 1 ou 2 ramequins pleins d'eau."
+     ],
+     "notes": [
+      "Pour 4 gâteaux.",
+      "Suite (sirop, finition, dorure) page 64."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Ligne « 1 kg de farine type 55 » : le mot « cube » est barré (écrit par erreur avant « kg »), non repris.",
+      "L'eau du levain (200 g) n'apparaît pas dans la liste des ingrédients.",
+      "Température du lieu tiède écrite « 20-22 » sans unité, interprétée en °C.",
+      "« Four tiède, thermostat 5 (180°) » : formulation du manuscrit conservée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 64,
+   "image": "images/page-064.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Suite et fin du Gâteau des Rois de la page 63. Gribouillis en bas de texte (trait de fin). Moitié inférieure vierge.",
+   "recipes": [
+    {
+     "title": "Gâteau des Rois",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "gâteau des rois",
+      "brioche",
+      "fruits confits",
+      "sucre en grains",
+      "glaçage"
+     ],
+     "appliance": "Four",
+     "servings": "4 gâteaux",
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1/2 verre de lait",
+      "4 à 5 c. à s. de sucre fin",
+      "sucre granulé (en grains)",
+      "fruits confits (garniture)",
+      "Pour badigeonner : 1 jaune d'œuf et 2 c. à s. d'eau (pour 2 gâteaux)"
+     ],
+     "steps": [
+      "Pendant la cuisson, mettre 1/2 verre de lait dans une casserole, additionné de 4 à 5 c. à s. de sucre fin. Laisser fondre sur feu doux.",
+      "Badigeonner vos gâteaux à la sortie du four. Saupoudrer-les de sucre granulé et garnir de fruits confits.",
+      "Pour badigeonner : 1 jaune d'œuf, 2 c. à s. d'eau pour 2 gâteaux (faire cela après la cuisson)."
+     ],
+     "notes": [
+      "Cuisson : 20 min (rappel)."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "« pour 2 gâteaux » : le chiffre ressemble à un 2 (s'écrit comme « E » dans ce carnet), lecture 8 possible.",
+      "Deux dorures décrites (sirop lait-sucre et jaune d'œuf + eau), toutes deux après cuisson : ordre ou usage de chacune peu clair.",
+      "« feu doux » : le mot « doux » est partiellement effacé par une tache d'encre."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 65,
+   "image": "images/page-065.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette. Feuille insérée à l'envers dans le classeur (anneaux en bas sur la photo), texte lisible dans ce sens.",
+   "recipes": [
+    {
+     "title": "Mona",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Pâtes, Brioches & Pains",
+     "tags": [
+      "mona",
+      "brioche",
+      "anis",
+      "orange",
+      "citron",
+      "levain",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "4 à 5 monas",
+     "prep_time": null,
+     "cook_time": "25 à 30 min",
+     "rest_time": "2 h + 6 à 8 h",
+     "temperature": "200°C",
+     "ingredients": [
+      "1 kg de farine",
+      "1 sachet de vanille",
+      "3 œufs",
+      "1 carré de levure de bière",
+      "350 g de sucre fin",
+      "120 g de beurre",
+      "zeste de 2 oranges et 1 citron",
+      "1/2 verre de tisane d'anis en grains bien concentrée",
+      "1 pincée de sel",
+      "œuf (pour badigeonner)",
+      "sucre en grains"
+     ],
+     "steps": [
+      "Faire un levain avec 200 g de farine et la levure, 1 pincée de sel. Laissez reposer 2 heures.",
+      "Puis faire un puits avec la farine qui reste, ajouter les œufs, la vanille, les zestes, le sucre, le beurre fondu et l'anis (tisane), ajouter le levain.",
+      "Travaillez le tout pendant 1/4 d'heure. Laissez reposer 6 à 8 h.",
+      "Donnez la forme de boules, badigeonnez d'œuf le dessus et ajoutez du sucre en grains.",
+      "Enfournez pendant à peu près 25 à 30 min, four à 200°C."
+     ],
+     "notes": [
+      "Avec 1 kg de farine tu fais 4 à 5 monas."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Ligne « 1 carré de levure de bière » : un mot barré avant « levure » (probablement « beurre »), non repris.",
+      "Dans les étapes, le nombre d'œufs est surchargé (« 3 » corrigé, lecture 1 ou 3) ; la liste indique 3 œufs.",
+      "« 120 g de beurre » : premier chiffre peu net (lecture 120 ou 200 possible).",
+      "« 1/2 verre » lu « 1/2 », écrit « 1l2 ».",
+      "Quantité d'œuf et de sucre en grains pour la finition non précisée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 66,
+   "image": "images/page-066.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette. Tache verte sur les quantités de parmesan et de semoule.",
+   "recipes": [
+    {
+     "title": "Tarte aux courgettes sans pâte",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "courgettes",
+      "tarte sans pâte",
+      "semoule",
+      "parmesan",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "30 min",
+     "rest_time": null,
+     "temperature": "200°C (th. 6)",
+     "ingredients": [
+      "2 courgettes",
+      "2 œufs",
+      "1 petit pot de crème fraîche épaisse allégée (10 cl)",
+      "30 g de parmesan râpé",
+      "80 g de semoule très fine",
+      "1/2 c. à c. de muscade",
+      "sel, poivre",
+      "20 cl d'eau"
+     ],
+     "steps": [
+      "Préchauffer le four th. 6 (200°C).",
+      "Couper les courgettes en dés. Mettre 20 cl d'eau à bouillir avec du sel, poivre et muscade.",
+      "Verser les courgettes dans la casserole et laisser bouillir 2 min.",
+      "Verser la semoule en pluie. Laisser cuire 1 min en remuant.",
+      "Retirer du feu. Dans un bol, battre les œufs, la crème et le parmesan. Saler, poivrer. Verser le mélange sur courgettes et semoule. Bien mélanger le tout.",
+      "Verser la préparation dans un moule à quiche et faire cuire au four 30 min."
+     ],
+     "notes": [
+      "Cette tarte se mange chaude ou froide."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "« 2 courgettes » et « 2 œufs » : chiffres ambigus (le 2 de ce carnet ressemble à « E » ou à 8), lecture 8 possible surtout pour les œufs.",
+      "« 30 g de parmesan » et « 80 g de semoule » : chiffres en partie masqués par une tache verte (lectures 30/38, 80/20 possibles).",
+      "« 1/2 c. à c. de muscade » : dénominateur peu net (1/2 ou 1/4).",
+      "« 20 cl d'eau » : premier chiffre ambigu (20 ou 80).",
+      "Durée de cuisson lue « 30 min » (lecture 50 min possible)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 67,
+   "image": "images/page-067.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, encre verte sur papier jaune.",
+   "recipes": [
+    {
+     "title": "Sablés de Noël",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "sablés",
+      "Noël",
+      "biscuits",
+      "glaçage royal",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": "20 min",
+     "temperature": "200°C",
+     "ingredients": [
+      "Pour la pâte :",
+      "2 jaunes d'œufs",
+      "2 c. à s. de lait",
+      "120 g de sucre en poudre",
+      "250 g de farine",
+      "120 g de beurre",
+      "Pour le décor :",
+      "les blancs d'œufs",
+      "200 g de sucre glace",
+      "colorant alimentaire"
+     ],
+     "steps": [
+      "Mélanger les œufs + sucre + lait.",
+      "Verser la farine tamisée, mélanger jusqu'à ce que ce soit sableux.",
+      "Incorporer le beurre fondu puis mettre au frigo 20 min.",
+      "Étaler la pâte, faire des sablés puis au four 20 min à 200°C.",
+      "Pour le décor : mélanger les blancs d'œufs + 200 g de sucre glace + colorant alimentaire."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Le nombre de blancs pour le décor n'est pas indiqué (vraisemblablement les 2 blancs restants des jaunes)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 68,
+   "image": "images/page-068.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette, encre noire sur papier jaune. Ombre portée.",
+   "recipes": [
+    {
+     "title": "Navettes provençales",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "navettes",
+      "provence",
+      "fleur d'oranger",
+      "huile d'olive",
+      "biscuits",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "2 h",
+     "temperature": "180°C",
+     "ingredients": [
+      "500 g de farine",
+      "200 g de sucre",
+      "2 œufs + 1 jaune",
+      "5 cl d'huile d'olive",
+      "50 ml d'eau de fleur d'oranger"
+     ],
+     "steps": [
+      "Battre le sucre et les œufs jusqu'à ce que le mélange blanchisse.",
+      "Ajouter la farine puis l'huile et l'eau de fleur d'oranger. Mélanger pour obtenir une pâte lisse.",
+      "Former des boudins et couper en forme de navettes allongées. Les placer sur une plaque beurrée et laisser reposer 2 h.",
+      "Dorer avec le jaune d'œuf et enfourner à 180°C. Les sortir quand ils sont légèrement dorés."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Durée de cuisson non indiquée (« les sortir quand ils sont légèrement dorés »).",
+      "Fin de la dernière ligne « légèrement dorées » écrite très serrée au bord droit."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 69,
+   "image": "images/page-069.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Une recette. Ombre portée sur la moitié inférieure.",
+   "recipes": [
+    {
+     "title": "Gâteau de semoule au chocolat",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "semoule",
+      "chocolat",
+      "amandes",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": "4 personnes",
+     "prep_time": null,
+     "cook_time": "15 min environ",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "8 carrés de chocolat à croquer",
+      "2 œufs",
+      "1 l de lait",
+      "150 g de semoule",
+      "100 g de sucre en poudre",
+      "1 poignée d'amandes hachées"
+     ],
+     "steps": [
+      "Faites fondre les carrés de chocolat dans 1 litre de lait en y ajoutant les 100 g de sucre.",
+      "Versez ensuite 150 g de semoule en pluie dans le chocolat au lait bouillant. Laissez 10 min à feu doux puis retirez le tout du feu.",
+      "Laissez tiédir et incorporez les deux jaunes d'œufs avec une poignée d'amandes hachées. Battez les blancs en neige et mélangez le tout.",
+      "Mettez au four 15 min environ dans un moule beurré.",
+      "Démoulez, glacez au chocolat et dégustez."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Température du four non indiquée.",
+      "Ingrédients du glaçage au chocolat non précisés.",
+      "Beurre pour le moule non listé dans les ingrédients."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 70,
+   "image": "images/page-070.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Liste d'ingrédients seule, encre rose, aucune étape ni cuisson sur la page. Pas de suite visible page 71 (Poulet vallée d'Auge).",
+   "recipes": [
+    {
+     "title": "Gaufres",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Biscuits & Goûters",
+     "tags": [
+      "gaufres",
+      "bière",
+      "goûter"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "250 g de farine",
+      "35 cl de bière",
+      "75 g de sucre",
+      "4 œufs",
+      "1 c. à c. de sel",
+      "1 c. à c. de citron",
+      "50 g de margarine fondue",
+      "1 sachet de levure"
+     ],
+     "steps": [],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune étape de préparation ni de cuisson sur la page.",
+      "« 1 c. à c. de citron » : jus ou zeste non précisé.",
+      "Type de levure (chimique ou boulangère) non précisé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 71,
+   "image": "images/page-071.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Début du Poulet vallée d'Auge, suite et fin page 72 (hors lot).",
+   "recipes": [
+    {
+     "title": "Poulet vallée d'Auge",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": true,
+     "category": "Plats salés",
+     "tags": [
+      "poulet",
+      "calvados",
+      "cidre",
+      "champignons",
+      "crème",
+      "normandie",
+      "cocotte"
+     ],
+     "appliance": null,
+     "servings": "4 personnes",
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "1 poulet de grain de 1,5 kg (ou cuisses)",
+      "2 échalotes",
+      "1 carotte",
+      "1 blanc de poireau",
+      "1 bouquet garni (1 branche de thym, 1 feuille de laurier, 3 branches de persil plat)",
+      "200 g de champignons de Paris",
+      "70 g de beurre",
+      "2 jaunes d'œufs",
+      "20 cl de crème fraîche",
+      "5 cl de calvados",
+      "20 cl de cidre sec",
+      "sel et poivre"
+     ],
+     "steps": [
+      "Pelez et hachez finement les échalotes. Épluchez, lavez, coupez la carotte et le poireau en gros cubes de 1 cm.",
+      "Faites fondre 50 g de beurre. Faites-y revenir les morceaux de poulet de tous côtés avec les échalotes et les légumes."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Recette continuée page 72 (flambage, cuisson, sauce).",
+      "« 1 cm » lu sur « 1cm » en bout de ligne.",
+      "Dans « le poireau », le mot est partiellement raturé (lecture « poireau » conservée)."
+     ]
+    }
+   ]
+  }
+ ]
+}

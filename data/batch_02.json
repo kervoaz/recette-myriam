@@ -1,435 +1,505 @@
 {
-  "pages": [
+ "pages": [
+  {
+   "page": 85,
+   "image": "images/page-085.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Verso sans trous de reliure visibles. Suite directe d'une recette de macarons à la pistache commencée sur la page précédente (aucun titre ni quantité d'ingrédients sur cette page). Caractères partiellement coupés tout en bas de la page.",
+   "recipes": [
     {
-      "page": 9,
-      "image": "images/page-09.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Verso sans trous de reliure visibles. Suite directe d'une recette de macarons à la pistache commencée sur la page précédente (aucun titre ni quantité d'ingrédients sur cette page). Caractères partiellement coupés tout en bas de la page.",
-      "recipes": [
-        {
-          "title": "[Macarons à la pistache (suite)]",
-          "title_inferred": true,
-          "continuation_of_previous": true,
-          "continues_on_next": true,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["macarons", "pistache", "meringue italienne", "amandes", "four"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "10 min environ",
-          "rest_time": null,
-          "temperature": "150°C",
-          "ingredients": [],
-          "steps": [
-            "1. Mélanger la poudre d'amandes et le sucre glace. Ajouter les blancs d'œufs, mélanger puis incorporer la pâte de pistache.",
-            "2. Verser le sucre et l'eau dans une casserole, placer sur le feu et monter jusqu'à 118°C.",
-            "Monter en même temps le blanc en neige avec un peu de sel. Verser le sucre cuit à 118°C et laisser refroidir en mélangeant au fouet.",
-            "Mélanger l'appareil 1 et 2 : incorporer un peu de blanc à l'appareil n°1 puis incorporer le reste.",
-            "Dresser sur papier sulfurisé avec une poche à douille. Laisser croûter.",
-            "Cuire au four ventilé à 150°C pendant 10 min environ, four entrouvert."
-          ],
-          "notes": [
-            "Cuisson au four ventilé, porte entrouverte."
-          ],
-          "status": "incomplete",
-          "issues": [
-            "Suite probable d'une recette de macarons à la pistache commencée sur la page 8 : titre et liste des ingrédients avec quantités absents de cette page (ingrédients cités dans les étapes : poudre d'amandes, sucre glace, blancs d'œufs, pâte de pistache, sucre, eau, sel).",
-            "Temps de croûtage non précisé (« Laisser croûter »).",
-            "Petite rature avant le mot « douille » et surcharge sur « papier ».",
-            "Caractères coupés et illisibles tout en bas de la photo."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 10,
-      "image": "images/page-10.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page contenant deux recettes : Ganache ivoire en haut (sans quantités, probablement la garniture des macarons des pages 8-9) et Tarama en bas.",
-      "recipes": [
-        {
-          "title": "Ganache ivoire",
-          "title_inferred": false,
-          "continuation_of_previous": true,
-          "continues_on_next": false,
-          "category": "Sauces, Confitures & Bases",
-          "tags": ["ganache", "chocolat blanc", "couverture ivoire", "cannelle", "macarons"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": "3 min + temps au frais",
-          "temperature": null,
-          "ingredients": [],
-          "steps": [
-            "Faire bouillir la crème liquide avec du beurre et la cannelle.",
-            "Attendre 30 secondes hors feu puis verser sur la couverture ivoire.",
-            "Attendre 3 min puis mélanger à la spatule jusqu'à obtenir un mélange lisse et homogène.",
-            "Réserver au frais."
-          ],
-          "notes": [],
-          "status": "incomplete",
-          "issues": [
-            "Aucune liste ni quantité d'ingrédients (crème liquide, beurre, cannelle, couverture ivoire) sur cette page ; probablement indiquées avec la recette des macarons sur la page 8.",
-            "Durée de repos au frais non précisée."
-          ]
-        },
-        {
-          "title": "Tarama",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Entrées, Quiches & Tartes salées",
-          "tags": ["tarama", "apéritif", "œufs de mulet", "mixeur", "entrée"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "200 g d'œufs de mulets",
-            "1/2 baguette (même rassie)",
-            "2 citrons",
-            "2 oignons (un peu moins)",
-            "1 gousse d'ail",
-            "1/2 L d'huile de tournesol"
-          ],
-          "steps": [
-            "Mettre le pain à tremper dans un peu d'eau.",
-            "Mettre tous les ingrédients dans le mixeur."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Étapes très succinctes : il n'est pas précisé d'essorer le pain après trempage, de presser les citrons, d'éplucher les oignons et l'ail, ni de verser l'huile progressivement pour émulsionner.",
-            "Les quantités d'huile (1/2 L) et d'oignons (2 oignons, même « un peu moins ») paraissent élevées pour 200 g d'œufs de mulet ; à vérifier selon le goût."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 11,
-      "image": "images/page-11.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page écrite au crayon à papier (verso de la page 10, anneaux en bas mais texte à l'endroit).",
-      "recipes": [
-        {
-          "title": "Pasteis de nata",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["pasteis de nata", "portugais", "pâte feuilletée", "cannelle", "citron", "four"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "3 min (sirop) + 17 min environ (four)",
-          "rest_time": null,
-          "temperature": "250°C",
-          "ingredients": [
-            "Sirop : 250 g de sucre",
-            "Sirop : 125 g de sucre [sic]",
-            "25 cl de lait",
-            "30 g de farine",
-            "1 bâton de cannelle",
-            "1 zeste de citron",
-            "1 pâte feuilletée",
-            "4 jaunes d'œufs",
-            "Sucre glace ou cannelle (pour la finition)"
-          ],
-          "steps": [
-            "Sirop : faire cuire 250 g de sucre et 125 g de sucre [sic] pendant 3 min.",
-            "Mélanger le lait, la farine, le bâton de cannelle et le zeste de citron ; cuire et laisser épaissir en mélangeant.",
-            "Ajouter le sirop en plusieurs fois.",
-            "Rouler la pâte feuilletée et couper des rouleaux.",
-            "Mettre dans des moules et lisser au fond en remontant sur les bords.",
-            "Ajouter 4 jaunes d'œufs à la crème (« sauce ») et verser sur la pâte feuilletée.",
-            "Mettre au four à 250°C pendant 17 min environ.",
-            "Une fois cuit, ajouter du sucre glace ou de la cannelle."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Erreur probable de recopie dans les ingrédients du sirop : il est écrit « 250 gr de sucre » et « 125 g de sucre » ; il s'agit très probablement de 125 g d'eau pour réaliser le sirop.",
-            "Il n'est pas précisé de retirer le bâton de cannelle et le zeste de citron, ni de laisser tiédir la préparation avant d'ajouter les 4 jaunes d'œufs.",
-            "Nombre de moules / pièces non précisé."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 12,
-      "image": "images/page-12.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Écriture au stylo bleu. Début d'étape 3 rayé en bas de page.",
-      "recipes": [
-        {
-          "title": "Soupe thaï au poulet",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": ["soupe", "thaï", "poulet", "lait de coco", "citronnelle", "champignons", "gingembre", "coriandre"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "20 min",
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "500 g poulet coupé en tranches fines saisies à la poêle",
-            "50 cl lait de coco",
-            "2 tiges citronnelle",
-            "250 g champignons de Paris",
-            "Gingembre frais (râpé)",
-            "1 c. à c. de piment d'Espelette",
-            "2 sucre roux [unité manquante]",
-            "2 L bouillon volaille",
-            "1 c. à s. Nuoc Mam",
-            "1 bouquet coriandre frais",
-            "Sel, poivre (mentionnés dans les étapes)"
-          ],
-          "steps": [
-            "1. Faire bouillir l'eau + cube [bouillon de volaille]. Ajouter le lait de coco, puis le gingembre, le nuoc mâm et la moitié de la coriandre.",
-            "2. Ajouter le sucre, le piment, sel, poivre, poulet et champignons. Faire mijoter 20 min."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Unité manquante pour « 2 sucre roux » (morceaux, c. à c. ou c. à s. ?) et quantité non précisée pour le gingembre frais râpé.",
-            "Les 2 tiges de citronnelle sont listées dans les ingrédients mais ne sont pas mentionnées dans les étapes.",
-            "Seule la moitié de la coriandre est utilisée à l'étape 1 ; l'ajout du reste en fin de cuisson ou au service n'est pas indiqué (une étape 3 commencée en bas a été rayée).",
-            "Surcharge sur le chiffre « 250 » (g de champignons de Paris) et rature sur « bouillir » remplacé par « mijoter »."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 13,
-      "image": "images/page-13.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Écriture au stylo bleu. Première ligne de préparation barrée (remplacée par la préparation au Thermomix).",
-      "recipes": [
-        {
-          "title": "Raviolis à la brousse",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Gâteaux & Pâtisseries",
-          "tags": ["raviolis sucrés", "brousse", "friture", "Thermomix", "cannelle", "fleur d'oranger"],
-          "appliance": "Thermomix",
-          "servings": null,
-          "prep_time": "3 min (pâte au Thermomix)",
-          "cook_time": null,
-          "rest_time": "1 h",
-          "temperature": null,
-          "ingredients": [
-            "Pâte : 500 g de farine",
-            "Pâte : 100 g de sucre en poudre",
-            "Pâte : 200 ml de lait",
-            "Pâte : 1 sachet de sucre vanillé",
-            "Pâte : 100 g de beurre mou",
-            "Pâte : 2 jaunes d'œuf",
-            "Pâte : 2 pincées de sel",
-            "Garniture : 400 g brousse lait entier",
-            "Garniture : 1 verre de sucre",
-            "Garniture : 1/2 verre de lait",
-            "Garniture : cannelle ou fleur d'oranger",
-            "Huile de friture (mentionnée dans les étapes)",
-            "Sucre pour saupoudrer (mentionné dans les étapes)"
-          ],
-          "steps": [
-            "Mettre tous les ingrédients de la pâte dans le Thermomix et mixer 3 min maxi.",
-            "Laisser reposer la pâte 1 h.",
-            "Pendant ce temps, préparer la garniture à la brousse en mélangeant avec une fourchette.",
-            "Faire chauffer l'huile de friture. Préparer les raviolis puis les faire cuire et saupoudrer de sucre."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "Vitesse ou fonction du Thermomix non précisée (« mixer 3 min maxi »).",
-            "Quantité de cannelle ou de fleur d'oranger non précisée et contenance du « verre » (sucre, lait) non indiquée.",
-            "Façonnage des raviolis et temps de cuisson dans l'huile de friture non détaillés.",
-            "Une première ligne commencée (« Dans un saladier mettre la farine en fo... ») est barrée."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 14,
-      "image": "images/page-14.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page contenant deux recettes de flans : Flan aux œufs en haut (stylo bleu clair) et Flan lait de coco en bas (stylo noir).",
-      "recipes": [
-        {
-          "title": "Flan aux œufs",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Crèmes, Glaces & Desserts",
-          "tags": ["flan", "œufs", "caramel", "vanille", "dessert", "four"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "40 min",
-          "rest_time": null,
-          "temperature": "130°C",
-          "ingredients": [
-            "100 g de sucre + 30 g d'eau (caramel)",
-            "6 œufs",
-            "1 L de lait",
-            "100 g de sucre",
-            "1 g de vanille"
-          ],
-          "steps": [
-            "Mélanger les œufs et le sucre.",
-            "Faire chauffer le lait avec la vanille.",
-            "Ajouter les œufs et le sucre.",
-            "Cuire 40 min à 130°C."
-          ],
-          "notes": [],
-          "status": "a_verifier",
-          "issues": [
-            "La réalisation du caramel (100 g de sucre + 30 g d'eau) et le nappage du moule ne sont pas décrits dans les étapes.",
-            "Abréviation ambiguë : « 1 g de vanille » (probablement 1 gousse de vanille, ou 1 g de vanille en poudre).",
-            "Cuisson au bain-marie non précisée.",
-            "Rature à gauche de « 6 œufs »."
-          ]
-        },
-        {
-          "title": "Flan lait de coco",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Crèmes, Glaces & Desserts",
-          "tags": ["flan", "lait de coco", "lait concentré sucré", "dessert", "four"],
-          "appliance": "Four",
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "45 min",
-          "rest_time": null,
-          "temperature": "200°C",
-          "ingredients": [
-            "1 boîte de lait concentré sucré",
-            "50 cl de lait de coco",
-            "4 œufs",
-            "1 petit verre de lait (facultatif)"
-          ],
-          "steps": [
-            "Mélanger tous les ingrédients en commençant par les œufs, puis le lait concentré et le lait de coco.",
-            "Mettre au four à 200°C pendant 45 min."
-          ],
-          "notes": [],
-          "status": "complete",
-          "issues": [
-            "Contenance de la boîte de lait concentré sucré et cuisson au bain-marie ou non non précisées (détails mineurs)."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 15,
-      "image": "images/page-15.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Écriture au stylo violet (avec mention « cuire cocotte » ajoutée au crayon gris en bas). Verso sans anneaux visibles.",
-      "recipes": [
-        {
-          "title": "Fricot d'artichaux",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": ["fricot", "artichauts", "petit salé", "pommes de terre", "cocotte", "mijoté"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": null,
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [],
-          "steps": [
-            "Trier les artichauts et les tremper dans l'eau vinaigrée.",
-            "Faire revenir les oignons et le petit salé.",
-            "Ajouter les artichauts et les pommes de terre en dés.",
-            "Faire cuire un peu puis ajouter de l'eau, des herbes de Provence, du sel et du poivre.",
-            "Cuire en cocotte."
-          ],
-          "notes": [
-            "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette."
-          ],
-          "status": "incomplete",
-          "issues": [
-            "Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre).",
-            "Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé."
-          ]
-        }
-      ]
-    },
-    {
-      "page": 16,
-      "image": "images/page-16.jpg",
-      "orientation_ok": true,
-      "rotation_needed_cw": 0,
-      "notes_page": "Page claire au stylo bleu, ingrédients en deux colonnes avec section Accompagnement.",
-      "recipes": [
-        {
-          "title": "Poulet à l'indienne",
-          "title_inferred": false,
-          "continuation_of_previous": false,
-          "continues_on_next": false,
-          "category": "Plats salés",
-          "tags": ["poulet", "curry", "indienne", "banane", "pomme", "riz", "amandes", "raisins secs"],
-          "appliance": null,
-          "servings": null,
-          "prep_time": null,
-          "cook_time": "env. 45 min",
-          "rest_time": null,
-          "temperature": null,
-          "ingredients": [
-            "Poulet [quantité non précisée]",
-            "40 g beurre",
-            "1 c. à s. de farine",
-            "1 c. à s. de curry",
-            "2 tomates",
-            "2 oignons",
-            "1 gousse d'ail",
-            "1 banane",
-            "1 pomme",
-            "Sel, poivre",
-            "Bouquet garni",
-            "2 à 3 c. à s. de crème fraîche (facultatif)",
-            "1/4 L d'eau (mentionné dans les étapes)",
-            "Accompagnement : 250 g de riz",
-            "Accompagnement : 1 poignée d'amandes",
-            "Accompagnement : 1 poignée de raisins gonflés dans l'eau"
-          ],
-          "steps": [
-            "Faire revenir le poulet et les oignons dans le beurre.",
-            "Saupoudrer de farine et de curry et mélanger.",
-            "Ajouter les tomates en morceaux, l'ail écrasé puis 1/4 L d'eau, la banane et la pomme, le sel, le poivre et le bouquet garni.",
-            "Couvrir et laisser cuire environ 45 min à feu doux.",
-            "Retirer la viande et la tenir au chaud. Faire réduire la sauce si nécessaire à allure forte.",
-            "Ajouter la crème, laisser bouillir et remettre le poulet."
-          ],
-          "notes": [
-            "Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau."
-          ],
-          "status": "a_verifier",
-          "issues": [
-            "Quantité et découpe du poulet non précisées (« Poulet » sans poids ni nombre de morceaux).",
-            "L'eau (1/4 L) est mentionnée uniquement dans les étapes et non dans la liste des ingrédients.",
-            "La cuisson et l'assemblage de l'accompagnement (riz, amandes, raisins) ne sont pas décrits dans les étapes."
-          ]
-        }
-      ]
+     "title": "[Macarons à la pistache (suite)]",
+     "title_inferred": true,
+     "continuation_of_previous": true,
+     "continues_on_next": true,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "macarons",
+      "pistache",
+      "meringue italienne",
+      "amandes",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "10 min environ",
+     "rest_time": null,
+     "temperature": "150°C",
+     "ingredients": [],
+     "steps": [
+      "1. Mélanger la poudre d'amandes et le sucre glace. Ajouter les blancs d'œufs, mélanger puis incorporer la pâte de pistache.",
+      "2. Verser le sucre et l'eau dans une casserole, placer sur le feu et monter jusqu'à 118°C.",
+      "Monter en même temps le blanc en neige avec un peu de sel. Verser le sucre cuit à 118°C et laisser refroidir en mélangeant au fouet.",
+      "Mélanger l'appareil 1 et 2 : incorporer un peu de blanc à l'appareil n°1 puis incorporer le reste.",
+      "Dresser sur papier sulfurisé avec une poche à douille. Laisser croûter.",
+      "Cuire au four ventilé à 150°C pendant 10 min environ, four entrouvert."
+     ],
+     "notes": [
+      "Cuisson au four ventilé, porte entrouverte."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "Suite probable d'une recette de macarons à la pistache commencée sur la page 8 : titre et liste des ingrédients avec quantités absents de cette page (ingrédients cités dans les étapes : poudre d'amandes, sucre glace, blancs d'œufs, pâte de pistache, sucre, eau, sel).",
+      "Temps de croûtage non précisé (« Laisser croûter »).",
+      "Petite rature avant le mot « douille » et surcharge sur « papier ».",
+      "Caractères coupés et illisibles tout en bas de la photo."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "page": 86,
+   "image": "images/page-086.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page contenant deux recettes : Ganache ivoire en haut (sans quantités, probablement la garniture des macarons des pages 8-9) et Tarama en bas.",
+   "recipes": [
+    {
+     "title": "Ganache ivoire",
+     "title_inferred": false,
+     "continuation_of_previous": true,
+     "continues_on_next": false,
+     "category": "Sauces, Confitures & Bases",
+     "tags": [
+      "ganache",
+      "chocolat blanc",
+      "couverture ivoire",
+      "cannelle",
+      "macarons"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": "3 min + temps au frais",
+     "temperature": null,
+     "ingredients": [],
+     "steps": [
+      "Faire bouillir la crème liquide avec du beurre et la cannelle.",
+      "Attendre 30 secondes hors feu puis verser sur la couverture ivoire.",
+      "Attendre 3 min puis mélanger à la spatule jusqu'à obtenir un mélange lisse et homogène.",
+      "Réserver au frais."
+     ],
+     "notes": [],
+     "status": "incomplete",
+     "issues": [
+      "Aucune liste ni quantité d'ingrédients (crème liquide, beurre, cannelle, couverture ivoire) sur cette page ; probablement indiquées avec la recette des macarons sur la page 8.",
+      "Durée de repos au frais non précisée."
+     ]
+    },
+    {
+     "title": "Tarama",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Entrées, Quiches & Tartes salées",
+     "tags": [
+      "tarama",
+      "apéritif",
+      "œufs de mulet",
+      "mixeur",
+      "entrée"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "200 g d'œufs de mulets",
+      "1/2 baguette (même rassie)",
+      "2 citrons",
+      "2 oignons (un peu moins)",
+      "1 gousse d'ail",
+      "1/2 L d'huile de tournesol"
+     ],
+     "steps": [
+      "Mettre le pain à tremper dans un peu d'eau.",
+      "Mettre tous les ingrédients dans le mixeur."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Étapes très succinctes : il n'est pas précisé d'essorer le pain après trempage, de presser les citrons, d'éplucher les oignons et l'ail, ni de verser l'huile progressivement pour émulsionner.",
+      "Les quantités d'huile (1/2 L) et d'oignons (2 oignons, même « un peu moins ») paraissent élevées pour 200 g d'œufs de mulet ; à vérifier selon le goût."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 87,
+   "image": "images/page-087.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page écrite au crayon à papier (verso de la page 10, anneaux en bas mais texte à l'endroit).",
+   "recipes": [
+    {
+     "title": "Pasteis de nata",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "pasteis de nata",
+      "portugais",
+      "pâte feuilletée",
+      "cannelle",
+      "citron",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "3 min (sirop) + 17 min environ (four)",
+     "rest_time": null,
+     "temperature": "250°C",
+     "ingredients": [
+      "Sirop : 250 g de sucre",
+      "Sirop : 125 g de sucre [sic]",
+      "25 cl de lait",
+      "30 g de farine",
+      "1 bâton de cannelle",
+      "1 zeste de citron",
+      "1 pâte feuilletée",
+      "4 jaunes d'œufs",
+      "Sucre glace ou cannelle (pour la finition)"
+     ],
+     "steps": [
+      "Sirop : faire cuire 250 g de sucre et 125 g de sucre [sic] pendant 3 min.",
+      "Mélanger le lait, la farine, le bâton de cannelle et le zeste de citron ; cuire et laisser épaissir en mélangeant.",
+      "Ajouter le sirop en plusieurs fois.",
+      "Rouler la pâte feuilletée et couper des rouleaux.",
+      "Mettre dans des moules et lisser au fond en remontant sur les bords.",
+      "Ajouter 4 jaunes d'œufs à la crème (« sauce ») et verser sur la pâte feuilletée.",
+      "Mettre au four à 250°C pendant 17 min environ.",
+      "Une fois cuit, ajouter du sucre glace ou de la cannelle."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Erreur probable de recopie dans les ingrédients du sirop : il est écrit « 250 gr de sucre » et « 125 g de sucre » ; il s'agit très probablement de 125 g d'eau pour réaliser le sirop.",
+      "Il n'est pas précisé de retirer le bâton de cannelle et le zeste de citron, ni de laisser tiédir la préparation avant d'ajouter les 4 jaunes d'œufs.",
+      "Nombre de moules / pièces non précisé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 88,
+   "image": "images/page-088.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Écriture au stylo bleu. Début d'étape 3 rayé en bas de page.",
+   "recipes": [
+    {
+     "title": "Soupe thaï au poulet",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "soupe",
+      "thaï",
+      "poulet",
+      "lait de coco",
+      "citronnelle",
+      "champignons",
+      "gingembre",
+      "coriandre"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "20 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "500 g poulet coupé en tranches fines saisies à la poêle",
+      "50 cl lait de coco",
+      "2 tiges citronnelle",
+      "250 g champignons de Paris",
+      "Gingembre frais (râpé)",
+      "1 c. à c. de piment d'Espelette",
+      "2 sucre roux [unité manquante]",
+      "2 L bouillon volaille",
+      "1 c. à s. Nuoc Mam",
+      "1 bouquet coriandre frais",
+      "Sel, poivre (mentionnés dans les étapes)"
+     ],
+     "steps": [
+      "1. Faire bouillir l'eau + cube [bouillon de volaille]. Ajouter le lait de coco, puis le gingembre, le nuoc mâm et la moitié de la coriandre.",
+      "2. Ajouter le sucre, le piment, sel, poivre, poulet et champignons. Faire mijoter 20 min."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Unité manquante pour « 2 sucre roux » (morceaux, c. à c. ou c. à s. ?) et quantité non précisée pour le gingembre frais râpé.",
+      "Les 2 tiges de citronnelle sont listées dans les ingrédients mais ne sont pas mentionnées dans les étapes.",
+      "Seule la moitié de la coriandre est utilisée à l'étape 1 ; l'ajout du reste en fin de cuisson ou au service n'est pas indiqué (une étape 3 commencée en bas a été rayée).",
+      "Surcharge sur le chiffre « 250 » (g de champignons de Paris) et rature sur « bouillir » remplacé par « mijoter »."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 89,
+   "image": "images/page-089.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Écriture au stylo bleu. Première ligne de préparation barrée (remplacée par la préparation au Thermomix).",
+   "recipes": [
+    {
+     "title": "Raviolis à la brousse",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Gâteaux & Pâtisseries",
+     "tags": [
+      "raviolis sucrés",
+      "brousse",
+      "friture",
+      "Thermomix",
+      "cannelle",
+      "fleur d'oranger"
+     ],
+     "appliance": "Thermomix",
+     "servings": null,
+     "prep_time": "3 min (pâte au Thermomix)",
+     "cook_time": null,
+     "rest_time": "1 h",
+     "temperature": null,
+     "ingredients": [
+      "Pâte : 500 g de farine",
+      "Pâte : 100 g de sucre en poudre",
+      "Pâte : 200 ml de lait",
+      "Pâte : 1 sachet de sucre vanillé",
+      "Pâte : 100 g de beurre mou",
+      "Pâte : 2 jaunes d'œuf",
+      "Pâte : 2 pincées de sel",
+      "Garniture : 400 g brousse lait entier",
+      "Garniture : 1 verre de sucre",
+      "Garniture : 1/2 verre de lait",
+      "Garniture : cannelle ou fleur d'oranger",
+      "Huile de friture (mentionnée dans les étapes)",
+      "Sucre pour saupoudrer (mentionné dans les étapes)"
+     ],
+     "steps": [
+      "Mettre tous les ingrédients de la pâte dans le Thermomix et mixer 3 min maxi.",
+      "Laisser reposer la pâte 1 h.",
+      "Pendant ce temps, préparer la garniture à la brousse en mélangeant avec une fourchette.",
+      "Faire chauffer l'huile de friture. Préparer les raviolis puis les faire cuire et saupoudrer de sucre."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "Vitesse ou fonction du Thermomix non précisée (« mixer 3 min maxi »).",
+      "Quantité de cannelle ou de fleur d'oranger non précisée et contenance du « verre » (sucre, lait) non indiquée.",
+      "Façonnage des raviolis et temps de cuisson dans l'huile de friture non détaillés.",
+      "Une première ligne commencée (« Dans un saladier mettre la farine en fo... ») est barrée."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 90,
+   "image": "images/page-090.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page contenant deux recettes de flans : Flan aux œufs en haut (stylo bleu clair) et Flan lait de coco en bas (stylo noir).",
+   "recipes": [
+    {
+     "title": "Flan aux œufs",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "flan",
+      "œufs",
+      "caramel",
+      "vanille",
+      "dessert",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "40 min",
+     "rest_time": null,
+     "temperature": "130°C",
+     "ingredients": [
+      "100 g de sucre + 30 g d'eau (caramel)",
+      "6 œufs",
+      "1 L de lait",
+      "100 g de sucre",
+      "1 g de vanille"
+     ],
+     "steps": [
+      "Mélanger les œufs et le sucre.",
+      "Faire chauffer le lait avec la vanille.",
+      "Ajouter les œufs et le sucre.",
+      "Cuire 40 min à 130°C."
+     ],
+     "notes": [],
+     "status": "a_verifier",
+     "issues": [
+      "La réalisation du caramel (100 g de sucre + 30 g d'eau) et le nappage du moule ne sont pas décrits dans les étapes.",
+      "Abréviation ambiguë : « 1 g de vanille » (probablement 1 gousse de vanille, ou 1 g de vanille en poudre).",
+      "Cuisson au bain-marie non précisée.",
+      "Rature à gauche de « 6 œufs »."
+     ]
+    },
+    {
+     "title": "Flan lait de coco",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Crèmes, Glaces & Desserts",
+     "tags": [
+      "flan",
+      "lait de coco",
+      "lait concentré sucré",
+      "dessert",
+      "four"
+     ],
+     "appliance": "Four",
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "45 min",
+     "rest_time": null,
+     "temperature": "200°C",
+     "ingredients": [
+      "1 boîte de lait concentré sucré",
+      "50 cl de lait de coco",
+      "4 œufs",
+      "1 petit verre de lait (facultatif)"
+     ],
+     "steps": [
+      "Mélanger tous les ingrédients en commençant par les œufs, puis le lait concentré et le lait de coco.",
+      "Mettre au four à 200°C pendant 45 min."
+     ],
+     "notes": [],
+     "status": "complete",
+     "issues": [
+      "Contenance de la boîte de lait concentré sucré et cuisson au bain-marie ou non non précisées (détails mineurs)."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 91,
+   "image": "images/page-091.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Écriture au stylo violet (avec mention « cuire cocotte » ajoutée au crayon gris en bas). Verso sans anneaux visibles.",
+   "recipes": [
+    {
+     "title": "Fricot d'artichaux",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "fricot",
+      "artichauts",
+      "petit salé",
+      "pommes de terre",
+      "cocotte",
+      "mijoté"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": null,
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [],
+     "steps": [
+      "Trier les artichauts et les tremper dans l'eau vinaigrée.",
+      "Faire revenir les oignons et le petit salé.",
+      "Ajouter les artichauts et les pommes de terre en dés.",
+      "Faire cuire un peu puis ajouter de l'eau, des herbes de Provence, du sel et du poivre.",
+      "Cuire en cocotte."
+     ],
+     "notes": [
+      "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette."
+     ],
+     "status": "incomplete",
+     "issues": [
+      "Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre).",
+      "Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé."
+     ]
+    }
+   ]
+  },
+  {
+   "page": 92,
+   "image": "images/page-092.jpg",
+   "orientation_ok": true,
+   "rotation_needed_cw": 0,
+   "notes_page": "Page claire au stylo bleu, ingrédients en deux colonnes avec section Accompagnement.",
+   "recipes": [
+    {
+     "title": "Poulet à l'indienne",
+     "title_inferred": false,
+     "continuation_of_previous": false,
+     "continues_on_next": false,
+     "category": "Plats salés",
+     "tags": [
+      "poulet",
+      "curry",
+      "indienne",
+      "banane",
+      "pomme",
+      "riz",
+      "amandes",
+      "raisins secs"
+     ],
+     "appliance": null,
+     "servings": null,
+     "prep_time": null,
+     "cook_time": "env. 45 min",
+     "rest_time": null,
+     "temperature": null,
+     "ingredients": [
+      "Poulet [quantité non précisée]",
+      "40 g beurre",
+      "1 c. à s. de farine",
+      "1 c. à s. de curry",
+      "2 tomates",
+      "2 oignons",
+      "1 gousse d'ail",
+      "1 banane",
+      "1 pomme",
+      "Sel, poivre",
+      "Bouquet garni",
+      "2 à 3 c. à s. de crème fraîche (facultatif)",
+      "1/4 L d'eau (mentionné dans les étapes)",
+      "Accompagnement : 250 g de riz",
+      "Accompagnement : 1 poignée d'amandes",
+      "Accompagnement : 1 poignée de raisins gonflés dans l'eau"
+     ],
+     "steps": [
+      "Faire revenir le poulet et les oignons dans le beurre.",
+      "Saupoudrer de farine et de curry et mélanger.",
+      "Ajouter les tomates en morceaux, l'ail écrasé puis 1/4 L d'eau, la banane et la pomme, le sel, le poivre et le bouquet garni.",
+      "Couvrir et laisser cuire environ 45 min à feu doux.",
+      "Retirer la viande et la tenir au chaud. Faire réduire la sauce si nécessaire à allure forte.",
+      "Ajouter la crème, laisser bouillir et remettre le poulet."
+     ],
+     "notes": [
+      "Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau."
+     ],
+     "status": "a_verifier",
+     "issues": [
+      "Quantité et découpe du poulet non précisées (« Poulet » sans poids ni nombre de morceaux).",
+      "L'eau (1/4 L) est mentionnée uniquement dans les étapes et non dans la liste des ingrédients.",
+      "La cuisson et l'assemblage de l'accompagnement (riz, amandes, raisins) ne sont pas décrits dans les étapes."
+     ]
+    }
+   ]
+  }
+ ]
 }
