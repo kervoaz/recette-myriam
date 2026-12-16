@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
-Sur **128 recettes** extraites :
+Sur **129 recettes** extraites :
 - 🟢 **16 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟠 **74 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **39 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -615,3 +615,6 @@ Sur **128 recettes** extraites :
 - La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).
 - Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.
 - Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).
+
+### [ ] Cheese Naan (importée depuis un lien web) — *Pâtes, Brioches & Pains*
+- Quantités d'eau tiède et de gruyère râpé non précisées dans la recette d'origine.

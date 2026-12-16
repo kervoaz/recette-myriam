@@ -5294,5 +5294,57 @@
     "image": [
       "images/page-115.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-129",
+    "name": "Cheese Naan",
+    "recipeCategory": "Pâtes, Brioches & Pains",
+    "keywords": "cheese naan, naan, pain, cuisine indienne, fromage",
+    "recipeYield": "6 pièces",
+    "prepTime": "10 min",
+    "cookTime": "6 min",
+    "recipeIngredient": [
+      "300 g de farine",
+      "1 yaourt nature",
+      "1 pincée de sel",
+      "5.5 g de levure chimique",
+      "1 cuillère à soupe d'huile",
+      "eau tiède",
+      "gruyère râpé"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger la farine avec le sel, la levure, l'huile et le yaourt."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Travailler la pâte et ajouter si besoin un peu d'eau tiède afin d'obtenir une pâte molle. Laisser reposer 10 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Séparer la pâte en 6 parts que l'on aplatit en forme de galette."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Parsemer généreusement de fromage râpé et redonner un ou deux tours à la pâte (c'est à dire la replier et la repasser au rouleau)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire dans une poêle épaisse à revêtement anti-adhésif pendant 3 minutes de chaque côté jusqu'à ce que la galette soit bien gonflée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Servir très chaud."
+      }
+    ],
+    "description": "NDChef : Il est fréquent d'utiliser du fromage à tartiner de type Vache qui rit. | Alternative de cuisson au four : possible à forte température (230°C) pour faire gonfler rapidement. | Appareil : Casserole / Poêle",
+    "image": [
+      "images/import-cheese-naan-mxqqeair.jpg"
+    ],
+    "isBasedOn": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx",
+    "orgURL": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx"
   }
 ]
