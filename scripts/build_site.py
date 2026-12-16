@@ -3,14 +3,46 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, "data", "recipes.json")
+CONFIG_PATH = os.path.join(ROOT, "data", "site-config.json")
 OUT_PATH = os.path.join(ROOT, "docs", "index.html")
+MANIFEST_PATH = os.path.join(ROOT, "docs", "manifest.webmanifest")
+
+DEFAULT_SITE_CONFIG = {
+    "title": "Carnet de Recettes de Myriam",
+    "short_title": "Recettes Myriam",
+    "subtitle": "",
+    "welcome_tip": "Touchez une recette pour cocher les ingrédients, voir la photo manuscrite ou la compléter en discutant.",
+    "search_placeholder": "Rechercher une recette, un ingrédient (chocolat, citron, thermomix)…",
+    "theme": "terracotta",
+    "font_scale": "normal",
+    "heading_style": "serif",
+    "colors": {
+        "bg": "#FAF6F0",
+        "surface": "#FFFFFF",
+        "surface_soft": "#F3ECE2",
+        "ink": "#2A211B",
+        "ink_muted": "#6E6055",
+        "border": "#E5DACB",
+        "accent": "#B8533A",
+        "accent_soft": "#F8E8E3",
+    },
+    "custom_css": "",
+    "assistant_name": "Assistant du Carnet",
+}
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-font-scale="normal" data-heading-style="serif">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carnet de Recettes de Myriam</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="__THEME_ACCENT__" id="metaThemeColor" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="__SHORT_TITLE__" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <title>__PAGE_TITLE__</title>
   <style>
     :root {
       --bg: #FAF6F0;
@@ -24,29 +56,62 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       --ok-bg: #E6F2EA;
       --ok-ink: #24633B;
       --warn-bg: #FDF1DF;
-      --warn-ink: #9A5B13;
+      --warn-ink: #8C510E;
       --err-bg: #FCE7E6;
-      --err-ink: #A62F2A;
+      --err-ink: #9E2B26;
       --radius: 14px;
-      --shadow: 0 2px 10px rgba(42, 33, 27, 0.06);
+      --shadow: 0 3px 12px rgba(42, 33, 27, 0.06);
       --shadow-lg: 0 18px 44px rgba(42, 33, 27, 0.18);
+      --font-heading: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html {
+      font-size: 16px;
+      caret-color: var(--accent);
+    }
+
+    html[data-font-scale="large"] { font-size: 17.5px; }
+    html[data-font-scale="xlarge"] { font-size: 19px; }
+    html[data-heading-style="sans"] {
+      --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--ink);
     }
 
     * { box-sizing: border-box; }
 
+    *::-webkit-scrollbar { width: 10px; height: 10px; }
+    *::-webkit-scrollbar-track { background: var(--bg); }
+    *::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 999px;
+      border: 2px solid var(--bg);
+    }
+    *::-webkit-scrollbar-thumb:hover { background: var(--ink-muted); }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: var(--font-body);
       background: var(--bg);
       color: var(--ink);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
     }
 
     header {
-      background: linear-gradient(180deg, #F4ECE0 0%, var(--bg) 100%);
+      background: linear-gradient(180deg, var(--surface-soft) 0%, var(--bg) 100%);
       border-bottom: 1px solid var(--border);
-      padding: 28px 20px 22px;
+      padding: 26px 20px 20px;
     }
 
     .container {
@@ -57,24 +122,64 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .brand-row {
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 18px;
     }
 
+    .brand-titles {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
     h1 {
       margin: 0;
-      font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
-      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-family: var(--font-heading);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
       font-weight: 700;
       color: var(--ink);
       letter-spacing: -0.01em;
+      text-wrap: balance;
     }
 
     .subtitle {
       color: var(--ink-muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(42, 33, 27, 0.12);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(0.95);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary svg, .btn svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
     }
 
     .search-bar {
@@ -110,6 +215,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       color: var(--ink);
       outline: none;
       transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    #searchInput::placeholder {
+      color: var(--ink-muted);
+      opacity: 0.85;
     }
 
     #searchInput:focus {
@@ -161,7 +271,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       border-radius: 999px;
       font-size: 0.86rem;
       cursor: pointer;
-      transition: all 0.15s;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -173,17 +283,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     .pill.active {
       background: var(--accent);
-      color: #fff;
+      color: #FFFFFF;
       border-color: var(--accent);
     }
 
     .pill .cnt {
       font-size: 0.78rem;
-      opacity: 0.78;
+      opacity: 0.84;
     }
 
     main {
-      padding: 24px 20px 60px;
+      padding: 24px 20px 96px;
     }
 
     .results-meta {
@@ -213,13 +323,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       display: flex;
       flex-direction: column;
       gap: 10px;
-      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
 
     .card:hover {
       transform: translateY(-2px);
       box-shadow: 0 8px 22px rgba(42, 33, 27, 0.1);
-      border-color: #D2C0AA;
+      border-color: var(--accent);
     }
 
     .card-top {
@@ -231,10 +341,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     .cat-label {
       font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
       font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
     }
 
     .badge {
@@ -251,10 +360,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     .card h2 {
       margin: 0;
-      font-family: Georgia, "Palatino Linotype", serif;
+      font-family: var(--font-heading);
       font-size: 1.2rem;
       line-height: 1.3;
       color: var(--ink);
+      text-wrap: balance;
     }
 
     .card-meta {
@@ -266,7 +376,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     .card-preview {
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--ink-muted);
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -304,13 +414,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(31, 24, 19, 0.62);
-      backdrop-filter: blur(3px);
+      background: rgba(31, 24, 19, 0.6);
       display: none;
       justify-content: center;
       align-items: flex-start;
       overflow-y: auto;
-      padding: 24px 14px;
+      padding: 24px 14px 90px;
       z-index: 1000;
     }
 
@@ -336,13 +445,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       justify-content: space-between;
       align-items: flex-start;
       gap: 16px;
+      flex-wrap: wrap;
     }
 
     .modal-header h2 {
-      margin: 4px 0 0;
-      font-family: Georgia, "Palatino Linotype", serif;
+      margin: 6px 0 0;
+      font-family: var(--font-heading);
       font-size: clamp(1.35rem, 2.5vw, 1.85rem);
       line-height: 1.25;
+      text-wrap: balance;
     }
 
     .modal-actions {
@@ -350,6 +461,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       gap: 8px;
       align-items: center;
       flex-shrink: 0;
+      flex-wrap: wrap;
     }
 
     .btn {
@@ -359,13 +471,25 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       padding: 8px 13px;
       border-radius: 10px;
       font-size: 0.88rem;
+      font-weight: 500;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      transition: background-color 0.15s, border-color 0.15s;
     }
 
-    .btn:hover { background: var(--surface-soft); }
+    .btn:hover {
+      background: var(--surface-soft);
+      border-color: var(--accent);
+    }
+
+    .btn-accent-soft {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 600;
+    }
 
     .btn-close {
       font-size: 1.25rem;
@@ -380,9 +504,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       padding: 24px;
     }
 
+    .modal-body.single-col {
+      grid-template-columns: 1fr;
+      max-width: 74ch;
+    }
+
     @media (max-width: 860px) {
       .modal-body {
         grid-template-columns: 1fr;
+        padding: 18px;
+      }
+      .modal-header {
+        padding: 16px 18px;
       }
     }
 
@@ -407,66 +540,71 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     .issues-box {
       background: var(--warn-bg);
-      border: 1px solid #F0CFA0;
-      color: #6B3F0B;
+      border: 1px solid #EBC690;
+      color: #5E3608;
       border-radius: 12px;
       padding: 14px 16px;
       margin-bottom: 22px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
     }
 
     .issues-box.incomplete {
       background: var(--err-bg);
-      border-color: #F1B9B7;
-      color: #7A1F1B;
+      border-color: #ECAFA9;
+      color: #6E1A16;
     }
 
     .issues-box h3 {
       margin: 0 0 8px;
-      font-size: 0.94rem;
+      font-size: 0.96rem;
     }
 
     .issues-box ul {
-      margin: 0;
+      margin: 0 0 12px;
       padding-left: 18px;
     }
 
     .section-title {
-      font-family: Georgia, "Palatino Linotype", serif;
+      font-family: var(--font-heading);
       font-size: 1.15rem;
-      margin: 0 0 12px;
+      margin: 22px 0 10px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
       color: var(--ink);
+    }
+
+    .section-title:first-child {
+      margin-top: 0;
     }
 
     .ingredients-list {
       list-style: none;
       padding: 0;
       margin: 0 0 24px;
+      max-width: 68ch;
     }
 
     .ingredients-list li {
-      padding: 6px 0;
-      border-bottom: 1px dotted #EFE6DA;
+      padding: 7px 0;
+      border-bottom: 1px dotted var(--border);
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      font-size: 0.96rem;
+      font-size: 0.98rem;
     }
 
     .ingredients-list li.subhead {
       font-weight: 700;
       color: var(--accent);
       border-bottom: none;
-      padding-top: 12px;
+      padding-top: 14px;
     }
 
     .ingredients-list input[type="checkbox"] {
       margin-top: 4px;
       accent-color: var(--accent);
-      width: 16px;
-      height: 16px;
+      width: 17px;
+      height: 17px;
       cursor: pointer;
       flex-shrink: 0;
     }
@@ -479,26 +617,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .steps-list {
       padding-left: 20px;
       margin: 0 0 22px;
+      max-width: 68ch;
     }
 
     .steps-list li {
-      margin-bottom: 10px;
-      font-size: 0.96rem;
+      margin-bottom: 11px;
+      font-size: 0.98rem;
     }
 
     .notes-box {
       background: var(--surface-soft);
       border-radius: 12px;
       padding: 12px 16px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       margin-bottom: 18px;
+      max-width: 68ch;
     }
 
     .tags-row {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: 10px;
+      margin-top: 12px;
     }
 
     .tag {
@@ -553,7 +693,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       align-items: center;
       justify-content: center;
       padding: 20px;
-      z-index: 2000;
+      z-index: 2500;
       cursor: zoom-out;
     }
 
@@ -566,31 +706,432 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
     }
 
+    /* Floating Assistant Button & Drawer */
+    .chat-fab {
+      position: fixed;
+      right: 20px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 1500;
+      border: none;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 10px 28px rgba(42, 33, 27, 0.24);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+    }
+
+    .chat-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(42, 33, 27, 0.3);
+    }
+
+    .chat-fab svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .chat-drawer {
+      position: fixed;
+      right: 18px;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      width: min(430px, calc(100vw - 24px));
+      height: min(640px, calc(100dvh - 36px));
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 22px 54px rgba(28, 20, 15, 0.26);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 1800;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(16px) scale(0.98);
+      transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .chat-drawer.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+    }
+
+    @media (max-width: 600px) {
+      .chat-drawer {
+        right: 0;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: min(78dvh, 620px);
+        border-radius: 20px 20px 0 0;
+        border-bottom: none;
+      }
+    }
+
+    .chat-header {
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .chat-header-title {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .chat-header-title strong {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .chat-context-pill {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .chat-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s, border-color 0.15s;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg);
+      border-color: var(--accent);
+    }
+
+    .icon-btn svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .undo-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .undo-btn.visible {
+      display: inline-flex;
+    }
+
+    .undo-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .undo-btn svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* PIN view */
+    .pin-gate {
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: auto 0;
+      text-align: center;
+    }
+
+    .pin-gate h2 {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+    }
+
+    .pin-gate p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .pin-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .pin-row input {
+      flex: 1;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-size: 1.05rem;
+      text-align: center;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .pin-error {
+      color: var(--err-ink);
+      font-size: 0.85rem;
+      min-height: 1.2em;
+    }
+
+    /* Messages area */
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg);
+    }
+
+    .msg {
+      max-width: 87%;
+      padding: 11px 14px;
+      border-radius: 15px;
+      font-size: 0.95rem;
+      line-height: 1.48;
+      word-wrap: break-word;
+      white-space: pre-wrap;
+    }
+
+    .msg.assistant {
+      align-self: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-bottom-left-radius: 4px;
+      box-shadow: 0 2px 6px rgba(42, 33, 27, 0.04);
+    }
+
+    .msg.user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #FFFFFF;
+      border-bottom-right-radius: 4px;
+    }
+
+    .msg.status-note {
+      align-self: center;
+      max-width: 94%;
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .msg img.chat-thumb {
+      display: block;
+      max-width: 190px;
+      border-radius: 10px;
+      margin-bottom: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .quick-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 14px;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+    }
+
+    .quick-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .quick-chip:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .photo-preview-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 14px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+
+    .photo-preview-bar.visible {
+      display: flex;
+    }
+
+    .photo-preview-thumb {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .photo-preview-bar img {
+      width: 38px;
+      height: 38px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .chat-composer {
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      gap: 7px;
+    }
+
+    .chat-composer textarea {
+      flex: 1;
+      resize: none;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 9px 12px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      line-height: 1.4;
+      max-height: 110px;
+      background: var(--bg);
+      color: var(--ink);
+      outline: none;
+    }
+
+    .chat-composer textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .composer-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .composer-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .composer-btn.recording {
+      background: var(--err-bg);
+      border-color: var(--err-ink);
+      color: var(--err-ink);
+    }
+
+    .composer-btn.send {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .composer-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .composer-btn svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .typing-status {
+      color: var(--ink-muted);
+      font-style: italic;
+      font-size: 0.9rem;
+    }
+
     @media print {
-      header, main, .modal-actions, .photo-panel, .lightbox { display: none !important; }
+      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer { display: none !important; }
       .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
       .modal { box-shadow: none; max-width: none; }
       .modal-body { display: block; padding: 12px 0; }
       body { background: #fff; }
     }
   </style>
+  <style id="customSiteCss">__CUSTOM_CSS__</style>
 </head>
 <body>
   <header>
     <div class="container">
       <div class="brand-row">
-        <h1>Carnet de Recettes de Myriam</h1>
-        <div class="subtitle" id="headerStats"></div>
+        <div class="brand-titles">
+          <h1 id="siteTitle">Carnet de Recettes de Myriam</h1>
+          <div class="subtitle" id="headerStats"></div>
+        </div>
+        <div class="header-actions">
+          <button class="btn-primary" id="headerChatBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Discuter &amp; Modifier</span>
+          </button>
+        </div>
       </div>
 
       <div class="search-bar">
         <div class="search-input-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient (ex : chocolat, citron, thermomix)..." autocomplete="off" />
-          <button id="clearSearch" title="Effacer">&times;</button>
+          <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient…" autocomplete="off" />
+          <button id="clearSearch" title="Effacer" aria-label="Effacer la recherche">&times;</button>
         </div>
 
         <select id="statusFilter" class="filter-select" aria-label="Filtrer par statut">
@@ -613,7 +1154,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="container">
       <div class="results-meta">
         <div id="resultsCount"></div>
-        <div>Astuce : clique sur une recette pour voir les étapes, cocher les ingrédients et consulter la photo manuscrite.</div>
+        <div id="welcomeTip">Touchez une recette pour cocher les ingrédients, voir la photo manuscrite ou la compléter en discutant.</div>
       </div>
       <div class="grid" id="recipeGrid"></div>
       <div class="empty-state" id="emptyState" style="display:none;">
@@ -626,12 +1167,95 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="modal" id="modalContent"></div>
   </div>
 
-  <div class="lightbox" id="lightbox" title="Cliquer pour fermer">
-    <img id="lightboxImg" src="" alt="Photo manuscrite agrandie" />
-  </div>
+  <div class="lightbox" id="lightbox" title="Toucher pour fermer"></div>
+
+  <!-- Floating Chat Button -->
+  <button class="chat-fab" id="chatFab" type="button" aria-label="Ouvrir l'assistant du carnet">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <span>Discuter</span>
+  </button>
+
+  <!-- Conversational Assistant Drawer -->
+  <aside class="chat-drawer" id="chatDrawer" aria-label="Assistant du carnet">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <strong id="assistantTitle">Assistant du Carnet</strong>
+        <span class="chat-context-pill" id="chatContextLabel">Tout le carnet</span>
+      </div>
+      <div class="chat-header-actions">
+        <button class="undo-btn" id="undoBtn" type="button" title="Annuler la dernière modification">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7v6h6"></path>
+            <path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"></path>
+          </svg>
+          <span>Annuler</span>
+        </button>
+        <button class="icon-btn" id="chatCloseBtn" type="button" title="Réduire la discussion" aria-label="Fermer la discussion">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- PIN Screen (first time only) -->
+    <div class="pin-gate" id="pinGate" style="display:none;">
+      <h2>Code personnel</h2>
+      <p>Entre ton petit code secret une seule fois sur cet appareil pour pouvoir modifier tes recettes et le site.</p>
+      <form class="pin-row" id="pinForm">
+        <input type="password" id="pinInput" inputmode="text" placeholder="Code secret" autocomplete="current-password" required />
+        <button class="btn-primary" type="submit" id="pinSubmitBtn">Valider</button>
+      </form>
+      <div class="pin-error" id="pinError"></div>
+    </div>
+
+    <!-- Active Chat View -->
+    <div id="chatActiveView" style="display:flex; flex-direction:column; flex:1; min-height:0;">
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="quick-prompts" id="quickPrompts"></div>
+
+      <div class="photo-preview-bar" id="photoPreviewBar">
+        <div class="photo-preview-thumb">
+          <span id="photoPreviewSlot"></span>
+          <span>Photo prête à envoyer</span>
+        </div>
+        <button class="btn" type="button" id="removePhotoBtn">Retirer</button>
+      </div>
+
+      <form class="chat-composer" id="chatForm">
+        <input type="file" id="photoInput" accept="image/*" style="display:none;" />
+        <button class="composer-btn" type="button" id="photoBtn" title="Prendre ou joindre une photo de recette" aria-label="Joindre une photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </button>
+        <button class="composer-btn" type="button" id="micBtn" title="Dicter à la voix" aria-label="Dicter à la voix">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+            <line x1="8" y1="23" x2="16" y2="23"></line>
+          </svg>
+        </button>
+        <textarea id="chatInput" rows="1" placeholder="Écris ou dicte ici…"></textarea>
+        <button class="composer-btn send" type="submit" id="sendBtn" title="Envoyer" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </aside>
 
   <script>
-    const RECIPES = __RECIPES_JSON__;
+    let RECIPES = __RECIPES_JSON__;
+    let SITE_CONFIG = __SITE_CONFIG_JSON__;
 
     const STATUS_LABELS = {
       complete: "Complète",
@@ -639,13 +1263,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       incomplete: "Incomplète"
     };
 
+    const PIN_STORAGE_KEY = "myriam_carnet_pin_v1";
+
     const state = {
       query: "",
       category: "all",
       status: "all",
       appliance: "all",
       activeRecipe: null,
-      activePhotoIdx: 0
+      activePhotoIdx: 0,
+      chatOpen: false,
+      chatBusy: false,
+      canUndo: false,
+      pin: localStorage.getItem(PIN_STORAGE_KEY) || "",
+      pendingImage: null, // { mimeType, dataBase64, previewUrl }
+      history: []
     };
 
     function norm(str) {
@@ -665,42 +1297,112 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         .replace(/"/g, "&quot;");
     }
 
-    // Precompute searchable text
-    RECIPES.forEach(r => {
-      r._search = norm([
-        r.title,
-        r.category,
-        r.appliance || "",
-        (r.tags || []).join(" "),
-        (r.ingredients || []).join(" "),
-        (r.steps || []).join(" "),
-        (r.notes || []).join(" ")
-      ].join(" "));
-    });
-
-    function initFilters() {
-      const counts = {};
-      const appliances = new Set();
-      let ok = 0, warn = 0, inc = 0;
-
+    function indexRecipes() {
       RECIPES.forEach(r => {
-        counts[r.category] = (counts[r.category] || 0) + 1;
-        if (r.appliance) appliances.add(r.appliance);
+        r.ingredients = r.ingredients || [];
+        r.steps = r.steps || [];
+        r.notes = r.notes || [];
+        r.tags = r.tags || [];
+        r.issues = r.issues || [];
+        r.source_pages = r.source_pages || [];
+        r._search = norm([
+          r.title,
+          r.category,
+          r.appliance || "",
+          r.tags.join(" "),
+          r.ingredients.join(" "),
+          r.steps.join(" "),
+          r.notes.join(" ")
+        ].join(" "));
+      });
+    }
+
+    function applySiteConfig(cfg) {
+      if (!cfg || typeof cfg !== "object") return;
+      SITE_CONFIG = { ...SITE_CONFIG, ...cfg };
+      const root = document.documentElement;
+      const c = SITE_CONFIG.colors || {};
+      const map = {
+        "--bg": c.bg,
+        "--surface": c.surface,
+        "--surface-soft": c.surface_soft,
+        "--ink": c.ink,
+        "--ink-muted": c.ink_muted,
+        "--border": c.border,
+        "--accent": c.accent,
+        "--accent-soft": c.accent_soft
+      };
+      Object.entries(map).forEach(([k, v]) => {
+        if (v) root.style.setProperty(k, v);
+      });
+      if (c.accent) {
+        const metaTheme = document.getElementById("metaThemeColor");
+        if (metaTheme) metaTheme.setAttribute("content", c.accent);
+      }
+
+      root.setAttribute("data-font-scale", SITE_CONFIG.font_scale || "normal");
+      root.setAttribute("data-heading-style", SITE_CONFIG.heading_style || "serif");
+
+      if (SITE_CONFIG.title) {
+        document.title = SITE_CONFIG.title;
+        document.getElementById("siteTitle").textContent = SITE_CONFIG.title;
+      }
+      if (SITE_CONFIG.welcome_tip !== undefined) {
+        document.getElementById("welcomeTip").textContent = SITE_CONFIG.welcome_tip;
+      }
+      if (SITE_CONFIG.search_placeholder) {
+        document.getElementById("searchInput").placeholder = SITE_CONFIG.search_placeholder;
+      }
+      if (SITE_CONFIG.assistant_name) {
+        document.getElementById("assistantTitle").textContent = SITE_CONFIG.assistant_name;
+      }
+      const customStyle = document.getElementById("customSiteCss");
+      if (customStyle) {
+        customStyle.textContent = SITE_CONFIG.custom_css || "";
+      }
+      updateHeaderStats();
+    }
+
+    function updateHeaderStats() {
+      let ok = 0, warn = 0, inc = 0;
+      RECIPES.forEach(r => {
         if (r.status === "complete") ok++;
         else if (r.status === "a_verifier") warn++;
         else inc++;
       });
-
+      const statsText = `${RECIPES.length} recettes · ${ok} complètes · ${warn} à vérifier · ${inc} incomplètes`;
       document.getElementById("headerStats").textContent =
-        `${RECIPES.length} recettes · ${ok} complètes · ${warn} à vérifier · ${inc} incomplètes`;
+        SITE_CONFIG.subtitle && SITE_CONFIG.subtitle.trim()
+          ? `${SITE_CONFIG.subtitle.trim()} — ${statsText}`
+          : statsText;
+    }
+
+    function initFilters() {
+      const counts = {};
+      const appliances = new Set();
+
+      RECIPES.forEach(r => {
+        counts[r.category] = (counts[r.category] || 0) + 1;
+        if (r.appliance) appliances.add(r.appliance);
+      });
+
+      if (state.category !== "all" && !counts[state.category]) {
+        state.category = "all";
+      }
+
+      updateHeaderStats();
 
       const appSelect = document.getElementById("applianceFilter");
+      const prevApp = state.appliance;
+      appSelect.innerHTML = `<option value="all">Tous les appareils</option>`;
       Array.from(appliances).sort().forEach(a => {
         const opt = document.createElement("option");
         opt.value = a;
         opt.textContent = a;
         appSelect.appendChild(opt);
       });
+      appSelect.value = appliances.has(prevApp) ? prevApp : "all";
+      state.appliance = appSelect.value;
 
       const pillsEl = document.getElementById("categoryPills");
       const cats = Object.entries(counts).sort((a, b) => b[1] - a[1]);
@@ -708,7 +1410,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       pillsEl.innerHTML = allCats.map(([cat, cnt]) => {
         const label = cat === "all" ? "Toutes les catégories" : cat;
-        return `<button class="pill ${cat === state.category ? "active" : ""}" data-cat="${esc(cat)}">
+        return `<button class="pill ${cat === state.category ? "active" : ""}" data-cat="${esc(cat)}" type="button">
           ${esc(label)} <span class="cnt">(${cnt})</span>
         </button>`;
       }).join("");
@@ -759,7 +1461,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           .slice(0, 5)
           .join(" · ");
 
-        const pagesLabel = r.source_pages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ");
+        const pagesLabel = (r.source_pages && r.source_pages.length)
+          ? r.source_pages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ")
+          : "ajoutée";
 
         return `
           <article class="card" data-slug="${esc(r.slug)}" tabindex="0">
@@ -769,7 +1473,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             </div>
             <h2>${esc(r.title)}</h2>
             ${metaBits.length ? `<div class="card-meta">${metaBits.map(m => `<span>${m}</span>`).join("")}</div>` : ""}
-            <p class="card-preview">${esc(ingPreview || "Voir la fiche manuscrite")}</p>
+            <p class="card-preview">${esc(ingPreview || "Voir la fiche")}</p>
             <div class="card-footer">
               <span>${r.ingredients.filter(i => !i.startsWith("## ")).length} ingr. · ${r.steps.length} étape${r.steps.length > 1 ? "s" : ""} · ${pagesLabel}</span>
               ${r.appliance ? `<span class="appliance-tag">${esc(r.appliance)}</span>` : ""}
@@ -798,6 +1502,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       renderModal();
       document.getElementById("modalBackdrop").classList.add("open");
       document.body.style.overflow = "hidden";
+      updateChatContextUI();
     }
 
     function closeModal(pushHash = true) {
@@ -807,6 +1512,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (pushHash && location.hash) {
         history.pushState(null, "", location.pathname + location.search);
       }
+      updateChatContextUI();
     }
 
     function renderModal() {
@@ -821,12 +1527,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (r.temperature) meta.push(["Four", r.temperature]);
       if (r.appliance) meta.push(["Appareil", r.appliance]);
 
-      const activePage = r.source_pages[state.activePhotoIdx] || r.source_pages[0];
+      const hasPhotos = Array.isArray(r.source_pages) && r.source_pages.length > 0;
+      const activePage = hasPhotos ? (r.source_pages[state.activePhotoIdx] || r.source_pages[0]) : null;
 
       const issuesHtml = (r.issues && r.issues.length) ? `
         <div class="issues-box ${r.status === "incomplete" ? "incomplete" : ""}">
           <h3>${r.status === "incomplete" ? "Points manquants à compléter" : "Points à vérifier avec le carnet"}</h3>
           <ul>${r.issues.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+          <button class="btn btn-accent-soft" type="button" id="btnReviewThis">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Compléter cette recette en discutant</span>
+          </button>
         </div>
       ` : "";
 
@@ -850,7 +1563,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <ol class="steps-list">
           ${r.steps.map(s => `<li>${esc(s)}</li>`).join("")}
         </ol>
-      ` : `<p style="color:var(--ink-muted); font-style:italic;">Aucune étape de préparation n'était écrite sur la fiche manuscrite.</p>`;
+      ` : `<p style="color:var(--ink-muted); font-style:italic;">Aucune étape de préparation n'est encore renseignée.</p>`;
 
       const notesHtml = (r.notes && r.notes.length) ? `
         <div class="notes-box">
@@ -861,13 +1574,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       ` : "";
 
-      const photoTabs = r.source_pages.length > 1 ? `
+      const photoTabs = (hasPhotos && r.source_pages.length > 1) ? `
         <div class="photo-tabs">
           ${r.source_pages.map((p, idx) => `
-            <button class="pill ${idx === state.activePhotoIdx ? "active" : ""}" data-pidx="${idx}">
+            <button class="pill ${idx === state.activePhotoIdx ? "active" : ""}" data-pidx="${idx}" type="button">
               Page ${p.page}
             </button>
           `).join("")}
+        </div>
+      ` : "";
+
+      const photoPanelHtml = hasPhotos ? `
+        <div class="photo-panel">
+          <h3 class="section-title">Fiche manuscrite originale</h3>
+          ${photoTabs}
+          <div class="photo-frame" id="photoFrame" title="Toucher pour agrandir">
+            <img src="${esc(activePage.image)}" alt="Photo originale page ${activePage.page}" />
+          </div>
+          <div class="photo-caption">
+            <span>Page ${activePage.page}</span>
+            <span>Toucher l'image pour zoomer</span>
+          </div>
         </div>
       ` : "";
 
@@ -881,11 +1608,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <h2>${esc(r.title)}</h2>
           </div>
           <div class="modal-actions">
-            <button class="btn" id="btnPrint" title="Imprimer cette recette">Imprimer</button>
-            <button class="btn btn-close" id="btnClose" title="Fermer">&times;</button>
+            <button class="btn btn-accent-soft" id="btnEditRecipe" type="button" title="Modifier cette recette en discutant">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+              <span>Modifier</span>
+            </button>
+            <button class="btn" id="btnPrint" type="button" title="Imprimer cette recette">Imprimer</button>
+            <button class="btn btn-close" id="btnClose" type="button" title="Fermer">&times;</button>
           </div>
         </div>
-        <div class="modal-body">
+        <div class="modal-body ${hasPhotos ? "" : "single-col"}">
           <div>
             ${meta.length ? `<div class="meta-strip">${meta.map(([k, v]) => `<div class="meta-chip"><strong>${esc(k)} :</strong>${esc(v)}</div>`).join("")}</div>` : ""}
             ${issuesHtml}
@@ -894,22 +1628,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             ${notesHtml}
             ${r.tags && r.tags.length ? `<div class="tags-row">${r.tags.map(t => `<span class="tag">#${esc(t)}</span>`).join("")}</div>` : ""}
           </div>
-          <div class="photo-panel">
-            <h3 class="section-title">Fiche manuscrite originale</h3>
-            ${photoTabs}
-            <div class="photo-frame" id="photoFrame" title="Cliquer pour agrandir">
-              <img src="${esc(activePage.image)}" alt="Photo originale page ${activePage.page}" />
-            </div>
-            <div class="photo-caption">
-              <span>Page ${activePage.page} (${esc(activePage.original_file)})</span>
-              <span>Cliquer sur l'image pour zoomer</span>
-            </div>
-          </div>
+          ${photoPanelHtml}
         </div>
       `;
 
       document.getElementById("btnClose").addEventListener("click", () => closeModal());
       document.getElementById("btnPrint").addEventListener("click", () => window.print());
+      document.getElementById("btnEditRecipe").addEventListener("click", () => {
+        openChat();
+        document.getElementById("chatInput").focus();
+      });
+
+      const btnReviewThis = document.getElementById("btnReviewThis");
+      if (btnReviewThis) {
+        btnReviewThis.addEventListener("click", () => {
+          openChat(`Aidons-nous pour compléter ou vérifier la recette « ${r.title} » : pose-moi les questions simplement.`);
+        });
+      }
 
       document.querySelectorAll(".ingredients-list input[type='checkbox']").forEach(cb => {
         cb.addEventListener("change", () => {
@@ -924,14 +1659,389 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         });
       });
 
-      document.getElementById("photoFrame").addEventListener("click", () => {
-        const lb = document.getElementById("lightbox");
-        document.getElementById("lightboxImg").src = activePage.image;
-        lb.classList.add("open");
+      const pf = document.getElementById("photoFrame");
+      if (pf && activePage) {
+        pf.addEventListener("click", () => {
+          const lb = document.getElementById("lightbox");
+          lb.innerHTML = `<img src="${esc(activePage.image)}" alt="Photo manuscrite agrandie page ${activePage.page}" />`;
+          lb.classList.add("open");
+        });
+      }
+    }
+
+    /* ---------------- Live State Sync & Updates ---------------- */
+    function applyFreshData({ recipes, siteConfig, canUndo, focusRecipeSlug }) {
+      if (Array.isArray(recipes)) {
+        RECIPES = recipes;
+        indexRecipes();
+        initFilters();
+        renderGrid();
+        const targetSlug = focusRecipeSlug || (state.activeRecipe && state.activeRecipe.slug);
+        if (targetSlug) {
+          const updatedActive = RECIPES.find(x => x.slug === targetSlug);
+          if (updatedActive) {
+            if (focusRecipeSlug && (!state.activeRecipe || state.activeRecipe.slug !== focusRecipeSlug)) {
+              openRecipeBySlug(focusRecipeSlug, true);
+            } else if (state.activeRecipe) {
+              state.activeRecipe = updatedActive;
+              renderModal();
+            }
+          } else if (state.activeRecipe) {
+            closeModal();
+          }
+        }
+      }
+      if (siteConfig) {
+        applySiteConfig(siteConfig);
+      }
+      if (typeof canUndo === "boolean") {
+        state.canUndo = canUndo;
+        document.getElementById("undoBtn").classList.toggle("visible", canUndo);
+      }
+    }
+
+    async function syncLiveState() {
+      if (location.protocol === "file:") return;
+      try {
+        const res = await fetch("/api/state", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && data.ok) {
+          applyFreshData({
+            recipes: data.recipes,
+            siteConfig: data.siteConfig,
+            canUndo: data.canUndo
+          });
+        }
+      } catch {
+        // Silent offline or static-only hosting (e.g. GitHub Pages fallback)
+      }
+    }
+
+    /* ---------------- Assistant Chat UI ---------------- */
+    function updateChatContextUI() {
+      const ctxEl = document.getElementById("chatContextLabel");
+      const promptsEl = document.getElementById("quickPrompts");
+      if (state.activeRecipe) {
+        ctxEl.textContent = `Recette ouverte : ${state.activeRecipe.title}`;
+      } else {
+        ctxEl.textContent = "Tout le carnet & apparence du site";
+      }
+
+      const suggestions = state.activeRecipe
+        ? [
+            { label: "Vérifier cette recette", prompt: `Quels sont les points à vérifier sur « ${state.activeRecipe.title} » ?` },
+            { label: "Recette suivante à revoir", prompt: "Montre-moi la prochaine recette incomplète ou à vérifier." },
+            { label: "Changer le style du site", prompt: "Quels thèmes de couleurs ou ajustements peux-tu faire sur le site ?" }
+          ]
+        : [
+            { label: "Revoir une recette à compléter", prompt: "On regarde ensemble la prochaine recette incomplète ?" },
+            { label: "Ajouter une recette", prompt: "Je voudrais ajouter une nouvelle recette dans le carnet." },
+            { label: "Personnaliser le site", prompt: "Je voudrais changer les couleurs ou la présentation du site." }
+          ];
+
+      promptsEl.innerHTML = suggestions
+        .map(s => `<button type="button" class="quick-chip" data-prompt="${esc(s.prompt)}">${esc(s.label)}</button>`)
+        .join("");
+
+      promptsEl.querySelectorAll(".quick-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          sendChatMessage(btn.dataset.prompt);
+        });
       });
     }
 
-    // Event bindings
+    function ensureWelcomeMessage() {
+      if (state.history.length > 0) return;
+      const inc = RECIPES.filter(r => r.status === "incomplete").length;
+      const ver = RECIPES.filter(r => r.status === "a_verifier").length;
+      const greeting =
+        `Bonjour Myriam ! Dis-moi simplement ce que tu veux faire :\n` +
+        `• compléter ou corriger une recette (il reste ${inc} recettes incomplètes et ${ver} à vérifier),\n` +
+        `• envoyer la photo d'une page manquante,\n` +
+        `• ou changer les couleurs, la taille d'écriture et le titre du site.`;
+      appendMessageUI("assistant", greeting, false);
+    }
+
+    function appendMessageUI(role, text, saveHistory = true, thumbUrl = null) {
+      const box = document.getElementById("chatMessages");
+      const div = document.createElement("div");
+      div.className = `msg ${role}`;
+      if (thumbUrl) {
+        const img = document.createElement("img");
+        img.src = thumbUrl;
+        img.alt = "Photo jointe";
+        img.className = "chat-thumb";
+        div.appendChild(img);
+      }
+      if (text) {
+        const span = document.createElement("span");
+        span.textContent = text;
+        div.appendChild(span);
+      }
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+
+      if (saveHistory && (role === "user" || role === "assistant")) {
+        state.history.push({ role, text, hasImage: Boolean(thumbUrl) });
+      }
+      return div;
+    }
+
+    function refreshAuthGateUI() {
+      const hasPin = Boolean(state.pin);
+      document.getElementById("pinGate").style.display = hasPin ? "none" : "flex";
+      document.getElementById("chatActiveView").style.display = hasPin ? "flex" : "none";
+      if (hasPin) {
+        ensureWelcomeMessage();
+        updateChatContextUI();
+      }
+    }
+
+    function openChat(autoPrompt = null) {
+      state.chatOpen = true;
+      document.getElementById("chatDrawer").classList.add("open");
+      document.getElementById("chatFab").style.display = "none";
+      refreshAuthGateUI();
+      if (autoPrompt && state.pin) {
+        sendChatMessage(autoPrompt);
+      } else if (!state.pin) {
+        state.pendingAutoPrompt = autoPrompt || null;
+        setTimeout(() => document.getElementById("pinInput").focus(), 100);
+      }
+    }
+
+    function closeChat() {
+      state.chatOpen = false;
+      document.getElementById("chatDrawer").classList.remove("open");
+      document.getElementById("chatFab").style.display = "inline-flex";
+    }
+
+    async function sendChatMessage(overrideText = null) {
+      if (state.chatBusy) return;
+      const input = document.getElementById("chatInput");
+      const text = (overrideText !== null ? overrideText : input.value).trim();
+      const imagePayload = state.pendingImage;
+
+      if (!text && !imagePayload) return;
+
+      if (overrideText === null) {
+        input.value = "";
+        input.style.height = "auto";
+      }
+      clearPendingPhoto();
+
+      const priorHistory = state.history.slice(-16);
+      appendMessageUI("user", text, true, imagePayload ? imagePayload.previewUrl : null);
+
+      state.chatBusy = true;
+      document.getElementById("sendBtn").disabled = true;
+
+      const box = document.getElementById("chatMessages");
+      const loader = document.createElement("div");
+      loader.className = "msg assistant typing-status";
+      loader.textContent = "L'assistant réfléchit…";
+      box.appendChild(loader);
+      box.scrollTop = box.scrollHeight;
+
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-Edit-Pin": state.pin
+          },
+          body: JSON.stringify({
+            message: text,
+            history: priorHistory,
+            activeRecipeSlug: state.activeRecipe ? state.activeRecipe.slug : null,
+            image: imagePayload
+              ? { mimeType: imagePayload.mimeType, dataBase64: imagePayload.dataBase64 }
+              : null
+          })
+        });
+
+        const data = await res.json();
+        loader.remove();
+
+        if (res.status === 401 || data.authError) {
+          state.pin = "";
+          localStorage.removeItem(PIN_STORAGE_KEY);
+          document.getElementById("pinError").textContent = data.error || "Code incorrect.";
+          refreshAuthGateUI();
+          return;
+        }
+
+        if (!res.ok || !data.ok) {
+          appendMessageUI(
+            "assistant",
+            data.error || "Le service de discussion n'est pas joignable pour le moment.",
+            false
+          );
+          return;
+        }
+
+        if (data.updated) {
+          applyFreshData({
+            recipes: data.recipes,
+            siteConfig: data.siteConfig,
+            canUndo: data.canUndo,
+            focusRecipeSlug: data.focusRecipeSlug
+          });
+          appendMessageUI("status-note", data.summary ? `Enregistré : ${data.summary}` : "Modifications enregistrées", false);
+        } else if (data.focusRecipeSlug && (!state.activeRecipe || state.activeRecipe.slug !== data.focusRecipeSlug)) {
+          openRecipeBySlug(data.focusRecipeSlug, true);
+        }
+
+        appendMessageUI("assistant", data.reply, true);
+      } catch {
+        loader.remove();
+        appendMessageUI(
+          "assistant",
+          "Impossible de contacter l'assistant (vérifie ta connexion internet).",
+          false
+        );
+      } finally {
+        state.chatBusy = false;
+        document.getElementById("sendBtn").disabled = false;
+      }
+    }
+
+    async function handleUndo() {
+      if (state.chatBusy || !state.pin) return;
+      state.chatBusy = true;
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-Edit-Pin": state.pin
+          },
+          body: JSON.stringify({ action: "undo" })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          if (data.updated) {
+            applyFreshData({
+              recipes: data.recipes,
+              siteConfig: data.siteConfig,
+              canUndo: data.canUndo
+            });
+            appendMessageUI("status-note", "Dernière modification annulée", false);
+          }
+          if (data.reply) appendMessageUI("assistant", data.reply, true);
+        }
+      } catch {
+        appendMessageUI("assistant", "Impossible d'annuler pour l'instant.", false);
+      } finally {
+        state.chatBusy = false;
+      }
+    }
+
+    /* ---------------- Image Compression (max 1600px JPEG) ---------------- */
+    function compressImageFile(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error("Lecture image impossible"));
+        reader.onload = () => {
+          const img = new Image();
+          img.onerror = () => reject(new Error("Format image non supporté"));
+          img.onload = () => {
+            const maxSide = 1600;
+            let w = img.width;
+            let h = img.height;
+            if (w > maxSide || h > maxSide) {
+              if (w >= h) {
+                h = Math.round((h * maxSide) / w);
+                w = maxSide;
+              } else {
+                w = Math.round((w * maxSide) / h);
+                h = maxSide;
+              }
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, w, h);
+            const dataUrl = canvas.toDataURL("image/jpeg", 0.82);
+            const base64 = dataUrl.split(",")[1];
+            resolve({
+              mimeType: "image/jpeg",
+              dataBase64: base64,
+              previewUrl: dataUrl
+            });
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function clearPendingPhoto() {
+      state.pendingImage = null;
+      document.getElementById("photoInput").value = "";
+      document.getElementById("photoPreviewSlot").innerHTML = "";
+      document.getElementById("photoPreviewBar").classList.remove("visible");
+    }
+
+    /* ---------------- Voice Dictation (Web Speech API) ---------------- */
+    let recognition = null;
+    let isRecording = false;
+    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    function toggleVoiceDictation() {
+      const micBtn = document.getElementById("micBtn");
+      const chatInput = document.getElementById("chatInput");
+
+      if (!SpeechRec) {
+        appendMessageUI(
+          "assistant",
+          "Sur cet appareil, touche simplement la petite icône micro directement sur le clavier de ton téléphone pour dicter.",
+          false
+        );
+        chatInput.focus();
+        return;
+      }
+
+      if (isRecording && recognition) {
+        recognition.stop();
+        return;
+      }
+
+      recognition = new SpeechRec();
+      recognition.lang = "fr-FR";
+      recognition.interimResults = false;
+      recognition.maxAlternatives = 1;
+
+      recognition.onstart = () => {
+        isRecording = true;
+        micBtn.classList.add("recording");
+      };
+
+      recognition.onresult = (event) => {
+        const transcript = event.results[0]?.[0]?.transcript || "";
+        if (transcript) {
+          chatInput.value = (chatInput.value ? chatInput.value.trim() + " " : "") + transcript;
+          chatInput.dispatchEvent(new Event("input"));
+          chatInput.focus();
+        }
+      };
+
+      recognition.onerror = () => {
+        isRecording = false;
+        micBtn.classList.remove("recording");
+      };
+
+      recognition.onend = () => {
+        isRecording = false;
+        micBtn.classList.remove("recording");
+      };
+
+      recognition.start();
+    }
+
+    /* ---------------- Event Bindings ---------------- */
     const searchInput = document.getElementById("searchInput");
     const clearSearch = document.getElementById("clearSearch");
 
@@ -964,7 +2074,93 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     });
 
     document.getElementById("lightbox").addEventListener("click", () => {
-      document.getElementById("lightbox").classList.remove("open");
+      const lb = document.getElementById("lightbox");
+      lb.classList.remove("open");
+      lb.innerHTML = "";
+    });
+
+    document.getElementById("chatFab").addEventListener("click", () => openChat());
+    document.getElementById("headerChatBtn").addEventListener("click", () => openChat());
+    document.getElementById("chatCloseBtn").addEventListener("click", () => closeChat());
+    document.getElementById("undoBtn").addEventListener("click", () => handleUndo());
+    document.getElementById("micBtn").addEventListener("click", () => toggleVoiceDictation());
+
+    document.getElementById("photoBtn").addEventListener("click", () => {
+      document.getElementById("photoInput").click();
+    });
+
+    document.getElementById("photoInput").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const compressed = await compressImageFile(file);
+        state.pendingImage = compressed;
+        const slot = document.getElementById("photoPreviewSlot");
+        slot.innerHTML = "";
+        const thumb = document.createElement("img");
+        thumb.src = compressed.previewUrl;
+        thumb.alt = "Aperçu photo";
+        slot.appendChild(thumb);
+        document.getElementById("photoPreviewBar").classList.add("visible");
+        document.getElementById("chatInput").focus();
+      } catch {
+        appendMessageUI("assistant", "Je n'ai pas réussi à lire cette photo, essaie avec une autre.", false);
+      }
+    });
+
+    document.getElementById("removePhotoBtn").addEventListener("click", () => clearPendingPhoto());
+
+    const chatInputEl = document.getElementById("chatInput");
+    chatInputEl.addEventListener("input", () => {
+      chatInputEl.style.height = "auto";
+      chatInputEl.style.height = Math.min(chatInputEl.scrollHeight, 110) + "px";
+    });
+
+    chatInputEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && window.innerWidth > 640) {
+        e.preventDefault();
+        sendChatMessage();
+      }
+    });
+
+    document.getElementById("chatForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      sendChatMessage();
+    });
+
+    document.getElementById("pinForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const candidate = document.getElementById("pinInput").value.trim();
+      const errEl = document.getElementById("pinError");
+      const btn = document.getElementById("pinSubmitBtn");
+      if (!candidate) return;
+      errEl.textContent = "";
+      btn.disabled = true;
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "X-Edit-Pin": candidate },
+          body: JSON.stringify({ action: "verify_pin" })
+        });
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          state.pin = candidate;
+          localStorage.setItem(PIN_STORAGE_KEY, candidate);
+          document.getElementById("pinInput").value = "";
+          refreshAuthGateUI();
+          if (state.pendingAutoPrompt) {
+            const p = state.pendingAutoPrompt;
+            state.pendingAutoPrompt = null;
+            sendChatMessage(p);
+          }
+        } else {
+          errEl.textContent = data.error || "Code incorrect.";
+        }
+      } catch {
+        errEl.textContent = "Serveur non connecté (ouvre le site sur ton lien Vercel).";
+      } finally {
+        btn.disabled = false;
+      }
     });
 
     document.addEventListener("keydown", e => {
@@ -974,6 +2170,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           lb.classList.remove("open");
         } else if (state.activeRecipe) {
           closeModal();
+        } else if (state.chatOpen) {
+          closeChat();
         }
       }
     });
@@ -984,11 +2182,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       else closeModal(false);
     });
 
+    // Boot
+    indexRecipes();
+    applySiteConfig(SITE_CONFIG);
     initFilters();
     renderGrid();
+    updateChatContextUI();
 
     if (location.hash) {
       openRecipeBySlug(location.hash.replace(/^#/, ""), false);
+    }
+
+    syncLiveState();
+
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      });
     }
   </script>
 </body>
@@ -996,17 +2206,96 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 """
 
 
+def load_site_config() -> dict:
+    cfg = dict(DEFAULT_SITE_CONFIG)
+    cfg["colors"] = dict(DEFAULT_SITE_CONFIG["colors"])
+    if os.path.exists(CONFIG_PATH):
+        with open(CONFIG_PATH, encoding="utf-8") as f:
+            loaded = json.load(f)
+        loaded_colors = loaded.get("colors") or {}
+        cfg.update(loaded)
+        cfg["colors"] = {**DEFAULT_SITE_CONFIG["colors"], **loaded_colors}
+    return cfg
+
+
+def build_manifest(site_config: dict) -> dict:
+    colors = site_config.get("colors") or {}
+    return {
+        "name": site_config.get("title") or DEFAULT_SITE_CONFIG["title"],
+        "short_name": site_config.get("short_title") or DEFAULT_SITE_CONFIG["short_title"],
+        "description": "Carnet de recettes familial consultable et modifiable en discutant.",
+        "lang": "fr",
+        "start_url": "./",
+        "scope": "./",
+        "display": "standalone",
+        "orientation": "any",
+        "background_color": colors.get("bg", "#FAF6F0"),
+        "theme_color": colors.get("accent", "#B8533A"),
+        "icons": [
+            {
+                "src": "icons/icon-192.png",
+                "sizes": "192x192",
+                "type": "image/png",
+                "purpose": "any maskable",
+            },
+            {
+                "src": "icons/icon-512.png",
+                "sizes": "512x512",
+                "type": "image/png",
+                "purpose": "any maskable",
+            },
+            {
+                "src": "icons/icon.svg",
+                "sizes": "any",
+                "type": "image/svg+xml",
+            },
+        ],
+    }
+
+
 def main():
     with open(DATA_PATH, encoding="utf-8") as f:
         recipes = json.load(f)
 
+    site_config = load_site_config()
+
     recipes_json = json.dumps(recipes, ensure_ascii=False).replace("</", "<\\/")
-    html = HTML_TEMPLATE.replace("__RECIPES_JSON__", recipes_json)
+    config_json = json.dumps(site_config, ensure_ascii=False).replace("</", "<\\/")
+
+    title_esc = (
+        str(site_config.get("title") or DEFAULT_SITE_CONFIG["title"])
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+    )
+    short_esc = (
+        str(site_config.get("short_title") or DEFAULT_SITE_CONFIG["short_title"])
+        .replace("&", "&amp;")
+        .replace('"', "&quot;")
+    )
+    accent = (site_config.get("colors") or {}).get("accent", "#B8533A")
+    custom_css = str(site_config.get("custom_css") or "").replace("</style", "/* style */")
+
+    html = (
+        HTML_TEMPLATE.replace("__RECIPES_JSON__", recipes_json)
+        .replace("__SITE_CONFIG_JSON__", config_json)
+        .replace("__PAGE_TITLE__", title_esc)
+        .replace("__SHORT_TITLE__", short_esc)
+        .replace("__THEME_ACCENT__", accent)
+        .replace("__CUSTOM_CSS__", custom_css)
+    )
 
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Generated {OUT_PATH} ({len(html):,} bytes, {len(recipes)} recipes)")
+
+    manifest = build_manifest(site_config)
+    with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"Generated {OUT_PATH} ({len(html):,} bytes, {len(recipes)} recipes) and {MANIFEST_PATH}"
+    )
 
 
 if __name__ == "__main__":

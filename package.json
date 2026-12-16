@@ -1,0 +1,14 @@
+{
+  "name": "recette-myriam",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Carnet de Recettes de Myriam — PWA & Assistant Gemini sur Vercel",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:site": "python scripts/build_site.py",
+    "dev": "node scripts/dev_server.mjs"
+  }
+}

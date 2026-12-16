@@ -2,13 +2,13 @@
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-01",
     "name": "Olives vertes cassées",
-    "description": "À vérifier : Durée d'infusion « pendant 2 jours environ » : le chiffre est mal formé, lecture « 2 » la plus probable. | Le liquide de trempage des olives (7 à 10 jours) n'est pas précisé, ni s'il faut le renouveler. | Deux étapes successives semblent décrire deux saumures (eau, fenouil et sel refroidie, puis infusion d'aromates) : l'enchaînement exact n'est pas clair. | Aucune quantité indiquée.\nSource carnet manuscrit : p.01 (20261216_201549.jpg)",
-    "recipeCategory": [
-      "Autre"
-    ],
+    "recipeCategory": "Autre",
     "keywords": "olives, conserve, saumure, apéritif",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Olives vertes",
       "Eau",
@@ -44,18 +44,21 @@
         "text": "Puis plonger les olives."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-001.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-02",
     "name": "Gâteau Thé Brun",
-    "description": "À vérifier : Titre écrit « Gâteau Thé Brum » sur la fiche : il s'agit du gâteau aux biscuits LU Thé Brun (les « galettes » de la recette). | Quantité de sucre lue « 28 c. à c. » : chiffre à confirmer (« 28 » ou « 8 »). | Une quantité barrée (probablement « 250 g ») après « ou » est remplacée par « 150 g » ajouté à droite. | Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes). | La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits. | Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles.\nSource carnet manuscrit : p.02 (20261216_201559.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "gâteau, galettes, café, sans cuisson, beurre, thé brun",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de beurre",
       "28 c. à c. de sucre ou 150 g",
@@ -82,18 +85,21 @@
         "text": "Étendre une couche de galette, une couche de crème..."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-002.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-03",
     "name": "Flan aux œufs",
-    "description": "Notes : Voir aussi autre version du Flan aux œufs en page 90 (Flan aux œufs).\nÀ vérifier : « dessus » partiellement masqué par une tache (lecture « des... » puis lettres effacées). | « moyen » partiellement masqué par une tache, lecture probable. | Ni moule, ni caramel, ni bain-marie mentionnés.\nSource carnet manuscrit : p.02 (20261216_201559.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "flan, œufs, vanille, dessert, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "30 min",
     "recipeIngredient": [
       "1 L de lait",
       "1 bâton de vanille",
@@ -118,20 +124,21 @@
         "text": "Passer au four moyen 1/2 heure."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Voir aussi autre version du Flan aux œufs en page 90 (Flan aux œufs). | Température : four moyen | Appareil : Four",
+    "image": [
+      "images/page-002.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-04",
     "name": "Olives noires",
-    "description": "À vérifier : Ni quantités ni durée de repos indiquées.\nSource carnet manuscrit : p.03 (20261216_201605.jpg)",
-    "recipeCategory": [
-      "Autre"
-    ],
+    "recipeCategory": "Autre",
     "keywords": "olives, conserve, apéritif",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Olives noires",
       "Sel",
@@ -143,18 +150,21 @@
         "text": "Les saler et les laisser reposer avec quelques feuilles de laurier."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-003.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-05",
     "name": "Olives vertes (ail et menthe)",
-    "description": "À vérifier : Préparation écrite à la suite des olives noires, introduite par « Olives vertes : » (pas de titre séparé) ; titre complété « (ail et menthe) » pour la distinguer. | « écrasées » porte une surcharge sur la fin du mot. | Nombre de gousses d'ail et durée de macération non indiqués.\nSource carnet manuscrit : p.03 (20261216_201605.jpg)",
-    "recipeCategory": [
-      "Autre"
-    ],
+    "recipeCategory": "Autre",
     "keywords": "olives, ail, menthe, apéritif",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Olives vertes",
       "Gousses d'ail écrasées",
@@ -167,18 +177,21 @@
         "text": "Les casser, ajouter les gousses d'ail écrasées et la menthe (1 feuille), saler."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-003.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-06",
     "name": "Olives vertes avec oignons",
-    "description": "À vérifier : Seule la liste d'ingrédients est écrite : aucune étape. | Les oignons du titre ne figurent pas dans la liste ; les olives non plus. | Aucune quantité.\nSource carnet manuscrit : p.03 (20261216_201605.jpg)",
-    "recipeCategory": [
-      "Autre"
-    ],
+    "recipeCategory": "Autre",
     "keywords": "olives, oignons, épices, apéritif",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Huile d'olive",
       "Ail haché",
@@ -187,18 +200,21 @@
       "Herbes de Provence"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-003.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-07",
     "name": "Cake surprise",
-    "description": "Source carnet manuscrit : p.04 (20261216_201755.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "cake salé, apéritif, olives, fromage, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "1 h",
     "recipeIngredient": [
       "3 verres de farine",
       "1 verre de lait",
@@ -222,20 +238,21 @@
         "text": "Faire cuire 1 h à four moyen (th. 5/6, 150° à 180°)."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 150 à 180°C (th. 5/6) | Appareil : Four",
+    "image": [
+      "images/page-004.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-08",
     "name": "Croquants",
-    "description": "Notes : Voir aussi recette proche de croquants en page 95 (Croquant aux amandes (Gisèle)).\nÀ vérifier : Titre écrit « Croquanto. », lu « Croquants ». | Tache d'encre devant « 1 œuf » : quantité lue « 1 ». | Séchage noté « th 1 : 30°C » : lecture probable th. 1 = 30°C, à confirmer. | Forme des amandes (entières, hachées) et façonnage (boudins, plaque) non précisés.\nSource carnet manuscrit : p.05 (20261216_201808.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "croquants, amandes, miel, biscuits, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min + 1 h de séchage",
     "recipeIngredient": [
       "3 tasses de farine",
       "2 tasses de sucre",
@@ -255,20 +272,21 @@
         "text": "Les couper tièdes et les faire sécher au four th. 1 (30°C), 1 heure environ (à surveiller)."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Voir aussi recette proche de croquants en page 95 (Croquant aux amandes (Gisèle)). | Température : 180°C (th. 5), puis th. 1 (30°C) | Appareil : Four",
+    "image": [
+      "images/page-005.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-09",
     "name": "Monté Kail",
-    "description": "À vérifier : Titre lu « Monté Kail » (probablement les mantecaos / montecaos), orthographe du manuscrit conservée. | Unité des « 1/2 » de saindoux et de sucre non écrite (1/2 kg ? 1/2 livre ?). | Façonnage des biscuits non décrit.\nSource carnet manuscrit : p.05 (20261216_201808.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "mantecaos, saindoux, biscuits, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "1 kg de farine",
       "1/2 de saindoux",
@@ -280,20 +298,21 @@
         "text": "Bien malaxer et mettre au four à 200°, 1/4 d'heure."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-005.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-10",
     "name": "Galette aux noix",
-    "description": "À vérifier : « à feu doux » : mode de cuisson (four doux ?) et durée non précisés. | Nombre de noix non indiqué (une par morceau d'après le texte, soit 8).\nSource carnet manuscrit : p.05 (20261216_201808.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "noix, pâte brisée, goûter",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 pâte brisée ronde non surgelée",
       "Sucre semoule",
@@ -314,18 +333,21 @@
         "text": "Les faire cuire à feu doux. Quand c'est doré, les sortir et les saupoudrer de sucre glace."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-005.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-11",
     "name": "Nems",
-    "description": "Notes : Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems).\nÀ vérifier : Pas de titre sur la page : titre « Nems » repris de la version au propre (page 11). | Un mot barré avant « Nuoc mam » (premier essai d'écriture de « nuoc mam »), non repris. | « 2 paquets moyens » : le chiffre ressemble à un « 2 » mal formé. | Persil et ail apparaissent seulement dans les étapes. | Rôle de la sauce aigre-douce, du chop suey, des légumes et du gingembre non précisé. | Le roulage dans les galettes de riz et la cuisson des nems ne sont pas décrits.\nSource carnet manuscrit : p.06 (20261216_201819.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "nems, vietnamien, vermicelles de riz, porc, brouillon",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Petit salé ou crevettes",
       "Viande hachée (3 steaks)",
@@ -366,18 +388,21 @@
         "text": "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems).",
+    "image": [
+      "images/page-006.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-12",
     "name": "Blanquette",
-    "description": "À vérifier : Type de viande non précisé. | Aucune quantité indiquée.\nSource carnet manuscrit : p.07 (20261216_201832.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "blanquette, viande, olives, vin blanc, plat mijoté",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "30 min",
     "recipeIngredient": [
       "Viande",
       "Un peu d'oignons",
@@ -410,18 +435,21 @@
         "text": "Une fois délayé, le mettre doucement à chauffer pour épaissir."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-007.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-13",
     "name": "Chichi",
-    "description": "À vérifier : La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante.\nSource carnet manuscrit : p.08 (20261216_201844.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "chichi, beignets, levure de boulanger, agrumes",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 kg de farine",
       "1 zeste de citron et d'orange",
@@ -440,18 +468,21 @@
         "text": "Laisser reposer la pâte 3 h."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-008.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-14",
     "name": "Croquettes aux amandes",
-    "description": "Notes : Voir aussi recette proche de croquants aux amandes en page 95 (Croquant aux amandes (Gisèle)).\nÀ vérifier : Températures notées « 250°-280° » pour th. 7 : lecture du « 250 » incertaine (chiffre surchargé), et valeurs élevées pour un th. 7. | Durée « 20 mn » : le « 20 » est surchargé, lecture probable.\nSource carnet manuscrit : p.09 (20261216_201854.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "croquants, amandes, biscuits, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "3 œufs",
       "300 g de sucre",
@@ -478,20 +509,21 @@
         "text": "Couper dès la sortie du four."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Voir aussi recette proche de croquants aux amandes en page 95 (Croquant aux amandes (Gisèle)). | Température : th. 7 (250 à 280°C) | Appareil : Four",
+    "image": [
+      "images/page-009.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-15",
     "name": "Croquants fondants",
-    "description": "Notes : Voir aussi même recette de Croquants fondants recopiée en page 18 (Croquants fondants).\nÀ vérifier : Ingrédient « 1 paquet » de corn flakes mais l'étape dit « la moitié de la boîte » : quantité réellement utilisée à confirmer. | « 1 c. à c. » de miel : abréviation lue « càc », à confirmer.\nSource carnet manuscrit : p.10 (20261216_201858.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "corn flakes, chocolat, sans cuisson au four, goûter, enfants",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 paquet de corn flakes",
       "50 g de beurre",
@@ -521,18 +553,21 @@
         "text": "Laisse refroidir une heure au frais."
       }
     ],
-    "tool": []
+    "description": "Voir aussi même recette de Croquants fondants recopiée en page 18 (Croquants fondants).",
+    "image": [
+      "images/page-010.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-16",
     "name": "Nems",
-    "description": "Notes : Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 6 (Nems).\nÀ vérifier : Aucune quantité n'est indiquée pour les ingrédients (sauf 1 c. à s. de sucre). | Le persil et l'ail cités dans les étapes ne figurent pas dans la liste d'ingrédients. | La menthe et les galettes de riz sont listées mais leur utilisation (roulage des nems, cuisson finale ou friture) n'est pas décrite : la recette s'arrête après la préparation de la farce. | Les vermicelles ne sont pas réintégrés explicitement dans la farce. | Temps de repos des vermicelles lu « 5 min » (« 5 mn » abrégé).\nSource carnet manuscrit : p.11 (20261216_201906.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "nems, vietnamien, vermicelles de riz, galettes de riz, friture",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Petit salé ou crevettes",
       "Viande hachée",
@@ -563,18 +598,21 @@
         "text": "Ajouter la sauce nuoc-mâm, rajouter le sel glutamate puis laisser cuire un peu."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 6 (Nems).",
+    "image": [
+      "images/page-011.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-17",
     "name": "Mousse au chocolat",
-    "description": "À vérifier : « tienne à batt[re] dans le fouet » : le mot « à batt... » semble barré ou raturé avant « ds le fouet » ; non repris. | Durée du passage au frais non précisée.\nSource carnet manuscrit : p.12 (20261216_201909.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "mousse, chocolat, dessert, bain-marie",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "300 g de chocolat noir",
       "4 œufs",
@@ -607,18 +645,21 @@
         "text": "Tu peux servir la mousse dans des verres, un gros saladier ou des coupes. Laisse la mousse au frais."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-012.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-18",
     "name": "Sablés à la confiture",
-    "description": "À vérifier : « 60 g de beurre » écrit « 60 g de babeurre » (lapsus probable : les étapes parlent de beurre bien froid coupé en morceaux).\nSource carnet manuscrit : p.13 (20261216_201926.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, confiture, biscuits, four",
     "recipeYield": "6 sablés",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "120 g de farine",
       "60 g de beurre",
@@ -654,20 +695,21 @@
         "text": "Une fois froids, étale la confiture. Saupoudre les sablés de sucre glace."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C (th. 6) | Appareil : Four",
+    "image": [
+      "images/page-013.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-19",
     "name": "Polenta douce",
-    "description": "Notes : Voir aussi autre version de la polenta douce en page 108 (Poulenta Douce mamy Gaby).\nÀ vérifier : Quantité de semoule non indiquée. | « 8 sucres » : probablement 8 morceaux de sucre (unité non précisée). | Forme du citron non précisée (jus ou zeste). | Mode de cuisson final des tranches non précisé (poêle, beurre ?).\nSource carnet manuscrit : p.14 (20261216_201930.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "semoule, polenta, citron, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 l de lait (2 bols)",
       "8 sucres",
@@ -694,18 +736,21 @@
         "text": "Vider dans un bol. Le lendemain, découper en tranches et faire cuire."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre version de la polenta douce en page 108 (Poulenta Douce mamy Gaby).",
+    "image": [
+      "images/page-014.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-20",
     "name": "Biscuits au babeurre",
-    "description": "Notes : Servir chaud.\nÀ vérifier : La farine est utilisée dans les étapes mais absente de la liste d'ingrédients : quantité inconnue. | Température lue « 230°C » (le premier chiffre pourrait aussi se lire 2 ou 8 ; 230°C est le plus plausible). | Épaisseur de l'abaisse lue « 2 cm ».\nSource carnet manuscrit : p.15 (20261216_201940.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "babeurre, biscuits, scones, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 à 12 min",
     "recipeIngredient": [
       "Farine",
       "1 pincée de sel",
@@ -741,20 +786,21 @@
         "text": "Déposez les ronds sur une plaque graissée en les espaçant. Faites cuire 10 à 12 min au four à 230°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Servir chaud. | Température : 230°C | Appareil : Four",
+    "image": [
+      "images/page-015.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-21",
     "name": "Sablés « express » au sucre",
-    "description": "À vérifier : Mot barré après « Coupe le beurre » (lu « à l »), non repris. | Une accolade relie « 200 g de beurre » et « 3 œufs » dans la liste (sans doute pour indiquer de les sortir du réfrigérateur). | Un petit mot devant « 10 mn » est masqué par une tache ou le trou de perforation (probablement « environ » ou rature) ; non repris.\nSource carnet manuscrit : p.16 (20261216_201943.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, biscuits, four",
     "recipeYield": "6 personnes",
+    "prepTime": "",
+    "cookTime": "10 min",
     "recipeIngredient": [
       "200 g de beurre",
       "3 œufs",
@@ -788,20 +834,21 @@
         "text": "Découpe des rondelles. Dispose-les sur une tôle beurrée. Cuis-les à 180°C (th. 6) pendant 10 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C (th. 6) | Appareil : Four",
+    "image": [
+      "images/page-016.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-22",
     "name": "Meringues aux amandes",
-    "description": "À vérifier : « Mélange en une mousse ferme » : probablement « monte en une mousse ferme ». | Les jaunes d'œufs ne sont pas utilisés. | Durée lue « 45 min » (chiffre 4 un peu ambigu).\nSource carnet manuscrit : p.17 (20261216_201954.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "meringue, amandes, four",
     "recipeYield": "10 personnes",
+    "prepTime": "",
+    "cookTime": "45 min",
     "recipeIngredient": [
       "4 œufs",
       "100 g de sucre semoule",
@@ -828,20 +875,21 @@
         "text": "Saupoudre de sucre glace et enfourne au four à 150°C (th. 5) pendant 45 min en laissant la porte légèrement entrouverte."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 150°C (th. 5) | Appareil : Four",
+    "image": [
+      "images/page-017.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-23",
     "name": "Croquants fondants",
-    "description": "Notes : Voir aussi même recette de Croquants fondants recopiée en page 10 (Croquants fondants).\nÀ vérifier : Unité du sucre « 80 g » partiellement masquée (lu « 80 g »). | Début de la dernière ligne peu lisible (« Tu les laisseras refroidir » probable). | Doublon de la page 10 (où le miel est indiqué « 1 c. à c. »).\nSource carnet manuscrit : p.18 (20261216_201957.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "corn flakes, chocolat, miel, sans cuisson",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 paquet de corn flakes",
       "50 g de beurre",
@@ -871,18 +919,21 @@
         "text": "Laisser refroidir 1 heure au réfrigérateur."
       }
     ],
-    "tool": []
+    "description": "Voir aussi même recette de Croquants fondants recopiée en page 10 (Croquants fondants).",
+    "image": [
+      "images/page-018.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-24",
     "name": "Sirop de sucre",
-    "description": "À vérifier : Quantité lue « 425 g » (pourrait être 4,25 avec une virgule parasite ; 425 g le plus plausible).\nSource carnet manuscrit : p.19 (20261216_202005.jpg)",
-    "recipeCategory": [
-      "Sauces, Confitures & Bases"
-    ],
+    "recipeCategory": "Sauces, Confitures & Bases",
     "keywords": "sirop, sucre, base",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "425 g de sucre en morceaux",
       "1/2 l d'eau"
@@ -897,18 +948,21 @@
         "text": "Lorsque le sucre a fondu, filtrer le tout avec un filtre à café."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-019.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-25",
     "name": "Biscuits à l'anis",
-    "description": "À vérifier : « 1 sachet de vanille » : sucre vanillé probable. | « 1 levure » : 1 sachet de levure chimique probable. | Forme de découpe des biscuits non précisée.\nSource carnet manuscrit : p.19 (20261216_202005.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "anis, biscuits, vin blanc, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 min",
     "recipeIngredient": [
       "500 g de farine",
       "200 g de sucre en poudre",
@@ -929,20 +983,21 @@
         "text": "Laisser cuire au four 10 min à 200°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-019.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-26",
     "name": "Meringue",
-    "description": "Notes : Titre complet : « Blanc en neige, Meringue ». Voir aussi autre recette de meringue en page 97 (Meringue).\nSource carnet manuscrit : p.20 (20261216_202011.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "meringue, blancs en neige, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "1 h",
     "recipeIngredient": [
       "2 œufs (blancs)",
       "120 g de sucre en poudre"
@@ -965,20 +1020,21 @@
         "text": "1 heure au four à 100°C puis éteindre le four et laisser les meringues encore une heure sans ouvrir la porte du four."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Titre complet : « Blanc en neige, Meringue ». | Voir aussi autre recette de meringue en page 97 (Meringue). | Température : 100°C | Appareil : Four",
+    "image": [
+      "images/page-020.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-27",
     "name": "Langoustes à l'armoricaine",
-    "description": "À vérifier : Aucune quantité indiquée. | « (1/4 A) » après « beurre » : lu « 1/4 h » probable (durée), lecture incertaine. | Quantité de piment illisible (trou ou tache sur « 1 ou 2 » / « tout »). | Titre écrit « Langoustes Armoricaines ».\nSource carnet manuscrit : p.21 (20261216_202023.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "langouste, armoricaine, cognac, vin blanc, fruits de mer",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "3/4 h environ",
     "recipeIngredient": [
       "Langoustes",
       "Beurre",
@@ -1019,18 +1075,21 @@
         "text": "Laisser cuire pendant 3/4 d'heure environ."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-021.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-28",
     "name": "Gigot",
-    "description": "À vérifier : Température du four non précisée. | Rôle de la mie de pain non précisé (lit des tranches de gigot ?). | « le pot » : récipient de cuisson (lecture probable).\nSource carnet manuscrit : p.21 (20261216_202023.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "gigot, agneau, ail, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "2 tranches de gigot",
       "Tranches de mie de pain",
@@ -1052,20 +1111,21 @@
         "text": "Mettre au four 20 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Appareil : Four",
+    "image": [
+      "images/page-021.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-29",
     "name": "Papet de poireaux",
-    "description": "Source carnet manuscrit : p.22 (20261216_202151.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "poireaux, pommes de terre, saucisses fumées, cocotte, plat complet",
     "recipeYield": "4 à 6 personnes",
+    "prepTime": "",
+    "cookTime": "2 h",
     "recipeIngredient": [
       "1 kg de poireaux",
       "750 g de pommes de terre",
@@ -1104,18 +1164,21 @@
         "text": "Finition : mettez les légumes dans un plat creux, et disposez par-dessus les saucisses découpées en larges tranches."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-022.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-30",
     "name": "Coujdes",
-    "description": "À vérifier : Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »). | Aucune étape de préparation (mélange, façonnage) n'est écrite : seule la cuisson est indiquée. | « 2 v de vin blanc » interprété comme 2 verres. | Type de levure non précisé (« 2 paquet de levures »).\nSource carnet manuscrit : p.23 (20261216_202221.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "pâtisserie, huile d'olive, vin blanc, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "25 min",
     "recipeIngredient": [
       "1 kg de farine",
       "1 verre d'huile d'olive",
@@ -1131,20 +1194,21 @@
         "text": "Cuire 25 min sur thermostat 6."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : Thermostat 6 | Appareil : Four",
+    "image": [
+      "images/page-023.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-31",
     "name": "Pain aux noix",
-    "description": "À vérifier : Le mot « malité » apparaît deux fois (après « levure de boulangerie » et après « cerneaux de noix ») : sens incertain (peut-être « maltée » ou « moitié »), transcrit tel quel. | Début du mot « cerneaux » raturé puis réécrit. | Température lue 240°C (lecture possible 210°C).\nSource carnet manuscrit : p.24 (20261216_202346.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pain, noix, levure de boulangerie, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "30 min",
     "recipeIngredient": [
       "400 g de farine",
       "1 c. à c. de sel",
@@ -1176,20 +1240,21 @@
         "text": "Entailler la surface du pain au couteau et faire cuire 30 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 240°C | Appareil : Four",
+    "image": [
+      "images/page-024.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-32",
     "name": "Pains au lait",
-    "description": "À vérifier : Même mot incertain « malité » après « levure de boulangerie » qu'en page 24 (peut-être « maltée »). | Le jaune d'œuf pour dorer n'est pas compté dans la liste d'ingrédients (le jaune listé est utilisé dans la pâte). | Durée de cuisson lue 20 min (chiffre un peu empâté).\nSource carnet manuscrit : p.25 (20261216_202354.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pain au lait, viennoiserie, levure de boulangerie, four",
     "recipeYield": "6 petits pains",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "250 g de farine",
       "1 sachet de levure de boulangerie « malité » (mot incertain)",
@@ -1221,20 +1286,21 @@
         "text": "Préchauffer le four à 220°C. Dorer les pains au jaune d'œuf dilué dans un peu d'eau et les faire cuire 20 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 220°C | Appareil : Four",
+    "image": [
+      "images/page-025.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-33",
     "name": "Thon en sauce piquante",
-    "description": "À vérifier : Pas de liste d'ingrédients ni de quantités pour le thon, l'oignon, l'ail, le persil et le coulis : ingrédients reconstitués depuis le texte. | « coulis » : le manuscrit ne précise pas de quel coulis il s'agit (tomate probable, non écrit). | Quantité d'eau pour délayer le coulis non précisée.\nSource carnet manuscrit : p.26 (20261216_202448.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "thon, poisson, câpres, anchois, sauce",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min dans la sauce",
     "recipeIngredient": [
       "Thon",
       "Huile",
@@ -1271,18 +1337,21 @@
         "text": "Faire cuire le thon 1/4 d'heure dans la sauce."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-026.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-34",
     "name": "Encornets ou supions",
-    "description": "À vérifier : La fiche se termine par « => suite » : la suite de la recette manque (non trouvée en page 28). | Quantités absentes sauf « 3/4 de kg » (rapporté aux encornets). | Titre écrit « soupions » : orthographe courante « supions ».\nSource carnet manuscrit : p.27 (20261216_202458.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "encornets, supions, calamars, fruits de mer, câpres",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "3/4 de kg d'encornets ou supions",
       "Huile",
@@ -1310,18 +1379,21 @@
         "text": "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-027.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-35",
     "name": "Encornets farcis",
-    "description": "À vérifier : Aucune quantité ni temps de cuisson indiqués. | Alcool pour flamber non précisé. | Utilisation des pattes hachées mises de côté non précisée ensuite. | Le texte s'arrête en bas de la photo : une suite éventuelle (cuisson) n'est pas visible. | Titre écrit « Encornets fançis » : lu « farcis ».\nSource carnet manuscrit : p.28 (20261216_202507.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "encornets, farcis, chair à saucisse, riz, flambé",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Encornets",
       "Viande hachée",
@@ -1356,18 +1428,21 @@
         "text": "Quand tout est revenu, faire flamber et mettre tomates ou coulis."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-028.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-36",
     "name": "Mousse au chocolat Anne Laure",
-    "description": "À vérifier : Poids des tablettes de chocolat non précisé (2 tablettes).\nSource carnet manuscrit : p.29 (20261216_202517.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "mousse, chocolat, dessert, sans cuisson",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "4 c. à s. de sucre",
       "2 tablettes de chocolat noir",
@@ -1392,18 +1467,21 @@
         "text": "Puis monter les blancs en neige et les incorporer au mélange au chocolat."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-029.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-37",
     "name": "Courgettes salade (basilic)",
-    "description": "À vérifier : Ligne « 100 g » suivie de « Basilic haché . 1 pied. » : on ne sait pas si les 100 g se rapportent au basilic ou à un autre ingrédient non écrit. | « 2g aiP » : 2 g d'ail ou 2 gousses d'ail (abréviation probable). | Fin du titre masquée par l'anneau du classeur : « (Basil...) », lu « (Basilic) ». | Titre écrit « Courgettes Salades ».\nSource carnet manuscrit : p.30 (20261216_202524.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "courgettes, basilic, salade, froid",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "5 min",
     "recipeIngredient": [
       "1,5 kg de courgettes",
       "100 g (ingrédient non nommé, voir issues)",
@@ -1423,18 +1501,21 @@
         "text": "Ajouter le reste et passer au frigo."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-030.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-38",
     "name": "Flan aux aubergines",
-    "description": "À vérifier : Recette du coulis au basilic non donnée (peut-être la salade de courgettes au-dessus ou une autre fiche). | Temps de cuisson au bain-marie non indiqué. | « avec » ajouté pour la lisibilité : le manuscrit écrit « (faire revenir) 1 gousse d'ail par aubergine ».\nSource carnet manuscrit : p.30 (20261216_202524.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "aubergines, flan, bain-marie, basilic",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Aubergines (1 par personne)",
       "1 gousse d'ail par aubergine",
@@ -1470,18 +1551,21 @@
         "text": "Démouler le flan, verser autour la sauce froide, piquer une feuille de basilic."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-030.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-39",
     "name": "Pâte à pizza Thermomix",
-    "description": "À vérifier : « 1/2 c[...]é frais de levure » : mot partiellement effacé par une tache, lu « cube frais » (ou « carré »). | « ou 1 sachet de le[vure de bou]langer » : fin de ligne effacée par une tache d'encre, reconstruite d'après les lettres visibles. | « 1 filet d'huile d'olive » : « de » effacé par une tache. | « sur la farine » : « sur » partiellement effacé. | Mention « (350 g) » ajoutée dans une autre encre. | Durée de pétrissage à vitesse 8 non indiquée (« regarder »). | Étape 1 reformulée : le manuscrit place simplement « Vitesse 1 quelques secondes » après la première ligne d'ingrédients.\nSource carnet manuscrit : p.31 (20261216_202606.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pizza, pâte, thermomix, levure",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 dose d'eau tiède",
       "1/2 cube de levure fraîche (lecture incertaine) ou 1 sachet de levure de boulanger",
@@ -1508,20 +1592,21 @@
         "text": "Laisser reposer 15 min."
       }
     ],
-    "tool": [
-      "Thermomix"
+    "description": "Appareil : Thermomix",
+    "image": [
+      "images/page-031.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-40",
     "name": "Pâte à pizza Sylvie",
-    "description": "À vérifier : Plusieurs mots effacés par une tache d'eau dans les instructions : après « Mettre ds », après « avec », après « Puis ajouter ». | Les instructions s'arrêtent en bas de fiche en milieu de phrase (« et petit à petit ») : suite manquante (pétrissage, levée, cuisson). | « 1/8 de lait » : unité non écrite (probablement 1/8 de litre). | Titre écrit « Patte à pizza ».\nSource carnet manuscrit : p.31 (20261216_202606.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pizza, pâte, levure, lait",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de farine",
       "1 œuf entier",
@@ -1541,18 +1626,21 @@
         "text": "Puis ajouter [...] et petit à petit [...]"
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-031.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-41",
     "name": "Lapin ou poulet grillé",
-    "description": "À vérifier : Seule la marinade est décrite : aucune indication de cuisson (grill, temps). | Aucune quantité.\nSource carnet manuscrit : p.32 (20261216_202612.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "lapin, poulet, grillé, marinade",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Lapin ou poulet",
       "Oignons",
@@ -1569,18 +1657,21 @@
         "text": "Marinade : 24 h au moins avec oignons, ail, persil, carottes, herbes de Provence ; salez, poivrez ; huile et vinaigre de vin."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-032.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-42",
     "name": "Le civet",
-    "description": "À vérifier : Aucune quantité ni temps de cuisson. | Type de vin non précisé. | « Presque à la fin mettre le foie » est écrit avant l'ajout du vin : ordre conservé tel quel, le foie s'ajoute sans doute en fin de cuisson. | Retour du petit salé dans la cocotte non précisé.\nSource carnet manuscrit : p.32 (20261216_202612.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "civet, lapin, petit salé, vin, mijoté",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Petit salé",
       "Lapin en morceaux",
@@ -1610,18 +1701,21 @@
         "text": "Presque à la fin épaissir la sauce (farine + eau)."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-032.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-43",
     "name": "Gras double",
-    "description": "À vérifier : Aucune quantité. | « Laisser 4 ou 5 heures » : sous-entendu cuire à feu doux, durée totale ambiguë (après l'ajout des pieds ou au total). | « coulis » non précisé (tomate probable).\nSource carnet manuscrit : p.32 (20261216_202612.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "gras double, tripes, pied de veau, petit salé, mijoté",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "4 à 5 h",
     "recipeIngredient": [
       "Gras double",
       "Pieds de veau",
@@ -1656,18 +1750,21 @@
         "text": "Laisser 4 ou 5 heures."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-032.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-44",
     "name": "Pâte Magalie",
-    "description": "Notes : Deux proportions équivalentes proposées, séparées par « ou ».\nÀ vérifier : Titre lu « Pâte Magalie » (écrit « Pâti Magalie ») : pourrait aussi être « Pâté », mais les ingrédients (semoule, sel, eau) évoquent une pâte. | Aucune étape de préparation ni de cuisson sur la page. | Version 2 : « 1/2 sel » sans unité (probablement 1/2 c. à c. de sel, par proportion avec la version 1, non écrit).\nSource carnet manuscrit : p.33 (20261216_202620.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pâte, semoule, pâtes fraîches",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Version 1 : 1 kg de semoule extra fine",
       "Version 1 : 2 c. à c. de sel",
@@ -1677,18 +1774,21 @@
       "Version 2 (ou) : 75 g d'eau"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "Deux proportions équivalentes proposées, séparées par « ou ».",
+    "image": [
+      "images/page-033.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-45",
     "name": "Le Farci",
-    "description": "À vérifier : « Hacher 5 oignons environ » : chiffre lu « 5 », collé au mot (« 5oignons »). | Aucune quantité pour les légumes, la chair à saucisse, le pain, le gruyère. | Pas de cuisson finale indiquée (four, temps, température) après la mise en place du beurre. | « Trier » est peut-être pour « Tailler » ou « Étêter » ; transcrit tel quel.\nSource carnet manuscrit : p.34 (20261216_202628.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "légumes farcis, courgettes, tomates, chair à saucisse",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Courgettes",
       "Tomates",
@@ -1734,18 +1834,21 @@
         "text": "Rajouter un petit morceau de beurre sur chaque pièce du farci."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-034.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-46",
     "name": "Sablés à la pistache",
-    "description": "Source carnet manuscrit : p.35 (20261216_202639.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, pistache, croissants, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "150 g de farine",
       "125 g de beurre mou",
@@ -1772,20 +1875,21 @@
         "text": "Mettre à cuire 20 min puis mettre du sucre glace dessus."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-035.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-47",
     "name": "Fougasse Aigues-Mortes",
-    "description": "À vérifier : Recette interrompue : pas de pousse, de façonnage, d'utilisation des 80 g de sucre et 50 g de beurre de finition, ni de cuisson (temps, température). | La fleur d'oranger figure dans les ingrédients mais n'apparaît dans aucune étape. | Quantité de sucre : le premier chiffre est repassé à l'encre rose (6 corrigé en 8 ?), lu « 80 g », cohérent avec « les 80 g de sucre » dans les étapes. | Mots barrés non repris : « 10 mn » après « Mélanger », « farine » dans « mélange farine liquide », un mot remplacé par « puis » au-dessus de la ligne (« battre les œufs puis ajouter »).\nSource carnet manuscrit : p.36 (20261216_202642.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "fougasse, brioche, fleur d'oranger, aigues-mortes, viennoiserie",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "500 g de farine",
       "3 œufs",
@@ -1818,18 +1922,21 @@
         "text": "Ajouter le mélange liquide à la farine. Pétrir 10 min. Incorporer ensuite le beurre puis repétrir 10 min."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-036.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-48",
     "name": "Pancake américain",
-    "description": "Notes : La tasse de référence fait environ 180 ml.\nÀ vérifier : Nombre d'œufs : chiffre peu net, lu « 2 » (« 2oeufs »). | « 320 g » ajouté à l'encre bleue en bout de ligne du sucre : on ne sait pas s'il s'applique au sucre (1/2 tasse de 180 ml pèse bien moins) ou à la farine. | « 1/4 de farine de maïs fine » : unité absente (probablement 1/4 de tasse, non écrit).\nSource carnet manuscrit : p.37 (20261216_202648.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "pancakes, petit-déjeuner, farine de maïs, poêle",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "2 œufs",
       "1/2 tasse de sucre (tasse d'environ 180 ml) ; ajout en marge : 320 g",
@@ -1870,18 +1977,21 @@
         "text": "Dans une poêle huilée bien chaude, faire cuire. Dès que des bulles se forment, retourner le pancake."
       }
     ],
-    "tool": []
+    "description": "La tasse de référence fait environ 180 ml.",
+    "image": [
+      "images/page-037.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-49",
     "name": "Poulet chinois (David)",
-    "description": "À vérifier : Aucune quantité ni mode de cuisson : seule la première étape (écraser l'ail avec le sel au pilon) est écrite, le reste est une liste. | « graine sejane » lu « graines de sésame ».\nSource carnet manuscrit : p.38 (20261216_202651.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "poulet, chinois, cuisine asiatique, miel, sésame",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Ail",
       "Sel",
@@ -1898,18 +2008,21 @@
         "text": "Écraser l'ail avec le sel au pilon."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-038.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-50",
     "name": "Sauce vinaigrette pour salade chinoise (David)",
-    "description": "À vérifier : Image très floue : toutes les quantités et le titre sont à vérifier sur l'original. | Titre : « pour salade chinoise » lu sous le flou (« pour » à moitié dans l'ombre). | Aucune étape (sans doute simplement mélanger, non écrit).\nSource carnet manuscrit : p.39 (20261216_202658.jpg)",
-    "recipeCategory": [
-      "Sauces, Confitures & Bases"
-    ],
+    "recipeCategory": "Sauces, Confitures & Bases",
     "keywords": "vinaigrette, sauce, salade, chinois",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 c. à s. de sucre",
       "2 c. à s. de vinaigre",
@@ -1920,18 +2033,21 @@
       "Poivre"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-039.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-51",
     "name": "Glace italienne",
-    "description": "Source carnet manuscrit : p.40 (20261216_202715.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "glace, vanille, sorbetière, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "3 jaunes d'œufs",
       "100 g de sucre semoule",
@@ -1961,18 +2077,21 @@
         "text": "Mettez le tout dans la sorbetière."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-040.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-52",
     "name": "Gâteau au citron Kheira",
-    "description": "À vérifier : « 5 c. à s. d'épices » : quantité élevée et épices non précisées ; lecture « épices » à confirmer. | « 450 g de farine » : le 4 ressemble aussi à un L, lecture probable 450 g. | Durée de cuisson non indiquée (seulement « très peu doré »). | Jus de citron et sucre glace ne sont cités que dans les étapes, sans quantité.\nSource carnet manuscrit : p.41 (20261216_202721.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "citron, biscuits, emporte-pièce, sésame, sucre glace",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de beurre",
       "7 c. à s. de sucre",
@@ -1999,20 +2118,21 @@
         "text": "Après la cuisson, tremper dans du jus de citron. Laisser sécher toute la nuit puis les rouler dans le sucre glace."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 250°C | Appareil : Four",
+    "image": [
+      "images/page-041.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-53",
     "name": "Lasagne Francine",
-    "description": "À vérifier : Les étapes s'arrêtent après la sauce (« Salé poivrer ---- ») : pas de montage des lasagnes, pas de pâtes à lasagne, pas d'utilisation du gruyère et de la crème, pas de cuisson. | Les oignons sont cités dans les étapes mais absents de la liste (aucune quantité). | « 1 poireau » : fin du mot raturée (« poireaux » ?). | « 2 boîtes de tomate pelée 1 kg » : on ne sait pas si 1 kg est le poids par boîte ou total.\nSource carnet manuscrit : p.42 (20261216_202731.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "lasagnes, viande hachée, légumes, gratin",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1,5 kg de viande hachée",
       "1 aubergine",
@@ -2040,18 +2160,21 @@
         "text": "Puis ajouter le vin blanc, les tomates, le thym, laurier, persil, ail. Saler, poivrer..."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-042.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-54",
     "name": "Génoise",
-    "description": "À vérifier : « 200 g de farine » : ligne très pâle, presque effacée ; quantité à confirmer. | « 1s levure » lu « 1 sachet de levure ».\nSource carnet manuscrit : p.43 (20261216_202736.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "génoise, biscuit, fleur d'oranger, base",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "25 min environ",
     "recipeIngredient": [
       "4 œufs",
       "200 g de sucre + 3 c. à s. d'eau",
@@ -2087,20 +2210,21 @@
         "text": "Mettre au four à 180° environ 25 min. Vérifier au couteau."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-043.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-55",
     "name": "Petits gâteaux aux cacahuètes (Kheira)",
-    "description": "À vérifier : « concasser » : début du mot repassé, lecture sûre d'après le contexte.\nSource carnet manuscrit : p.44 (20261216_202753.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "cacahuètes, biscuits, emporte-pièce, sucre glace",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min à peu près",
     "recipeIngredient": [
       "250 g de farine",
       "125 g de sucre",
@@ -2134,20 +2258,21 @@
         "text": "Une fois froids, les rouler dans du sucre glace."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-044.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-56",
     "name": "Rochers coco",
-    "description": "Source carnet manuscrit : p.45 (20261216_202845.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "noix de coco, rochers, biscuits, four, sans farine",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "200 g de sucre semoule",
       "200 g de noix de coco",
@@ -2167,20 +2292,21 @@
         "text": "Cuire au four 15 min à 180°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-045.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-57",
     "name": "Glace fraise Thermomix",
-    "description": "À vérifier : Durée écrite « 50 à 60 mn » : erreur manuscrite probable pour « 50 à 60 secondes » (durée habituelle au Thermomix pour une glace minute). | La contenance de la brique de crème liquide n'est pas précisée (ex. 20 cl). | Fin de ligne « en aidant » légèrement rognée au bord droit de la page.\nSource carnet manuscrit : p.45 (20261216_202845.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "glace, fraise, thermomix, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "80 g de sucre glace",
       "500 g de fraises congelées",
@@ -2196,20 +2322,21 @@
         "text": "50 à 60 mn [sic], c'est prêt."
       }
     ],
-    "tool": [
-      "Thermomix"
+    "description": "Appareil : Thermomix",
+    "image": [
+      "images/page-045.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-58",
     "name": "Roses des sables",
-    "description": "À vérifier : Un premier titre « Brownies » est barré devant « Rose des sables » (non retenu). | Dans « chocolat au lait », un mot ou une lettre raturé(e) avant « lait ».\nSource carnet manuscrit : p.46 (20261216_202855.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "chocolat, nutella, pétales de maïs, sans cuisson, goûter",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "100 g de chocolat au lait",
       "3 grosses c. à s. de Nutella",
@@ -2233,18 +2360,21 @@
         "text": "Mettre au frais 2 ou 3 h."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-046.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-59",
     "name": "Sablés au Nutella",
-    "description": "À vérifier : Le Nutella du titre n'apparaît ni dans les ingrédients ni dans les étapes (garniture absente de la page). | Le sel est cité dans les étapes mais absent de la liste d'ingrédients, sans quantité. | « Étaler 3 mm » : épaisseur probable de la pâte, écrit « 3 mn ».\nSource carnet manuscrit : p.46 (20261216_202855.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, biscuits, nutella, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 min",
     "recipeIngredient": [
       "250 g de farine",
       "150 g de beurre mou",
@@ -2282,20 +2412,21 @@
         "text": "Au four chaud 180°C, 10 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-046.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-60",
     "name": "Oreillettes",
-    "description": "Notes : Ligne barrée dans les ingrédients : « 15 cl de crème fraîche ».\nÀ vérifier : Recette incomplète : aucune instruction de façonnage ni de cuisson (friture, huile, saupoudrage de sucre) après les 2 h de repos. | Plusieurs quantités sont surchargées (probablement ajustées) : farine (« 500 g »), œufs (« 3 »), beurre (« 100 gr »). | Ingrédient barré : « 15 cl de crème fraîche ». | Le programme de la machine à pain (ex. programme pâte) n'est pas précisé.\nSource carnet manuscrit : p.47 (20261216_202904.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "oreillettes, beignets, fleur d'oranger, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "500 g de farine",
       "3 œufs",
@@ -2315,20 +2446,21 @@
         "text": "Laisser reposer 2 h."
       }
     ],
-    "tool": [
-      "Machine à pain"
+    "description": "Ligne barrée dans les ingrédients : « 15 cl de crème fraîche ». | Appareil : Machine à pain",
+    "image": [
+      "images/page-047.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-61",
     "name": "[Gâteau au chocolat]",
-    "description": "À vérifier : Titre absent (coupé en haut de la photo ; seule la base d'une lettre est visible). | Aucun sucre n'est mentionné dans la liste des ingrédients (oubli possible ou recette sans sucre ajouté). | La température « 180° » est très pâle sur l'image et mérite confirmation.\nSource carnet manuscrit : p.48 (20261216_202911.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "gâteau, chocolat, chocolat noir, fondant, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "6 œufs",
       "125 g de beurre",
@@ -2361,20 +2493,21 @@
         "text": "Mettre au four 20 min à 180°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-048.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-62",
     "name": "Gâteau des rois MAP",
-    "description": "Notes : Voir aussi autre version du gâteau des rois en page 63 (Gâteau des Rois).\nÀ vérifier : Titre « MAP » : lecture probable (machine à pain), pourrait être « TMP ». | « beurre demi-sel » : abrégé « 1/2 sel » ou « demi » peu net. | Mot barré en début de ligne (« l'œuf » ?) et « laisser reposer » barré sous « Lorsque » : non retenus. | Température de préchauffage « 40° » : premier chiffre peu net (4 ou 6). | La fin est griffonnée en tout petit : « puis 35 mn puis mettre ... » suivi de mots illisibles (« eau ds le four » ?) et d'une indication en marge (« F° » ?) ; lecture très incertaine. | Aucune étape de façonnage (couronne), de dorure ni de fève n'est indiquée. | « ds un coin » : mot « coin » partiellement raturé.\nSource carnet manuscrit : p.49 (20261216_202927.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "gâteau des rois, brioche, fleur d'oranger, épiphanie, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "35 min",
     "recipeIngredient": [
       "500 g de farine",
       "2 c. à c. rases de levure de boulanger (8 g)",
@@ -2416,20 +2549,21 @@
         "text": "Préchauffer à 180°C puis 35 min, puis mettre (de l'eau dans le four ?)."
       }
     ],
-    "tool": [
-      "Machine à pain"
+    "description": "Voir aussi autre version du gâteau des rois en page 63 (Gâteau des Rois). | Température : 180°C | Appareil : Machine à pain",
+    "image": [
+      "images/page-049.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-63",
     "name": "Tajine de poulet aux amandes",
-    "description": "À vérifier : Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).\nSource carnet manuscrit : p.50 (20261216_202941.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "tajine, poulet, amandes, cocotte, épices, citron",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 poulet de 1,5 kg",
       "1 bouquet de coriandre",
@@ -2465,18 +2599,21 @@
         "text": "Ajoutez les [suite manquante]"
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-050.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-64",
     "name": "Cheese Cake au chocolat blanc",
-    "description": "Source carnet manuscrit : p.51 (20261216_203117.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "cheesecake, chocolat blanc, sans cuisson, orange, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "32 biscuits Thé de LU",
       "100 g de beurre",
@@ -2505,18 +2642,21 @@
         "text": "Verser la préparation sur la pâte en biscuit et laisser reposer une nuit au réfrigérateur."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-051.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-65",
     "name": "Salade 7 étages de Martina",
-    "description": "À vérifier : Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés. | Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »).\nSource carnet manuscrit : p.52 (20261216_203127.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "salade, salade composée, entrée, jambon, ananas, mayonnaise",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 boîte de maïs",
       "2 branches de céleri",
@@ -2532,18 +2672,21 @@
         "text": "Recouvrir de mayonnaise."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-052.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-66",
     "name": "Pain de Gênes à la fleur d'oranger",
-    "description": "À vérifier : « 280 g de sucre » : le dernier caractère après « sucre » est une petite rature, sans incidence.\nSource carnet manuscrit : p.53 (20261216_203134.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "amandes, fleur d'oranger, pain de gênes, four",
     "recipeYield": "",
+    "prepTime": "30 min",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "250 g d'amandes en poudre",
       "280 g de sucre",
@@ -2574,20 +2717,21 @@
         "text": "Mettez au four 200°C pendant 20 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-053.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-67",
     "name": "Millethé au chocolat noir",
-    "description": "À vérifier : Fin de ligne barrée « le chocolat au mélange » (réécrite à la ligne suivante), non retenue. | Le café n'est pas nommé dans l'étape mais c'est le seul liquide prévu pour imbiber les biscuits (ingrédients page 54). | Les points de suspension du manuscrit laissent entendre une alternance de couches non détaillée (nombre de couches, temps au frais non précisés).\nSource carnet manuscrit : p.54 (20261216_203147.jpg), p.55 (20261216_203152.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "chocolat, biscuits thé, noisettes, café, sans cuisson",
     "recipeYield": "4 personnes",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "16 biscuits Thé de Lu",
       "2 tasses de café",
@@ -2621,18 +2765,22 @@
         "text": "Imbiber les biscuits (de café), déposer puis couvrir avec la préparation ...... saupoudrer de cacao."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-054.jpg",
+      "images/page-055.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-68",
     "name": "Brioche",
-    "description": "À vérifier : Aucune étape, temps de pousse, temps ni température de cuisson. | Sucre : « 70 g » écrit en surcharge sur « 60 g ». | Beurre : « 60 g » ou « 50 g » (premier chiffre empâté).\nSource carnet manuscrit : p.56 (20261216_203158.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "brioche, boulangerie",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "500 g de farine",
       "25 cl de lait",
@@ -2644,18 +2792,21 @@
       "Dorure"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-056.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-69",
     "name": "Saucisson brioché",
-    "description": "À vérifier : Aucune étape, temps ni température de cuisson. | « 1 œuf » écrit en surcharge (sur « 2 » ?). | « levure briochin » : nom de levure spéciale brioche, lecture probable.\nSource carnet manuscrit : p.56 (20261216_203158.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "saucisson, brioche, salé",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de farine",
       "1 œuf + 1 jaune",
@@ -2666,18 +2817,21 @@
       "1 sachet de levure briochin"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-056.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-70",
     "name": "Cookies",
-    "description": "Notes : Voir aussi autre recette de cookies en page 102 (Cookies NY).\nÀ vérifier : La recette s'arrête après « Tamisez la farine » : incorporation de la farine, de la levure et du chocolat, façonnage, temps et température de cuisson absents. | Miel : « 20 ml » probable (premier chiffre peu net, 2 ou 6). | Beurre : écrit « 1 30 g », lu 130 g. | Ressemble à « Cookies NY » (page 102) : à comparer.\nSource carnet manuscrit : p.57 (20261216_203229.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "cookies, chocolat, miel, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "100 g de chocolat",
       "60 g de sucre",
@@ -2702,18 +2856,21 @@
         "text": "Tamisez la farine."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre recette de cookies en page 102 (Cookies NY).",
+    "image": [
+      "images/page-057.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-71",
     "name": "Canard à l'ananas",
-    "description": "À vérifier : « 1/2 v de jus d'ananas » : « v » lu comme « verre ». | Le sel est cité dans les étapes mais absent de la liste, sans quantité. | Quantité de magret et d'ananas non précisée.\nSource carnet manuscrit : p.58 (20261216_203239.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "canard, magret, ananas, sauce soja, asiatique",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Canard (magret)",
       "Ananas en boîte avec jus",
@@ -2742,18 +2899,21 @@
         "text": "Sortir le magret, faire cuire avec l'ail écrasé, l'ananas ; faire dorer puis ajouter la sauce."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-058.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-72",
     "name": "Churros",
-    "description": "Notes : Des churros plus raffinés : changer l'eau par le lait. On peut aussi ajouter du beurre ou des œufs.\nÀ vérifier : Aucune étape de cuisson (friture, température de l'huile) ni de façonnage ; le « réservoir » suggère une poche ou un appareil à churros non précisé.\nSource carnet manuscrit : p.59 (20261216_203243.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "churros, pâte, goûter, friture",
     "recipeYield": "4 personnes",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "2 tasses de farine = 250 g",
       "2 tasses d'eau = 250 g",
@@ -2781,18 +2941,21 @@
         "text": "La pâte doit avoir une consistance épaisse, jamais molle ni liquide."
       }
     ],
-    "tool": []
+    "description": "Des churros plus raffinés : changer l'eau par le lait. On peut aussi ajouter du beurre ou des œufs.",
+    "image": [
+      "images/page-059.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-73",
     "name": "Biscuits à la cannelle",
-    "description": "Notes : Difficulté : facile. Temps : 40 min.\nÀ vérifier : Titre pâle : « Biscuit à la cannelle (maison Disney ?) », la parenthèse est presque illisible. | Le beurre est cité deux fois dans la première étape et le sucre jamais : le premier « beurre » est probablement « sucre » (à vérifier). | Mot raturé avant « œufs » dans « Ajouter les œufs » (« les » ou « 3 » en surcharge). | « 6 c. à c. de cannelle » : le 6 est assez net mais la quantité paraît forte. | « Temps : 40 min » indiqué en haut de page (temps total).\nSource carnet manuscrit : p.60 (20261216_203255.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "cannelle, muscade, biscuits, four",
     "recipeYield": "18 biscuits",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "500 g de farine",
       "300 g de sucre en poudre",
@@ -2824,20 +2987,21 @@
         "text": "Enfournez pendant 15 min à 200°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Difficulté : facile. | Temps : 40 min. | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-060.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-74",
     "name": "Biscuits au miel (moule Disney)",
-    "description": "Notes : Difficulté : facile. Temps indiqué : 60 min. Moule en silicone Disney.\nÀ vérifier : Fin de la première étape (« mélangez ») rognée au bord droit de la page. | Durée de repos au réfrigérateur non précisée. | « Temps : 60 min » indiqué sans préciser s'il s'agit du temps total ou de préparation.\nSource carnet manuscrit : p.61 (20261216_203303.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "biscuits, miel, cannelle, moule silicone, four",
     "recipeYield": "18 biscuits",
+    "prepTime": "60 min",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "2 c. à c. de cannelle",
       "1 c. à c. de levure chimique",
@@ -2873,20 +3037,21 @@
         "text": "Recommencez avec le restant de pâte."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Difficulté : facile. | Temps indiqué : 60 min. | Moule en silicone Disney. | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-061.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-75",
     "name": "Pain de viande (avec moule Disney)",
-    "description": "Notes : Difficulté : facile. Temps de préparation indiqué : 60 min.\nÀ vérifier : « 25 g d'oignons » : quantité lisible mais faible pour 1 kg de viande (peut-être 250 g, ou erreur de copie) ; à confirmer. | « 1 k de viande hachée » lu comme 1 kg.\nSource carnet manuscrit : p.62 (20261216_203316.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "viande hachée, pain de viande, carotte, gruyère, four",
     "recipeYield": "4 personnes",
+    "prepTime": "60 min",
+    "cookTime": "35 min",
     "recipeIngredient": [
       "2 gousses d'ail",
       "1 kg de viande hachée",
@@ -2918,20 +3083,21 @@
         "text": "Laissez complètement refroidir et démoulez."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Difficulté : facile. | Temps de préparation indiqué : 60 min. | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-062.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-76",
     "name": "Gâteau des Rois",
-    "description": "Notes : Pour 4 gâteaux. Suite (sirop, finition, dorure) page 64. Cuisson : 20 min (rappel). Voir aussi autre version du gâteau des rois en page 49 (Gâteau des rois MAP).\nÀ vérifier : Ligne « 1 kg de farine type 55 » : le mot « cube » est barré (écrit par erreur avant « kg »), non repris. | L'eau du levain (200 g) n'apparaît pas dans la liste des ingrédients. | Température du lieu tiède écrite « 20-22 » sans unité, interprétée en °C. | « Four tiède, thermostat 5 (180°) » : formulation du manuscrit conservée. | « pour 2 gâteaux » : le chiffre ressemble à un 2 (s'écrit comme « E » dans ce carnet), lecture 8 possible. | Deux dorures décrites (sirop lait-sucre et jaune d'œuf + eau), toutes deux après cuisson : ordre ou usage de chacune peu clair. | « feu doux » : le mot « doux » est partiellement effacé par une tache d'encre.\nSource carnet manuscrit : p.63 (20261216_203334.jpg), p.64 (20261216_203343.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "gâteau des rois, brioche, fruits confits, orange, levain, épiphanie, four, sucre en grains, glaçage",
     "recipeYield": "4 gâteaux",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "1 cube de levure de boulanger",
       "1 kg de farine type 55",
@@ -2985,20 +3151,22 @@
         "text": "Pour badigeonner : 1 jaune d'œuf, 2 c. à s. d'eau pour 2 gâteaux (faire cela après la cuisson)."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Pour 4 gâteaux. | Suite (sirop, finition, dorure) page 64. | Cuisson : 20 min (rappel). | Voir aussi autre version du gâteau des rois en page 49 (Gâteau des rois MAP). | Température : 180°C (th. 5) | Appareil : Four",
+    "image": [
+      "images/page-063.jpg",
+      "images/page-064.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-77",
     "name": "Mona",
-    "description": "Notes : Avec 1 kg de farine tu fais 4 à 5 monas.\nÀ vérifier : Ligne « 1 carré de levure de bière » : un mot barré avant « levure » (probablement « beurre »), non repris. | Dans les étapes, le nombre d'œufs est surchargé (« 3 » corrigé, lecture 1 ou 3) ; la liste indique 3 œufs. | « 120 g de beurre » : premier chiffre peu net (lecture 120 ou 200 possible). | « 1/2 verre » lu « 1/2 », écrit « 1l2 ». | Quantité d'œuf et de sucre en grains pour la finition non précisée.\nSource carnet manuscrit : p.65 (20261216_203357.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "mona, brioche, anis, orange, citron, levain, four",
     "recipeYield": "4 à 5 monas",
+    "prepTime": "",
+    "cookTime": "25 à 30 min",
     "recipeIngredient": [
       "1 kg de farine",
       "1 sachet de vanille",
@@ -3034,20 +3202,21 @@
         "text": "Enfournez pendant à peu près 25 à 30 min, four à 200°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Avec 1 kg de farine tu fais 4 à 5 monas. | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-065.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-78",
     "name": "Tarte aux courgettes sans pâte",
-    "description": "Notes : Cette tarte se mange chaude ou froide.\nÀ vérifier : « 2 courgettes » et « 2 œufs » : chiffres ambigus (le 2 de ce carnet ressemble à « E » ou à 8), lecture 8 possible surtout pour les œufs. | « 30 g de parmesan » et « 80 g de semoule » : chiffres en partie masqués par une tache verte (lectures 30/38, 80/20 possibles). | « 1/2 c. à c. de muscade » : dénominateur peu net (1/2 ou 1/4). | « 20 cl d'eau » : premier chiffre ambigu (20 ou 80). | Durée de cuisson lue « 30 min » (lecture 50 min possible).\nSource carnet manuscrit : p.66 (20261216_203403.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "courgettes, tarte sans pâte, semoule, parmesan, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "30 min",
     "recipeIngredient": [
       "2 courgettes",
       "2 œufs",
@@ -3084,20 +3253,21 @@
         "text": "Verser la préparation dans un moule à quiche et faire cuire au four 30 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Cette tarte se mange chaude ou froide. | Température : 200°C (th. 6) | Appareil : Four",
+    "image": [
+      "images/page-066.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-79",
     "name": "Sablés de Noël",
-    "description": "À vérifier : Le nombre de blancs pour le décor n'est pas indiqué (vraisemblablement les 2 blancs restants des jaunes).\nSource carnet manuscrit : p.67 (20261216_203412.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, noël, biscuits, glaçage royal, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "Pour la pâte :",
       "2 jaunes d'œufs",
@@ -3132,20 +3302,21 @@
         "text": "Pour le décor : mélanger les blancs d'œufs + 200 g de sucre glace + colorant alimentaire."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-067.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-80",
     "name": "Navettes provençales",
-    "description": "Notes : Voir aussi autre recette de navettes en page 111 (Navettes).\nÀ vérifier : Durée de cuisson non indiquée (« les sortir quand ils sont légèrement dorés »). | Fin de la dernière ligne « légèrement dorées » écrite très serrée au bord droit.\nSource carnet manuscrit : p.68 (20261216_203423.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "navettes, provence, fleur d'oranger, huile d'olive, biscuits, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "500 g de farine",
       "200 g de sucre",
@@ -3171,20 +3342,21 @@
         "text": "Dorer avec le jaune d'œuf et enfourner à 180°C. Les sortir quand ils sont légèrement dorés."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Voir aussi autre recette de navettes en page 111 (Navettes). | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-068.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-81",
     "name": "Gâteau de semoule au chocolat",
-    "description": "À vérifier : Température du four non indiquée. | Ingrédients du glaçage au chocolat non précisés. | Beurre pour le moule non listé dans les ingrédients.\nSource carnet manuscrit : p.69 (20261216_203428.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "semoule, chocolat, amandes, four",
     "recipeYield": "4 personnes",
+    "prepTime": "",
+    "cookTime": "15 min environ",
     "recipeIngredient": [
       "8 carrés de chocolat à croquer",
       "2 œufs",
@@ -3215,20 +3387,21 @@
         "text": "Démoulez, glacez au chocolat et dégustez."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Appareil : Four",
+    "image": [
+      "images/page-069.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-82",
     "name": "Gaufres",
-    "description": "À vérifier : Aucune étape de préparation ni de cuisson sur la page. | « 1 c. à c. de citron » : jus ou zeste non précisé. | Type de levure (chimique ou boulangère) non précisé.\nSource carnet manuscrit : p.70 (20261216_203440.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "gaufres, bière, goûter",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de farine",
       "35 cl de bière",
@@ -3240,18 +3413,21 @@
       "1 sachet de levure"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-070.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-83",
     "name": "Poulet vallée d'Auge",
-    "description": "À vérifier : « 1 cm » lu sur « 1cm » en bout de ligne. | Dans « le poireau », le mot est partiellement raturé (lecture « poireau » conservée). | « plat creux bien chaud » : le mot « bien » semble barré ou surchargé, non repris. | « les œufs le jaune » écrit sur le manuscrit, compris comme « les jaunes d'œufs » (2 jaunes dans la liste de la page 71). | Durée de mijotage lue « 40 mn » (premier chiffre légèrement ambigu, 40 ou 10) ; seconde cuisson lue « 10 mn ».\nSource carnet manuscrit : p.71 (20261216_203450.jpg), p.72 (20261216_203505.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "poulet, calvados, cidre, champignons, crème, normandie, cocotte, normand",
     "recipeYield": "4 personnes",
+    "prepTime": "",
+    "cookTime": "40 min + 10 min",
     "recipeIngredient": [
       "1 poulet de grain de 1,5 kg (ou cuisses)",
       "2 échalotes",
@@ -3316,18 +3492,22 @@
         "text": "Pour servir, nappez le poulet de sauce et servez."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-071.jpg",
+      "images/page-072.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-84",
     "name": "Banana nut bread",
-    "description": "Notes : On peut remplacer les noix par des noix de pécan, des pistaches...\nÀ vérifier : Titre écrit « Banana nut Bread ». | Mots barrés non repris : « par » et « noix de » dans la phrase sur le remplacement des noix, et « Petite astuce si vous » avant « Tamisez ». | La vanille n'est pas mentionnée dans les étapes. | « dans le mélange de banane » : mot « banane » surchargé.\nSource carnet manuscrit : p.73 (20261216_203536.jpg), p.74 (20261216_203542.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "banane, noix, cake, four, goûter",
     "recipeYield": "4 personnes",
+    "prepTime": "",
+    "cookTime": "50 min à 1 h",
     "recipeIngredient": [
       "3 bananes très mûres",
       "2 œufs",
@@ -3375,20 +3555,22 @@
         "text": "Laissez refroidir le cake avant de le démouler."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "On peut remplacer les noix par des noix de pécan, des pistaches... | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-073.jpg",
+      "images/page-074.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-85",
     "name": "Pop cakes",
-    "description": "À vérifier : Titre « Recette Pop Cakes » presque effacé, lu au zoom. | « dans le bas du moule à ras bord » : lecture incertaine (« bas » pourrait être un autre mot), type de moule non précisé. | Aucune étape pour le montage et la décoration au chocolat blanc (bâtonnets, enrobage) : la recette s'arrête après la cuisson.\nSource carnet manuscrit : p.75 (20261216_203550.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "pop cakes, chocolat, goûter, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "90 g de beurre",
       "90 g de chocolat noir",
@@ -3421,20 +3603,21 @@
         "text": "Verser la pâte dans le bas du moule à ras bord. Enfourner et laisser cuire 15 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-075.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-86",
     "name": "Sauce pour thon",
-    "description": "À vérifier : Aucune quantité ni étape de préparation sur la page. | « Persyl » écrit pour persil.\nSource carnet manuscrit : p.76 (20261216_203603.jpg)",
-    "recipeCategory": [
-      "Sauces, Confitures & Bases"
-    ],
+    "recipeCategory": "Sauces, Confitures & Bases",
     "keywords": "sauce, thon, poisson, citron vert, herbes",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Huile d'olive",
       "Thym (beaucoup)",
@@ -3444,18 +3627,21 @@
       "Sel et poivre"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-076.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-87",
     "name": "Pizza Tony",
-    "description": "À vérifier : Titre écrit « Recette pizza Tony ». | Aucune étape pour la pâte (pétrissage, levée), ni pour la garniture et la cuisson (temps, température). | « 1/8 carré de levure » : fraction lue 1/8 (pourrait être 1/2). | Mention rouge « Faire des p...es de 350.400 g » : mot lu « pâtons » ou « pâtes » (lecture incertaine), 350 à 400 g. | « 50 g de sel » pour la sauce : quantité très élevée mais bien écrite ainsi, à vérifier (5 g ?).\nSource carnet manuscrit : p.77 (20261216_203610.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pizza, pâte à pizza, sauce tomate",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Pâte : 1 kg de farine type 55",
       "Pâte : 1/8 de carré de levure de boulanger",
@@ -3479,18 +3665,21 @@
         "text": "Sauce : il est préférable de tout mixer pour un mélange parfait."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-077.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-88",
     "name": "Focaccia",
-    "description": "À vérifier : Fin de la recette écrite en petit en bas de page, partiellement masquée par les anneaux. | « repos 20 mn » : chiffre surchargé (20 probable). | Un mot barré avant « 20 mn » dans « étaler l'émulsion ... 20 mn » (sans doute « pose » ou « repos ») : non repris, le sens de ces 20 min (repos) reste à confirmer. | « Dans le robot » : type de robot non précisé. | Huile et eau en grammes (15 g, 300 g, 30 g) comme sur le manuscrit.\nSource carnet manuscrit : p.78 (20261216_203614.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "focaccia, pain, huile d'olive, romarin, italien, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "500 g de farine",
       "10 g de levure de boulanger",
@@ -3536,20 +3725,21 @@
         "text": "Cuire à 200°C, 20 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-078.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-89",
     "name": "Pâtes aux légumes",
-    "description": "À vérifier : Titre écrit « Pâte aux légumes ». | « 10 g d'oignon » : quantité faible, lecture du chiffre à vérifier. | Sel et poivre utilisés dans les étapes mais absents de la liste.\nSource carnet manuscrit : p.79 (20261216_203620.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "pâtes, légumes, potiron, courgette, épinards, végétarien",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "3 min + 7 min",
     "recipeIngredient": [
       "350 g de pâtes",
       "100 g de potiron",
@@ -3574,18 +3764,21 @@
         "text": "Cuire les pâtes, ajouter les légumes et parsemer de persil."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-079.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-90",
     "name": "Risotto aux cèpes (Thermomix)",
-    "description": "À vérifier : Titre écrit « Risotto Cèpes (Thermomix) ». | Quantités de crème fraîche et de cèpes non précisées (« Cèpes ou .... » : autre champignon au choix). | « 320 g » de riz : chiffre surchargé, 320 probable. | Le sens inverse n'est pas mentionné pour les cuissons au Thermomix (non ajouté).\nSource carnet manuscrit : p.80 (20261216_203624.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "risotto, cèpes, champignons, riz, thermomix, parmesan",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "5 min + 20 min",
     "recipeIngredient": [
       "Crème fraîche",
       "40 g de parmesan",
@@ -3621,20 +3814,21 @@
         "text": "À la sonnerie, ajouter le parmesan et de la crème fraîche."
       }
     ],
-    "tool": [
-      "Thermomix"
+    "description": "Température : 100°C | Appareil : Thermomix",
+    "image": [
+      "images/page-080.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-91",
     "name": "Gaufres de Liège",
-    "description": "À vérifier : Titre écrit « Gaufre de Liège ». | Aucune étape de cuisson (gaufrier, temps) sur la page. | Quantité de sel illisible : texte effacé/bavé après « sel ». | « 75 g de cassonade » : premier chiffre légèrement ambigu (75 ou 95). | Encre bavée sur « levure » et « farine », lecture néanmoins sûre.\nSource carnet manuscrit : p.81 (20261216_203635.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "gaufres, liège, sucre perlé, brioche, goûter",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "20 cl de lait",
       "20 g de levure fraîche",
@@ -3663,18 +3857,21 @@
         "text": "Former des petites boules et laisser encore reposer 15 min."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-081.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-92",
     "name": "Sablés à la presse, biscuits chocolat",
-    "description": "Notes : Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement.\nÀ vérifier : Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé). | « 5 c. à c. » : un mot barré après « c. à c. » (illisible), le 5 est surchargé. | Dans la seconde version, un mot ou nombre barré après « beurre mou 1/2 sel » (non repris). | Aucun temps ni température de cuisson, ni façonnage à la presse indiqué.\nSource carnet manuscrit : p.82 (20261216_203640.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, chocolat, cacao, presse à biscuits, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "200 g de farine",
       "175 g de beurre mou demi-sel",
@@ -3692,18 +3889,21 @@
         "text": "Incorporer la farine petit à petit."
       }
     ],
-    "tool": []
+    "description": "Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement.",
+    "image": [
+      "images/page-082.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-93",
     "name": "Biscuit aux amandes (variante noix de coco)",
-    "description": "Notes : Variante indiquée dans le titre : noix de coco. Correction manuscrite sur la poudre d'amande : « 200 gr » barré et remplacé par « 125 gr ». Voir aussi la version dédiée noix de coco en page 106.\nSource carnet manuscrit : p.83 (20261216_203649.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "biscuits, amandes, noix de coco, kitchenaid, four, presse-biscuit",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "5 ou 10 min",
     "recipeIngredient": [
       "250 g de beurre pommade",
       "200 g de sucre",
@@ -3727,20 +3927,21 @@
         "text": "Les poser sur une plaque à l'aide du presse-biscuit, puis mettre au four 5 ou 10 min à 200°C. Surveiller."
       }
     ],
-    "tool": [
-      "KitchenAid"
+    "description": "Variante indiquée dans le titre : noix de coco. | Correction manuscrite sur la poudre d'amande : « 200 gr » barré et remplacé par « 125 gr ». | Voir aussi la version dédiée noix de coco en page 106. | Température : 200°C | Appareil : KitchenAid",
+    "image": [
+      "images/page-083.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-94",
     "name": "Macarons pistache chocolat ivoire cannelle",
-    "description": "Notes : QS = Quantité suffisante. Masse totale indiquée pour les coques : 1 020 g. Masse totale indiquée pour la ganache : 850 g. Cuisson au four ventilé, porte entrouverte.\nÀ vérifier : Poudre d'amandes écrite « 0.250 g » : erreur d'unité probable pour « 0,250 kg » (soit 250 g), cohérent avec la masse totale de 1 020 g. | La masse totale indiquée pour les coques (1 020 g) correspond à la somme des ingrédients sans les 70 g de pistaches ; la forme de la pistache (pâte ou poudre) n'est pas précisée. | Temps de croûtage non précisé (« Laisser croûter »). | Petite rature avant le mot « douille » et surcharge sur « papier ». | Caractères coupés et illisibles tout en bas de la photo. | Durée de repos au frais non précisée.\nSource carnet manuscrit : p.84 (20261216_203702.jpg), p.85 (20261216_203710.jpg), p.86 (20261216_203727.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "macarons, pistache, chocolat ivoire, chocolat blanc, cannelle, ganache, meringue italienne, amandes, four, couverture ivoire",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 min environ",
     "recipeIngredient": [
       "Coques macarons (1.) : 250 g de poudre d'amandes (écrit « 0.250 g »)",
       "Coques macarons (1.) : 250 g de sucre glace",
@@ -3805,20 +4006,23 @@
         "text": "Réserver au frais."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "QS = Quantité suffisante. | Masse totale indiquée pour les coques : 1 020 g. | Masse totale indiquée pour la ganache : 850 g. | Cuisson au four ventilé, porte entrouverte. | Température : 150°C | Appareil : Four",
+    "image": [
+      "images/page-084.jpg",
+      "images/page-085.jpg",
+      "images/page-086.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-95",
     "name": "Tarama",
-    "description": "À vérifier : Étapes très succinctes : il n'est pas précisé d'essorer le pain après trempage, de presser les citrons, d'éplucher les oignons et l'ail, ni de verser l'huile progressivement pour émulsionner. | Les quantités d'huile (1/2 L) et d'oignons (2 oignons, même « un peu moins ») paraissent élevées pour 200 g d'œufs de mulet ; à vérifier selon le goût.\nSource carnet manuscrit : p.86 (20261216_203727.jpg)",
-    "recipeCategory": [
-      "Entrées, Quiches & Tartes salées"
-    ],
+    "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "tarama, apéritif, œufs de mulet, mixeur, entrée",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "200 g d'œufs de mulets",
       "1/2 baguette (même rassie)",
@@ -3837,18 +4041,21 @@
         "text": "Mettre tous les ingrédients dans le mixeur."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-086.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-96",
     "name": "Pasteis de nata",
-    "description": "À vérifier : Erreur probable de recopie dans les ingrédients du sirop : il est écrit « 250 gr de sucre » et « 125 g de sucre » ; il s'agit très probablement de 125 g d'eau pour réaliser le sirop. | Il n'est pas précisé de retirer le bâton de cannelle et le zeste de citron, ni de laisser tiédir la préparation avant d'ajouter les 4 jaunes d'œufs. | Nombre de moules / pièces non précisé.\nSource carnet manuscrit : p.87 (20261216_203734.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "pasteis de nata, portugais, pâte feuilletée, cannelle, citron, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "3 min (sirop) + 17 min environ (four)",
     "recipeIngredient": [
       "Sirop : 250 g de sucre",
       "Sirop : 125 g de sucre [sic]",
@@ -3894,20 +4101,21 @@
         "text": "Une fois cuit, ajouter du sucre glace ou de la cannelle."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 250°C | Appareil : Four",
+    "image": [
+      "images/page-087.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-97",
     "name": "Soupe thaï au poulet",
-    "description": "À vérifier : Unité manquante pour « 2 sucre roux » (morceaux, c. à c. ou c. à s. ?) et quantité non précisée pour le gingembre frais râpé. | Les 2 tiges de citronnelle sont listées dans les ingrédients mais ne sont pas mentionnées dans les étapes. | Seule la moitié de la coriandre est utilisée à l'étape 1 ; l'ajout du reste en fin de cuisson ou au service n'est pas indiqué (une étape 3 commencée en bas a été rayée). | Surcharge sur le chiffre « 250 » (g de champignons de Paris) et rature sur « bouillir » remplacé par « mijoter ».\nSource carnet manuscrit : p.88 (20261216_203739.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "soupe, thaï, poulet, lait de coco, citronnelle, champignons, gingembre, coriandre",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "500 g poulet coupé en tranches fines saisies à la poêle",
       "50 cl lait de coco",
@@ -3931,18 +4139,21 @@
         "text": "2. Ajouter le sucre, le piment, sel, poivre, poulet et champignons. Faire mijoter 20 min."
       }
     ],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-088.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-98",
     "name": "Raviolis à la brousse",
-    "description": "À vérifier : Vitesse ou fonction du Thermomix non précisée (« mixer 3 min maxi »). | Quantité de cannelle ou de fleur d'oranger non précisée et contenance du « verre » (sucre, lait) non indiquée. | Façonnage des raviolis et temps de cuisson dans l'huile de friture non détaillés. | Une première ligne commencée (« Dans un saladier mettre la farine en fo... ») est barrée.\nSource carnet manuscrit : p.89 (20261216_203746.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "raviolis sucrés, brousse, friture, thermomix, cannelle, fleur d'oranger",
     "recipeYield": "",
+    "prepTime": "3 min (pâte au Thermomix)",
+    "cookTime": "",
     "recipeIngredient": [
       "Pâte : 500 g de farine",
       "Pâte : 100 g de sucre en poudre",
@@ -3976,20 +4187,21 @@
         "text": "Faire chauffer l'huile de friture. Préparer les raviolis puis les faire cuire et saupoudrer de sucre."
       }
     ],
-    "tool": [
-      "Thermomix"
+    "description": "Appareil : Thermomix",
+    "image": [
+      "images/page-089.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-99",
     "name": "Flan aux œufs",
-    "description": "Notes : Voir aussi autre version du Flan aux œufs en page 2 (Flan aux œufs).\nÀ vérifier : La réalisation du caramel (100 g de sucre + 30 g d'eau) et le nappage du moule ne sont pas décrits dans les étapes. | Abréviation ambiguë : « 1 g de vanille » (probablement 1 gousse de vanille, ou 1 g de vanille en poudre). | Cuisson au bain-marie non précisée. | Rature à gauche de « 6 œufs ».\nSource carnet manuscrit : p.90 (20261216_203751.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "flan, œufs, caramel, vanille, dessert, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "40 min",
     "recipeIngredient": [
       "100 g de sucre + 30 g d'eau (caramel)",
       "6 œufs",
@@ -4015,20 +4227,21 @@
         "text": "Cuire 40 min à 130°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Voir aussi autre version du Flan aux œufs en page 2 (Flan aux œufs). | Température : 130°C | Appareil : Four",
+    "image": [
+      "images/page-090.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-100",
     "name": "Flan lait de coco",
-    "description": "À vérifier : Contenance de la boîte de lait concentré sucré et cuisson au bain-marie ou non non précisées (détails mineurs).\nSource carnet manuscrit : p.90 (20261216_203751.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "flan, lait de coco, lait concentré sucré, dessert, four",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "45 min",
     "recipeIngredient": [
       "1 boîte de lait concentré sucré",
       "50 cl de lait de coco",
@@ -4045,20 +4258,21 @@
         "text": "Mettre au four à 200°C pendant 45 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-090.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-101",
     "name": "Fricot d'artichaux",
-    "description": "Notes : Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette.\nÀ vérifier : Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre). | Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé.\nSource carnet manuscrit : p.91 (20261216_203800.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "fricot, artichauts, petit salé, pommes de terre, cocotte, mijoté",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [],
     "recipeInstructions": [
       {
@@ -4082,18 +4296,21 @@
         "text": "Cuire en cocotte."
       }
     ],
-    "tool": []
+    "description": "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette.",
+    "image": [
+      "images/page-091.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-102",
     "name": "Poulet à l'indienne",
-    "description": "Notes : Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau.\nÀ vérifier : Quantité et découpe du poulet non précisées (« Poulet » sans poids ni nombre de morceaux). | L'eau (1/4 L) est mentionnée uniquement dans les étapes et non dans la liste des ingrédients. | La cuisson et l'assemblage de l'accompagnement (riz, amandes, raisins) ne sont pas décrits dans les étapes.\nSource carnet manuscrit : p.92 (20261216_203810.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "poulet, curry, indienne, banane, pomme, riz, amandes, raisins secs",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "env. 45 min",
     "recipeIngredient": [
       "Poulet [quantité non précisée]",
       "40 g beurre",
@@ -4138,18 +4355,21 @@
         "text": "Ajouter la crème, laisser bouillir et remettre le poulet."
       }
     ],
-    "tool": []
+    "description": "Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau.",
+    "image": [
+      "images/page-092.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-103",
     "name": "Muesli Maison",
-    "description": "Notes : Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque.\nÀ vérifier : Température écrite « 14°C » par étourderie pour la version barres de céréales (probablement 140°C comme indiqué deux lignes plus bas pour la version muesli). | Quantités non précisées pour les noix hachées, amandes, pépites et raisins.\nSource carnet manuscrit : p.93 (20261216_203820.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "muesli, barres de céréales, petit-déjeuner, avoine, miel",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15-20 min",
     "recipeIngredient": [
       "300 g flocons d'avoine",
       "4 c. à s. huile neutre",
@@ -4175,20 +4395,21 @@
         "text": "Laisser refroidir puis découper en morceaux. Ajouter pépites, raisins..."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque. | Température : 140°C | Appareil : Four",
+    "image": [
+      "images/page-093.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-104",
     "name": "Gâteau / Bouchées au citron",
-    "description": "Notes : Deux variantes de crème sont proposées côte à côte séparées par « ou ».\nÀ vérifier : La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème. | Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule. | Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu). | Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier.\nSource carnet manuscrit : p.94 (20261216_203825.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "citron, gâteau, bouchées, crème au citron",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 min (pâte seule)",
     "recipeIngredient": [
       "Pâte : 250 g (ou 200 g) farine",
       "Pâte : 75 g sucre",
@@ -4215,20 +4436,21 @@
         "text": "Puis mettre la crème [suite raturée : « et recuire »]."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Deux variantes de crème sont proposées côte à côte séparées par « ou ». | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-094.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-105",
     "name": "Croquant aux amandes (Gisèle)",
-    "description": "Notes : Recette attribuée à Gisèle. Voir aussi recette proche de croquants en page 5 (Croquants). Voir aussi recette proche de croquants aux amandes en page 9 (Croquettes aux amandes).\nÀ vérifier : Le façonnage avant la première cuisson (ex. boudins ou pâte étalée) n'est pas précisé. | La durée de la deuxième cuisson pour dorer après découpe n'est pas indiquée. | « 2 sachets de vanille » désigne probablement du sucre vanillé ; l'état du beurre (mou ou fondu) et des amandes (entières, émondées ou non) n'est pas précisé.\nSource carnet manuscrit : p.95 (20261216_203832.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "croquants, amandes, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min + repassage au four",
     "recipeIngredient": [
       "1 kg de farine",
       "450 g de sucre",
@@ -4252,20 +4474,21 @@
         "text": "Découper et repasser au four pour dorer."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Recette attribuée à Gisèle. | Voir aussi recette proche de croquants en page 5 (Croquants). Voir aussi recette proche de croquants aux amandes en page 9 (Croquettes aux amandes). | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/page-095.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-106",
     "name": "Soupe de Champagne",
-    "description": "À vérifier : Aucune étape de préparation ni consigne de service (ex. temps de macération ou service frais) n'est inscrite. | « 1 verre » devant la crème de pêche a été ajouté en surcharge dans la marge gauche, et la contenance du « verre » n'est pas précisée. | Proportions à vérifier : 5 litres de Blanc de Blanc pétillant pour 1 verre de crème de pêche et 1 verre d'Amaretto.\nSource carnet manuscrit : p.96 (20261216_203843.jpg)",
-    "recipeCategory": [
-      "Boissons"
-    ],
+    "recipeCategory": "Boissons",
     "keywords": "cocktail, apéritif, pétillant, pêche, amaretto",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 verre crème de pêche",
       "5 l de Blanc de Blanc pétillant",
@@ -4273,18 +4496,21 @@
       "Sucre liquide de canne selon goût"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-096.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-107",
     "name": "Meringue",
-    "description": "Notes : Voir aussi autre recette de meringue en page 20 (Meringue).\nÀ vérifier : Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.). | Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre).\nSource carnet manuscrit : p.97 (20261216_203852.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "meringue, meringue italienne, base",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "4 blancs d'œufs",
       "250 g de sucre",
@@ -4297,18 +4523,21 @@
         "text": "Cuire l'eau et le sucre à 117°C."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre recette de meringue en page 20 (Meringue). | Température : 117°C (sirop)",
+    "image": [
+      "images/page-097.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-108",
     "name": "Manti",
-    "description": "Notes : Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23.\nÀ vérifier : La quantité de beurre pour le plat et le dessus n'est pas précisée, ni la contenance des « verres » d'eau. | Durée de cuisson du bouillon à feu doux non précisée. | Matière grasse pour faire revenir l'oignon non mentionnée.\nSource carnet manuscrit : p.98 (20261216_203857.jpg), p.99 (20261216_203912.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "arménien, raviolis, bœuf, pâte maison, manti, bouillon, tomate",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "La pâte : 1 kg de farine",
       "La pâte : 3 œufs",
@@ -4362,20 +4591,22 @@
         "text": "Mettre un fond de bouillon dans les mantis et cuire encore 5 min au four."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23. | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-098.jpg",
+      "images/page-099.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-109",
     "name": "Gatas (biscuits roulés arméniens)",
-    "description": "À vérifier : Surcharge sur la quantité de farine pour la farce : chiffre corrigé qui semble indiquer « 150 g » (à confirmer). | La préparation de la farce et le mode de façonnage (étalage, garnissage, roulage, découpe, dorure à l'œuf) ne sont pas détaillés.\nSource carnet manuscrit : p.100 (20261216_203920.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "arménien, biscuits, roulés, cannelle",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "18-20 min",
     "recipeIngredient": [
       "Pâte : 1 œuf",
       "Pâte : 200 g de beurre mou",
@@ -4404,20 +4635,21 @@
         "text": "Façonner puis cuire 18 à 20 min à 180°C."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-100.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-110",
     "name": "Frangipane Thermomix",
-    "description": "Notes : Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21.\nÀ vérifier : Doute de lecture sur la durée de cuisson : « 4 mn » probable mais le chiffre est ambigu. | Quantité d'extrait d'amande amère non précisée et poids approximatif pour « 2 grosses poignées d'amandes entières ». | Durée du mixage final à vitesse 12 non indiquée (et l'ordre d'ajout des amandes / de l'extrait par rapport à « tous les ingrédients » est à clarifier). | Vitesse 12 surchargée à l'écriture (compatible TM21, mais à adapter si modèle plus récent plafonné à vitesse 10).\nSource carnet manuscrit : p.101 (20261216_203925.jpg)",
-    "recipeCategory": [
-      "Sauces, Confitures & Bases"
-    ],
+    "recipeCategory": "Sauces, Confitures & Bases",
     "keywords": "frangipane, amande, thermomix, garniture, galette",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "4 min",
     "recipeIngredient": [
       "Extrait d'amande amère",
       "2 grosses poignées d'amandes entières",
@@ -4438,20 +4670,21 @@
         "text": "Ajouter les amandes et l'extrait d'amande et mixer vitesse 12."
       }
     ],
-    "tool": [
-      "Thermomix"
+    "description": "Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21. | Température : 100°C | Appareil : Thermomix",
+    "image": [
+      "images/page-101.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-111",
     "name": "Crevettes sauté à l'ail",
-    "description": "À vérifier : Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement).\nSource carnet manuscrit : p.102 (20261216_203929.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "crevettes, ail, gingembre, sauce soja, miel, asiatique",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "50 g de miel",
       "30 ml de sauce soja",
@@ -4461,18 +4694,21 @@
       "2 càc d'huile d'olive"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-102.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-112",
     "name": "Cookies NY",
-    "description": "Notes : Voir aussi autre recette de cookies en page 57 (Cookies).\nÀ vérifier : Température du four, temps de cuisson et façonnage des cookies manquants. | Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés).\nSource carnet manuscrit : p.102 (20261216_203929.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "cookies, chocolat, goûter, biscuits",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "340 g de farine",
       "1 càc de levure chimique",
@@ -4490,18 +4726,21 @@
         "text": "Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."
       }
     ],
-    "tool": []
+    "description": "Voir aussi autre recette de cookies en page 57 (Cookies).",
+    "image": [
+      "images/page-102.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-113",
     "name": "Cheese Cake au Spéculos",
-    "description": "À vérifier : Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement). | Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés. | Type de biscuits non précisé (probablement des spéculoos).\nSource carnet manuscrit : p.103 (20261216_203933.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "cheesecake, spéculoos, mascarpone, saint-moret, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g de biscuits",
       "100 g de beurre",
@@ -4513,18 +4752,21 @@
       "Pot de crème spéculos"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-103.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-114",
     "name": "Tarte au Citron",
-    "description": "Notes : Fiche recette Zôdio (http://www.zodio.fr/recette). Suite de la fiche recette Zôdio de la page 28.\nÀ vérifier : Les champs Temps et Difficulté sont laissés vides sur la fiche imprimée. | Le zeste de citron mentionné dans les étapes (page 29) est absent de la liste des ingrédients. | Suite de la page 28 (les ingrédients sont listés sur la page 28). | Temps de repos au frais et durée de précuisson du fond de tarte à 160°C non précisés. | Étapes de montage final (garnissage, pochage et cuisson/coloration de la meringue) absentes. | Le zeste de citron est mentionné dans la préparation de la crème citron mais ne figure pas dans la liste d'ingrédients en page 28.\nSource carnet manuscrit : p.104 (20261216_203943.jpg), p.105 (20261216_203957.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "tarte, citron, meringue, pâte sucrée, zôdio",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "Pâte sucrée : 125 g de beurre",
       "Pâte sucrée : 115 g de sucre glace",
@@ -4553,20 +4795,22 @@
         "text": "Meringue française : Mettre les blancs d'œufs et le sucre dans un batteur et monter les blancs en neige jusqu'à obtention du bec d'oiseau."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Fiche recette Zôdio (http://www.zodio.fr/recette). | Suite de la fiche recette Zôdio de la page 28. | Température : 160°C | Appareil : Four",
+    "image": [
+      "images/page-104.jpg",
+      "images/page-105.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-115",
     "name": "Recettes biscuit noix de coco",
-    "description": "Notes : Voir aussi la version aux amandes (variante noix de coco) en page 83.\nSource carnet manuscrit : p.106 (20261216_204003.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "biscuits, noix de coco, kitchenaid, presse à biscuits, goûter",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "5 min",
     "recipeIngredient": [
       "250 g de beurre pommade",
       "200 g de sucre",
@@ -4590,20 +4834,21 @@
         "text": "Mettre dans la presse à biscuits puis cuire 5 min à 200°C."
       }
     ],
-    "tool": [
-      "KitchenAid"
+    "description": "Voir aussi la version aux amandes (variante noix de coco) en page 83. | Température : 200°C | Appareil : KitchenAid",
+    "image": [
+      "images/page-106.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-116",
     "name": "Donuts au four",
-    "description": "À vérifier : Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement). | Quantité de sucre glace non précisée.\nSource carnet manuscrit : p.107 (20261216_204009.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "donuts, four, goûter, cannelle, levure boulangère",
     "recipeYield": "18 donuts",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 œuf",
       "1 sachet de levure boulangère",
@@ -4617,20 +4862,21 @@
       "Sucre glace"
     ],
     "recipeInstructions": [],
-    "tool": [
-      "Four"
+    "description": "Appareil : Four",
+    "image": [
+      "images/page-107.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-117",
     "name": "Poulenta Douce mamy Gaby",
-    "description": "Notes : Recette de Mamy Gaby. Voir aussi autre version de la polenta douce en page 14 (Polenta douce).\nÀ vérifier : Non précisé s'il faut utiliser le jus ou le zeste du demi-citron. | Temps de cuisson de la semoule et matière grasse pour faire frire les tranches non indiqués. | Unité de « 8 sucres » non précisée (probablement 8 morceaux de sucre).\nSource carnet manuscrit : p.108 (20261216_204014.jpg)",
-    "recipeCategory": [
-      "Crèmes, Glaces & Desserts"
-    ],
+    "recipeCategory": "Crèmes, Glaces & Desserts",
     "keywords": "polenta, semoule, dessert, citron, frit, recette de famille",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 l de lait",
       "8 sucres",
@@ -4653,18 +4899,21 @@
         "text": "Plus tard (le lendemain), découper en tranches et faire frire."
       }
     ],
-    "tool": []
+    "description": "Recette de Mamy Gaby. | Voir aussi autre version de la polenta douce en page 14 (Polenta douce).",
+    "image": [
+      "images/page-108.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-118",
     "name": "Cheese cake nutella",
-    "description": "Notes : Décoration indiquée : Rocher Suchard et cacahuètes. Voir aussi la version quasi complète en page 115 (Cheese cake Nutella).\nÀ vérifier : Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement). | Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage. | Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml). | Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot). | Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella.\nSource carnet manuscrit : p.109 (20261216_204019.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "cheesecake, nutella, chocolat, sans cuisson, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "200 g de gaufrettes",
       "200 g de Nutella",
@@ -4677,18 +4926,21 @@
       "Déco : Rocher Suchard et cacahuètes"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "Décoration indiquée : Rocher Suchard et cacahuètes. | Voir aussi la version quasi complète en page 115 (Cheese cake Nutella).",
+    "image": [
+      "images/page-109.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-119",
     "name": "Recette pâte à modeler",
-    "description": "Notes : Recette non alimentaire (pâte à modeler).\nÀ vérifier : Une ligne est rayée après la première étape (« Diluer quelques gouttes ») et l'incorporation de l'eau ainsi que des colorants/peinture (listés dans les ingrédients) n'est pas mentionnée dans les étapes. | Répétition manuscrite en début de première étape (« Mélanger ds une casserole, mélanger... »).\nSource carnet manuscrit : p.110 (20261216_204033.jpg)",
-    "recipeCategory": [
-      "Autre"
-    ],
+    "recipeCategory": "Autre",
     "keywords": "pâte à modeler, non comestible, loisir créatif, enfants",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "1 tasse de farine",
       "1/2 tasse de sel fin",
@@ -4719,18 +4971,21 @@
         "text": "Laisser refroidir."
       }
     ],
-    "tool": []
+    "description": "Recette non alimentaire (pâte à modeler).",
+    "image": [
+      "images/page-110.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-120",
     "name": "Navettes",
-    "description": "Notes : Si la pâte est collante, ajouter un peu de farine. Voir aussi autre recette de navettes en page 68 (Navettes provençales).\nÀ vérifier : Fin de la dernière phrase légèrement incomplète : « enfourner de nouveau pendt 10 » (l'unité « min » n'est pas écrite). | Le façonnage initial en navette et la première entaille au milieu ne sont pas explicitement décrits avant la cuisson, bien qu'il soit demandé de « refaire l'empreinte avec le trait au milieu » après 10 min.\nSource carnet manuscrit : p.111 (20261216_204044.jpg)",
-    "recipeCategory": [
-      "Biscuits & Goûters"
-    ],
+    "recipeCategory": "Biscuits & Goûters",
     "keywords": "navettes, biscuits, fleur d'oranger, provence",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min (10 min + 10 min)",
     "recipeIngredient": [
       "375 g de farine",
       "1/2 paquet de levure chimique",
@@ -4770,20 +5025,21 @@
         "text": "Enfourner de nouveau pendant 10 [min]."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Si la pâte est collante, ajouter un peu de farine. | Voir aussi autre recette de navettes en page 68 (Navettes provençales). | Température : 220°C | Appareil : Four",
+    "image": [
+      "images/page-111.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-121",
     "name": "Pain au citron et graine de pavot pour 1 kg",
-    "description": "À vérifier : Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain). | Type de levure non précisé (probablement levure sèche de boulanger).\nSource carnet manuscrit : p.112 (20261216_204050.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pain, citron, pavot, machine à pain",
     "recipeYield": "1 pain de 1 kg",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "415 ml d'eau",
       "2 c. à s. d'huile",
@@ -4795,18 +5051,21 @@
       "1 1/2 c. à c. de levure"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-112.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-122",
     "name": "Gâteau au cacao",
-    "description": "À vérifier : Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain). | Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g).\nSource carnet manuscrit : p.112 (20261216_204050.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "gâteau, cacao, chocolat, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "80 ml de lait",
       "3 œufs",
@@ -4818,18 +5077,21 @@
       "95 g de cacao non sucré"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-112.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-123",
     "name": "Pâte à Pizza",
-    "description": "À vérifier : Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain). | Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza).\nSource carnet manuscrit : p.112 (20261216_204050.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pâte, pizza, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "290 ml d'eau",
       "2 c. à s. d'huile d'olive",
@@ -4837,18 +5099,21 @@
       "1/2 c. à c. de sel"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-112.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-124",
     "name": "Fougasse",
-    "description": "À vérifier : Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain). | Type de levure non précisé (probablement levure sèche de boulanger).\nSource carnet manuscrit : p.112 (20261216_204050.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "fougasse, pain, huile d'olive, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "250 g d'eau",
       "1 c. à s. d'huile d'olive",
@@ -4858,18 +5123,21 @@
       "1/2 c. à c. de levure"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-112.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-125",
     "name": "Pâte à pâtes",
-    "description": "À vérifier : Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain).\nSource carnet manuscrit : p.112 (20261216_204050.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pâte, pâtes fraîches, machine à pain",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "125 ml d'eau",
       "4 œufs",
@@ -4877,18 +5145,21 @@
       "1/2 c. à c. de sel"
     ],
     "recipeInstructions": [],
-    "tool": []
+    "description": "",
+    "image": [
+      "images/page-112.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-126",
     "name": "Pompe à l'huile",
-    "description": "Notes : Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche.\nSource carnet manuscrit : p.113 (20261216_204053.jpg)",
-    "recipeCategory": [
-      "Pâtes, Brioches & Pains"
-    ],
+    "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pompe à l'huile, provence, brioche, huile d'olive, fleur d'oranger, noël",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "15 à 20 min",
     "recipeIngredient": [
       "500 g de farine T55",
       "80 à 100 g de sucre (en poudre ou roux)",
@@ -4925,20 +5196,21 @@
         "text": "Badigeonner d'huile d'olive et cuire à 180°C pendant 15 à 20 min."
       }
     ],
-    "tool": [
-      "Four"
+    "description": "Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche. | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/page-113.jpg"
     ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-127",
     "name": "Poivrons Amandes",
-    "description": "Notes : Recette de Magali.\nÀ vérifier : Quantité de raisins secs non précisée. | L'huile d'olive utilisée dans la première étape n'est pas listée dans les ingrédients (quantité non précisée). | Les 2 gousses d'ail listées dans les ingrédients ne sont pas mentionnées dans les étapes de préparation. | Découpe des poivrons et temps de cuisson non précisés.\nSource carnet manuscrit : p.114 (20261216_204103.jpg)",
-    "recipeCategory": [
-      "Plats salés"
-    ],
+    "recipeCategory": "Plats salés",
     "keywords": "poivrons, amandes, raisins secs, sucré-salé, accompagnement",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "6 poivrons jaunes",
       "2 gousses d'ail",
@@ -4961,18 +5233,21 @@
         "text": "Tourner quelques instants puis ajouter le vinaigre et faire évaporer."
       }
     ],
-    "tool": []
+    "description": "Recette de Magali.",
+    "image": [
+      "images/page-114.jpg"
+    ]
   },
   {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "identifier": "r-128",
     "name": "Cheese cake Nutella",
-    "description": "Notes : Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche. Voir aussi la variante (liste d'ingrédients) en page 109.\nÀ vérifier : La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration). | Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients. | Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).\nSource carnet manuscrit : p.115 (20261216_204107.jpg)",
-    "recipeCategory": [
-      "Gâteaux & Pâtisseries"
-    ],
+    "recipeCategory": "Gâteaux & Pâtisseries",
     "keywords": "cheesecake, nutella, chocolat, sans cuisson, dessert",
     "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
     "recipeIngredient": [
       "200 g de gaufrettes chocolat",
       "200 g de Nutella",
@@ -5015,6 +5290,9 @@
         "text": "Glaçage : faire fondre 100 g de chocolat au lait avec 100 g de crème fraîche, laisser tiédir et verser sur le cheesecake."
       }
     ],
-    "tool": []
+    "description": "Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche. | Voir aussi la variante (liste d'ingrédients) en page 109.",
+    "image": [
+      "images/page-115.jpg"
+    ]
   }
 ]

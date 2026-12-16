@@ -1,0 +1,22 @@
+{
+  "title": "Carnet de Recettes de Myriam",
+  "short_title": "Recettes Myriam",
+  "subtitle": "",
+  "welcome_tip": "Touchez une recette pour cocher les ingrédients, voir la photo manuscrite ou la compléter en discutant.",
+  "search_placeholder": "Rechercher une recette, un ingrédient (chocolat, citron, thermomix)…",
+  "theme": "terracotta",
+  "font_scale": "normal",
+  "heading_style": "serif",
+  "colors": {
+    "bg": "#FAF6F0",
+    "surface": "#FFFFFF",
+    "surface_soft": "#F3ECE2",
+    "ink": "#2A211B",
+    "ink_muted": "#6E6055",
+    "border": "#E5DACB",
+    "accent": "#B8533A",
+    "accent_soft": "#F8E8E3"
+  },
+  "custom_css": "",
+  "assistant_name": "Assistant du Carnet"
+}

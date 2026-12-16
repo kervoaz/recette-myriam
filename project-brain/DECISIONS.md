@@ -106,7 +106,6 @@ Publier le dépôt sur le compte GitHub personnel `kervoaz` (`kervoaz/recette-my
 - URL publique permanente et HTTPS automatique.
 - Chaque `git push` sur `main`/`master` met le site à jour automatiquement en ~20 secondes.
 
-
 ---
 
 ## [ADR-006] Renumérotation des pages dans l'ordre chronologique des photos
@@ -123,3 +122,33 @@ Numéroter toutes les pages selon l'ordre des noms de fichiers (horodatage = ord
 ### 3. Conséquences & Impacts
 - Les numéros de page de la passe 1 ont changé (ex. ancienne p. 1 = p. 45).
 - Ajouter d'autres photos plus tard : relancer `prepare_images.py`, transcrire les pages `"processed": false` dans un nouveau `batch_NN.json`, puis `consolidate.py` et `build_site.py`.
+
+---
+
+## [ADR-007] Passage en PWA tout-en-un sur Vercel avec assistant conversationnel Gemini et source de vérité Git
+- **Date** : 2026-12-16
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+Myriam souhaite pouvoir relire, compléter et ajuster ses recettes ainsi que l'apparence du site en totale autonomie, sans aucune connaissance informatique, simplement en discutant (texte, dictée vocale ou envoi de photo depuis son téléphone). L'option *Custom Apps (MCP)* n'étant pas encore activée sur son compte Gemini personnel grand public, une intégration uniquement via l'application mobile Gemini native n'est pas utilisable immédiatement.
+
+### 2. Décision Prise
+Transformer le carnet en **Progressive Web App (PWA) tout-en-un hébergée sur Vercel** :
+- **Frontend (`docs/`)** : conservé en HTML/CSS/JS statique généré par `scripts/build_site.py` (reste 100 % compatible GitHub Pages et consultation hors-ligne via Service Worker `docs/sw.js` + `docs/manifest.webmanifest`), enrichi d'un panneau de discussion intégré (texte, dictée vocale, prise de photo) et d'une synchronisation temps réel via `GET /api/state`.
+- **Personnalisation du site (`data/site-config.json`)** : fichier JSON versionné pilotant le titre, le sous-titre, le message d'accueil, le thème de couleurs (palettes prédéfinies ou couleurs personnalisées), l'échelle typographique et du CSS personnalisé additionnel.
+- **Backend Serverless Vercel (`api/`)** :
+  - `GET /api/state` : lit en direct la dernière version de `data/recipes.json` et `data/site-config.json` sur GitHub (`kervoaz/recette-myriam`) pour refléter toute modification en ~2 secondes sur l'écran de Myriam sans attendre la fin d'un redéploiement statique.
+  - `POST /api/chat` : protégé par un code PIN (`EDIT_PIN` mémorisé sur l'appareil de Myriam), orchestre **Gemini (`gemini-2.5-flash`)** avec *Function Calling* (édition/ajout/suppression de recettes, ajout de photos de pages manquantes, personnalisation guidée ou CSS du site, et annulation du dernier changement `revert_last_change`) tout en respectant strictement `ADR-004` (zéro invention sans validation de Myriam). Chaque modification produit un **commit Git atomique** via l'API GitHub.
+  - `POST /api/mcp` : expose ces mêmes outils en MCP *Streamable HTTP* pour anticiper une connexion future directe depuis l'application Gemini lorsque *Custom Apps* sera disponible sur son compte.
+- **Automatisation GitHub (`.github/workflows/rebuild-site.yml`)** : régénère automatiquement `docs/index.html`, `data/mealie-export.json` et `a-verifier.md` à chaque commit touchant `data/` ou `scripts/`.
+
+### 3. Alternatives Rejetées
+- **MCP custom branché uniquement sur l'app mobile Gemini** : Rejeté à court terme car l'option *Custom Apps* n'est pas disponible sur le compte Google personnel de Myriam (gardé en bonus via `/api/mcp` pour plus tard).
+- **GitHub Pages + Cloudflare Worker séparé** : Rejeté au profit de Vercel tout-en-un pour éviter de maintenir deux plateformes distinctes, gérer du CORS inter-domaines et subir 30–60 s de latence de cache GitHub Pages après chaque modification.
+- **Base de données externe (Supabase / Firebase / KV)** : Rejetée afin de conserver 100 % des données versionnées, lisibles et réversibles en 1 clic dans le dépôt Git `kervoaz/recette-myriam`.
+
+### 4. Conséquences & Impacts
+- Autonomie totale pour Myriam depuis une icône d'application sur son téléphone (voix, texte, photo, bouton d'annulation).
+- Mise à jour visuelle quasi instantanée (~2 s) côté interface + persistance Git propre et traçable.
+- Coût d'infrastructure nul (Vercel Hobby + Google AI Studio + GitHub).

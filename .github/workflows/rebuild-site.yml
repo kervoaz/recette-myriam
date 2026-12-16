@@ -1,0 +1,50 @@
+name: Rebuild Static PWA & Exports
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "data/recipes.json"
+      - "data/site-config.json"
+      - "scripts/build_site.py"
+      - "scripts/sync_exports.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate site, manifest, Mealie export and checklist
+        run: |
+          python scripts/sync_exports.py
+          python scripts/build_site.py
+
+      - name: Commit updated build artifacts if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html docs/manifest.webmanifest data/mealie-export.json a-verifier.md
+          if git diff --staged --quiet; then
+            echo "No artifact changes to commit."
+          else
+            git commit -m "chore: régénération automatique du site et des exports [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
