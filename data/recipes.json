@@ -6358,5 +6358,61 @@
         "original_file": "20261216_204107.jpg"
       }
     ]
+  },
+  {
+    "id": "r-129",
+    "slug": "cheese-naan",
+    "title": "Cheese Naan",
+    "title_inferred": false,
+    "category": "Pâtes, Brioches & Pains",
+    "tags": [
+      "cheese naan",
+      "naan",
+      "pain",
+      "cuisine indienne",
+      "fromage"
+    ],
+    "appliance": "Casserole / Poêle",
+    "servings": "6 pièces",
+    "prep_time": "10 min",
+    "cook_time": "6 min",
+    "rest_time": "10 min",
+    "temperature": null,
+    "ingredients": [
+      "300 g de farine",
+      "1 yaourt nature",
+      "1 pincée de sel",
+      "5.5 g de levure chimique",
+      "1 cuillère à soupe d'huile",
+      "eau tiède",
+      "gruyère râpé"
+    ],
+    "steps": [
+      "Mélanger la farine avec le sel, la levure, l'huile et le yaourt.",
+      "Travailler la pâte et ajouter si besoin un peu d'eau tiède afin d'obtenir une pâte molle. Laisser reposer 10 minutes.",
+      "Séparer la pâte en 6 parts que l'on aplatit en forme de galette.",
+      "Parsemer généreusement de fromage râpé et redonner un ou deux tours à la pâte (c'est à dire la replier et la repasser au rouleau).",
+      "Cuire dans une poêle épaisse à revêtement anti-adhésif pendant 3 minutes de chaque côté jusqu'à ce que la galette soit bien gonflée.",
+      "Servir très chaud."
+    ],
+    "notes": [
+      "NDChef : Il est fréquent d'utiliser du fromage à tartiner de type Vache qui rit.",
+      "Alternative de cuisson au four : possible à forte température (230°C) pour faire gonfler rapidement."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Quantités d'eau tiède et de gruyère râpé non précisées dans la recette d'origine."
+    ],
+    "source_pages": [
+      {
+        "page": 116,
+        "image": "images/import-cheese-naan-mxqqeair.jpg",
+        "original_file": "import-cheese-naan-mxqqeair.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_url": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx",
+    "source_type": "web",
+    "source_title": "Marmiton"
   }
 ]
