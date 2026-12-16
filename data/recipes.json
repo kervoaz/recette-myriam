@@ -6384,7 +6384,7 @@
       "1 pincée de sel",
       "5.5 g de levure chimique",
       "1 cuillère à soupe d'huile",
-      "Eau tiède (selon consistance)",
+      "Eau tiède (au jugé selon la texture)",
       "6 portions de Vache qui rit (1 par naan)",
       "Gruyère râpé (1 petite poignée par naan)"
     ],
@@ -6400,10 +6400,8 @@
       "NDChef : Il est fréquent d'utiliser du fromage à tartiner de type Vache qui rit.",
       "Alternative de cuisson au four : possible à forte température (230°C) pour faire gonfler rapidement."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Quantité d'eau tiède : préciser si tu as un volume habituel ou si on laisse 'au jugé'."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 116,
