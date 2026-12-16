@@ -152,3 +152,29 @@ Transformer le carnet en **Progressive Web App (PWA) tout-en-un hébergée sur V
 - Autonomie totale pour Myriam depuis une icône d'application sur son téléphone (voix, texte, photo, bouton d'annulation).
 - Mise à jour visuelle quasi instantanée (~2 s) côté interface + persistance Git propre et traçable.
 - Coût d'infrastructure nul (Vercel Hobby + Google AI Studio + GitHub).
+
+---
+
+## [ADR-008] Import multimodal de recettes depuis photos multiples et liens URL (texte, image, PDF, vidéo)
+- **Date** : 2026-12-16
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+Myriam souhaite pouvoir enrichir son carnet non seulement à partir de fiches manuscrites, mais aussi en photographiant une recette (livre, magazine, capture d'écran sur 1 à 4 pages) ou en collant/partageant un lien URL pointant vers une page web (site de cuisine, blog), une image/infographie, un PDF ou une vidéo (YouTube, Shorts, TikTok, Instagram Reel, vidéo directe).
+
+### 2. Décision Prise
+1. **Extracteur multimodal sans binaire natif (`api/_lib/url_importer.js`)** compatible Vercel Serverless :
+   - Validation anti-SSRF stricte (DNS + blocage IP privées/locales/metadata, redirections contrôlées).
+   - **Pages web / blogs** : extraction `schema.org/Recipe` (JSON-LD), balises OpenGraph, texte lisible nettoyé + image principale (pour lecture Vision si la recette est sur une infographie type Pinterest), avec repli automatique sur l'outil natif Gemini `url_context` si un site bloque le fetch HTTP direct.
+   - **Images & PDF directs** : transmission binaire à Gemini Vision (`inline_data`), avec sauvegarde optionnelle de l'image dans `docs/images/` uniquement si son poids reste léger (≤ 850 Ko) pour préserver la taille du dépôt Git (`ADR-003`).
+   - **Vidéos** : lecture vidéo + audio native par Gemini via `fileData` sur les URL YouTube / Shorts (combinée à la description écrite complète `oEmbed` + `shortDescription`), `inline_data` ou Gemini Files API resumable upload pour les flux vidéo directs, et extraction `oEmbed` / légende / stickers / flux publics pour TikTok et Instagram (avec consigne simple de capture d'écran si une publication privée exige une connexion).
+   - Respect strict d'`ADR-004` (**Zéro invention**) : toute quantité ou étape non dite/écrite dans la vidéo ou le lien est signalée dans `issues` avec un statut `a_verifier` ou `incomplete`.
+2. **Multi-photos & UX simplifiée (`docs/index.html`, `docs/manifest.webmanifest`)** :
+   - Sélection jusqu'à 4 photos compressées côté client (1600 px JPEG) avec aperçu multi-vignettes (`+ Page`).
+   - Bouton dédié **« Ajouter une recette »** en haut du site + tiroir rapide photo/lien dans l'assistant + `share_target` PWA permettant de partager un lien depuis n'importe quelle application mobile vers *Recettes Myriam*.
+   - Conservation de `source_url`, `source_type` et `source_title` sur la fiche recette (bouton *Voir la vidéo / recette d'origine* et export `orgURL` / `isBasedOn` vers Mealie).
+
+### 3. Alternatives Rejetées
+- **`yt-dlp` / `ffmpeg` côté serveur** : Rejeté car non portable dans les fonctions serverless Node.js Vercel Hobby et fragile face aux blocages IP data-center.
+- **Formulaire de saisie multi-champs séparé** : Rejeté conformément à `PROJECT.md` (zéro formulaire d'administration complexe, tout reste fluide et annulable en 1 clic via l'assistant).

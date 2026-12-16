@@ -12,17 +12,18 @@
 | Chemin | Rôle |
 | :--- | :--- |
 | `docs/index.html` | Application web / PWA générée (données initiales embarquées + synchro live `/api/state` + assistant Gemini intégré) |
-| `docs/manifest.webmanifest` | Manifeste PWA pour installation plein écran sur téléphone/tablette |
+| `docs/manifest.webmanifest` | Manifeste PWA pour installation plein écran + `share_target` pour partage direct de liens depuis le téléphone |
 | `docs/sw.js` | Service Worker PWA (consultation hors-ligne des recettes et photos, réseau-d'abord sur `/api/*`) |
 | `docs/icons/` | Icônes d'application PWA (SVG / PNG 192 & 512 + Apple Touch Icon) |
-| `docs/images/page-01.jpg` … `page-39.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées via le chat |
-| `data/recipes.json` | **Source de vérité des recettes** : les 43 recettes fusionnées, nettoyées, catégorisées et éditables via l'assistant |
+| `docs/images/page-001.jpg` … `page-115.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées/importées via le chat |
+| `data/recipes.json` | **Source de vérité des recettes** : les 128 recettes consolidées + nouvelles recettes importées (photo / URL texte, image, vidéo) |
 | `data/site-config.json` | **Source de vérité de l'apparence** : titre, sous-titre, message d'accueil, thème/couleurs, taille de texte et CSS personnalisé |
-| `data/mealie-export.json` | Export JSON-LD `schema.org/Recipe` prêt pour import dans Mealie |
-| `data/pages.json` / `data/batch_01..05.json` | Métadonnées des 39 pages et transcriptions OCR brutes de la passe initiale |
+| `data/mealie-export.json` | Export JSON-LD `schema.org/Recipe` (incluant `orgURL` / `isBasedOn`) prêt pour import dans Mealie |
+| `data/pages.json` / `data/batch_01..12.json` | Métadonnées des 115 pages et transcriptions OCR brutes |
 | `a-verifier.md` | Rapport markdown des recettes à vérifier / incomplètes (maintenu à jour automatiquement) |
 | `api/_lib/github.js` | Client GitHub API atomique (lecture, commits multi-fichiers via Git Data API, rollback du dernier commit assistant) |
-| `api/_lib/tools.js` | Définition et exécution des outils métier (recettes, photos, apparence du site, annulation) partagés entre Chat et MCP |
+| `api/_lib/url_importer.js` | Extracteur multimodal sécurisé (anti-SSRF) pour liens URL : pages web (`schema.org/Recipe` + texte + fallback `url_context`), images, PDF et vidéos (YouTube natif, TikTok, Instagram, vidéo directe) |
+| `api/_lib/tools.js` | Définition et exécution des 10 outils métier (recettes, multi-photos, import URL, apparence du site, annulation) partagés entre Chat et MCP |
 | `api/state.js` | `GET /api/state` : renvoie la dernière version de `recipes.json` + `site-config.json` en direct depuis GitHub |
 | `api/chat.js` | `POST /api/chat` : authentification par `EDIT_PIN` + boucle *Function Calling* Gemini (`gemini-2.5-flash`, texte & vision) |
 | `api/mcp.js` | `POST /api/mcp` : serveur MCP *Streamable HTTP* exposant les mêmes outils pour intégration future Gemini Custom Apps |

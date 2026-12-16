@@ -95,7 +95,10 @@ export default async function handler(req, res) {
 
     if (method === "tools/call") {
       const state = await loadRepoState();
-      const toolSession = createToolSession(state, null);
+      const toolSession = createToolSession(state, null, {
+        apiKey: process.env.GEMINI_API_KEY || "",
+        model: process.env.GEMINI_MODEL || "gemini-flash-latest",
+      });
       const output = await toolSession.executeTool(params.name, params.arguments || {});
       const commitInfo = await toolSession.flushCommitIfNeeded();
       return res.status(200).json({

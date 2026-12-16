@@ -1,4 +1,5 @@
 import { commitFilesAtomically, revertLastAssistantCommit } from "./github.js";
+import { extractRecipeFromUrl } from "./url_importer.js";
 
 export const THEME_PRESETS = {
   terracotta: {
@@ -81,6 +82,18 @@ export const THEME_PRESETS = {
   },
 };
 
+const CANONICAL_CATEGORIES = [
+  "Gâteaux & Pâtisseries",
+  "Biscuits & Goûters",
+  "Crèmes, Glaces & Desserts",
+  "Pâtes, Brioches & Pains",
+  "Entrées, Quiches & Tartes salées",
+  "Plats salés",
+  "Sauces, Confitures & Bases",
+  "Boissons",
+  "Autre",
+];
+
 function norm(str) {
   return String(str || "")
     .toLowerCase()
@@ -97,6 +110,42 @@ function slugify(str) {
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-+|-+$/g, "") || "recette"
   );
+}
+
+function normalizeCategory(rawCat, existingRecipes = []) {
+  if (!rawCat || !String(rawCat).trim()) return "Gâteaux & Pâtisseries";
+  const targetNorm = norm(rawCat);
+  const existingPool = [
+    ...CANONICAL_CATEGORIES,
+    ...existingRecipes.map((r) => r.category).filter(Boolean),
+  ];
+  const exact = existingPool.find((c) => norm(c) === targetNorm);
+  if (exact) return exact;
+  if (targetNorm.includes("gateau") || targetNorm.includes("cake") || targetNorm.includes("patisser")) {
+    return "Gâteaux & Pâtisseries";
+  }
+  if (targetNorm.includes("quiche") || targetNorm.includes("tarte sale") || targetNorm.includes("entree")) {
+    return "Entrées, Quiches & Tartes salées";
+  }
+  if (targetNorm.includes("plat") || targetNorm.includes("viande") || targetNorm.includes("poisson")) {
+    return "Plats salés";
+  }
+  if (targetNorm.includes("pain") || targetNorm.includes("brioche") || targetNorm.includes("pate")) {
+    return "Pâtes, Brioches & Pains";
+  }
+  if (targetNorm.includes("biscuit") || targetNorm.includes("gouter") || targetNorm.includes("cookie")) {
+    return "Biscuits & Goûters";
+  }
+  if (targetNorm.includes("creme") || targetNorm.includes("glace") || targetNorm.includes("dessert")) {
+    return "Crèmes, Glaces & Desserts";
+  }
+  if (targetNorm.includes("sauce") || targetNorm.includes("confiture") || targetNorm.includes("base")) {
+    return "Sauces, Confitures & Bases";
+  }
+  if (targetNorm.includes("boisson") || targetNorm.includes("cocktail") || targetNorm.includes("jus")) {
+    return "Boissons";
+  }
+  return String(rawCat).trim();
 }
 
 function findRecipe(recipes, query) {
@@ -135,7 +184,7 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
   {
     name: "get_recipe",
     description:
-      "Récupère tous les détails d'une recette (ingrédients, étapes, temps, température, notes, statut, points à vérifier et pages manuscrites).",
+      "Récupère tous les détails d'une recette (ingrédients, étapes, temps, température, notes, statut, points à vérifier, lien source et photos).",
     parameters: {
       type: "OBJECT",
       properties: {
@@ -163,6 +212,21 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
     },
   },
   {
+    name: "extract_recipe_from_url",
+    description:
+      "Lit et extrait fidèlement une recette depuis un lien internet (URL) : page web / blog / site de cuisine (texte), lien vers une image ou fiche PDF, ou lien vers une vidéo (YouTube, Shorts, TikTok, Instagram Reel, vidéo directe). À appeler dès que Myriam envoie un lien http:// ou https://.",
+    parameters: {
+      type: "OBJECT",
+      properties: {
+        url: {
+          type: "STRING",
+          description: "L'URL complète fournie par Myriam (http:// ou https://).",
+        },
+      },
+      required: ["url"],
+    },
+  },
+  {
     name: "update_recipe",
     description:
       "Modifie une recette existante selon les indications confirmées par Myriam. Ne fournis que les champs qui changent. Si tous les doutes sont levés et que la recette a ses ingrédients et étapes, passe status à 'complete' et issues à [].",
@@ -177,11 +241,11 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
         category: {
           type: "STRING",
           description:
-            "Catégorie (ex: 'Gâteaux & Cakes', 'Tartes & Tourtes', 'Biscuits & Goûters', 'Crèmes, Glaces & Desserts', 'Plats Salés', 'Pains, Brioches & Pâtes', 'Sauces & Bases').",
+            "Catégorie ('Gâteaux & Pâtisseries', 'Biscuits & Goûters', 'Crèmes, Glaces & Desserts', 'Pâtes, Brioches & Pains', 'Entrées, Quiches & Tartes salées', 'Plats salés', 'Sauces, Confitures & Bases', 'Boissons', 'Autre').",
         },
         appliance: {
           type: "STRING",
-          description: "Appareil principal (ex: 'Four', 'Thermomix', 'Casserole / Poêle', 'Sans cuisson' ou vide).",
+          description: "Appareil principal (ex: 'Four', 'Thermomix', 'Airfryer', 'KitchenAid', 'Machine à pain', 'Casserole / Poêle', 'Sans cuisson' ou vide).",
         },
         servings: { type: "STRING", description: "Portions / nombre de personnes (ex: '6 personnes', '12 pièces')." },
         prep_time: { type: "STRING", description: "Temps de préparation (ex: '15 min')." },
@@ -218,10 +282,27 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
           items: { type: "STRING" },
           description: "Liste des points restant à vérifier (mettre [] si la recette est complète).",
         },
+        source_url: {
+          type: "STRING",
+          description: "Lien URL d'origine si la recette provient d'un site, d'une image ou d'une vidéo en ligne.",
+        },
+        source_type: {
+          type: "STRING",
+          description: "Type de source : 'photo', 'web', 'image', 'video' ou 'pdf'.",
+        },
+        source_title: {
+          type: "STRING",
+          description: "Nom court de la source (ex: 'Vidéo YouTube', 'Marmiton').",
+        },
         attach_uploaded_photo: {
           type: "BOOLEAN",
           description:
-            "Mettre à true si Myriam vient d'envoyer une photo dans ce message (ex: verso manquant) à attacher à la fiche recette.",
+            "Mettre à true si Myriam vient d'envoyer une ou plusieurs photos dans ce message à attacher à la fiche recette.",
+        },
+        attach_source_image: {
+          type: "BOOLEAN",
+          description:
+            "Mettre à true après extract_recipe_from_url si une image extraite du lien peut être enregistrée sur la fiche.",
         },
         summary_of_change: {
           type: "STRING",
@@ -234,7 +315,7 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
   {
     name: "add_recipe",
     description:
-      "Ajoute une toute nouvelle recette dictée ou photographiée par Myriam dans le carnet.",
+      "Ajoute une toute nouvelle recette dans le carnet (dictée, photographiée ou importée depuis un lien texte / image / vidéo).",
     parameters: {
       type: "OBJECT",
       properties: {
@@ -242,7 +323,7 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
         category: {
           type: "STRING",
           description:
-            "Catégorie (ex: 'Gâteaux & Cakes', 'Tartes & Tourtes', 'Biscuits & Goûters', 'Crèmes, Glaces & Desserts', 'Plats Salés', 'Pains, Brioches & Pâtes').",
+            "Catégorie ('Gâteaux & Pâtisseries', 'Biscuits & Goûters', 'Crèmes, Glaces & Desserts', 'Pâtes, Brioches & Pains', 'Entrées, Quiches & Tartes salées', 'Plats salés', 'Sauces, Confitures & Bases', 'Boissons', 'Autre').",
         },
         appliance: { type: "STRING" },
         servings: { type: "STRING" },
@@ -259,9 +340,25 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
           description: "'complete' si tout y est, sinon 'a_verifier' ou 'incomplete'.",
         },
         issues: { type: "ARRAY", items: { type: "STRING" } },
+        source_url: {
+          type: "STRING",
+          description: "Lien URL d'origine si la recette a été importée depuis un site, une image ou une vidéo.",
+        },
+        source_type: {
+          type: "STRING",
+          description: "Type de source : 'photo', 'web', 'image', 'video' ou 'pdf'.",
+        },
+        source_title: {
+          type: "STRING",
+          description: "Nom court de la source (ex: 'Vidéo YouTube', 'Blog cuisine').",
+        },
         attach_uploaded_photo: {
           type: "BOOLEAN",
-          description: "Mettre à true si Myriam a envoyé une photo de cette recette à conserver sur la fiche.",
+          description: "Mettre à true si Myriam a envoyé une ou plusieurs photos de cette recette à conserver sur la fiche.",
+        },
+        attach_source_image: {
+          type: "BOOLEAN",
+          description: "Mettre à true pour attacher l'image récupérée depuis le lien URL (si disponible).",
         },
       },
       required: ["title", "category", "ingredients", "steps"],
@@ -348,11 +445,23 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
   },
 ];
 
+function normalizeUploadedImages(uploadedInput) {
+  if (!uploadedInput) return [];
+  const arr = Array.isArray(uploadedInput) ? uploadedInput : [uploadedInput];
+  return arr
+    .filter((img) => img && typeof img.dataBase64 === "string" && img.dataBase64.length > 0)
+    .map((img) => ({
+      mimeType: img.mimeType || "image/jpeg",
+      dataBase64: img.dataBase64,
+    }));
+}
+
 /**
  * Create a mutable execution session so multiple tool calls in a single chat turn
  * accumulate cleanly and produce at most ONE atomic Git commit.
  */
-export function createToolSession(initialState, uploadedImage = null) {
+export function createToolSession(initialState, uploadedInput = null, options = {}) {
+  const uploadedImages = normalizeUploadedImages(uploadedInput);
   const session = {
     recipes: structuredClone(initialState.recipes || []),
     siteConfig: structuredClone(initialState.siteConfig || {}),
@@ -362,31 +471,56 @@ export function createToolSession(initialState, uploadedImage = null) {
     summaries: [],
     focusRecipeSlug: null,
     revertedResult: null,
-    uploadedImage, // { mimeType, dataBase64 } | null
+    uploadedImages, // Array<{ mimeType, dataBase64 }>
+    lastFetchedSource: null, // { url, type, title, image }
+    apiKey: options.apiKey || process.env.GEMINI_API_KEY || "",
+    model: options.model || process.env.GEMINI_MODEL || "gemini-flash-latest",
   };
 
-  function attachPhotoIfRequested(recipeObj) {
-    if (!session.uploadedImage || !session.uploadedImage.dataBase64) return null;
-    const ext = session.uploadedImage.mimeType?.includes("png") ? "png" : "jpg";
-    const fileName = `ajout-${recipeObj.slug}-${Date.now().toString(36)}.${ext}`;
-    const relImage = `images/${fileName}`;
-    session.extraFiles.push({
-      path: `docs/${relImage}`,
-      content: session.uploadedImage.dataBase64,
-      encoding: "base64",
-    });
-    const nextPageNum =
+  function nextImagePageNumber() {
+    return (
       Math.max(
         115,
         ...session.recipes.flatMap((r) => (r.source_pages || []).map((p) => Number(p.page) || 0))
-      ) + 1;
+      ) + 1
+    );
+  }
+
+  function extForMime(mimeType) {
+    const m = String(mimeType || "").toLowerCase();
+    if (m.includes("png")) return "png";
+    if (m.includes("webp")) return "webp";
+    return "jpg";
+  }
+
+  function attachBinaryImagesToRecipe(recipeObj, imagesToAttach, labelPrefix = "ajout") {
+    if (!Array.isArray(imagesToAttach) || imagesToAttach.length === 0) return [];
     recipeObj.source_pages = recipeObj.source_pages || [];
-    recipeObj.source_pages.push({
-      page: nextPageNum,
-      image: relImage,
-      original_file: fileName,
+    const attached = [];
+    const stamp = Date.now().toString(36);
+
+    imagesToAttach.forEach((img, idx) => {
+      if (!img || !img.dataBase64) return;
+      const ext = extForMime(img.mimeType);
+      const suffix = imagesToAttach.length > 1 ? `-${idx + 1}` : "";
+      const fileName = `${labelPrefix}-${recipeObj.slug}-${stamp}${suffix}.${ext}`;
+      const relImage = `images/${fileName}`;
+      session.extraFiles.push({
+        path: `docs/${relImage}`,
+        content: img.dataBase64,
+        encoding: "base64",
+      });
+      const pageNum = nextImagePageNumber();
+      recipeObj.source_pages.push({
+        page: pageNum,
+        image: relImage,
+        original_file: fileName,
+        kind: "imported",
+      });
+      attached.push(relImage);
     });
-    return relImage;
+
+    return attached;
   }
 
   async function executeTool(name, args = {}) {
@@ -427,6 +561,8 @@ export function createToolSession(initialState, uploadedImage = null) {
             issues_count: (r.issues || []).length,
             issues: r.issues || [],
             pages: (r.source_pages || []).map((p) => p.page),
+            source_url: r.source_url || null,
+            source_type: r.source_type || null,
           })),
         };
       }
@@ -459,6 +595,33 @@ export function createToolSession(initialState, uploadedImage = null) {
         };
       }
 
+      case "extract_recipe_from_url": {
+        const rawUrl = String(args.url || "").trim();
+        if (!rawUrl) {
+          return { error: "Aucun lien URL fourni." };
+        }
+        const res = await extractRecipeFromUrl(rawUrl, {
+          apiKey: session.apiKey,
+          model: session.model,
+        });
+        session.lastFetchedSource = {
+          url: res.source_url,
+          type: res.source_type,
+          title: res.source_title,
+          platform: res.source_platform || null,
+          image: res.fetchedImage || null,
+        };
+        return {
+          ok: Boolean(res.extracted_recipe?.found_recipe),
+          source_url: res.source_url,
+          source_type: res.source_type,
+          source_platform: res.source_platform || null,
+          source_title: res.source_title,
+          has_storable_image: Boolean(res.fetchedImage),
+          extracted_recipe: res.extracted_recipe,
+        };
+      }
+
       case "update_recipe": {
         const target = findRecipe(session.recipes, args.recipe);
         if (!target) {
@@ -468,14 +631,21 @@ export function createToolSession(initialState, uploadedImage = null) {
           target.title = args.title.trim();
           target.title_inferred = false;
         }
+        if (args.category !== undefined) {
+          target.category = args.category
+            ? normalizeCategory(args.category, session.recipes)
+            : target.category;
+        }
         const scalarFields = [
-          "category",
           "appliance",
           "servings",
           "prep_time",
           "cook_time",
           "rest_time",
           "temperature",
+          "source_url",
+          "source_type",
+          "source_title",
         ];
         for (const f of scalarFields) {
           if (args[f] !== undefined) {
@@ -496,9 +666,15 @@ export function createToolSession(initialState, uploadedImage = null) {
         if (Array.isArray(args.issues)) {
           target.issues = args.issues;
         }
-        let attachedPhoto = null;
-        if (args.attach_uploaded_photo) {
-          attachedPhoto = attachPhotoIfRequested(target);
+
+        const attachedPhotos = [];
+        if (args.attach_uploaded_photo && session.uploadedImages.length > 0) {
+          attachedPhotos.push(...attachBinaryImagesToRecipe(target, session.uploadedImages, "ajout"));
+        }
+        if (args.attach_source_image && session.lastFetchedSource?.image) {
+          attachedPhotos.push(
+            ...attachBinaryImagesToRecipe(target, [session.lastFetchedSource.image], "import")
+          );
         }
 
         session.recipesDirty = true;
@@ -507,7 +683,7 @@ export function createToolSession(initialState, uploadedImage = null) {
         return {
           ok: true,
           updated_recipe: target,
-          attached_photo: attachedPhoto,
+          attached_photos: attachedPhotos,
         };
       }
 
@@ -524,12 +700,21 @@ export function createToolSession(initialState, uploadedImage = null) {
           slug = `${baseSlug}-${n++}`;
         }
 
+        const resolvedSourceUrl =
+          args.source_url || session.lastFetchedSource?.url || null;
+        const resolvedSourceType =
+          args.source_type ||
+          session.lastFetchedSource?.type ||
+          (session.uploadedImages.length > 0 ? "photo" : null);
+        const resolvedSourceTitle =
+          args.source_title || session.lastFetchedSource?.title || null;
+
         const newRecipe = {
           id: newId,
           slug,
           title: args.title.trim(),
           title_inferred: false,
-          category: args.category || "Gâteaux & Cakes",
+          category: normalizeCategory(args.category, session.recipes),
           tags: Array.isArray(args.tags) ? args.tags : [],
           appliance: args.appliance || null,
           servings: args.servings || null,
@@ -543,10 +728,18 @@ export function createToolSession(initialState, uploadedImage = null) {
           status: args.status || "complete",
           issues: Array.isArray(args.issues) ? args.issues : [],
           source_pages: [],
+          ...(resolvedSourceUrl ? { source_url: resolvedSourceUrl } : {}),
+          ...(resolvedSourceType ? { source_type: resolvedSourceType } : {}),
+          ...(resolvedSourceTitle ? { source_title: resolvedSourceTitle } : {}),
         };
 
-        if (args.attach_uploaded_photo || session.uploadedImage) {
-          attachPhotoIfRequested(newRecipe);
+        if (args.attach_uploaded_photo || session.uploadedImages.length > 0) {
+          attachBinaryImagesToRecipe(newRecipe, session.uploadedImages, "ajout");
+        } else if (
+          (args.attach_source_image || session.lastFetchedSource?.type === "image") &&
+          session.lastFetchedSource?.image
+        ) {
+          attachBinaryImagesToRecipe(newRecipe, [session.lastFetchedSource.image], "import");
         }
 
         session.recipes.push(newRecipe);

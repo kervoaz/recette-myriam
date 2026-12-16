@@ -152,6 +152,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .header-actions {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
@@ -174,6 +175,34 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .btn-primary:hover {
       filter: brightness(0.95);
       transform: translateY(-1px);
+    }
+
+    .btn-secondary-pill {
+      border: 1.5px solid var(--accent);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 8.5px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-secondary-pill:hover {
+      background: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary-pill svg {
+      width: 17px;
+      height: 17px;
+      color: var(--accent);
+      flex-shrink: 0;
     }
 
     .btn-primary svg, .btn svg {
@@ -634,6 +663,40 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       max-width: 68ch;
     }
 
+    .source-link-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 14px;
+      margin-bottom: 20px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .source-link-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .source-link-card svg {
+      width: 17px;
+      height: 17px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .source-link-host {
+      font-weight: 400;
+      color: var(--ink-muted);
+      font-size: 0.84rem;
+    }
+
     .tags-row {
       display: flex;
       flex-wrap: wrap;
@@ -959,11 +1022,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       border-radius: 999px;
     }
 
+    .msg .chat-thumbs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
     .msg img.chat-thumb {
       display: block;
-      max-width: 190px;
+      max-width: 150px;
+      max-height: 150px;
+      object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 6px;
       border: 1px solid rgba(255, 255, 255, 0.3);
     }
 
@@ -992,6 +1063,130 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       background: var(--accent-soft);
     }
 
+    /* Quick Import Tray (Photo / URL) */
+    .import-tray {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+    }
+
+    .import-tray.visible {
+      display: flex;
+    }
+
+    .import-tray-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .import-tray-head strong {
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .import-tray-close {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 3px 6px;
+      border-radius: 6px;
+    }
+
+    .import-tray-close:hover {
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .import-photo-cta {
+      width: 100%;
+      border: 1.5px dashed var(--accent);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background-color 0.15s ease;
+    }
+
+    .import-photo-cta:hover {
+      background: var(--accent-soft);
+    }
+
+    .import-photo-cta svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .import-url-form {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .import-url-form input {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .import-url-form input::placeholder {
+      color: var(--ink-muted);
+      opacity: 0.88;
+    }
+
+    .import-url-form input:focus {
+      border-color: var(--accent);
+    }
+
+    .import-url-submit {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 9px 13px;
+      border-radius: 11px;
+      font-family: var(--font-body);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .import-url-submit:hover {
+      filter: brightness(0.95);
+    }
+
+    .import-tray-hint {
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
     .photo-preview-bar {
       display: none;
       align-items: center;
@@ -1007,18 +1202,62 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       display: flex;
     }
 
-    .photo-preview-thumb {
+    .photo-preview-list {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
-    .photo-preview-bar img {
-      width: 38px;
-      height: 38px;
+    .preview-item {
+      position: relative;
+      width: 44px;
+      height: 44px;
+    }
+
+    .preview-item img {
+      width: 44px;
+      height: 44px;
       object-fit: cover;
       border-radius: 8px;
       border: 1px solid var(--border);
+      display: block;
+    }
+
+    .preview-remove {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.82rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      box-shadow: var(--shadow);
+    }
+
+    .preview-add-more {
+      height: 44px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px dashed var(--accent);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .preview-add-more:hover {
+      background: var(--accent-soft);
     }
 
     .chat-composer {
@@ -1068,6 +1307,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       border-color: var(--accent);
     }
 
+    .composer-btn.active-tray {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     .composer-btn.recording {
       background: var(--err-bg);
       border-color: var(--err-ink);
@@ -1115,6 +1360,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div class="subtitle" id="headerStats"></div>
         </div>
         <div class="header-actions">
+          <button class="btn-secondary-pill" id="headerAddBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Ajouter une recette</span>
+          </button>
           <button class="btn-primary" id="headerChatBtn" type="button">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
@@ -1218,20 +1470,42 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       <div class="quick-prompts" id="quickPrompts"></div>
 
-      <div class="photo-preview-bar" id="photoPreviewBar">
-        <div class="photo-preview-thumb">
-          <span id="photoPreviewSlot"></span>
-          <span>Photo prête à envoyer</span>
+      <div class="import-tray" id="importTray">
+        <div class="import-tray-head">
+          <strong>Ajouter depuis une photo ou un lien</strong>
+          <button class="import-tray-close" type="button" id="closeImportTrayBtn">Fermer</button>
         </div>
-        <button class="btn" type="button" id="removePhotoBtn">Retirer</button>
-      </div>
-
-      <form class="chat-composer" id="chatForm">
-        <input type="file" id="photoInput" accept="image/*" style="display:none;" />
-        <button class="composer-btn" type="button" id="photoBtn" title="Prendre ou joindre une photo de recette" aria-label="Joindre une photo">
+        <button class="import-photo-cta" type="button" id="trayPhotoBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
             <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
             <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span>Prendre ou choisir des photos (1 à 4 pages)</span>
+        </button>
+        <form class="import-url-form" id="urlImportForm">
+          <input type="url" id="urlImportInput" placeholder="Coller un lien (site, photo ou vidéo)…" autocomplete="off" />
+          <button class="import-url-submit" type="submit">Importer</button>
+        </form>
+        <p class="import-tray-hint">Fonctionne avec les sites de cuisine, blogs, images, PDF et vidéos (YouTube, TikTok, Instagram…).</p>
+      </div>
+
+      <div class="photo-preview-bar" id="photoPreviewBar">
+        <div class="photo-preview-list" id="photoPreviewSlot"></div>
+        <button class="btn" type="button" id="removePhotoBtn">Tout retirer</button>
+      </div>
+
+      <form class="chat-composer" id="chatForm">
+        <input type="file" id="photoInput" accept="image/*" multiple style="display:none;" />
+        <button class="composer-btn" type="button" id="photoBtn" title="Prendre ou joindre une ou plusieurs photos" aria-label="Joindre une photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </button>
+        <button class="composer-btn" type="button" id="linkBtn" title="Importer depuis un lien (site, image ou vidéo)" aria-label="Importer depuis un lien">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
           </svg>
         </button>
         <button class="composer-btn" type="button" id="micBtn" title="Dicter à la voix" aria-label="Dicter à la voix">
@@ -1242,7 +1516,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <line x1="8" y1="23" x2="16" y2="23"></line>
           </svg>
         </button>
-        <textarea id="chatInput" rows="1" placeholder="Écris ou dicte ici…"></textarea>
+        <textarea id="chatInput" rows="1" placeholder="Écris, dicte ou colle un lien…"></textarea>
         <button class="composer-btn send" type="submit" id="sendBtn" title="Envoyer" aria-label="Envoyer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="22" y1="2" x2="11" y2="13"></line>
@@ -1265,6 +1539,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     const PIN_STORAGE_KEY = "myriam_carnet_pin_v1";
 
+    const MAX_PENDING_PHOTOS = 4;
+
     const state = {
       query: "",
       category: "all",
@@ -1274,9 +1550,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       activePhotoIdx: 0,
       chatOpen: false,
       chatBusy: false,
+      importTrayOpen: false,
       canUndo: false,
       pin: localStorage.getItem(PIN_STORAGE_KEY) || "",
-      pendingImage: null, // { mimeType, dataBase64, previewUrl }
+      pendingImages: [], // Array<{ mimeType, dataBase64, previewUrl }>
       history: []
     };
 
@@ -1309,6 +1586,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           r.title,
           r.category,
           r.appliance || "",
+          r.source_title || "",
+          r.source_type || "",
           r.tags.join(" "),
           r.ingredients.join(" "),
           r.steps.join(" "),
@@ -1461,9 +1740,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           .slice(0, 5)
           .join(" · ");
 
-        const pagesLabel = (r.source_pages && r.source_pages.length)
-          ? r.source_pages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ")
-          : "ajoutée";
+        const notebookPages = (r.source_pages || []).filter(p => p.kind !== "imported");
+        let pagesLabel = "ajoutée";
+        if (notebookPages.length) {
+          pagesLabel = notebookPages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ");
+        } else if (r.source_type === "video") {
+          pagesLabel = "vidéo";
+        } else if (r.source_type === "web" || r.source_type === "pdf") {
+          pagesLabel = "lien web";
+        } else if (r.source_type === "photo" || r.source_type === "image" || (r.source_pages && r.source_pages.length)) {
+          pagesLabel = "photo";
+        }
 
         return `
           <article class="card" data-slug="${esc(r.slug)}" tabindex="0">
@@ -1529,6 +1816,36 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       const hasPhotos = Array.isArray(r.source_pages) && r.source_pages.length > 0;
       const activePage = hasPhotos ? (r.source_pages[state.activePhotoIdx] || r.source_pages[0]) : null;
+      const allImportedPhotos = hasPhotos && r.source_pages.every(p => p.kind === "imported");
+
+      let sourceLinkHtml = "";
+      if (r.source_url) {
+        let hostLabel = "";
+        try {
+          hostLabel = new URL(r.source_url).hostname.replace(/^www\./, "");
+        } catch {
+          hostLabel = "";
+        }
+        const isVideo = r.source_type === "video";
+        const isImg = r.source_type === "image";
+        const ctaText = isVideo
+          ? "Voir la vidéo d'origine"
+          : isImg
+            ? "Voir l'image d'origine"
+            : "Voir la recette d'origine";
+        const iconSvg = isVideo
+          ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`
+          : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`;
+        sourceLinkHtml = `
+          <div>
+            <a class="source-link-card" href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">
+              ${iconSvg}
+              <span>${esc(ctaText)}</span>
+              ${hostLabel ? `<span class="source-link-host">· ${esc(hostLabel)}</span>` : ""}
+            </a>
+          </div>
+        `;
+      }
 
       const issuesHtml = (r.issues && r.issues.length) ? `
         <div class="issues-box ${r.status === "incomplete" ? "incomplete" : ""}">
@@ -1574,25 +1891,34 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       ` : "";
 
+      const pageTabLabel = (p, idx) => p.kind === "imported" ? `Photo ${idx + 1}` : `Page ${p.page}`;
+
       const photoTabs = (hasPhotos && r.source_pages.length > 1) ? `
         <div class="photo-tabs">
           ${r.source_pages.map((p, idx) => `
             <button class="pill ${idx === state.activePhotoIdx ? "active" : ""}" data-pidx="${idx}" type="button">
-              Page ${p.page}
+              ${esc(pageTabLabel(p, idx))}
             </button>
           `).join("")}
         </div>
       ` : "";
 
+      const photoHeading = allImportedPhotos
+        ? (r.source_pages.length > 1 ? "Photos de la recette" : "Photo de la recette")
+        : "Fiche manuscrite originale";
+      const activeCaption = activePage
+        ? (activePage.kind === "imported" ? `Photo ${state.activePhotoIdx + 1}` : `Page ${activePage.page}`)
+        : "";
+
       const photoPanelHtml = hasPhotos ? `
         <div class="photo-panel">
-          <h3 class="section-title">Fiche manuscrite originale</h3>
+          <h3 class="section-title">${esc(photoHeading)}</h3>
           ${photoTabs}
           <div class="photo-frame" id="photoFrame" title="Toucher pour agrandir">
-            <img src="${esc(activePage.image)}" alt="Photo originale page ${activePage.page}" />
+            <img src="${esc(activePage.image)}" alt="${esc(photoHeading)} — ${esc(activeCaption)}" />
           </div>
           <div class="photo-caption">
-            <span>Page ${activePage.page}</span>
+            <span>${esc(activeCaption)}</span>
             <span>Toucher l'image pour zoomer</span>
           </div>
         </div>
@@ -1622,6 +1948,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="modal-body ${hasPhotos ? "" : "single-col"}">
           <div>
             ${meta.length ? `<div class="meta-strip">${meta.map(([k, v]) => `<div class="meta-chip"><strong>${esc(k)} :</strong>${esc(v)}</div>`).join("")}</div>` : ""}
+            ${sourceLinkHtml}
             ${issuesHtml}
             ${ingHtml}
             ${stepsHtml}
@@ -1732,23 +2059,36 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         ? [
             { label: "Vérifier cette recette", prompt: `Quels sont les points à vérifier sur « ${state.activeRecipe.title} » ?` },
             { label: "Recette suivante à revoir", prompt: "Montre-moi la prochaine recette incomplète ou à vérifier." },
-            { label: "Changer le style du site", prompt: "Quels thèmes de couleurs ou ajustements peux-tu faire sur le site ?" }
+            { label: "Ajouter photo ou lien", action: "toggle_import" }
           ]
         : [
+            { label: "Photo ou lien (site / vidéo)", action: "toggle_import" },
             { label: "Revoir une recette à compléter", prompt: "On regarde ensemble la prochaine recette incomplète ?" },
-            { label: "Ajouter une recette", prompt: "Je voudrais ajouter une nouvelle recette dans le carnet." },
             { label: "Personnaliser le site", prompt: "Je voudrais changer les couleurs ou la présentation du site." }
           ];
 
       promptsEl.innerHTML = suggestions
-        .map(s => `<button type="button" class="quick-chip" data-prompt="${esc(s.prompt)}">${esc(s.label)}</button>`)
+        .map(s => `<button type="button" class="quick-chip" data-action="${esc(s.action || "")}" data-prompt="${esc(s.prompt || "")}">${esc(s.label)}</button>`)
         .join("");
 
       promptsEl.querySelectorAll(".quick-chip").forEach(btn => {
         btn.addEventListener("click", () => {
-          sendChatMessage(btn.dataset.prompt);
+          if (btn.dataset.action === "toggle_import") {
+            toggleImportTray(true);
+          } else if (btn.dataset.prompt) {
+            sendChatMessage(btn.dataset.prompt);
+          }
         });
       });
+    }
+
+    function toggleImportTray(forceState = null) {
+      state.importTrayOpen = typeof forceState === "boolean" ? forceState : !state.importTrayOpen;
+      document.getElementById("importTray").classList.toggle("visible", state.importTrayOpen);
+      document.getElementById("linkBtn").classList.toggle("active-tray", state.importTrayOpen);
+      if (state.importTrayOpen) {
+        setTimeout(() => document.getElementById("urlImportInput").focus(), 60);
+      }
     }
 
     function ensureWelcomeMessage() {
@@ -1757,22 +2097,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const ver = RECIPES.filter(r => r.status === "a_verifier").length;
       const greeting =
         `Bonjour Myriam ! Dis-moi simplement ce que tu veux faire :\n` +
+        `• ajouter une recette depuis une photo ou un lien (site de cuisine, photo ou vidéo YouTube / TikTok / Instagram),\n` +
         `• compléter ou corriger une recette (il reste ${inc} recettes incomplètes et ${ver} à vérifier),\n` +
-        `• envoyer la photo d'une page manquante,\n` +
         `• ou changer les couleurs, la taille d'écriture et le titre du site.`;
       appendMessageUI("assistant", greeting, false);
     }
 
-    function appendMessageUI(role, text, saveHistory = true, thumbUrl = null) {
+    function appendMessageUI(role, text, saveHistory = true, thumbUrls = null) {
       const box = document.getElementById("chatMessages");
       const div = document.createElement("div");
       div.className = `msg ${role}`;
-      if (thumbUrl) {
-        const img = document.createElement("img");
-        img.src = thumbUrl;
-        img.alt = "Photo jointe";
-        img.className = "chat-thumb";
-        div.appendChild(img);
+      const thumbs = Array.isArray(thumbUrls) ? thumbUrls : (thumbUrls ? [thumbUrls] : []);
+      if (thumbs.length) {
+        const row = document.createElement("div");
+        row.className = "chat-thumbs-row";
+        thumbs.forEach(url => {
+          const img = document.createElement("img");
+          img.src = url;
+          img.alt = "Photo jointe";
+          img.className = "chat-thumb";
+          row.appendChild(img);
+        });
+        div.appendChild(row);
       }
       if (text) {
         const span = document.createElement("span");
@@ -1783,7 +2129,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       box.scrollTop = box.scrollHeight;
 
       if (saveHistory && (role === "user" || role === "assistant")) {
-        state.history.push({ role, text, hasImage: Boolean(thumbUrl) });
+        state.history.push({ role, text, hasImage: thumbs.length > 0 });
       }
       return div;
     }
@@ -1798,11 +2144,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       }
     }
 
-    function openChat(autoPrompt = null) {
+    function openChat(autoPrompt = null, showImportTray = false) {
       state.chatOpen = true;
       document.getElementById("chatDrawer").classList.add("open");
       document.getElementById("chatFab").style.display = "none";
       refreshAuthGateUI();
+      if (showImportTray) {
+        if (state.pin) {
+          toggleImportTray(true);
+        } else {
+          state.pendingOpenImportTray = true;
+        }
+      }
       if (autoPrompt && state.pin) {
         sendChatMessage(autoPrompt);
       } else if (!state.pin) {
@@ -1821,30 +2174,47 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (state.chatBusy) return;
       const input = document.getElementById("chatInput");
       const text = (overrideText !== null ? overrideText : input.value).trim();
-      const imagePayload = state.pendingImage;
+      const imagesPayload = state.pendingImages.slice();
 
-      if (!text && !imagePayload) return;
+      if (!text && imagesPayload.length === 0) return;
 
       if (overrideText === null) {
         input.value = "";
         input.style.height = "auto";
       }
       clearPendingPhoto();
+      if (state.importTrayOpen) {
+        toggleImportTray(false);
+      }
 
       const priorHistory = state.history.slice(-16);
-      appendMessageUI("user", text, true, imagePayload ? imagePayload.previewUrl : null);
+      appendMessageUI(
+        "user",
+        text,
+        true,
+        imagesPayload.map(img => img.previewUrl)
+      );
 
       state.chatBusy = true;
       document.getElementById("sendBtn").disabled = true;
 
+      const hasUrl = /https?:\/\/\S+/i.test(text);
       const box = document.getElementById("chatMessages");
       const loader = document.createElement("div");
       loader.className = "msg assistant typing-status";
-      loader.textContent = "L'assistant réfléchit…";
+      loader.textContent = hasUrl
+        ? "Lecture du lien en cours (page, image ou vidéo)…"
+        : imagesPayload.length > 0
+          ? "Lecture de la photo en cours…"
+          : "L'assistant réfléchit…";
       box.appendChild(loader);
       box.scrollTop = box.scrollHeight;
 
       try {
+        const cleanImages = imagesPayload.map(img => ({
+          mimeType: img.mimeType,
+          dataBase64: img.dataBase64
+        }));
         const res = await fetch("/api/chat", {
           method: "POST",
           headers: {
@@ -1855,9 +2225,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             message: text,
             history: priorHistory,
             activeRecipeSlug: state.activeRecipe ? state.activeRecipe.slug : null,
-            image: imagePayload
-              ? { mimeType: imagePayload.mimeType, dataBase64: imagePayload.dataBase64 }
-              : null
+            images: cleanImages,
+            image: cleanImages[0] || null
           })
         });
 
@@ -1978,11 +2347,51 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       });
     }
 
+    function renderPendingPhotos() {
+      const slot = document.getElementById("photoPreviewSlot");
+      const bar = document.getElementById("photoPreviewBar");
+      slot.innerHTML = "";
+      if (state.pendingImages.length === 0) {
+        bar.classList.remove("visible");
+        return;
+      }
+      bar.classList.add("visible");
+
+      state.pendingImages.forEach((imgObj, idx) => {
+        const item = document.createElement("div");
+        item.className = "preview-item";
+        const thumb = document.createElement("img");
+        thumb.src = imgObj.previewUrl;
+        thumb.alt = `Photo ${idx + 1}`;
+        const rm = document.createElement("button");
+        rm.type = "button";
+        rm.className = "preview-remove";
+        rm.setAttribute("aria-label", `Retirer la photo ${idx + 1}`);
+        rm.textContent = "×";
+        rm.addEventListener("click", () => {
+          state.pendingImages.splice(idx, 1);
+          renderPendingPhotos();
+        });
+        item.appendChild(thumb);
+        item.appendChild(rm);
+        slot.appendChild(item);
+      });
+
+      if (state.pendingImages.length < MAX_PENDING_PHOTOS) {
+        const addBtn = document.createElement("button");
+        addBtn.type = "button";
+        addBtn.className = "preview-add-more";
+        addBtn.textContent = "+ Page";
+        addBtn.title = "Ajouter une autre photo (ex: verso ou page suivante)";
+        addBtn.addEventListener("click", () => document.getElementById("photoInput").click());
+        slot.appendChild(addBtn);
+      }
+    }
+
     function clearPendingPhoto() {
-      state.pendingImage = null;
+      state.pendingImages = [];
       document.getElementById("photoInput").value = "";
-      document.getElementById("photoPreviewSlot").innerHTML = "";
-      document.getElementById("photoPreviewBar").classList.remove("visible");
+      renderPendingPhotos();
     }
 
     /* ---------------- Voice Dictation (Web Speech API) ---------------- */
@@ -2081,31 +2490,57 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     document.getElementById("chatFab").addEventListener("click", () => openChat());
     document.getElementById("headerChatBtn").addEventListener("click", () => openChat());
+    document.getElementById("headerAddBtn").addEventListener("click", () => {
+      if (state.activeRecipe) closeModal();
+      openChat(null, true);
+    });
     document.getElementById("chatCloseBtn").addEventListener("click", () => closeChat());
     document.getElementById("undoBtn").addEventListener("click", () => handleUndo());
     document.getElementById("micBtn").addEventListener("click", () => toggleVoiceDictation());
+    document.getElementById("linkBtn").addEventListener("click", () => toggleImportTray());
+    document.getElementById("closeImportTrayBtn").addEventListener("click", () => toggleImportTray(false));
 
     document.getElementById("photoBtn").addEventListener("click", () => {
       document.getElementById("photoInput").click();
     });
+    document.getElementById("trayPhotoBtn").addEventListener("click", () => {
+      document.getElementById("photoInput").click();
+    });
 
     document.getElementById("photoInput").addEventListener("change", async (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      const remaining = MAX_PENDING_PHOTOS - state.pendingImages.length;
+      if (remaining <= 0) {
+        appendMessageUI("assistant", "Tu peux envoyer jusqu'à 4 photos à la fois.", false);
+        e.target.value = "";
+        return;
+      }
       try {
-        const compressed = await compressImageFile(file);
-        state.pendingImage = compressed;
-        const slot = document.getElementById("photoPreviewSlot");
-        slot.innerHTML = "";
-        const thumb = document.createElement("img");
-        thumb.src = compressed.previewUrl;
-        thumb.alt = "Aperçu photo";
-        slot.appendChild(thumb);
-        document.getElementById("photoPreviewBar").classList.add("visible");
+        for (const file of files.slice(0, remaining)) {
+          const compressed = await compressImageFile(file);
+          state.pendingImages.push(compressed);
+        }
+        e.target.value = "";
+        renderPendingPhotos();
+        if (state.importTrayOpen) toggleImportTray(false);
         document.getElementById("chatInput").focus();
       } catch {
         appendMessageUI("assistant", "Je n'ai pas réussi à lire cette photo, essaie avec une autre.", false);
       }
+    });
+
+    document.getElementById("urlImportForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const urlInput = document.getElementById("urlImportInput");
+      let raw = urlInput.value.trim();
+      if (!raw) return;
+      if (!/^https?:\/\//i.test(raw) && /^[\w.-]+\.[a-z]{2,}\//i.test(raw)) {
+        raw = "https://" + raw;
+      }
+      urlInput.value = "";
+      toggleImportTray(false);
+      sendChatMessage(`Ajoute la recette depuis ce lien : ${raw}`);
     });
 
     document.getElementById("removePhotoBtn").addEventListener("click", () => clearPendingPhoto());
@@ -2148,6 +2583,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           localStorage.setItem(PIN_STORAGE_KEY, candidate);
           document.getElementById("pinInput").value = "";
           refreshAuthGateUI();
+          if (state.pendingOpenImportTray) {
+            state.pendingOpenImportTray = false;
+            toggleImportTray(true);
+          }
           if (state.pendingAutoPrompt) {
             const p = state.pendingAutoPrompt;
             state.pendingAutoPrompt = null;
@@ -2193,6 +2632,29 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       openRecipeBySlug(location.hash.replace(/^#/, ""), false);
     }
 
+    // Handle Android/PWA Share Target (?share_url=...&share_text=...)
+    (function handleIncomingShare() {
+      if (!location.search) return;
+      const params = new URLSearchParams(location.search);
+      const sharedUrl = params.get("share_url") || "";
+      const sharedText = params.get("share_text") || "";
+      const sharedTitle = params.get("share_title") || "";
+      if (!sharedUrl && !sharedText && !sharedTitle) return;
+
+      const cleanPath = location.pathname + (location.hash || "");
+      history.replaceState(null, "", cleanPath);
+
+      const urlInText = (sharedUrl || sharedText).match(/https?:\/\/\S+/i)?.[0] || "";
+      if (urlInText) {
+        openChat(`Ajoute la recette depuis ce lien : ${urlInText}`);
+      } else {
+        const combined = [sharedTitle, sharedText].filter(Boolean).join(" — ").trim();
+        if (combined) {
+          openChat(`Ajoute cette recette dans le carnet :\n${combined}`);
+        }
+      }
+    })();
+
     syncLiveState();
 
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
@@ -2231,6 +2693,15 @@ def build_manifest(site_config: dict) -> dict:
         "orientation": "any",
         "background_color": colors.get("bg", "#FAF6F0"),
         "theme_color": colors.get("accent", "#B8533A"),
+        "share_target": {
+            "action": "./",
+            "method": "GET",
+            "params": {
+                "title": "share_title",
+                "text": "share_text",
+                "url": "share_url",
+            },
+        },
         "icons": [
             {
                 "src": "icons/icon-192.png",

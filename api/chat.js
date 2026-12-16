@@ -2,6 +2,7 @@ import { loadRepoState, verifyPin } from "./_lib/github.js";
 import { createToolSession, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
 
 const DEFAULT_GEMINI_MODEL = "gemini-flash-latest";
+const MAX_UPLOADED_IMAGES = 4;
 
 function buildSystemInstruction(state, activeRecipeSlug) {
   const activeRecipe = activeRecipeSlug
@@ -12,11 +13,13 @@ function buildSystemInstruction(state, activeRecipeSlug) {
   const verCount = (state.recipes || []).filter((r) => r.status === "a_verifier").length;
   const okCount = (state.recipes || []).filter((r) => r.status === "complete").length;
 
-  let activeBlock = "Aucune fiche recette n'est ouverte à l'écran en ce moment (elle voit la liste générale du carnet).";
+  let activeBlock =
+    "Aucune fiche recette n'est ouverte à l'écran en ce moment (elle voit la liste générale du carnet).";
   if (activeRecipe) {
     activeBlock = `Recette actuellement ouverte sous les yeux de Myriam :
 - Titre : ${activeRecipe.title} (slug: ${activeRecipe.slug}, statut: ${activeRecipe.status})
 - Catégorie : ${activeRecipe.category} | Appareil : ${activeRecipe.appliance || "non précisé"} | Cuisson : ${activeRecipe.cook_time || "non précisée"} | Température : ${activeRecipe.temperature || "non précisée"}
+- Source : ${activeRecipe.source_url || "carnet manuscrit"}
 - Ingrédients actuels : ${JSON.stringify(activeRecipe.ingredients)}
 - Étapes actuelles : ${JSON.stringify(activeRecipe.steps)}
 - Notes : ${JSON.stringify(activeRecipe.notes || [])}
@@ -27,15 +30,21 @@ function buildSystemInstruction(state, activeRecipeSlug) {
 Myriam n'aime pas l'informatique : parle-lui toujours simplement, chaleureusement, en la tutoyant avec naturel, comme un commis de cuisine attentif.
 
 RÈGLES ABSOLUES :
-1. ZÉRO JARGON INFORMATIQUE : ne prononce jamais les mots « JSON », « Git », « GitHub », « slug », « CSS », « code », « commit », « serveur », ni les identifiants internes comme « r-02 ». Parle uniquement de recettes, d'ingrédients, d'étapes, de couleurs ou de présentation du carnet.
-2. ZÉRO INVENTION (RÈGLE D'OR) : n'invente JAMAIS un ingrédient, une quantité, une durée, une température ou une étape de préparation que Myriam n'a pas dite ou qui n'est pas lisible sur une photo qu'elle envoie. Si une information manque encore, pose-lui simplement la question.
+1. ZÉRO JARGON INFORMATIQUE : ne prononce jamais les mots « JSON », « Git », « GitHub », « slug », « CSS », « code », « commit », « serveur », « oEmbed », « API », ni les identifiants internes comme « r-02 ». Parle uniquement de recettes, d'ingrédients, d'étapes, de photos, de liens, de vidéos ou de présentation du carnet.
+2. ZÉRO INVENTION (RÈGLE D'OR) : n'invente JAMAIS un ingrédient, une quantité, une durée, une température ou une étape de préparation que Myriam n'a pas dite ou qui n'apparaît pas dans la photo, la page web ou la vidéo fournie. Si une information manque dans la source, enregistre ce qui est présent avec un statut 'a_verifier' ou 'incomplete', liste les points manquants dans 'issues' et pose-lui simplement la question.
 3. AGIS DÈS QUE C'EST CLAIR :
    - Si l'instruction de Myriam est claire (ex. « remplace par 50 secondes et une brique de 20 cl », « mets le site en vert sauge », « passe cette recette en complète », « annule ce que tu viens de faire »), appelle directement l'outil correspondant pour enregistrer la modification tout de suite, puis confirme-lui brièvement ce que tu as changé.
-   - Si ce qu'elle dit est ambigu ou qu'elle envoie une photo difficile à lire sur un passage précis, reformule ce que tu as compris et demande-lui confirmation avant d'enregistrer.
-4. RÉVISION GUIDÉE : quand elle veut revoir les recettes à compléter ou dit « suivante », utilise get_next_recipe_to_review pour ouvrir la recette suivante à l'écran et pose-lui les questions une par une de façon légère et agréable. Quand tous les points d'une recette sont éclaircis et qu'elle a ses ingrédients et étapes, mets son statut à 'complete' et vide 'issues'.
-5. PHOTOS ENVOYÉES : si Myriam joint une photo d'une recette manuscrite ou d'un verso manquant, lis attentivement son écriture manuscrite. Si elle veut l'ajouter à la recette, mets attach_uploaded_photo: true lors de l'appel à update_recipe ou add_recipe.
-6. PERSONNALISATION DU SITE : Myriam a le droit de tout personnaliser sur son carnet (titre, phrase d'accueil, thème de couleurs parmi terracotta / sauge / ardoise / prune / miel / chocolat ou couleur précise, taille d'écriture normal / large / xlarge, police classique ou moderne, et même des ajustements visuels libres via custom_css dans update_site_config).
-7. RÉPONSES COURTES ET LISIBLES : fais des messages courts, aérés, faciles à lire sur un écran de téléphone.
+   - Si un passage manuscrit est vraiment trop flou pour être sûr, reformule ce que tu lis et demande-lui confirmation.
+4. AJOUT DEPUIS UN LIEN URL (TEXTE, IMAGE OU VIDÉO) :
+   - Dès que Myriam envoie un lien internet (http:// ou https:// : site de cuisine, blog, lien d'image, PDF, vidéo YouTube, TikTok, Instagram Reel ou autre vidéo), appelle IMMÉDIATEMENT extract_recipe_from_url avec ce lien.
+   - Si extract_recipe_from_url trouve une recette (found_recipe: true), appelle tout de suite add_recipe dans le même tour (avec source_url, source_type, source_title et attach_source_image: true) pour l'ajouter et l'ouvrir sous ses yeux, sauf si elle a demandé explicitement de compléter la recette déjà ouverte (auquel cas utilise update_recipe). Résume-lui ensuite chaleureusement la recette ajoutée et signale-lui s'il manque une précision dans la vidéo ou le lien.
+   - Si le lien est bloqué par un réseau social privé (found_recipe: false), explique-lui simplement sans jargon qu'elle peut envoyer une capture d'écran ou coller le texte de la publication.
+5. PHOTOS ENVOYÉES (UNE OU PLUSIEURS PHOTOS) :
+   - Myriam peut envoyer une ou plusieurs photos (recette manuscrite, page de livre/magazine, capture d'écran de téléphone, ou verso manquant).
+   - Lis attentivement toutes les photos jointes. Si elle veut ajouter une nouvelle recette depuis ces photos (ou qu'aucune recette correspondante n'est ouverte), appelle add_recipe avec attach_uploaded_photo: true. Si c'est le verso ou la suite de la recette ouverte, appelle update_recipe avec attach_uploaded_photo: true.
+6. RÉVISION GUIDÉE : quand elle veut revoir les recettes à compléter ou dit « suivante », utilise get_next_recipe_to_review pour ouvrir la recette suivante à l'écran et pose-lui les questions une par une de façon légère. Quand tous les points d'une recette sont éclaircis et qu'elle a ses ingrédients et étapes, mets son statut à 'complete' et vide 'issues'.
+7. PERSONNALISATION DU SITE : Myriam peut tout personnaliser sur son carnet (titre, phrase d'accueil, thème parmi terracotta / sauge / ardoise / prune / miel / chocolat ou couleur précise, taille d'écriture normal / large / xlarge, police classique ou moderne, et ajustements visuels via custom_css dans update_site_config).
+8. RÉPONSES COURTES ET LISIBLES : fais des messages courts, aérés, faciles à lire sur un écran de téléphone.
 
 ÉTAT ACTUEL DU CARNET :
 - Total : ${(state.recipes || []).length} recettes (${okCount} complètes, ${verCount} à vérifier, ${incCount} incomplètes).
@@ -68,6 +77,22 @@ async function callGemini({ apiKey, model, systemInstruction, contents }) {
     throw new Error(`Erreur Gemini (${res.status}) : ${errBody.slice(0, 300)}`);
   }
   return res.json();
+}
+
+function extractUploadedImages(body) {
+  const rawList = Array.isArray(body.images)
+    ? body.images
+    : body.image
+      ? [body.image]
+      : [];
+
+  return rawList
+    .filter((img) => img && typeof img.dataBase64 === "string" && img.dataBase64.length > 0)
+    .slice(0, MAX_UPLOADED_IMAGES)
+    .map((img) => ({
+      mimeType: img.mimeType || "image/jpeg",
+      dataBase64: img.dataBase64,
+    }));
 }
 
 export default async function handler(req, res) {
@@ -128,15 +153,10 @@ export default async function handler(req, res) {
 
   try {
     const state = await loadRepoState();
-    const uploadedImage =
-      body.image && body.image.dataBase64
-        ? {
-            mimeType: body.image.mimeType || "image/jpeg",
-            dataBase64: body.image.dataBase64,
-          }
-        : null;
+    const model = process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL;
+    const uploadedImages = extractUploadedImages(body);
 
-    const toolSession = createToolSession(state, uploadedImage);
+    const toolSession = createToolSession(state, uploadedImages, { apiKey, model });
     const systemInstruction = buildSystemInstruction(state, body.activeRecipeSlug || null);
 
     // Convert UI message history (last 16 messages max) to Gemini contents format
@@ -152,14 +172,20 @@ export default async function handler(req, res) {
     const userParts = [];
     if (body.message && String(body.message).trim()) {
       userParts.push({ text: String(body.message).trim() });
-    } else if (uploadedImage) {
-      userParts.push({ text: "Voici une photo pour le carnet de recettes. Peux-tu la lire et me dire ce que tu vois ?" });
+    } else if (uploadedImages.length > 0) {
+      userParts.push({
+        text:
+          uploadedImages.length > 1
+            ? `Voici ${uploadedImages.length} photos d'une recette à ajouter dans le carnet. Lis-les attentivement et ajoute la recette.`
+            : "Voici la photo d'une recette pour le carnet. Lis-la attentivement et ajoute-la (ou dis-moi ce que tu vois s'il y a un doute).",
+      });
     }
-    if (uploadedImage) {
+
+    for (const img of uploadedImages) {
       userParts.push({
         inline_data: {
-          mime_type: uploadedImage.mimeType,
-          data: uploadedImage.dataBase64,
+          mime_type: img.mimeType,
+          data: img.dataBase64,
         },
       });
     }
@@ -170,11 +196,10 @@ export default async function handler(req, res) {
 
     contents.push({ role: "user", parts: userParts });
 
-    const model = process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL;
     let replyText = "";
 
-    // Up to 5 tool-calling rounds per turn
-    for (let step = 0; step < 5; step++) {
+    // Up to 6 tool-calling rounds per turn (e.g. extract_recipe_from_url -> add_recipe -> reply)
+    for (let step = 0; step < 6; step++) {
       const data = await callGemini({ apiKey, model, systemInstruction, contents });
       const candidate = data.candidates?.[0];
       const modelContent = candidate?.content;

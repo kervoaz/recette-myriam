@@ -24,9 +24,12 @@ Lire dans l'ordre :
 3. `SESSIONS/CURRENT_HANDOFF.md`
 
 ### En cours de session
-- Consigner toute décision structurante dans `DECISIONS.md` (Décision + Alternatives rejetées).
+- **Règle générale de traçabilité** : consigner systématiquement dans `project-brain/` toutes les **décisions**, **choix** et **actions importantes** :
+  - Décisions structurantes et choix produit/techniques (avec alternatives rejetées) → `DECISIONS.md`.
+  - Nouveaux fichiers, routes API ou flux majeurs → `MAP.md`.
+  - Actions importantes réalisées (implémentations, tests, audits, builds, déploiements/pushs) → `SESSIONS/CURRENT_HANDOFF.md` et `STATUS.md`.
 - Ne **jamais inventer** d'ingrédient, quantité ou étape manquante lors d'une mise à jour de recette : toute correction doit venir de Myriam ou d'une relecture vérifiée de la photo originale.
-- Après modification de `data/recipes.json`, toujours régénérer le site statique via `python scripts/build_site.py`.
+- Après modification de `data/recipes.json` ou `scripts/build_site.py`, toujours régénérer le site statique via `python scripts/build_site.py` (et `python scripts/sync_exports.py` si nécessaire).
 
 ### Fin de session
 1. Mettre à jour `SESSIONS/CURRENT_HANDOFF.md`.

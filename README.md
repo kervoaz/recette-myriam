@@ -23,7 +23,8 @@ Application web progressive (**PWA**) du carnet de recettes manuscrites de Myria
 ## Ce que Myriam peut demander à l'assistant
 
 - **Compléter / corriger les recettes** : *« On passe en revue les recettes incomplètes ? »*, *« Sur la glace fraise, c'est 50 secondes et une brique de 20 cl, passe-la en complète »*.
-- **Envoyer une photo** : toucher l'icône appareil photo pour photographier un verso manquant ou une nouvelle fiche manuscrite.
+- **Ajouter une recette depuis une ou plusieurs photos** : toucher **Ajouter une recette** (ou l'icône appareil photo) pour photographier une fiche manuscrite, les pages d'un livre/magazine (jusqu'à 4 pages d'un coup) ou envoyer une capture d'écran.
+- **Importer depuis un lien URL (texte, image, PDF ou vidéo)** : coller un lien (site de cuisine type Marmiton/750g, blog, lien d'image, fiche PDF ou vidéo **YouTube / Shorts / TikTok / Instagram Reel**) — ou utiliser directement **Partager → Recettes Myriam** sur Android.
 - **Personnaliser le site** : *« Mets le site en vert sauge »* (thèmes `terracotta`, `sauge`, `ardoise`, `prune`, `miel`, `chocolat` ou couleurs sur mesure), *« Agrandis l'écriture »*, *« Change le titre en… »*.
 - **Annuler** : bouton **Annuler** en haut de la discussion (ou dire *« Annule ta dernière modification »*).
 

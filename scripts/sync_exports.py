@@ -6,40 +6,57 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 
 
+def format_recipe_origin(r: dict) -> str:
+    pages = r.get("source_pages") or []
+    notebook_pages = [p for p in pages if p.get("kind") != "imported"]
+    if notebook_pages:
+        return ", ".join(f"p.{p['page']:03d}" for p in notebook_pages)
+    stype = r.get("source_type") or ""
+    if stype == "video":
+        return "importée depuis une vidéo"
+    if stype in ("web", "pdf"):
+        return "importée depuis un lien web"
+    if stype in ("photo", "image") or pages:
+        return "ajoutée depuis une photo"
+    return "ajoutée via assistant"
+
+
 def build_mealie_export(recipes: list) -> list:
     mealie = []
     for r in recipes:
-        mealie.append(
-            {
-                "@context": "https://schema.org",
-                "@type": "Recipe",
-                "identifier": r["id"],
-                "name": r["title"],
-                "recipeCategory": r["category"],
-                "keywords": ", ".join(r.get("tags") or []),
-                "recipeYield": r.get("servings") or "",
-                "prepTime": r.get("prep_time") or "",
-                "cookTime": r.get("cook_time") or "",
-                "recipeIngredient": [
-                    i
-                    for i in (r.get("ingredients") or [])
-                    if not i.startswith("## ") and not i.startswith("—")
-                ],
-                "recipeInstructions": [
-                    {"@type": "HowToStep", "text": s} for s in (r.get("steps") or [])
-                ],
-                "description": " | ".join(
-                    (r.get("notes") or [])
-                    + (
-                        [f"Température : {r['temperature']}"]
-                        if r.get("temperature")
-                        else []
-                    )
-                    + ([f"Appareil : {r['appliance']}"] if r.get("appliance") else [])
-                ),
-                "image": [p["image"] for p in (r.get("source_pages") or [])],
-            }
-        )
+        entry = {
+            "@context": "https://schema.org",
+            "@type": "Recipe",
+            "identifier": r["id"],
+            "name": r["title"],
+            "recipeCategory": r["category"],
+            "keywords": ", ".join(r.get("tags") or []),
+            "recipeYield": r.get("servings") or "",
+            "prepTime": r.get("prep_time") or "",
+            "cookTime": r.get("cook_time") or "",
+            "recipeIngredient": [
+                i
+                for i in (r.get("ingredients") or [])
+                if not i.startswith("## ") and not i.startswith("—")
+            ],
+            "recipeInstructions": [
+                {"@type": "HowToStep", "text": s} for s in (r.get("steps") or [])
+            ],
+            "description": " | ".join(
+                (r.get("notes") or [])
+                + (
+                    [f"Température : {r['temperature']}"]
+                    if r.get("temperature")
+                    else []
+                )
+                + ([f"Appareil : {r['appliance']}"] if r.get("appliance") else [])
+            ),
+            "image": [p["image"] for p in (r.get("source_pages") or [])],
+        }
+        if r.get("source_url"):
+            entry["isBasedOn"] = r["source_url"]
+            entry["orgURL"] = r["source_url"]
+        mealie.append(entry)
     return mealie
 
 
@@ -62,9 +79,7 @@ def build_a_verifier_md(recipes: list) -> str:
         "",
     ]
     for r in incompletes:
-        pages_str = ", ".join(
-            f"p.{p['page']:03d}" for p in (r.get("source_pages") or [])
-        ) or "ajoutée via assistant"
+        pages_str = format_recipe_origin(r)
         lines.append(f"### [ ] {r['title']} ({pages_str}) — *{r['category']}*")
         for iss in r.get("issues") or []:
             lines.append(f"- {iss}")
@@ -79,9 +94,7 @@ def build_a_verifier_md(recipes: list) -> str:
         "",
     ]
     for r in a_verifier:
-        pages_str = ", ".join(
-            f"p.{p['page']:03d}" for p in (r.get("source_pages") or [])
-        ) or "ajoutée via assistant"
+        pages_str = format_recipe_origin(r)
         lines.append(f"### [ ] {r['title']} ({pages_str}) — *{r['category']}*")
         if r.get("title_inferred"):
             lines.append(

@@ -1,28 +1,29 @@
-# CURRENT HANDOFF — Session du 2026-12-16 (Passe 3 : PWA & Assistant Gemini sur 128 recettes)
+# CURRENT HANDOFF — Session du 2026-12-16 (Passe 4 : Import de recettes par Photo & Lien URL texte / image / vidéo)
 
 ## 1. Accompli dans cette session
-- **Cadrage & Architecture (`ADR-007`)** :
-  - Vérifié que l'option *Custom Apps (MCP)* n'est pas encore activée sur le compte Gemini personnel de Myriam.
-  - Retenu et implémenté une **vraie PWA tout-en-un sur Vercel** propulsée par l'API **Gemini (`gemini-2.5-flash`)** tout en conservant `kervoaz/recette-myriam` comme unique source de vérité (commits Git atomiques + endpoint `/api/mcp` déjà prêt pour l'avenir).
-- **Frontend PWA & Design (`docs/`, `scripts/build_site.py`, `data/site-config.json`)** :
-  - Ajout de `data/site-config.json` (titre, sous-titre, message d'accueil, 6 thèmes de couleurs prédéfinis + couleurs sur mesure, échelle typographique `normal`/`large`/`xlarge`, style de titres `serif`/`sans` et `custom_css`).
-  - Génération des icônes PWA (`docs/icons/`), `docs/manifest.webmanifest` et Service Worker hors-ligne (`docs/sw.js`).
-  - Intégration du tiroir de discussion dans `docs/index.html` : authentification par code PIN mémorisé, bouton direct *« Compléter cette recette en discutant »* sur les fiches à vérifier, dictée vocale (`fr-FR`), envoi de photo compressée automatiquement côté navigateur (max 1600 px JPEG), synchronisation live `/api/state` (~2 s) et bouton *« Annuler »*.
-  - Audit qualité UI (`impeccable detect`) passé avec **0 anomalie**.
-- **Backend Serverless Vercel (`api/`, `vercel.json`, `package.json`)** :
-  - `api/_lib/github.js` : lecture directe sans cache CDN, commits multi-fichiers atomiques via Git Data API et annulation sécurisée du dernier commit assistant (`revertLastAssistantCommit`).
-  - `api/_lib/tools.js` : 9 outils métier (`list_recipes`, `get_recipe`, `get_next_recipe_to_review`, `update_recipe`, `add_recipe`, `delete_recipe`, `get_site_config`, `update_site_config`, `revert_last_change`) avec support d'attachement des photos envoyées dans `docs/images/`.
-  - `api/state.js`, `api/chat.js` (consigne stricte zéro jargon & zéro invention `ADR-004`) et `api/mcp.js` (MCP Streamable HTTP).
-- **CI/CD & Outils (`rebuild-site.yml`, `sync_exports.py`, `dev_server.mjs`, `README.md`)** :
-  - Workflow `.github/workflows/rebuild-site.yml` maintenant `docs/index.html`, `docs/manifest.webmanifest`, `data/mealie-export.json` et `a-verifier.md` synchronisés à chaque commit.
-  - Serveur de développement local `scripts/dev_server.mjs` et tests d'intégration API/MCP validés.
+- **Extracteur multimodal d'URL (`api/_lib/url_importer.js`, `ADR-008`)** :
+  - Protection anti-SSRF complète (validation protocole, DNS, blocage IP privées/locales/cloud metadata, suivi limité de redirections).
+  - **Texte / Pages web / PDF** : extraction `schema.org/Recipe` (JSON-LD avec conversion des durées ISO 8601 en français), balises OpenGraph, nettoyage du texte HTML lisible, lecture native des fiches PDF, récupération de l'image principale pour lecture Vision (ex. infographies Pinterest) et fallback automatique via `url_context` Gemini si le site bloque le fetch direct.
+  - **Images en ligne** : analyse Vision directe + sauvegarde dans `docs/images/` si le poids est léger (≤ 850 Ko).
+  - **Vidéos en ligne** : analyse vidéo + audio native de Gemini sur **YouTube & Shorts** (`fileData`) enrichie du titre et de la description complète (`oEmbed` + `shortDescription`) ; `inline_data` ou Gemini Files API resumable upload pour les vidéos directes (`.mp4`/`.webm`/`.mov`) ; extraction `oEmbed` / légende / stickers / flux publics pour **TikTok** et **Instagram Reels**, avec message clair sans jargon si un post privé requiert une connexion.
+  - Politique stricte **Zéro invention (`ADR-004`)** conservée sur tous les imports.
+- **Outils & Backend (`api/_lib/tools.js`, `api/chat.js`, `api/mcp.js`)** :
+  - Ajout du 10e outil `extract_recipe_from_url` (exposé au chat et à `/api/mcp`).
+  - Support de **1 à 4 photos simultanées** (`body.images`, rétrocompatible `body.image`) pour photographier une recette sur plusieurs pages (recto/verso, livre, captures d'écran).
+  - Normalisation automatique des catégories existantes et stockage de `source_url`, `source_type` et `source_title` sur les recettes (+ export `orgURL` / `isBasedOn` dans `scripts/sync_exports.py`).
+- **Interface PWA (`scripts/build_site.py`, `docs/index.html`, `docs/manifest.webmanifest`, `docs/sw.js`)** :
+  - Bouton **« Ajouter une recette »** dans l'en-tête principal + tiroir d'import rapide (photos multiples avec bouton `+ Page`, champ de collage de lien URL) dans l'assistant.
+  - Déclaration `share_target` dans `manifest.webmanifest` permettant de partager directement un lien ou une vidéo depuis le téléphone vers *Recettes Myriam*.
+  - Affichage du bouton **Voir la vidéo / l'image / la recette d'origine** et distinction *Fiche manuscrite originale* vs *Photo(s) de la recette* sur la fiche détail.
+- **Actions importantes & vérifications** :
+  - Régénération complète des artefacts via `python scripts/sync_exports.py` et `python scripts/build_site.py` (`docs/index.html`, `docs/manifest.webmanifest`) + incrément du cache Service Worker (`docs/sw.js` → `v3`).
+  - Tests automatisés Node passés (protection anti-SSRF, durées ISO 8601, IDs YouTube/Shorts, parsing JSON-LD `schema.org/Recipe`, attachement multi-photos, normalisation de catégories et outil MCP `extract_recipe_from_url`).
+  - Audit qualité UI (`impeccable detect --json docs/index.html`) passé avec **0 anomalie**.
+  - Règle permanente ajoutée dans `project-brain/AGENTS.md` : consigner systématiquement les décisions, choix et actions importantes dans `project-brain/`.
+  - Commit et push de l'ensemble sur `origin/main` (`kervoaz/recette-myriam`).
 
 ---
 
-## 2. Prochaines étapes (Mise en ligne)
-1. Commiter et pousser la branche sur `main` (`kervoaz/recette-myriam`).
-2. Importer le dépôt `kervoaz/recette-myriam` sur **Vercel** et définir 3 variables d'environnement :
-   - `GEMINI_API_KEY` (Google AI Studio)
-   - `GITHUB_TOKEN` (Fine-grained PAT sur `kervoaz/recette-myriam` avec *Contents: Read and write*)
-   - `EDIT_PIN` (code secret pour Myriam)
-3. Ouvrir l'URL Vercel sur le téléphone de Myriam → *Ajouter à l'écran d'accueil* → saisir le code PIN une fois.
+## 2. Prochaines étapes
+1. Vérifier le déploiement Vercel automatique suite au push sur `main`.
+2. Tester depuis le téléphone de Myriam (bouton *Ajouter une recette*, photos multiples, collage d'un lien texte/image/vidéo ou menu *Partager → Recettes Myriam*).

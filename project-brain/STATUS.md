@@ -5,7 +5,7 @@
 ---
 
 ## 📌 Phase Actuelle
-**Jalon actuel** : Passe 3 terminée — Les **115 pages (128 recettes)** sont intégrées dans la nouvelle **PWA tout-en-un pour Vercel** avec assistant conversationnel **Gemini** intégré (`ADR-007`). Prêt à déployer sur Vercel et installer sur le téléphone de Myriam.  
+**Jalon actuel** : Passe 4 terminée — La PWA **Carnet de Recettes de Myriam** permet désormais d'**ajouter des recettes depuis 1 à 4 photos ou depuis un lien URL (page web/texte, image, PDF ou vidéo YouTube / Shorts / TikTok / Instagram)** ainsi que via le menu **Partager** du téléphone (`ADR-008`).  
 **Date de dernière mise à jour** : 2026-12-16
 
 ---
@@ -16,10 +16,11 @@
 3. [x] **Architecture PWA + Assistant Gemini (`ADR-007`)** :
    - Config dynamique du site (`data/site-config.json`), manifeste PWA (`docs/manifest.webmanifest`), icônes (`docs/icons/`) et Service Worker hors-ligne (`docs/sw.js`).
    - Backend serverless Vercel (`api/state.js`, `api/chat.js`, `api/mcp.js`) avec commits atomiques GitHub et bouton d'annulation en 1 clic.
-   - GitHub Action `.github/workflows/rebuild-site.yml` pour régénérer le site statique et les exports après chaque modification de Myriam.
-4. [ ] **Déploiement Vercel (3 min)** : importer `kervoaz/recette-myriam` dans Vercel et configurer `GEMINI_API_KEY`, `GITHUB_TOKEN` et `EDIT_PIN`.
-5. [ ] **Installation sur le téléphone de Myriam** : ajouter la PWA à l'écran d'accueil et saisir le code PIN une seule fois.
-6. [ ] **Relecture autonome par Myriam** des 39 recettes incomplètes et 73 à vérifier directement en discutant avec l'assistant.
+4. [x] **Import multimodal Photo & Lien URL (`ADR-008`)** :
+   - Extracteur sécurisé `api/_lib/url_importer.js` + outil `extract_recipe_from_url` (sites/blogs `schema.org/Recipe` + texte + fallback `url_context`, images, PDF, vidéos YouTube/TikTok/Instagram/MP4).
+   - Envoi multi-photos (jusqu'à 4 pages), bouton **Ajouter une recette** en en-tête, `share_target` PWA et lien cliquable vers la source d'origine sur les fiches.
+5. [x] **Publication sur `origin/main`** : commit et push sur `kervoaz/recette-myriam` (déclenche le déploiement automatique Vercel).
+6. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
 
 ---
 
