@@ -1,0 +1,11 @@
+# Photos originales brutes (lourdes et non redressées ; les versions web sont dans site/images/)
+Photos-1-001/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

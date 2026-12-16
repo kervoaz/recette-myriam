@@ -1,0 +1,314 @@
+[
+  {
+    "page": 1,
+    "original_file": "20261216_202845.jpg",
+    "image": "images/page-01.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 2,
+    "original_file": "20261216_202904.jpg",
+    "image": "images/page-02.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 3,
+    "original_file": "20261216_202911.jpg",
+    "image": "images/page-03.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 4,
+    "original_file": "20261216_202941.jpg",
+    "image": "images/page-04.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 5,
+    "original_file": "20261216_203117.jpg",
+    "image": "images/page-05.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 6,
+    "original_file": "20261216_203127.jpg",
+    "image": "images/page-06.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 7,
+    "original_file": "20261216_203649.jpg",
+    "image": "images/page-07.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 8,
+    "original_file": "20261216_203702.jpg",
+    "image": "images/page-08.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 9,
+    "original_file": "20261216_203710.jpg",
+    "image": "images/page-09.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 10,
+    "original_file": "20261216_203727.jpg",
+    "image": "images/page-10.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 11,
+    "original_file": "20261216_203734.jpg",
+    "image": "images/page-11.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 12,
+    "original_file": "20261216_203739.jpg",
+    "image": "images/page-12.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 13,
+    "original_file": "20261216_203746.jpg",
+    "image": "images/page-13.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 14,
+    "original_file": "20261216_203751.jpg",
+    "image": "images/page-14.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 15,
+    "original_file": "20261216_203800.jpg",
+    "image": "images/page-15.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 16,
+    "original_file": "20261216_203810.jpg",
+    "image": "images/page-16.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 3
+  },
+  {
+    "page": 17,
+    "original_file": "20261216_203820.jpg",
+    "image": "images/page-17.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 18,
+    "original_file": "20261216_203825.jpg",
+    "image": "images/page-18.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 19,
+    "original_file": "20261216_203832.jpg",
+    "image": "images/page-19.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 20,
+    "original_file": "20261216_203843.jpg",
+    "image": "images/page-20.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 21,
+    "original_file": "20261216_203852.jpg",
+    "image": "images/page-21.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 22,
+    "original_file": "20261216_203857.jpg",
+    "image": "images/page-22.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 23,
+    "original_file": "20261216_203912.jpg",
+    "image": "images/page-23.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 24,
+    "original_file": "20261216_203920.jpg",
+    "image": "images/page-24.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 25,
+    "original_file": "20261216_203925.jpg",
+    "image": "images/page-25.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 26,
+    "original_file": "20261216_203929.jpg",
+    "image": "images/page-26.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 27,
+    "original_file": "20261216_203933.jpg",
+    "image": "images/page-27.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 28,
+    "original_file": "20261216_203943.jpg",
+    "image": "images/page-28.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 29,
+    "original_file": "20261216_203957.jpg",
+    "image": "images/page-29.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 30,
+    "original_file": "20261216_204003.jpg",
+    "image": "images/page-30.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 31,
+    "original_file": "20261216_204009.jpg",
+    "image": "images/page-31.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 32,
+    "original_file": "20261216_204014.jpg",
+    "image": "images/page-32.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 33,
+    "original_file": "20261216_204019.jpg",
+    "image": "images/page-33.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 34,
+    "original_file": "20261216_204033.jpg",
+    "image": "images/page-34.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 35,
+    "original_file": "20261216_204044.jpg",
+    "image": "images/page-35.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 36,
+    "original_file": "20261216_204050.jpg",
+    "image": "images/page-36.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 37,
+    "original_file": "20261216_204053.jpg",
+    "image": "images/page-37.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 38,
+    "original_file": "20261216_204103.jpg",
+    "image": "images/page-38.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  },
+  {
+    "page": 39,
+    "original_file": "20261216_204107.jpg",
+    "image": "images/page-39.jpg",
+    "width": 1200,
+    "height": 1600,
+    "exif_orientation": 6
+  }
+]

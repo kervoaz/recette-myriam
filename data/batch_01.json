@@ -1,0 +1,439 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "image": "images/page-01.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "La page contient deux recettes distinctes.",
+      "recipes": [
+        {
+          "title": "Rochers coco",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Biscuits & Goûters",
+          "tags": [
+            "noix de coco",
+            "rochers",
+            "biscuits",
+            "four",
+            "sans farine"
+          ],
+          "appliance": "Four",
+          "servings": null,
+          "prep_time": null,
+          "cook_time": "15 min",
+          "rest_time": null,
+          "temperature": "180°C",
+          "ingredients": [
+            "200 g de sucre semoule",
+            "200 g de noix de coco",
+            "3 ou 4 blancs d'œufs"
+          ],
+          "steps": [
+            "Mélanger le sucre, la noix de coco et les blancs d'œufs non battus.",
+            "Déposer à la cuillère des petits tas de pâte que vous façonnez du bout des doigts.",
+            "Cuire au four 15 min à 180°C."
+          ],
+          "notes": [],
+          "status": "complete",
+          "issues": []
+        },
+        {
+          "title": "Glace fraise Thermomix",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Crèmes, Glaces & Desserts",
+          "tags": [
+            "glace",
+            "fraise",
+            "thermomix",
+            "dessert"
+          ],
+          "appliance": "Thermomix",
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": null,
+          "temperature": null,
+          "ingredients": [
+            "80 g de sucre glace",
+            "500 g de fraises congelées",
+            "1 brique de crème liquide ou semi-liquide"
+          ],
+          "steps": [
+            "Mixer le tout progressivement de vitesse 1 à vitesse 6 en aidant avec la spatule.",
+            "50 à 60 mn [sic], c'est prêt."
+          ],
+          "notes": [],
+          "status": "a_verifier",
+          "issues": [
+            "Durée écrite « 50 à 60 mn » : erreur manuscrite probable pour « 50 à 60 secondes » (durée habituelle au Thermomix pour une glace minute).",
+            "La contenance de la brique de crème liquide n'est pas précisée (ex. 20 cl).",
+            "Fin de ligne « en aidant » légèrement rognée au bord droit de la page."
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image": "images/page-02.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "Écriture violette du verso visible par transparence dans la moitié inférieure.",
+      "recipes": [
+        {
+          "title": "Oreillettes",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Biscuits & Goûters",
+          "tags": [
+            "oreillettes",
+            "beignets",
+            "fleur d'oranger",
+            "machine à pain"
+          ],
+          "appliance": "Machine à pain",
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": "2 h",
+          "temperature": null,
+          "ingredients": [
+            "500 g de farine",
+            "3 œufs",
+            "100 g de beurre",
+            "1 sachet de sucre vanillé",
+            "1 c. à s. de fleur d'oranger",
+            "1 petite pincée de sel",
+            "25 g de sucre"
+          ],
+          "steps": [
+            "Mélanger le tout dans la machine à pain.",
+            "Laisser reposer 2 h."
+          ],
+          "notes": [
+            "Ligne barrée dans les ingrédients : « 15 cl de crème fraîche »."
+          ],
+          "status": "incomplete",
+          "issues": [
+            "Recette incomplète : aucune instruction de façonnage ni de cuisson (friture, huile, saupoudrage de sucre) après les 2 h de repos.",
+            "Plusieurs quantités sont surchargées (probablement ajustées) : farine (« 500 g »), œufs (« 3 »), beurre (« 100 gr »).",
+            "Ingrédient barré : « 15 cl de crème fraîche ».",
+            "Le programme de la machine à pain (ex. programme pâte) n'est pas précisé."
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image": "images/page-03.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "Le haut de la page est coupé sur la photo ; seule la base d'une lettre bleue du titre est visible.",
+      "recipes": [
+        {
+          "title": "[Gâteau au chocolat]",
+          "title_inferred": true,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Gâteaux & Pâtisseries",
+          "tags": [
+            "gâteau",
+            "chocolat",
+            "chocolat noir",
+            "fondant",
+            "four"
+          ],
+          "appliance": "Four",
+          "servings": null,
+          "prep_time": null,
+          "cook_time": "20 min",
+          "rest_time": null,
+          "temperature": "180°C",
+          "ingredients": [
+            "6 œufs",
+            "125 g de beurre",
+            "250 g de chocolat noir",
+            "4 c. à s. de farine"
+          ],
+          "steps": [
+            "Faire fondre le beurre et le chocolat.",
+            "Battre les œufs (jaunes uniquement).",
+            "Monter les blancs en neige.",
+            "Mettre dans un saladier les œufs, le beurre et le chocolat fondu, la farine et les blancs.",
+            "Beurrer le plat et le fariner.",
+            "Mettre au four 20 min à 180°C."
+          ],
+          "notes": [],
+          "status": "a_verifier",
+          "issues": [
+            "Titre absent (coupé en haut de la photo ; seule la base d'une lettre est visible).",
+            "Aucun sucre n'est mentionné dans la liste des ingrédients (oubli possible ou recette sans sucre ajouté).",
+            "La température « 180° » est très pâle sur l'image et mérite confirmation."
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image": "images/page-04.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "La préparation s'interrompt en milieu de phrase en bas de page (« Ajoutez les »). La page 05 ne contient pas la suite.",
+      "recipes": [
+        {
+          "title": "Tajine de poulet aux amandes",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Plats salés",
+          "tags": [
+            "tajine",
+            "poulet",
+            "amandes",
+            "cocotte",
+            "épices",
+            "citron"
+          ],
+          "appliance": null,
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": null,
+          "temperature": null,
+          "ingredients": [
+            "1 poulet de 1,5 kg",
+            "1 bouquet de coriandre",
+            "1 c. à c. de gingembre en poudre",
+            "1 dose de safran en poudre",
+            "1 gousse d'ail",
+            "1/2 bouquet de persil",
+            "100 g d'amandes",
+            "4 c. à s. d'huile d'arachide",
+            "400 g d'oignons",
+            "Le jus d'1 citron",
+            "Sel, poivre"
+          ],
+          "steps": [
+            "Épluchez les oignons, coupez-les en rondelles.",
+            "Lavez et essorez les herbes.",
+            "Épluchez l'ail.",
+            "Faites revenir dans la cocotte les morceaux de poulet avec l'huile.",
+            "Ajoutez les [suite manquante]"
+          ],
+          "notes": [],
+          "status": "incomplete",
+          "issues": [
+            "Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite)."
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image": "images/page-05.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "",
+      "recipes": [
+        {
+          "title": "Cheese Cake au chocolat blanc",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Gâteaux & Pâtisseries",
+          "tags": [
+            "cheesecake",
+            "chocolat blanc",
+            "sans cuisson",
+            "orange",
+            "biscuits"
+          ],
+          "appliance": null,
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": "30 min + 1 nuit",
+          "temperature": null,
+          "ingredients": [
+            "32 biscuits Thé de LU",
+            "100 g de beurre",
+            "225 g de fromage frais",
+            "150 g de yaourt nature épais",
+            "45 g de sucre",
+            "Le jus d'une orange",
+            "1 blanc d'œuf",
+            "200 g de chocolat blanc"
+          ],
+          "steps": [
+            "Écraser les biscuits Thé avec le beurre fondu et les mettre dans un moule à tarte en les tassant, puis réserver au réfrigérateur pendant 1/2 h.",
+            "Mélanger le fromage, le yaourt, le sucre et le jus d'1 orange. Y incorporer le blanc d'œuf battu en neige.",
+            "Faire fondre le chocolat blanc et l'ajouter au mélange.",
+            "Verser la préparation sur la pâte en biscuit et laisser reposer une nuit au réfrigérateur."
+          ],
+          "notes": [],
+          "status": "complete",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image": "images/page-06.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "",
+      "recipes": [
+        {
+          "title": "Salade 7 étages de Martina",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Entrées, Quiches & Tartes salées",
+          "tags": [
+            "salade",
+            "salade composée",
+            "entrée",
+            "jambon",
+            "ananas",
+            "mayonnaise"
+          ],
+          "appliance": null,
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": null,
+          "temperature": null,
+          "ingredients": [
+            "1 boîte de maïs",
+            "2 branches de céleri",
+            "1 boîte d'ananas",
+            "4 œufs durs",
+            "250 g de jambon",
+            "2 poireaux",
+            "Mayonnaise (pour recouvrir)"
+          ],
+          "steps": [
+            "Recouvrir de mayonnaise."
+          ],
+          "notes": [],
+          "status": "a_verifier",
+          "issues": [
+            "Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés.",
+            "Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »)."
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image": "images/page-07.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "",
+      "recipes": [
+        {
+          "title": "Biscuit aux amandes (variante noix de coco)",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Biscuits & Goûters",
+          "tags": [
+            "biscuits",
+            "amandes",
+            "noix de coco",
+            "kitchenaid",
+            "four",
+            "presse-biscuit"
+          ],
+          "appliance": "KitchenAid",
+          "servings": null,
+          "prep_time": null,
+          "cook_time": "5 ou 10 min",
+          "rest_time": "1 nuit",
+          "temperature": "200°C",
+          "ingredients": [
+            "250 g de beurre pommade",
+            "200 g de sucre",
+            "1 sachet de sucre vanillé",
+            "2 œufs",
+            "400 g de farine",
+            "1 sachet de levure chimique",
+            "125 g de poudre d'amande"
+          ],
+          "steps": [
+            "Dans le KitchenAid, mettre le beurre puis incorporer les autres ingrédients dans l'ordre.",
+            "Filmer et laisser reposer une nuit.",
+            "Les poser sur une plaque à l'aide du presse-biscuit, puis mettre au four 5 ou 10 min à 200°C. Surveiller."
+          ],
+          "notes": [
+            "Variante indiquée dans le titre : noix de coco.",
+            "Correction manuscrite sur la poudre d'amande : « 200 gr » barré et remplacé par « 125 gr »."
+          ],
+          "status": "complete",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image": "images/page-08.jpg",
+      "orientation_ok": true,
+      "rotation_needed_cw": 0,
+      "notes_page": "Annotation en haut à gauche : « QS : Quantité suffisante ». Seules les listes d'ingrédients et les masses totales figurent sur la page.",
+      "recipes": [
+        {
+          "title": "Macarons pistache chocolat ivoire cannelle",
+          "title_inferred": false,
+          "continuation_of_previous": false,
+          "continues_on_next": false,
+          "category": "Gâteaux & Pâtisseries",
+          "tags": [
+            "macarons",
+            "pistache",
+            "chocolat ivoire",
+            "chocolat blanc",
+            "cannelle",
+            "ganache"
+          ],
+          "appliance": null,
+          "servings": null,
+          "prep_time": null,
+          "cook_time": null,
+          "rest_time": null,
+          "temperature": null,
+          "ingredients": [
+            "Coques macarons (1.) — 250 g de poudre d'amandes (écrit « 0.250 g »)",
+            "Coques macarons (1.) — 250 g de sucre glace",
+            "Coques macarons (1.) — 90 g de blancs d'œufs",
+            "Coques macarons (1.) — 70 g de pistaches",
+            "Coques macarons (2.) — 90 g de blancs d'œufs",
+            "Coques macarons (2.) — 250 g de sucre",
+            "Coques macarons (2.) — 90 g d'eau",
+            "Coques macarons (2.) — Colorant vert (QS)",
+            "Ganache ivoire cannelle — 200 g de crème liquide",
+            "Ganache ivoire cannelle — 150 g de beurre",
+            "Ganache ivoire cannelle — 500 g de couverture ivoire",
+            "Ganache ivoire cannelle — Cannelle en poudre (QS)"
+          ],
+          "steps": [],
+          "notes": [
+            "QS = Quantité suffisante.",
+            "Masse totale indiquée pour les coques : 1 020 g.",
+            "Masse totale indiquée pour la ganache : 850 g."
+          ],
+          "status": "incomplete",
+          "issues": [
+            "Aucune étape de préparation, de montage ni de cuisson (meringue italienne, macaronage, température et durée de cuisson, réalisation de la ganache) n'est présente sur la page.",
+            "Poudre d'amandes écrite « 0.250 g » : erreur d'unité probable pour « 0,250 kg » (soit 250 g), cohérent avec la masse totale de 1 020 g.",
+            "La masse totale indiquée pour les coques (1 020 g) correspond à la somme des ingrédients sans les 70 g de pistaches ; la forme de la pistache (pâte ou poudre) n'est pas précisée."
+          ]
+        }
+      ]
+    }
+  ]
+}

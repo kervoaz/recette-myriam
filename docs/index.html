@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carnet de Recettes de Myriam</title>
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --surface: #FFFFFF;
+      --surface-soft: #F3ECE2;
+      --ink: #2A211B;
+      --ink-muted: #6E6055;
+      --border: #E5DACB;
+      --accent: #B8533A;
+      --accent-soft: #F8E8E3;
+      --ok-bg: #E6F2EA;
+      --ok-ink: #24633B;
+      --warn-bg: #FDF1DF;
+      --warn-ink: #9A5B13;
+      --err-bg: #FCE7E6;
+      --err-ink: #A62F2A;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(42, 33, 27, 0.06);
+      --shadow-lg: 0 18px 44px rgba(42, 33, 27, 0.18);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(180deg, #F4ECE0 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 22px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .search-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1 1 300px;
+    }
+
+    .search-input-wrap svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    #searchInput {
+      width: 100%;
+      padding: 12px 38px 12px 42px;
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      font-size: 1rem;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    #searchInput:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    #clearSearch {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 1.2rem;
+      cursor: pointer;
+      padding: 4px 8px;
+      display: none;
+    }
+
+    select.filter-select {
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.92rem;
+      cursor: pointer;
+      outline: none;
+    }
+
+    select.filter-select:focus {
+      border-color: var(--accent);
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill:hover {
+      border-color: var(--accent);
+    }
+
+    .pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .pill .cnt {
+      font-size: 0.78rem;
+      opacity: 0.78;
+    }
+
+    main {
+      padding: 24px 20px 60px;
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(42, 33, 27, 0.1);
+      border-color: #D2C0AA;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .cat-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge.complete { background: var(--ok-bg); color: var(--ok-ink); }
+    .badge.a_verifier { background: var(--warn-bg); color: var(--warn-ink); }
+    .badge.incomplete { background: var(--err-bg); color: var(--err-ink); }
+
+    .card h2 {
+      margin: 0;
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-size: 1.2rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .card-preview {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin: 0;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .appliance-tag {
+      background: var(--surface-soft);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--ink-muted);
+    }
+
+    /* Modal / Recipe Detail */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(31, 24, 19, 0.62);
+      backdrop-filter: blur(3px);
+      display: none;
+      justify-content: center;
+      align-items: flex-start;
+      overflow-y: auto;
+      padding: 24px 14px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border-radius: 18px;
+      max-width: 1080px;
+      width: 100%;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      margin: auto 0;
+    }
+
+    .modal-header {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .modal-header h2 {
+      margin: 4px 0 0;
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      line-height: 1.25;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 8px 13px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn:hover { background: var(--surface-soft); }
+
+    .btn-close {
+      font-size: 1.25rem;
+      line-height: 1;
+      padding: 7px 12px;
+    }
+
+    .modal-body {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      padding: 24px;
+    }
+
+    @media (max-width: 860px) {
+      .modal-body {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .meta-chip {
+      background: var(--surface-soft);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+    }
+
+    .meta-chip strong {
+      color: var(--ink);
+      margin-right: 4px;
+    }
+
+    .issues-box {
+      background: var(--warn-bg);
+      border: 1px solid #F0CFA0;
+      color: #6B3F0B;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      font-size: 0.9rem;
+    }
+
+    .issues-box.incomplete {
+      background: var(--err-bg);
+      border-color: #F1B9B7;
+      color: #7A1F1B;
+    }
+
+    .issues-box h3 {
+      margin: 0 0 8px;
+      font-size: 0.94rem;
+    }
+
+    .issues-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .section-title {
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-size: 1.15rem;
+      margin: 0 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    .ingredients-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+    }
+
+    .ingredients-list li {
+      padding: 6px 0;
+      border-bottom: 1px dotted #EFE6DA;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.96rem;
+    }
+
+    .ingredients-list li.subhead {
+      font-weight: 700;
+      color: var(--accent);
+      border-bottom: none;
+      padding-top: 12px;
+    }
+
+    .ingredients-list input[type="checkbox"] {
+      margin-top: 4px;
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .ingredients-list li.checked span {
+      text-decoration: line-through;
+      color: var(--ink-muted);
+    }
+
+    .steps-list {
+      padding-left: 20px;
+      margin: 0 0 22px;
+    }
+
+    .steps-list li {
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+
+    .notes-box {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .photo-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .photo-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .photo-frame {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1C1816;
+      cursor: zoom-in;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .photo-caption {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Fullscreen Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 12, 10, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 94vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    @media print {
+      header, main, .modal-actions, .photo-panel, .lightbox { display: none !important; }
+      .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
+      .modal { box-shadow: none; max-width: none; }
+      .modal-body { display: block; padding: 12px 0; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand-row">
+        <h1>Carnet de Recettes de Myriam</h1>
+        <div class="subtitle" id="headerStats"></div>
+      </div>
+
+      <div class="search-bar">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient (ex : chocolat, citron, thermomix)..." autocomplete="off" />
+          <button id="clearSearch" title="Effacer">&times;</button>
+        </div>
+
+        <select id="statusFilter" class="filter-select" aria-label="Filtrer par statut">
+          <option value="all">Tous les statuts</option>
+          <option value="complete">Complètes</option>
+          <option value="a_verifier">À vérifier</option>
+          <option value="incomplete">Incomplètes</option>
+        </select>
+
+        <select id="applianceFilter" class="filter-select" aria-label="Filtrer par appareil">
+          <option value="all">Tous les appareils</option>
+        </select>
+      </div>
+
+      <div class="pills" id="categoryPills"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="results-meta">
+        <div id="resultsCount"></div>
+        <div>Astuce : clique sur une recette pour voir les étapes, cocher les ingrédients et consulter la photo manuscrite.</div>
+      </div>
+      <div class="grid" id="recipeGrid"></div>
+      <div class="empty-state" id="emptyState" style="display:none;">
+        Aucune recette ne correspond à cette recherche.
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <div class="lightbox" id="lightbox" title="Cliquer pour fermer">
+    <img id="lightboxImg" src="" alt="Photo manuscrite agrandie" />
+  </div>
+
+  <script>
+    const RECIPES = [{"id": "r-01", "slug": "rochers-coco", "title": "Rochers coco", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["noix de coco", "rochers", "biscuits", "four", "sans farine"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "15 min", "rest_time": null, "temperature": "180°C", "ingredients": ["200 g de sucre semoule", "200 g de noix de coco", "3 ou 4 blancs d'œufs"], "steps": ["Mélanger le sucre, la noix de coco et les blancs d'œufs non battus.", "Déposer à la cuillère des petits tas de pâte que vous façonnez du bout des doigts.", "Cuire au four 15 min à 180°C."], "notes": [], "status": "complete", "issues": [], "source_pages": [{"page": 1, "image": "images/page-01.jpg", "original_file": "20261216_202845.jpg"}]}, {"id": "r-02", "slug": "glace-fraise-thermomix", "title": "Glace fraise Thermomix", "title_inferred": false, "category": "Crèmes, Glaces & Desserts", "tags": ["glace", "fraise", "thermomix", "dessert"], "appliance": "Thermomix", "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["80 g de sucre glace", "500 g de fraises congelées", "1 brique de crème liquide ou semi-liquide"], "steps": ["Mixer le tout progressivement de vitesse 1 à vitesse 6 en aidant avec la spatule.", "50 à 60 mn [sic], c'est prêt."], "notes": [], "status": "a_verifier", "issues": ["Durée écrite « 50 à 60 mn » : erreur manuscrite probable pour « 50 à 60 secondes » (durée habituelle au Thermomix pour une glace minute).", "La contenance de la brique de crème liquide n'est pas précisée (ex. 20 cl).", "Fin de ligne « en aidant » légèrement rognée au bord droit de la page."], "source_pages": [{"page": 1, "image": "images/page-01.jpg", "original_file": "20261216_202845.jpg"}]}, {"id": "r-03", "slug": "oreillettes", "title": "Oreillettes", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["oreillettes", "beignets", "fleur d'oranger", "machine à pain"], "appliance": "Machine à pain", "servings": null, "prep_time": null, "cook_time": null, "rest_time": "2 h", "temperature": null, "ingredients": ["500 g de farine", "3 œufs", "100 g de beurre", "1 sachet de sucre vanillé", "1 c. à s. de fleur d'oranger", "1 petite pincée de sel", "25 g de sucre"], "steps": ["Mélanger le tout dans la machine à pain.", "Laisser reposer 2 h."], "notes": ["Ligne barrée dans les ingrédients : « 15 cl de crème fraîche »."], "status": "incomplete", "issues": ["Recette incomplète : aucune instruction de façonnage ni de cuisson (friture, huile, saupoudrage de sucre) après les 2 h de repos.", "Plusieurs quantités sont surchargées (probablement ajustées) : farine (« 500 g »), œufs (« 3 »), beurre (« 100 gr »).", "Ingrédient barré : « 15 cl de crème fraîche ».", "Le programme de la machine à pain (ex. programme pâte) n'est pas précisé."], "source_pages": [{"page": 2, "image": "images/page-02.jpg", "original_file": "20261216_202904.jpg"}]}, {"id": "r-04", "slug": "gateau-au-chocolat", "title": "[Gâteau au chocolat]", "title_inferred": true, "category": "Gâteaux & Pâtisseries", "tags": ["gâteau", "chocolat", "chocolat noir", "fondant", "four"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "20 min", "rest_time": null, "temperature": "180°C", "ingredients": ["6 œufs", "125 g de beurre", "250 g de chocolat noir", "4 c. à s. de farine"], "steps": ["Faire fondre le beurre et le chocolat.", "Battre les œufs (jaunes uniquement).", "Monter les blancs en neige.", "Mettre dans un saladier les œufs, le beurre et le chocolat fondu, la farine et les blancs.", "Beurrer le plat et le fariner.", "Mettre au four 20 min à 180°C."], "notes": [], "status": "a_verifier", "issues": ["Titre absent (coupé en haut de la photo ; seule la base d'une lettre est visible).", "Aucun sucre n'est mentionné dans la liste des ingrédients (oubli possible ou recette sans sucre ajouté).", "La température « 180° » est très pâle sur l'image et mérite confirmation."], "source_pages": [{"page": 3, "image": "images/page-03.jpg", "original_file": "20261216_202911.jpg"}]}, {"id": "r-05", "slug": "tajine-de-poulet-aux-amandes", "title": "Tajine de poulet aux amandes", "title_inferred": false, "category": "Plats salés", "tags": ["tajine", "poulet", "amandes", "cocotte", "épices", "citron"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["1 poulet de 1,5 kg", "1 bouquet de coriandre", "1 c. à c. de gingembre en poudre", "1 dose de safran en poudre", "1 gousse d'ail", "1/2 bouquet de persil", "100 g d'amandes", "4 c. à s. d'huile d'arachide", "400 g d'oignons", "Le jus d'1 citron", "Sel, poivre"], "steps": ["Épluchez les oignons, coupez-les en rondelles.", "Lavez et essorez les herbes.", "Épluchez l'ail.", "Faites revenir dans la cocotte les morceaux de poulet avec l'huile.", "Ajoutez les [suite manquante]"], "notes": [], "status": "incomplete", "issues": ["Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite)."], "source_pages": [{"page": 4, "image": "images/page-04.jpg", "original_file": "20261216_202941.jpg"}]}, {"id": "r-06", "slug": "cheese-cake-au-chocolat-blanc", "title": "Cheese Cake au chocolat blanc", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["cheesecake", "chocolat blanc", "sans cuisson", "orange", "biscuits"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": "30 min + 1 nuit", "temperature": null, "ingredients": ["32 biscuits Thé de LU", "100 g de beurre", "225 g de fromage frais", "150 g de yaourt nature épais", "45 g de sucre", "Le jus d'une orange", "1 blanc d'œuf", "200 g de chocolat blanc"], "steps": ["Écraser les biscuits Thé avec le beurre fondu et les mettre dans un moule à tarte en les tassant, puis réserver au réfrigérateur pendant 1/2 h.", "Mélanger le fromage, le yaourt, le sucre et le jus d'1 orange. Y incorporer le blanc d'œuf battu en neige.", "Faire fondre le chocolat blanc et l'ajouter au mélange.", "Verser la préparation sur la pâte en biscuit et laisser reposer une nuit au réfrigérateur."], "notes": [], "status": "complete", "issues": [], "source_pages": [{"page": 5, "image": "images/page-05.jpg", "original_file": "20261216_203117.jpg"}]}, {"id": "r-07", "slug": "salade-7-etages-de-martina", "title": "Salade 7 étages de Martina", "title_inferred": false, "category": "Entrées, Quiches & Tartes salées", "tags": ["salade", "salade composée", "entrée", "jambon", "ananas", "mayonnaise"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["1 boîte de maïs", "2 branches de céleri", "1 boîte d'ananas", "4 œufs durs", "250 g de jambon", "2 poireaux", "Mayonnaise (pour recouvrir)"], "steps": ["Recouvrir de mayonnaise."], "notes": [], "status": "a_verifier", "issues": ["Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés.", "Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »)."], "source_pages": [{"page": 6, "image": "images/page-06.jpg", "original_file": "20261216_203127.jpg"}]}, {"id": "r-08", "slug": "biscuit-aux-amandes-variante-noix-de-coco", "title": "Biscuit aux amandes (variante noix de coco)", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["biscuits", "amandes", "noix de coco", "kitchenaid", "four", "presse-biscuit"], "appliance": "KitchenAid", "servings": null, "prep_time": null, "cook_time": "5 ou 10 min", "rest_time": "1 nuit", "temperature": "200°C", "ingredients": ["250 g de beurre pommade", "200 g de sucre", "1 sachet de sucre vanillé", "2 œufs", "400 g de farine", "1 sachet de levure chimique", "125 g de poudre d'amande"], "steps": ["Dans le KitchenAid, mettre le beurre puis incorporer les autres ingrédients dans l'ordre.", "Filmer et laisser reposer une nuit.", "Les poser sur une plaque à l'aide du presse-biscuit, puis mettre au four 5 ou 10 min à 200°C. Surveiller."], "notes": ["Variante indiquée dans le titre : noix de coco.", "Correction manuscrite sur la poudre d'amande : « 200 gr » barré et remplacé par « 125 gr ».", "Voir aussi la version dédiée noix de coco en page 30."], "status": "complete", "issues": [], "source_pages": [{"page": 7, "image": "images/page-07.jpg", "original_file": "20261216_203649.jpg"}]}, {"id": "r-09", "slug": "macarons-pistache-chocolat-ivoire-cannelle", "title": "Macarons pistache chocolat ivoire cannelle", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["macarons", "pistache", "chocolat ivoire", "chocolat blanc", "cannelle", "ganache", "meringue italienne", "amandes", "four", "couverture ivoire"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "10 min environ", "rest_time": "3 min + temps au frais", "temperature": "150°C", "ingredients": ["Coques macarons (1.) — 250 g de poudre d'amandes (écrit « 0.250 g »)", "Coques macarons (1.) — 250 g de sucre glace", "Coques macarons (1.) — 90 g de blancs d'œufs", "Coques macarons (1.) — 70 g de pistaches", "Coques macarons (2.) — 90 g de blancs d'œufs", "Coques macarons (2.) — 250 g de sucre", "Coques macarons (2.) — 90 g d'eau", "Coques macarons (2.) — Colorant vert (QS)", "Ganache ivoire cannelle — 200 g de crème liquide", "Ganache ivoire cannelle — 150 g de beurre", "Ganache ivoire cannelle — 500 g de couverture ivoire", "Ganache ivoire cannelle — Cannelle en poudre (QS)"], "steps": ["Préparation des coques de macarons :", "1. Mélanger la poudre d'amandes et le sucre glace. Ajouter les blancs d'œufs, mélanger puis incorporer la pâte de pistache.", "2. Verser le sucre et l'eau dans une casserole, placer sur le feu et monter jusqu'à 118°C.", "Monter en même temps le blanc en neige avec un peu de sel. Verser le sucre cuit à 118°C et laisser refroidir en mélangeant au fouet.", "Mélanger l'appareil 1 et 2 : incorporer un peu de blanc à l'appareil n°1 puis incorporer le reste.", "Dresser sur papier sulfurisé avec une poche à douille. Laisser croûter.", "Cuire au four ventilé à 150°C pendant 10 min environ, four entrouvert.", "Préparation de la ganache ivoire :", "Faire bouillir la crème liquide avec du beurre et la cannelle.", "Attendre 30 secondes hors feu puis verser sur la couverture ivoire.", "Attendre 3 min puis mélanger à la spatule jusqu'à obtenir un mélange lisse et homogène.", "Réserver au frais."], "notes": ["QS = Quantité suffisante.", "Masse totale indiquée pour les coques : 1 020 g.", "Masse totale indiquée pour la ganache : 850 g.", "Cuisson au four ventilé, porte entrouverte."], "status": "a_verifier", "issues": ["Poudre d'amandes écrite « 0.250 g » : erreur d'unité probable pour « 0,250 kg » (soit 250 g), cohérent avec la masse totale de 1 020 g.", "La masse totale indiquée pour les coques (1 020 g) correspond à la somme des ingrédients sans les 70 g de pistaches ; la forme de la pistache (pâte ou poudre) n'est pas précisée.", "Temps de croûtage non précisé (« Laisser croûter »).", "Petite rature avant le mot « douille » et surcharge sur « papier ».", "Caractères coupés et illisibles tout en bas de la photo.", "Durée de repos au frais non précisée."], "source_pages": [{"page": 8, "image": "images/page-08.jpg", "original_file": "20261216_203702.jpg"}, {"page": 9, "image": "images/page-09.jpg", "original_file": "20261216_203710.jpg"}, {"page": 10, "image": "images/page-10.jpg", "original_file": "20261216_203727.jpg"}]}, {"id": "r-10", "slug": "tarama", "title": "Tarama", "title_inferred": false, "category": "Entrées, Quiches & Tartes salées", "tags": ["tarama", "apéritif", "œufs de mulet", "mixeur", "entrée"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["200 g d'œufs de mulets", "1/2 baguette (même rassie)", "2 citrons", "2 oignons (un peu moins)", "1 gousse d'ail", "1/2 L d'huile de tournesol"], "steps": ["Mettre le pain à tremper dans un peu d'eau.", "Mettre tous les ingrédients dans le mixeur."], "notes": [], "status": "a_verifier", "issues": ["Étapes très succinctes : il n'est pas précisé d'essorer le pain après trempage, de presser les citrons, d'éplucher les oignons et l'ail, ni de verser l'huile progressivement pour émulsionner.", "Les quantités d'huile (1/2 L) et d'oignons (2 oignons, même « un peu moins ») paraissent élevées pour 200 g d'œufs de mulet ; à vérifier selon le goût."], "source_pages": [{"page": 10, "image": "images/page-10.jpg", "original_file": "20261216_203727.jpg"}]}, {"id": "r-11", "slug": "pasteis-de-nata", "title": "Pasteis de nata", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["pasteis de nata", "portugais", "pâte feuilletée", "cannelle", "citron", "four"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "3 min (sirop) + 17 min environ (four)", "rest_time": null, "temperature": "250°C", "ingredients": ["Sirop : 250 g de sucre", "Sirop : 125 g de sucre [sic]", "25 cl de lait", "30 g de farine", "1 bâton de cannelle", "1 zeste de citron", "1 pâte feuilletée", "4 jaunes d'œufs", "Sucre glace ou cannelle (pour la finition)"], "steps": ["Sirop : faire cuire 250 g de sucre et 125 g de sucre [sic] pendant 3 min.", "Mélanger le lait, la farine, le bâton de cannelle et le zeste de citron ; cuire et laisser épaissir en mélangeant.", "Ajouter le sirop en plusieurs fois.", "Rouler la pâte feuilletée et couper des rouleaux.", "Mettre dans des moules et lisser au fond en remontant sur les bords.", "Ajouter 4 jaunes d'œufs à la crème (« sauce ») et verser sur la pâte feuilletée.", "Mettre au four à 250°C pendant 17 min environ.", "Une fois cuit, ajouter du sucre glace ou de la cannelle."], "notes": [], "status": "a_verifier", "issues": ["Erreur probable de recopie dans les ingrédients du sirop : il est écrit « 250 gr de sucre » et « 125 g de sucre » ; il s'agit très probablement de 125 g d'eau pour réaliser le sirop.", "Il n'est pas précisé de retirer le bâton de cannelle et le zeste de citron, ni de laisser tiédir la préparation avant d'ajouter les 4 jaunes d'œufs.", "Nombre de moules / pièces non précisé."], "source_pages": [{"page": 11, "image": "images/page-11.jpg", "original_file": "20261216_203734.jpg"}]}, {"id": "r-12", "slug": "soupe-thai-au-poulet", "title": "Soupe thaï au poulet", "title_inferred": false, "category": "Plats salés", "tags": ["soupe", "thaï", "poulet", "lait de coco", "citronnelle", "champignons", "gingembre", "coriandre"], "appliance": null, "servings": null, "prep_time": null, "cook_time": "20 min", "rest_time": null, "temperature": null, "ingredients": ["500 g poulet coupé en tranches fines saisies à la poêle", "50 cl lait de coco", "2 tiges citronnelle", "250 g champignons de Paris", "Gingembre frais (râpé)", "1 c. à c. de piment d'Espelette", "2 sucre roux [unité manquante]", "2 L bouillon volaille", "1 c. à s. Nuoc Mam", "1 bouquet coriandre frais", "Sel, poivre (mentionnés dans les étapes)"], "steps": ["1. Faire bouillir l'eau + cube [bouillon de volaille]. Ajouter le lait de coco, puis le gingembre, le nuoc mâm et la moitié de la coriandre.", "2. Ajouter le sucre, le piment, sel, poivre, poulet et champignons. Faire mijoter 20 min."], "notes": [], "status": "a_verifier", "issues": ["Unité manquante pour « 2 sucre roux » (morceaux, c. à c. ou c. à s. ?) et quantité non précisée pour le gingembre frais râpé.", "Les 2 tiges de citronnelle sont listées dans les ingrédients mais ne sont pas mentionnées dans les étapes.", "Seule la moitié de la coriandre est utilisée à l'étape 1 ; l'ajout du reste en fin de cuisson ou au service n'est pas indiqué (une étape 3 commencée en bas a été rayée).", "Surcharge sur le chiffre « 250 » (g de champignons de Paris) et rature sur « bouillir » remplacé par « mijoter »."], "source_pages": [{"page": 12, "image": "images/page-12.jpg", "original_file": "20261216_203739.jpg"}]}, {"id": "r-13", "slug": "raviolis-a-la-brousse", "title": "Raviolis à la brousse", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["raviolis sucrés", "brousse", "friture", "thermomix", "cannelle", "fleur d'oranger"], "appliance": "Thermomix", "servings": null, "prep_time": "3 min (pâte au Thermomix)", "cook_time": null, "rest_time": "1 h", "temperature": null, "ingredients": ["Pâte : 500 g de farine", "Pâte : 100 g de sucre en poudre", "Pâte : 200 ml de lait", "Pâte : 1 sachet de sucre vanillé", "Pâte : 100 g de beurre mou", "Pâte : 2 jaunes d'œuf", "Pâte : 2 pincées de sel", "Garniture : 400 g brousse lait entier", "Garniture : 1 verre de sucre", "Garniture : 1/2 verre de lait", "Garniture : cannelle ou fleur d'oranger", "Huile de friture (mentionnée dans les étapes)", "Sucre pour saupoudrer (mentionné dans les étapes)"], "steps": ["Mettre tous les ingrédients de la pâte dans le Thermomix et mixer 3 min maxi.", "Laisser reposer la pâte 1 h.", "Pendant ce temps, préparer la garniture à la brousse en mélangeant avec une fourchette.", "Faire chauffer l'huile de friture. Préparer les raviolis puis les faire cuire et saupoudrer de sucre."], "notes": [], "status": "a_verifier", "issues": ["Vitesse ou fonction du Thermomix non précisée (« mixer 3 min maxi »).", "Quantité de cannelle ou de fleur d'oranger non précisée et contenance du « verre » (sucre, lait) non indiquée.", "Façonnage des raviolis et temps de cuisson dans l'huile de friture non détaillés.", "Une première ligne commencée (« Dans un saladier mettre la farine en fo... ») est barrée."], "source_pages": [{"page": 13, "image": "images/page-13.jpg", "original_file": "20261216_203746.jpg"}]}, {"id": "r-14", "slug": "flan-aux-ufs", "title": "Flan aux œufs", "title_inferred": false, "category": "Crèmes, Glaces & Desserts", "tags": ["flan", "œufs", "caramel", "vanille", "dessert", "four"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "40 min", "rest_time": null, "temperature": "130°C", "ingredients": ["100 g de sucre + 30 g d'eau (caramel)", "6 œufs", "1 L de lait", "100 g de sucre", "1 g de vanille"], "steps": ["Mélanger les œufs et le sucre.", "Faire chauffer le lait avec la vanille.", "Ajouter les œufs et le sucre.", "Cuire 40 min à 130°C."], "notes": [], "status": "a_verifier", "issues": ["La réalisation du caramel (100 g de sucre + 30 g d'eau) et le nappage du moule ne sont pas décrits dans les étapes.", "Abréviation ambiguë : « 1 g de vanille » (probablement 1 gousse de vanille, ou 1 g de vanille en poudre).", "Cuisson au bain-marie non précisée.", "Rature à gauche de « 6 œufs »."], "source_pages": [{"page": 14, "image": "images/page-14.jpg", "original_file": "20261216_203751.jpg"}]}, {"id": "r-15", "slug": "flan-lait-de-coco", "title": "Flan lait de coco", "title_inferred": false, "category": "Crèmes, Glaces & Desserts", "tags": ["flan", "lait de coco", "lait concentré sucré", "dessert", "four"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "45 min", "rest_time": null, "temperature": "200°C", "ingredients": ["1 boîte de lait concentré sucré", "50 cl de lait de coco", "4 œufs", "1 petit verre de lait (facultatif)"], "steps": ["Mélanger tous les ingrédients en commençant par les œufs, puis le lait concentré et le lait de coco.", "Mettre au four à 200°C pendant 45 min."], "notes": [], "status": "complete", "issues": ["Contenance de la boîte de lait concentré sucré et cuisson au bain-marie ou non non précisées (détails mineurs)."], "source_pages": [{"page": 14, "image": "images/page-14.jpg", "original_file": "20261216_203751.jpg"}]}, {"id": "r-16", "slug": "fricot-d-artichaux", "title": "Fricot d'artichaux", "title_inferred": false, "category": "Plats salés", "tags": ["fricot", "artichauts", "petit salé", "pommes de terre", "cocotte", "mijoté"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": [], "steps": ["Trier les artichauts et les tremper dans l'eau vinaigrée.", "Faire revenir les oignons et le petit salé.", "Ajouter les artichauts et les pommes de terre en dés.", "Faire cuire un peu puis ajouter de l'eau, des herbes de Provence, du sel et du poivre.", "Cuire en cocotte."], "notes": ["Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette."], "status": "incomplete", "issues": ["Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre).", "Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé."], "source_pages": [{"page": 15, "image": "images/page-15.jpg", "original_file": "20261216_203800.jpg"}]}, {"id": "r-17", "slug": "poulet-a-l-indienne", "title": "Poulet à l'indienne", "title_inferred": false, "category": "Plats salés", "tags": ["poulet", "curry", "indienne", "banane", "pomme", "riz", "amandes", "raisins secs"], "appliance": null, "servings": null, "prep_time": null, "cook_time": "env. 45 min", "rest_time": null, "temperature": null, "ingredients": ["Poulet [quantité non précisée]", "40 g beurre", "1 c. à s. de farine", "1 c. à s. de curry", "2 tomates", "2 oignons", "1 gousse d'ail", "1 banane", "1 pomme", "Sel, poivre", "Bouquet garni", "2 à 3 c. à s. de crème fraîche (facultatif)", "1/4 L d'eau (mentionné dans les étapes)", "Accompagnement : 250 g de riz", "Accompagnement : 1 poignée d'amandes", "Accompagnement : 1 poignée de raisins gonflés dans l'eau"], "steps": ["Faire revenir le poulet et les oignons dans le beurre.", "Saupoudrer de farine et de curry et mélanger.", "Ajouter les tomates en morceaux, l'ail écrasé puis 1/4 L d'eau, la banane et la pomme, le sel, le poivre et le bouquet garni.", "Couvrir et laisser cuire environ 45 min à feu doux.", "Retirer la viande et la tenir au chaud. Faire réduire la sauce si nécessaire à allure forte.", "Ajouter la crème, laisser bouillir et remettre le poulet."], "notes": ["Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau."], "status": "a_verifier", "issues": ["Quantité et découpe du poulet non précisées (« Poulet » sans poids ni nombre de morceaux).", "L'eau (1/4 L) est mentionnée uniquement dans les étapes et non dans la liste des ingrédients.", "La cuisson et l'assemblage de l'accompagnement (riz, amandes, raisins) ne sont pas décrits dans les étapes."], "source_pages": [{"page": 16, "image": "images/page-16.jpg", "original_file": "20261216_203810.jpg"}]}, {"id": "r-18", "slug": "muesli-maison", "title": "Muesli Maison", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["muesli", "barres de céréales", "petit-déjeuner", "avoine", "miel"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "15-20 min", "rest_time": null, "temperature": "140°C", "ingredients": ["300 g flocons d'avoine", "4 c. à s. huile neutre", "10 c. à s. de miel", "Noix hachées ou amandes (quantité non précisée)", "Pépites, raisins... (facultatif, quantité non précisée)"], "steps": ["Mélanger les ingrédients.", "Pour faire des barres de céréales : mettre dans des petits moules rectangulaires puis cuire à 140°C (écrit « 14°C » sur la fiche) pendant 15 à 20 min.", "Ou, pour du muesli petit-déjeuner : mettre sur une plaque et cuire 15 à 20 min à 140°C.", "Laisser refroidir puis découper en morceaux. Ajouter pépites, raisins..."], "notes": ["Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque."], "status": "a_verifier", "issues": ["Température écrite « 14°C » par étourderie pour la version barres de céréales (probablement 140°C comme indiqué deux lignes plus bas pour la version muesli).", "Quantités non précisées pour les noix hachées, amandes, pépites et raisins."], "source_pages": [{"page": 17, "image": "images/page-17.jpg", "original_file": "20261216_203820.jpg"}]}, {"id": "r-19", "slug": "gateau-bouchees-au-citron", "title": "Gâteau / Bouchées au citron", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["citron", "gâteau", "bouchées", "crème au citron"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "10 min (pâte seule)", "rest_time": null, "temperature": "180°C", "ingredients": ["Pâte : 250 g (ou 200 g) farine", "Pâte : 75 g sucre", "Pâte : 175 g beurre ramolli", "Crème (variante 1) : 3 œufs", "Crème (variante 1) : 300 g sucre", "Crème (variante 1) : 3 c. à s. farine", "Crème (variante 1) : 4 c. à s. jus de citron", "Crème (variante 1) : 5 c. à s. de sucre glace (pour le décor)", "Crème (variante 2) : 4 œufs", "Crème (variante 2) : 300 g sucre en poudre", "Crème (variante 2) : 3 c. à s. farine", "Crème (variante 2) : 1 c. à c. fécule de maïs", "Crème (variante 2) : 20 cl jus de citron", "Crème (variante 2) : sucre glace"], "steps": ["Cuisson de la pâte à 180°C pendant 10 min.", "Puis mettre la crème [suite raturée : « et recuire »]."], "notes": ["Deux variantes de crème sont proposées côte à côte séparées par « ou »."], "status": "incomplete", "issues": ["La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème.", "Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule.", "Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu).", "Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier."], "source_pages": [{"page": 18, "image": "images/page-18.jpg", "original_file": "20261216_203825.jpg"}]}, {"id": "r-20", "slug": "croquant-aux-amandes-gisele", "title": "Croquant aux amandes (Gisèle)", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["croquants", "amandes", "biscuits"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "15 min + repassage au four", "rest_time": null, "temperature": "200°C", "ingredients": ["1 kg de farine", "450 g de sucre", "6 œufs", "250 g de beurre", "2 sachets de levure", "2 sachets de vanille", "500 g d'amandes"], "steps": ["Bien mélanger tous les ingrédients.", "Cuire 15 min au four à 200°C.", "Découper et repasser au four pour dorer."], "notes": ["Recette attribuée à Gisèle."], "status": "a_verifier", "issues": ["Le façonnage avant la première cuisson (ex. boudins ou pâte étalée) n'est pas précisé.", "La durée de la deuxième cuisson pour dorer après découpe n'est pas indiquée.", "« 2 sachets de vanille » désigne probablement du sucre vanillé ; l'état du beurre (mou ou fondu) et des amandes (entières, émondées ou non) n'est pas précisé."], "source_pages": [{"page": 19, "image": "images/page-19.jpg", "original_file": "20261216_203832.jpg"}]}, {"id": "r-21", "slug": "soupe-de-champagne", "title": "Soupe de Champagne", "title_inferred": false, "category": "Boissons", "tags": ["cocktail", "apéritif", "pétillant", "pêche", "amaretto"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["1 verre crème de pêche", "5 l de Blanc de Blanc pétillant", "1 verre Amaretto", "Sucre liquide de canne selon goût"], "steps": [], "notes": [], "status": "a_verifier", "issues": ["Aucune étape de préparation ni consigne de service (ex. temps de macération ou service frais) n'est inscrite.", "« 1 verre » devant la crème de pêche a été ajouté en surcharge dans la marge gauche, et la contenance du « verre » n'est pas précisée.", "Proportions à vérifier : 5 litres de Blanc de Blanc pétillant pour 1 verre de crème de pêche et 1 verre d'Amaretto."], "source_pages": [{"page": 20, "image": "images/page-20.jpg", "original_file": "20261216_203843.jpg"}]}, {"id": "r-22", "slug": "meringue", "title": "Meringue", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["meringue", "meringue italienne", "base"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": "117°C (sirop)", "ingredients": ["4 blancs d'œufs", "250 g de sucre", "1 pincée de sel", "10 cl d'eau"], "steps": ["Cuire l'eau et le sucre à 117°C."], "notes": [], "status": "incomplete", "issues": ["Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.).", "Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre)."], "source_pages": [{"page": 21, "image": "images/page-21.jpg", "original_file": "20261216_203852.jpg"}]}, {"id": "r-23", "slug": "manti", "title": "Manti", "title_inferred": false, "category": "Plats salés", "tags": ["arménien", "raviolis", "bœuf", "pâte maison", "manti", "bouillon", "tomate"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "15 min", "rest_time": "1 h", "temperature": "180°C", "ingredients": ["La pâte : 1 kg de farine", "La pâte : 3 œufs", "La pâte : 2 verres d'eau tiède", "La pâte : 1 c. à c. de sel", "La farce : 1 kg de bœuf haché", "La farce : 400 g d'oignons hachés fins", "La farce : 1 bouquet de persil haché", "La farce : sel, poivre", "Beurre (pour le plat et le dessus, quantité non précisée)", "— Pour le bouillon —", "1 oignon", "2 tomates râpées", "1 l d'eau", "1 bouillon de poule ou de bœuf"], "steps": ["Mélanger les œufs, le sel, l'eau tiède et la farine. Laisser reposer 1 h.", "Mélanger les ingrédients de la farce.", "Abaisser la pâte à 2 mm d'épaisseur.", "Faire des carrés de 3 cm environ. Déposer la farce et faire des petites barquettes.", "Beurrer un plat, y déposer les barquettes, mettre du beurre dessus et cuire à 180°C pendant 15 min.", "Préparation du bouillon :", "Faire revenir 1 oignon, ajouter 2 tomates râpées et laisser revenir le temps de faire fondre les tomates.", "Ajouter 1 l d'eau et 1 bouillon de poule ou de bœuf, laisser cuire à feu doux.", "Mettre un fond de bouillon dans les mantis et cuire encore 5 min au four."], "notes": ["Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23."], "status": "a_verifier", "issues": ["La quantité de beurre pour le plat et le dessus n'est pas précisée, ni la contenance des « verres » d'eau.", "Durée de cuisson du bouillon à feu doux non précisée.", "Matière grasse pour faire revenir l'oignon non mentionnée."], "source_pages": [{"page": 22, "image": "images/page-22.jpg", "original_file": "20261216_203857.jpg"}, {"page": 23, "image": "images/page-23.jpg", "original_file": "20261216_203912.jpg"}]}, {"id": "r-24", "slug": "gatas-biscuits-roules-armeniens", "title": "Gatas (biscuits roulés arméniens)", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["arménien", "biscuits", "roulés", "cannelle"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "18-20 min", "rest_time": null, "temperature": "180°C", "ingredients": ["Pâte : 1 œuf", "Pâte : 200 g de beurre mou", "Pâte : 250 g de crème fraîche épaisse", "Pâte : 450 à 480 g de farine", "Pâte : 1 sachet de levure chimique", "Pâte : 1 pincée de sel", "Farce : 150 g de farine", "Farce : 100 g de beurre fondu", "Farce : 200 g de sucre", "Farce : 1 sachet de sucre vanillé", "Farce : 1 c. à s. de cannelle", "Dorure : œuf pour la dorure"], "steps": ["Dans le bol, mélanger le beurre et la farine.", "Ajouter le sel, l'œuf, la levure et la crème fraîche. Bien mélanger.", "Façonner puis cuire 18 à 20 min à 180°C."], "notes": [], "status": "a_verifier", "issues": ["Surcharge sur la quantité de farine pour la farce : chiffre corrigé qui semble indiquer « 150 g » (à confirmer).", "La préparation de la farce et le mode de façonnage (étalage, garnissage, roulage, découpe, dorure à l'œuf) ne sont pas détaillés."], "source_pages": [{"page": 24, "image": "images/page-24.jpg", "original_file": "20261216_203920.jpg"}]}, {"id": "r-25", "slug": "frangipane-thermomix", "title": "Frangipane Thermomix", "title_inferred": false, "category": "Sauces, Confitures & Bases", "tags": ["frangipane", "amande", "thermomix", "garniture", "galette"], "appliance": "Thermomix", "servings": null, "prep_time": null, "cook_time": "4 min", "rest_time": null, "temperature": "100°C", "ingredients": ["Extrait d'amande amère", "2 grosses poignées d'amandes entières", "1 càs de farine", "1 œuf + 1 jaune", "2 càc de sucre vanillé", "1/2 gobelet de sucre", "2 gobelets 1/2 de lait", "1 pincée de sel"], "steps": ["Mettre tous les ingrédients dans le bol : 4 min à 100°C, vitesse 1.", "Ajouter les amandes et l'extrait d'amande et mixer vitesse 12."], "notes": ["Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21."], "status": "a_verifier", "issues": ["Doute de lecture sur la durée de cuisson : « 4 mn » probable mais le chiffre est ambigu.", "Quantité d'extrait d'amande amère non précisée et poids approximatif pour « 2 grosses poignées d'amandes entières ».", "Durée du mixage final à vitesse 12 non indiquée (et l'ordre d'ajout des amandes / de l'extrait par rapport à « tous les ingrédients » est à clarifier).", "Vitesse 12 surchargée à l'écriture (compatible TM21, mais à adapter si modèle plus récent plafonné à vitesse 10)."], "source_pages": [{"page": 25, "image": "images/page-25.jpg", "original_file": "20261216_203925.jpg"}]}, {"id": "r-26", "slug": "crevettes-saute-a-l-ail", "title": "Crevettes sauté à l'ail", "title_inferred": false, "category": "Plats salés", "tags": ["crevettes", "ail", "gingembre", "sauce soja", "miel", "asiatique"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["50 g de miel", "30 ml de sauce soja", "1 càs d'ail haché", "1 càs de gingembre haché", "500 g de crevettes crues", "2 càc d'huile d'olive"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement)."], "source_pages": [{"page": 26, "image": "images/page-26.jpg", "original_file": "20261216_203929.jpg"}]}, {"id": "r-27", "slug": "cookies-ny", "title": "Cookies NY", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["cookies", "chocolat", "goûter", "biscuits"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["340 g de farine", "1 càc de levure chimique", "1/2 càc de bicarbonate de soude", "1/2 càc de sel", "40 g de sucre blanc", "220 g de sucre roux", "170 g de beurre froid", "1 œuf + 1 jaune", "300 g de pépites de chocolat"], "steps": ["Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."], "notes": [], "status": "incomplete", "issues": ["Température du four, temps de cuisson et façonnage des cookies manquants.", "Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés)."], "source_pages": [{"page": 26, "image": "images/page-26.jpg", "original_file": "20261216_203929.jpg"}]}, {"id": "r-28", "slug": "cheese-cake-au-speculos", "title": "Cheese Cake au Spéculos", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["cheesecake", "spéculoos", "mascarpone", "saint-moret", "dessert"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["250 g de biscuits", "100 g de beurre", "100 g de crème liquide", "100 g de sucre glace", "300 g de St Moret", "200 g de mascarpone", "Extrait de vanille", "Pot de crème spéculos"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement).", "Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés.", "Type de biscuits non précisé (probablement des spéculoos)."], "source_pages": [{"page": 27, "image": "images/page-27.jpg", "original_file": "20261216_203933.jpg"}]}, {"id": "r-29", "slug": "tarte-au-citron", "title": "Tarte au Citron", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["tarte", "citron", "meringue", "pâte sucrée", "zôdio"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": "160°C", "ingredients": ["Pâte sucrée : 125 g de beurre", "Pâte sucrée : 115 g de sucre glace", "Pâte sucrée : 100 g de jaune d'œuf", "Pâte sucrée : 300 g de farine T55", "Appareil au citron : 170 g de jus de citron", "Appareil au citron : 75 g de sucre", "Appareil au citron : 15 g de maïzena", "Appareil au citron : 1 œuf", "Appareil au citron : 50 g de beurre doux", "Appareil au citron : 1 feuille de gélatine", "Meringue française : 60 g de blancs d'œufs", "Meringue française : 120 g de sucre"], "steps": ["Pâte sucrée : Crémer le beurre et le sucre sans l'émulsionner pour obtenir une masse homogène. Ajouter les jaunes d'œufs un à un. Incorporer la farine tamisée sans trop travailler la masse. Débarrasser, filmer et mettre au frais. Abaisser et foncer la pâte à la taille voulue puis précuire le fond de tarte à 160°C.", "Crème citron : Mettre la feuille de gélatine à tremper dans l'eau froide. Blanchir ensemble l'œuf, le sucre et la maïzena. Faire chauffer le jus de citron avec le zeste. À ébullition, verser sur le mélange œuf-sucre-maïzena et remettre l'ensemble à feu doux. Quand ça bout, ajouter la gélatine essorée et bien mélanger puis ajouter le beurre coupé en petits morceaux. Bien mélanger et enlever du feu.", "Meringue française : Mettre les blancs d'œufs et le sucre dans un batteur et monter les blancs en neige jusqu'à obtention du bec d'oiseau."], "notes": ["Fiche recette Zôdio (http://www.zodio.fr/recette).", "Suite de la fiche recette Zôdio de la page 28."], "status": "a_verifier", "issues": ["Les champs Temps et Difficulté sont laissés vides sur la fiche imprimée.", "Le zeste de citron mentionné dans les étapes (page 29) est absent de la liste des ingrédients.", "Suite de la page 28 (les ingrédients sont listés sur la page 28).", "Temps de repos au frais et durée de précuisson du fond de tarte à 160°C non précisés.", "Étapes de montage final (garnissage, pochage et cuisson/coloration de la meringue) absentes.", "Le zeste de citron est mentionné dans la préparation de la crème citron mais ne figure pas dans la liste d'ingrédients en page 28."], "source_pages": [{"page": 28, "image": "images/page-28.jpg", "original_file": "20261216_203943.jpg"}, {"page": 29, "image": "images/page-29.jpg", "original_file": "20261216_203957.jpg"}]}, {"id": "r-30", "slug": "recettes-biscuit-noix-de-coco", "title": "Recettes biscuit noix de coco", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["biscuits", "noix de coco", "kitchenaid", "presse à biscuits", "goûter"], "appliance": "KitchenAid", "servings": null, "prep_time": null, "cook_time": "5 min", "rest_time": "1 nuit", "temperature": "200°C", "ingredients": ["250 g de beurre pommade", "200 g de sucre", "1 sachet de sucre vanillé", "2 œufs", "400 g de farine", "1 sachet de levure", "200 g de noix de coco"], "steps": ["Dans le bol du KitchenAid, mettre le beurre pommade. Mettre le robot à tourner puis incorporer dans l'ordre les autres ingrédients.", "Mettre dans un bol, recouvrir d'un film et laisser au frigo une nuit.", "Mettre dans la presse à biscuits puis cuire 5 min à 200°C."], "notes": ["Voir aussi la version aux amandes (variante noix de coco) en page 7."], "status": "complete", "issues": [], "source_pages": [{"page": 30, "image": "images/page-30.jpg", "original_file": "20261216_204003.jpg"}]}, {"id": "r-31", "slug": "donuts-au-four", "title": "Donuts au four", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["donuts", "four", "goûter", "cannelle", "levure boulangère"], "appliance": "Four", "servings": "18 donuts", "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["1 œuf", "1 sachet de levure boulangère", "450 g de farine", "50 g de sucre", "1 pincée de cannelle", "1 pincée de noix de muscade", "1 pincée de sel", "90 g de beurre", "20 cl de lait", "Sucre glace"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement).", "Quantité de sucre glace non précisée."], "source_pages": [{"page": 31, "image": "images/page-31.jpg", "original_file": "20261216_204009.jpg"}]}, {"id": "r-32", "slug": "poulenta-douce-mamy-gaby", "title": "Poulenta Douce mamy Gaby", "title_inferred": false, "category": "Crèmes, Glaces & Desserts", "tags": ["polenta", "semoule", "dessert", "citron", "frit", "recette de famille"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": "1 nuit (jusqu'au lendemain)", "temperature": null, "ingredients": ["1 l de lait", "8 sucres", "200 g de semoule de blé moyenne", "2 œufs", "1 pincée de sel", "1/2 citron"], "steps": ["Faire bouillir le lait sucré, ajouter la semoule en pluie, ajouter le sel, puis les œufs entiers en dehors du feu.", "Remettre sur le feu, ajouter le citron et bien mélanger.", "Plus tard (le lendemain), découper en tranches et faire frire."], "notes": ["Recette de Mamy Gaby."], "status": "a_verifier", "issues": ["Non précisé s'il faut utiliser le jus ou le zeste du demi-citron.", "Temps de cuisson de la semoule et matière grasse pour faire frire les tranches non indiqués.", "Unité de « 8 sucres » non précisée (probablement 8 morceaux de sucre)."], "source_pages": [{"page": 32, "image": "images/page-32.jpg", "original_file": "20261216_204014.jpg"}]}, {"id": "r-33", "slug": "cheese-cake-nutella", "title": "Cheese cake nutella", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["cheesecake", "nutella", "chocolat", "sans cuisson", "dessert"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["200 g de gaufrettes", "200 g de Nutella", "400 g de fromage neutre", "150 g de Nutella", "50 g de sucre glace", "300 ml de crème fraîche", "100 g de chocolat", "100 ml de crème fraîche", "Déco : Rocher Suchard et cacahuètes"], "steps": [], "notes": ["Décoration indiquée : Rocher Suchard et cacahuètes.", "Voir aussi la version quasi complète en page 39 (Cheese cake Nutella)."], "status": "incomplete", "issues": ["Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement).", "Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage.", "Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml).", "Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot).", "Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella."], "source_pages": [{"page": 33, "image": "images/page-33.jpg", "original_file": "20261216_204019.jpg"}]}, {"id": "r-34", "slug": "recette-pate-a-modeler", "title": "Recette pâte à modeler", "title_inferred": false, "category": "Autre", "tags": ["pâte à modeler", "non comestible", "loisir créatif", "enfants"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["1 tasse de farine", "1/2 tasse de sel fin", "1/2 tasse de maïzena", "2 c. à s. d'huile de tournesol", "1 tasse d'eau", "Colorants alimentaires ou peinture à l'eau"], "steps": ["Dans une casserole, mélanger la farine, le sel et la maïzena à l'aide d'une cuillère en bois.", "Ajouter l'huile et mélanger.", "Faire cuire à feu doux et sans cesser de remuer.", "Stopper la cuisson lorsque vous avez du mal à tourner la cuillère en bois et qu'il n'y a plus l'aspect mouillé ou liquide.", "Laisser refroidir."], "notes": ["Recette non alimentaire (pâte à modeler)."], "status": "a_verifier", "issues": ["Une ligne est rayée après la première étape (« Diluer quelques gouttes ») et l'incorporation de l'eau ainsi que des colorants/peinture (listés dans les ingrédients) n'est pas mentionnée dans les étapes.", "Répétition manuscrite en début de première étape (« Mélanger ds une casserole, mélanger... »)."], "source_pages": [{"page": 34, "image": "images/page-34.jpg", "original_file": "20261216_204033.jpg"}]}, {"id": "r-35", "slug": "navettes", "title": "Navettes", "title_inferred": false, "category": "Biscuits & Goûters", "tags": ["navettes", "biscuits", "fleur d'oranger", "provence"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "20 min (10 min + 10 min)", "rest_time": null, "temperature": "220°C", "ingredients": ["375 g de farine", "1/2 paquet de levure chimique", "35 g de beurre fondu", "2 œufs battus", "155 g de sucre", "5 c. à s. d'eau de fleur d'oranger", "1 pincée de sel"], "steps": ["Mettre dans un saladier la farine et la levure, mélanger.", "Faire une fontaine au milieu, verser le beurre fondu, les œufs battus, le sel, le sucre et les 5 c. à s. d'eau de fleur d'oranger.", "Mélanger le tout avec une cuillère en bois puis, quand la pâte a bien pris, mélanger avec les mains.", "Préchauffer le four à 220°C. Si la pâte est collante, ajouter de la farine.", "Quand la pâte est prête, en prendre des morceaux plus ou moins gros comme on veut.", "Mettre au four 10 min, sortir les navettes et refaire l'empreinte avec le trait au milieu.", "Enfourner de nouveau pendant 10 [min]."], "notes": ["Si la pâte est collante, ajouter un peu de farine."], "status": "a_verifier", "issues": ["Fin de la dernière phrase légèrement incomplète : « enfourner de nouveau pendt 10 » (l'unité « min » n'est pas écrite).", "Le façonnage initial en navette et la première entaille au milieu ne sont pas explicitement décrits avant la cuisson, bien qu'il soit demandé de « refaire l'empreinte avec le trait au milieu » après 10 min."], "source_pages": [{"page": 35, "image": "images/page-35.jpg", "original_file": "20261216_204044.jpg"}]}, {"id": "r-36", "slug": "pain-au-citron-et-graine-de-pavot-pour-1-kg", "title": "Pain au citron et graine de pavot pour 1 kg", "title_inferred": false, "category": "Pâtes, Brioches & Pains", "tags": ["pain", "citron", "pavot", "machine à pain"], "appliance": null, "servings": "1 pain de 1 kg", "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["415 ml d'eau", "2 c. à s. d'huile", "2 1/2 c. à s. de zeste de citron", "3 c. à s. de graines de pavot", "2 c. à c. de sel", "1 c. à s. de sucre", "680 g de farine", "1 1/2 c. à c. de levure"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain).", "Type de levure non précisé (probablement levure sèche de boulanger)."], "source_pages": [{"page": 36, "image": "images/page-36.jpg", "original_file": "20261216_204050.jpg"}]}, {"id": "r-37", "slug": "gateau-au-cacao", "title": "Gâteau au cacao", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["gâteau", "cacao", "chocolat", "machine à pain"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["80 ml de lait", "3 œufs", "60 g de beurre mou", "200 g de farine", "1 pincée de sel", "16 g de levure chimique", "150 g de sucre", "95 g de cacao non sucré"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain).", "Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g)."], "source_pages": [{"page": 36, "image": "images/page-36.jpg", "original_file": "20261216_204050.jpg"}]}, {"id": "r-38", "slug": "pate-a-pizza", "title": "Pâte à Pizza", "title_inferred": false, "category": "Pâtes, Brioches & Pains", "tags": ["pâte", "pizza", "machine à pain"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["290 ml d'eau", "2 c. à s. d'huile d'olive", "480 g de farine", "1/2 c. à c. de sel"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain).", "Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza)."], "source_pages": [{"page": 36, "image": "images/page-36.jpg", "original_file": "20261216_204050.jpg"}]}, {"id": "r-39", "slug": "fougasse", "title": "Fougasse", "title_inferred": false, "category": "Pâtes, Brioches & Pains", "tags": ["fougasse", "pain", "huile d'olive", "machine à pain"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["250 g d'eau", "1 c. à s. d'huile d'olive", "1/2 c. à c. de sel", "2 c. à s. de sucre", "480 g de farine", "1/2 c. à c. de levure"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain).", "Type de levure non précisé (probablement levure sèche de boulanger)."], "source_pages": [{"page": 36, "image": "images/page-36.jpg", "original_file": "20261216_204050.jpg"}]}, {"id": "r-40", "slug": "pate-a-pates", "title": "Pâte à pâtes", "title_inferred": false, "category": "Pâtes, Brioches & Pains", "tags": ["pâte", "pâtes fraîches", "machine à pain"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["125 ml d'eau", "4 œufs", "500 g de farine", "1/2 c. à c. de sel"], "steps": [], "notes": [], "status": "incomplete", "issues": ["Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain)."], "source_pages": [{"page": 36, "image": "images/page-36.jpg", "original_file": "20261216_204050.jpg"}]}, {"id": "r-41", "slug": "pompe-a-l-huile", "title": "Pompe à l'huile", "title_inferred": false, "category": "Pâtes, Brioches & Pains", "tags": ["pompe à l'huile", "provence", "brioche", "huile d'olive", "fleur d'oranger", "noël"], "appliance": "Four", "servings": null, "prep_time": null, "cook_time": "15 à 20 min", "rest_time": "2 h 10 à 3 h 10 (10 min + 1 h 30 à 2 h + 30 min à 1 h)", "temperature": "180°C", "ingredients": ["500 g de farine T55", "80 à 100 g de sucre (en poudre ou roux)", "8 g de sel", "20 à 30 g de levure fraîche (ou 10 g de levure sèche)", "150 g d'huile d'olive", "20 g de fleur d'oranger", "Zeste d'une demi-orange ou d'un demi-citron", "20 cl d'eau tiède"], "steps": ["Délayer la levure dans l'eau tiède et la laisser s'activer 10 min.", "Mélanger les autres ingrédients et remuer pour ne pas mettre en contact le sel et la levure.", "Ajouter la levure avec l'eau, mélanger.", "Laisser lever 1 h 30 à 2 h.", "Façonner la pompe, l'entailler puis laisser reposer 30 min à 1 h.", "Badigeonner d'huile d'olive et cuire à 180°C pendant 15 à 20 min."], "notes": ["Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche."], "status": "complete", "issues": [], "source_pages": [{"page": 37, "image": "images/page-37.jpg", "original_file": "20261216_204053.jpg"}]}, {"id": "r-42", "slug": "poivrons-amandes", "title": "Poivrons Amandes", "title_inferred": false, "category": "Plats salés", "tags": ["poivrons", "amandes", "raisins secs", "sucré-salé", "accompagnement"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": null, "temperature": null, "ingredients": ["6 poivrons jaunes", "2 gousses d'ail", "20 g de sucre", "30 g d'amandes effilées", "3 c. à s. de vinaigre blanc", "Raisins secs"], "steps": ["Faire revenir les poivrons dans l'huile d'olive jusqu'à caramélisation.", "Ajouter le sucre, les raisins secs et les amandes.", "Tourner quelques instants puis ajouter le vinaigre et faire évaporer."], "notes": ["Recette de Magali."], "status": "a_verifier", "issues": ["Quantité de raisins secs non précisée.", "L'huile d'olive utilisée dans la première étape n'est pas listée dans les ingrédients (quantité non précisée).", "Les 2 gousses d'ail listées dans les ingrédients ne sont pas mentionnées dans les étapes de préparation.", "Découpe des poivrons et temps de cuisson non précisés."], "source_pages": [{"page": 38, "image": "images/page-38.jpg", "original_file": "20261216_204103.jpg"}]}, {"id": "r-43", "slug": "cheese-cake-nutella-2", "title": "Cheese cake Nutella", "title_inferred": false, "category": "Gâteaux & Pâtisseries", "tags": ["cheesecake", "nutella", "chocolat", "sans cuisson", "dessert"], "appliance": null, "servings": null, "prep_time": null, "cook_time": null, "rest_time": "4 h minimum", "temperature": null, "ingredients": ["200 g de gaufrettes chocolat", "200 g de Nutella", "400 g de cream cheese", "300 g de crème fraîche", "100 g de chocolat au lait (pour le glaçage)", "100 g de crème fraîche (pour le glaçage)"], "steps": ["Mixer les 200 g de gaufrettes chocolat (ajouter 30 g de beurre si trop sec).", "Tasser la préparation puis placer au réfrigérateur.", "Dans un saladier, détendre 400 g de cream cheese au batteur, ajouter le Nutella puis mélanger.", "Monter 300 g de crème fraîche en chantilly.", "Incorporer cette crème délicatement au mélange Nutella-fromage.", "Verser la crème sur la base gaufrettes.", "Placer au frais pendant 4 h minimum.", "Glaçage : faire fondre 100 g de chocolat au lait avec 100 g de crème fraîche, laisser tiédir et verser sur le cheesecake."], "notes": ["Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche.", "Voir aussi la variante (liste d'ingrédients) en page 33."], "status": "a_verifier", "issues": ["La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).", "Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.", "Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella)."], "source_pages": [{"page": 39, "image": "images/page-39.jpg", "original_file": "20261216_204107.jpg"}]}];
+
+    const STATUS_LABELS = {
+      complete: "Complète",
+      a_verifier: "À vérifier",
+      incomplete: "Incomplète"
+    };
+
+    const state = {
+      query: "",
+      category: "all",
+      status: "all",
+      appliance: "all",
+      activeRecipe: null,
+      activePhotoIdx: 0
+    };
+
+    function norm(str) {
+      return (str || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/œ/g, "oe")
+        .replace(/æ/g, "ae");
+    }
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // Precompute searchable text
+    RECIPES.forEach(r => {
+      r._search = norm([
+        r.title,
+        r.category,
+        r.appliance || "",
+        (r.tags || []).join(" "),
+        (r.ingredients || []).join(" "),
+        (r.steps || []).join(" "),
+        (r.notes || []).join(" ")
+      ].join(" "));
+    });
+
+    function initFilters() {
+      const counts = {};
+      const appliances = new Set();
+      let ok = 0, warn = 0, inc = 0;
+
+      RECIPES.forEach(r => {
+        counts[r.category] = (counts[r.category] || 0) + 1;
+        if (r.appliance) appliances.add(r.appliance);
+        if (r.status === "complete") ok++;
+        else if (r.status === "a_verifier") warn++;
+        else inc++;
+      });
+
+      document.getElementById("headerStats").textContent =
+        `${RECIPES.length} recettes · ${ok} complètes · ${warn} à vérifier · ${inc} incomplètes`;
+
+      const appSelect = document.getElementById("applianceFilter");
+      Array.from(appliances).sort().forEach(a => {
+        const opt = document.createElement("option");
+        opt.value = a;
+        opt.textContent = a;
+        appSelect.appendChild(opt);
+      });
+
+      const pillsEl = document.getElementById("categoryPills");
+      const cats = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      const allCats = [["all", RECIPES.length], ...cats];
+
+      pillsEl.innerHTML = allCats.map(([cat, cnt]) => {
+        const label = cat === "all" ? "Toutes les catégories" : cat;
+        return `<button class="pill ${cat === state.category ? "active" : ""}" data-cat="${esc(cat)}">
+          ${esc(label)} <span class="cnt">(${cnt})</span>
+        </button>`;
+      }).join("");
+
+      pillsEl.querySelectorAll(".pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.cat;
+          pillsEl.querySelectorAll(".pill").forEach(b => b.classList.toggle("active", b === btn));
+          renderGrid();
+        });
+      });
+    }
+
+    function filteredRecipes() {
+      const terms = norm(state.query).split(/\s+/).filter(Boolean);
+      return RECIPES.filter(r => {
+        if (state.category !== "all" && r.category !== state.category) return false;
+        if (state.status !== "all" && r.status !== state.status) return false;
+        if (state.appliance !== "all" && r.appliance !== state.appliance) return false;
+        if (terms.length && !terms.every(t => r._search.includes(t))) return false;
+        return true;
+      });
+    }
+
+    function renderGrid() {
+      const list = filteredRecipes();
+      const grid = document.getElementById("recipeGrid");
+      const empty = document.getElementById("emptyState");
+      document.getElementById("resultsCount").textContent =
+        `${list.length} recette${list.length > 1 ? "s" : ""} affichée${list.length > 1 ? "s" : ""}`;
+
+      if (!list.length) {
+        grid.innerHTML = "";
+        empty.style.display = "block";
+        return;
+      }
+      empty.style.display = "none";
+
+      grid.innerHTML = list.map(r => {
+        const metaBits = [];
+        if (r.cook_time) metaBits.push(`Cuisson : ${esc(r.cook_time)}`);
+        if (r.temperature) metaBits.push(esc(r.temperature));
+        if (r.rest_time) metaBits.push(`Repos : ${esc(r.rest_time)}`);
+        if (r.servings) metaBits.push(esc(r.servings));
+
+        const ingPreview = (r.ingredients || [])
+          .filter(i => !i.startsWith("—"))
+          .slice(0, 5)
+          .join(" · ");
+
+        const pagesLabel = r.source_pages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ");
+
+        return `
+          <article class="card" data-slug="${esc(r.slug)}" tabindex="0">
+            <div class="card-top">
+              <span class="cat-label">${esc(r.category)}</span>
+              <span class="badge ${esc(r.status)}">${esc(STATUS_LABELS[r.status] || r.status)}</span>
+            </div>
+            <h2>${esc(r.title)}</h2>
+            ${metaBits.length ? `<div class="card-meta">${metaBits.map(m => `<span>${m}</span>`).join("")}</div>` : ""}
+            <p class="card-preview">${esc(ingPreview || "Voir la fiche manuscrite")}</p>
+            <div class="card-footer">
+              <span>${r.ingredients.filter(i => !i.startsWith("—")).length} ingr. · ${r.steps.length} étape${r.steps.length > 1 ? "s" : ""} · ${pagesLabel}</span>
+              ${r.appliance ? `<span class="appliance-tag">${esc(r.appliance)}</span>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".card").forEach(card => {
+        const open = () => openRecipeBySlug(card.dataset.slug);
+        card.addEventListener("click", open);
+        card.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+        });
+      });
+    }
+
+    function openRecipeBySlug(slug, pushHash = true) {
+      const r = RECIPES.find(x => x.slug === slug);
+      if (!r) return;
+      state.activeRecipe = r;
+      state.activePhotoIdx = 0;
+      if (pushHash && location.hash !== "#" + slug) {
+        history.pushState(null, "", "#" + slug);
+      }
+      renderModal();
+      document.getElementById("modalBackdrop").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal(pushHash = true) {
+      document.getElementById("modalBackdrop").classList.remove("open");
+      document.body.style.overflow = "";
+      state.activeRecipe = null;
+      if (pushHash && location.hash) {
+        history.pushState(null, "", location.pathname + location.search);
+      }
+    }
+
+    function renderModal() {
+      const r = state.activeRecipe;
+      if (!r) return;
+
+      const meta = [];
+      if (r.servings) meta.push(["Portions", r.servings]);
+      if (r.prep_time) meta.push(["Préparation", r.prep_time]);
+      if (r.cook_time) meta.push(["Cuisson", r.cook_time]);
+      if (r.rest_time) meta.push(["Repos", r.rest_time]);
+      if (r.temperature) meta.push(["Four", r.temperature]);
+      if (r.appliance) meta.push(["Appareil", r.appliance]);
+
+      const activePage = r.source_pages[state.activePhotoIdx] || r.source_pages[0];
+
+      const issuesHtml = (r.issues && r.issues.length) ? `
+        <div class="issues-box ${r.status === "incomplete" ? "incomplete" : ""}">
+          <h3>${r.status === "incomplete" ? "Points manquants à compléter" : "Points à vérifier avec le carnet"}</h3>
+          <ul>${r.issues.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+        </div>
+      ` : "";
+
+      const ingHtml = (r.ingredients && r.ingredients.length) ? `
+        <h3 class="section-title">Ingrédients</h3>
+        <ul class="ingredients-list">
+          ${r.ingredients.map((item, idx) => {
+            if (item.startsWith("—")) {
+              return `<li class="subhead">${esc(item)}</li>`;
+            }
+            return `<li>
+              <input type="checkbox" id="ing-${idx}" />
+              <label for="ing-${idx}"><span>${esc(item)}</span></label>
+            </li>`;
+          }).join("")}
+        </ul>
+      ` : "";
+
+      const stepsHtml = (r.steps && r.steps.length) ? `
+        <h3 class="section-title">Préparation</h3>
+        <ol class="steps-list">
+          ${r.steps.map(s => `<li>${esc(s)}</li>`).join("")}
+        </ol>
+      ` : `<p style="color:var(--ink-muted); font-style:italic;">Aucune étape de préparation n'était écrite sur la fiche manuscrite.</p>`;
+
+      const notesHtml = (r.notes && r.notes.length) ? `
+        <div class="notes-box">
+          <strong>Notes :</strong>
+          <ul style="margin:6px 0 0; padding-left:18px;">
+            ${r.notes.map(n => `<li>${esc(n)}</li>`).join("")}
+          </ul>
+        </div>
+      ` : "";
+
+      const photoTabs = r.source_pages.length > 1 ? `
+        <div class="photo-tabs">
+          ${r.source_pages.map((p, idx) => `
+            <button class="pill ${idx === state.activePhotoIdx ? "active" : ""}" data-pidx="${idx}">
+              Page ${p.page}
+            </button>
+          `).join("")}
+        </div>
+      ` : "";
+
+      document.getElementById("modalContent").innerHTML = `
+        <div class="modal-header">
+          <div>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <span class="cat-label">${esc(r.category)}</span>
+              <span class="badge ${esc(r.status)}">${esc(STATUS_LABELS[r.status] || r.status)}</span>
+            </div>
+            <h2>${esc(r.title)}</h2>
+          </div>
+          <div class="modal-actions">
+            <button class="btn" id="btnPrint" title="Imprimer cette recette">Imprimer</button>
+            <button class="btn btn-close" id="btnClose" title="Fermer">&times;</button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div>
+            ${meta.length ? `<div class="meta-strip">${meta.map(([k, v]) => `<div class="meta-chip"><strong>${esc(k)} :</strong>${esc(v)}</div>`).join("")}</div>` : ""}
+            ${issuesHtml}
+            ${ingHtml}
+            ${stepsHtml}
+            ${notesHtml}
+            ${r.tags && r.tags.length ? `<div class="tags-row">${r.tags.map(t => `<span class="tag">#${esc(t)}</span>`).join("")}</div>` : ""}
+          </div>
+          <div class="photo-panel">
+            <h3 class="section-title">Fiche manuscrite originale</h3>
+            ${photoTabs}
+            <div class="photo-frame" id="photoFrame" title="Cliquer pour agrandir">
+              <img src="${esc(activePage.image)}" alt="Photo originale page ${activePage.page}" />
+            </div>
+            <div class="photo-caption">
+              <span>Page ${activePage.page} (${esc(activePage.original_file)})</span>
+              <span>Cliquer sur l'image pour zoomer</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("btnClose").addEventListener("click", () => closeModal());
+      document.getElementById("btnPrint").addEventListener("click", () => window.print());
+
+      document.querySelectorAll(".ingredients-list input[type='checkbox']").forEach(cb => {
+        cb.addEventListener("change", () => {
+          cb.closest("li").classList.toggle("checked", cb.checked);
+        });
+      });
+
+      document.querySelectorAll(".photo-tabs .pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activePhotoIdx = Number(btn.dataset.pidx);
+          renderModal();
+        });
+      });
+
+      document.getElementById("photoFrame").addEventListener("click", () => {
+        const lb = document.getElementById("lightbox");
+        document.getElementById("lightboxImg").src = activePage.image;
+        lb.classList.add("open");
+      });
+    }
+
+    // Event bindings
+    const searchInput = document.getElementById("searchInput");
+    const clearSearch = document.getElementById("clearSearch");
+
+    searchInput.addEventListener("input", () => {
+      state.query = searchInput.value;
+      clearSearch.style.display = state.query ? "block" : "none";
+      renderGrid();
+    });
+
+    clearSearch.addEventListener("click", () => {
+      searchInput.value = "";
+      state.query = "";
+      clearSearch.style.display = "none";
+      renderGrid();
+      searchInput.focus();
+    });
+
+    document.getElementById("statusFilter").addEventListener("change", e => {
+      state.status = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById("applianceFilter").addEventListener("change", e => {
+      state.appliance = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById("modalBackdrop").addEventListener("click", e => {
+      if (e.target.id === "modalBackdrop") closeModal();
+    });
+
+    document.getElementById("lightbox").addEventListener("click", () => {
+      document.getElementById("lightbox").classList.remove("open");
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        const lb = document.getElementById("lightbox");
+        if (lb.classList.contains("open")) {
+          lb.classList.remove("open");
+        } else if (state.activeRecipe) {
+          closeModal();
+        }
+      }
+    });
+
+    window.addEventListener("popstate", () => {
+      const slug = location.hash.replace(/^#/, "");
+      if (slug) openRecipeBySlug(slug, false);
+      else closeModal(false);
+    });
+
+    initFilters();
+    renderGrid();
+
+    if (location.hash) {
+      openRecipeBySlug(location.hash.replace(/^#/, ""), false);
+    }
+  </script>
+</body>
+</html>

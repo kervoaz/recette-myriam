@@ -1,0 +1,1580 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Rochers coco",
+    "description": "Source carnet manuscrit : p.01 (20261216_202845.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "noix de coco, rochers, biscuits, four, sans farine",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "200 g de sucre semoule",
+      "200 g de noix de coco",
+      "3 ou 4 blancs d'œufs"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le sucre, la noix de coco et les blancs d'œufs non battus."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Déposer à la cuillère des petits tas de pâte que vous façonnez du bout des doigts."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire au four 15 min à 180°C."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Glace fraise Thermomix",
+    "description": "À vérifier : Durée écrite « 50 à 60 mn » : erreur manuscrite probable pour « 50 à 60 secondes » (durée habituelle au Thermomix pour une glace minute). | La contenance de la brique de crème liquide n'est pas précisée (ex. 20 cl). | Fin de ligne « en aidant » légèrement rognée au bord droit de la page.\nSource carnet manuscrit : p.01 (20261216_202845.jpg)",
+    "recipeCategory": [
+      "Crèmes, Glaces & Desserts"
+    ],
+    "keywords": "glace, fraise, thermomix, dessert",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "80 g de sucre glace",
+      "500 g de fraises congelées",
+      "1 brique de crème liquide ou semi-liquide"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mixer le tout progressivement de vitesse 1 à vitesse 6 en aidant avec la spatule."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "50 à 60 mn [sic], c'est prêt."
+      }
+    ],
+    "tool": [
+      "Thermomix"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Oreillettes",
+    "description": "Notes : Ligne barrée dans les ingrédients : « 15 cl de crème fraîche ».\nÀ vérifier : Recette incomplète : aucune instruction de façonnage ni de cuisson (friture, huile, saupoudrage de sucre) après les 2 h de repos. | Plusieurs quantités sont surchargées (probablement ajustées) : farine (« 500 g »), œufs (« 3 »), beurre (« 100 gr »). | Ingrédient barré : « 15 cl de crème fraîche ». | Le programme de la machine à pain (ex. programme pâte) n'est pas précisé.\nSource carnet manuscrit : p.02 (20261216_202904.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "oreillettes, beignets, fleur d'oranger, machine à pain",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "500 g de farine",
+      "3 œufs",
+      "100 g de beurre",
+      "1 sachet de sucre vanillé",
+      "1 c. à s. de fleur d'oranger",
+      "1 petite pincée de sel",
+      "25 g de sucre"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le tout dans la machine à pain."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser reposer 2 h."
+      }
+    ],
+    "tool": [
+      "Machine à pain"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "[Gâteau au chocolat]",
+    "description": "À vérifier : Titre absent (coupé en haut de la photo ; seule la base d'une lettre est visible). | Aucun sucre n'est mentionné dans la liste des ingrédients (oubli possible ou recette sans sucre ajouté). | La température « 180° » est très pâle sur l'image et mérite confirmation.\nSource carnet manuscrit : p.03 (20261216_202911.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "gâteau, chocolat, chocolat noir, fondant, four",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "6 œufs",
+      "125 g de beurre",
+      "250 g de chocolat noir",
+      "4 c. à s. de farine"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre le beurre et le chocolat."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Battre les œufs (jaunes uniquement)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Monter les blancs en neige."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans un saladier les œufs, le beurre et le chocolat fondu, la farine et les blancs."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Beurrer le plat et le fariner."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au four 20 min à 180°C."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Tajine de poulet aux amandes",
+    "description": "À vérifier : Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).\nSource carnet manuscrit : p.04 (20261216_202941.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "tajine, poulet, amandes, cocotte, épices, citron",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 poulet de 1,5 kg",
+      "1 bouquet de coriandre",
+      "1 c. à c. de gingembre en poudre",
+      "1 dose de safran en poudre",
+      "1 gousse d'ail",
+      "1/2 bouquet de persil",
+      "100 g d'amandes",
+      "4 c. à s. d'huile d'arachide",
+      "400 g d'oignons",
+      "Le jus d'1 citron",
+      "Sel, poivre"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Épluchez les oignons, coupez-les en rondelles."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Lavez et essorez les herbes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Épluchez l'ail."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faites revenir dans la cocotte les morceaux de poulet avec l'huile."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajoutez les [suite manquante]"
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Cheese Cake au chocolat blanc",
+    "description": "Source carnet manuscrit : p.05 (20261216_203117.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "cheesecake, chocolat blanc, sans cuisson, orange, biscuits",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "32 biscuits Thé de LU",
+      "100 g de beurre",
+      "225 g de fromage frais",
+      "150 g de yaourt nature épais",
+      "45 g de sucre",
+      "Le jus d'une orange",
+      "1 blanc d'œuf",
+      "200 g de chocolat blanc"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Écraser les biscuits Thé avec le beurre fondu et les mettre dans un moule à tarte en les tassant, puis réserver au réfrigérateur pendant 1/2 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le fromage, le yaourt, le sucre et le jus d'1 orange. Y incorporer le blanc d'œuf battu en neige."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre le chocolat blanc et l'ajouter au mélange."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser la préparation sur la pâte en biscuit et laisser reposer une nuit au réfrigérateur."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Salade 7 étages de Martina",
+    "description": "À vérifier : Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés. | Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »).\nSource carnet manuscrit : p.06 (20261216_203127.jpg)",
+    "recipeCategory": [
+      "Entrées, Quiches & Tartes salées"
+    ],
+    "keywords": "salade, salade composée, entrée, jambon, ananas, mayonnaise",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 boîte de maïs",
+      "2 branches de céleri",
+      "1 boîte d'ananas",
+      "4 œufs durs",
+      "250 g de jambon",
+      "2 poireaux",
+      "Mayonnaise (pour recouvrir)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Recouvrir de mayonnaise."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Biscuit aux amandes (variante noix de coco)",
+    "description": "Notes : Variante indiquée dans le titre : noix de coco. Correction manuscrite sur la poudre d'amande : « 200 gr » barré et remplacé par « 125 gr ». Voir aussi la version dédiée noix de coco en page 30.\nSource carnet manuscrit : p.07 (20261216_203649.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "biscuits, amandes, noix de coco, kitchenaid, four, presse-biscuit",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "250 g de beurre pommade",
+      "200 g de sucre",
+      "1 sachet de sucre vanillé",
+      "2 œufs",
+      "400 g de farine",
+      "1 sachet de levure chimique",
+      "125 g de poudre d'amande"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans le KitchenAid, mettre le beurre puis incorporer les autres ingrédients dans l'ordre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Filmer et laisser reposer une nuit."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Les poser sur une plaque à l'aide du presse-biscuit, puis mettre au four 5 ou 10 min à 200°C. Surveiller."
+      }
+    ],
+    "tool": [
+      "KitchenAid"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Macarons pistache chocolat ivoire cannelle",
+    "description": "Notes : QS = Quantité suffisante. Masse totale indiquée pour les coques : 1 020 g. Masse totale indiquée pour la ganache : 850 g. Cuisson au four ventilé, porte entrouverte.\nÀ vérifier : Poudre d'amandes écrite « 0.250 g » : erreur d'unité probable pour « 0,250 kg » (soit 250 g), cohérent avec la masse totale de 1 020 g. | La masse totale indiquée pour les coques (1 020 g) correspond à la somme des ingrédients sans les 70 g de pistaches ; la forme de la pistache (pâte ou poudre) n'est pas précisée. | Temps de croûtage non précisé (« Laisser croûter »). | Petite rature avant le mot « douille » et surcharge sur « papier ». | Caractères coupés et illisibles tout en bas de la photo. | Durée de repos au frais non précisée.\nSource carnet manuscrit : p.08 (20261216_203702.jpg), p.09 (20261216_203710.jpg), p.10 (20261216_203727.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "macarons, pistache, chocolat ivoire, chocolat blanc, cannelle, ganache, meringue italienne, amandes, four, couverture ivoire",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Coques macarons (1.) — 250 g de poudre d'amandes (écrit « 0.250 g »)",
+      "Coques macarons (1.) — 250 g de sucre glace",
+      "Coques macarons (1.) — 90 g de blancs d'œufs",
+      "Coques macarons (1.) — 70 g de pistaches",
+      "Coques macarons (2.) — 90 g de blancs d'œufs",
+      "Coques macarons (2.) — 250 g de sucre",
+      "Coques macarons (2.) — 90 g d'eau",
+      "Coques macarons (2.) — Colorant vert (QS)",
+      "Ganache ivoire cannelle — 200 g de crème liquide",
+      "Ganache ivoire cannelle — 150 g de beurre",
+      "Ganache ivoire cannelle — 500 g de couverture ivoire",
+      "Ganache ivoire cannelle — Cannelle en poudre (QS)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Préparation des coques de macarons :"
+      },
+      {
+        "@type": "HowToStep",
+        "text": "1. Mélanger la poudre d'amandes et le sucre glace. Ajouter les blancs d'œufs, mélanger puis incorporer la pâte de pistache."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "2. Verser le sucre et l'eau dans une casserole, placer sur le feu et monter jusqu'à 118°C."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Monter en même temps le blanc en neige avec un peu de sel. Verser le sucre cuit à 118°C et laisser refroidir en mélangeant au fouet."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger l'appareil 1 et 2 : incorporer un peu de blanc à l'appareil n°1 puis incorporer le reste."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dresser sur papier sulfurisé avec une poche à douille. Laisser croûter."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire au four ventilé à 150°C pendant 10 min environ, four entrouvert."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préparation de la ganache ivoire :"
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire bouillir la crème liquide avec du beurre et la cannelle."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Attendre 30 secondes hors feu puis verser sur la couverture ivoire."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Attendre 3 min puis mélanger à la spatule jusqu'à obtenir un mélange lisse et homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Réserver au frais."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Tarama",
+    "description": "À vérifier : Étapes très succinctes : il n'est pas précisé d'essorer le pain après trempage, de presser les citrons, d'éplucher les oignons et l'ail, ni de verser l'huile progressivement pour émulsionner. | Les quantités d'huile (1/2 L) et d'oignons (2 oignons, même « un peu moins ») paraissent élevées pour 200 g d'œufs de mulet ; à vérifier selon le goût.\nSource carnet manuscrit : p.10 (20261216_203727.jpg)",
+    "recipeCategory": [
+      "Entrées, Quiches & Tartes salées"
+    ],
+    "keywords": "tarama, apéritif, œufs de mulet, mixeur, entrée",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "200 g d'œufs de mulets",
+      "1/2 baguette (même rassie)",
+      "2 citrons",
+      "2 oignons (un peu moins)",
+      "1 gousse d'ail",
+      "1/2 L d'huile de tournesol"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre le pain à tremper dans un peu d'eau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre tous les ingrédients dans le mixeur."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Pasteis de nata",
+    "description": "À vérifier : Erreur probable de recopie dans les ingrédients du sirop : il est écrit « 250 gr de sucre » et « 125 g de sucre » ; il s'agit très probablement de 125 g d'eau pour réaliser le sirop. | Il n'est pas précisé de retirer le bâton de cannelle et le zeste de citron, ni de laisser tiédir la préparation avant d'ajouter les 4 jaunes d'œufs. | Nombre de moules / pièces non précisé.\nSource carnet manuscrit : p.11 (20261216_203734.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "pasteis de nata, portugais, pâte feuilletée, cannelle, citron, four",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Sirop : 250 g de sucre",
+      "Sirop : 125 g de sucre [sic]",
+      "25 cl de lait",
+      "30 g de farine",
+      "1 bâton de cannelle",
+      "1 zeste de citron",
+      "1 pâte feuilletée",
+      "4 jaunes d'œufs",
+      "Sucre glace ou cannelle (pour la finition)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Sirop : faire cuire 250 g de sucre et 125 g de sucre [sic] pendant 3 min."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le lait, la farine, le bâton de cannelle et le zeste de citron ; cuire et laisser épaissir en mélangeant."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le sirop en plusieurs fois."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Rouler la pâte feuilletée et couper des rouleaux."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans des moules et lisser au fond en remontant sur les bords."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter 4 jaunes d'œufs à la crème (« sauce ») et verser sur la pâte feuilletée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au four à 250°C pendant 17 min environ."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Une fois cuit, ajouter du sucre glace ou de la cannelle."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Soupe thaï au poulet",
+    "description": "À vérifier : Unité manquante pour « 2 sucre roux » (morceaux, c. à c. ou c. à s. ?) et quantité non précisée pour le gingembre frais râpé. | Les 2 tiges de citronnelle sont listées dans les ingrédients mais ne sont pas mentionnées dans les étapes. | Seule la moitié de la coriandre est utilisée à l'étape 1 ; l'ajout du reste en fin de cuisson ou au service n'est pas indiqué (une étape 3 commencée en bas a été rayée). | Surcharge sur le chiffre « 250 » (g de champignons de Paris) et rature sur « bouillir » remplacé par « mijoter ».\nSource carnet manuscrit : p.12 (20261216_203739.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "soupe, thaï, poulet, lait de coco, citronnelle, champignons, gingembre, coriandre",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "500 g poulet coupé en tranches fines saisies à la poêle",
+      "50 cl lait de coco",
+      "2 tiges citronnelle",
+      "250 g champignons de Paris",
+      "Gingembre frais (râpé)",
+      "1 c. à c. de piment d'Espelette",
+      "2 sucre roux [unité manquante]",
+      "2 L bouillon volaille",
+      "1 c. à s. Nuoc Mam",
+      "1 bouquet coriandre frais",
+      "Sel, poivre (mentionnés dans les étapes)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "1. Faire bouillir l'eau + cube [bouillon de volaille]. Ajouter le lait de coco, puis le gingembre, le nuoc mâm et la moitié de la coriandre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "2. Ajouter le sucre, le piment, sel, poivre, poulet et champignons. Faire mijoter 20 min."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Raviolis à la brousse",
+    "description": "À vérifier : Vitesse ou fonction du Thermomix non précisée (« mixer 3 min maxi »). | Quantité de cannelle ou de fleur d'oranger non précisée et contenance du « verre » (sucre, lait) non indiquée. | Façonnage des raviolis et temps de cuisson dans l'huile de friture non détaillés. | Une première ligne commencée (« Dans un saladier mettre la farine en fo... ») est barrée.\nSource carnet manuscrit : p.13 (20261216_203746.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "raviolis sucrés, brousse, friture, thermomix, cannelle, fleur d'oranger",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Pâte : 500 g de farine",
+      "Pâte : 100 g de sucre en poudre",
+      "Pâte : 200 ml de lait",
+      "Pâte : 1 sachet de sucre vanillé",
+      "Pâte : 100 g de beurre mou",
+      "Pâte : 2 jaunes d'œuf",
+      "Pâte : 2 pincées de sel",
+      "Garniture : 400 g brousse lait entier",
+      "Garniture : 1 verre de sucre",
+      "Garniture : 1/2 verre de lait",
+      "Garniture : cannelle ou fleur d'oranger",
+      "Huile de friture (mentionnée dans les étapes)",
+      "Sucre pour saupoudrer (mentionné dans les étapes)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre tous les ingrédients de la pâte dans le Thermomix et mixer 3 min maxi."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser reposer la pâte 1 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Pendant ce temps, préparer la garniture à la brousse en mélangeant avec une fourchette."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire chauffer l'huile de friture. Préparer les raviolis puis les faire cuire et saupoudrer de sucre."
+      }
+    ],
+    "tool": [
+      "Thermomix"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Flan aux œufs",
+    "description": "À vérifier : La réalisation du caramel (100 g de sucre + 30 g d'eau) et le nappage du moule ne sont pas décrits dans les étapes. | Abréviation ambiguë : « 1 g de vanille » (probablement 1 gousse de vanille, ou 1 g de vanille en poudre). | Cuisson au bain-marie non précisée. | Rature à gauche de « 6 œufs ».\nSource carnet manuscrit : p.14 (20261216_203751.jpg)",
+    "recipeCategory": [
+      "Crèmes, Glaces & Desserts"
+    ],
+    "keywords": "flan, œufs, caramel, vanille, dessert, four",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "100 g de sucre + 30 g d'eau (caramel)",
+      "6 œufs",
+      "1 L de lait",
+      "100 g de sucre",
+      "1 g de vanille"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les œufs et le sucre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire chauffer le lait avec la vanille."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les œufs et le sucre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire 40 min à 130°C."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Flan lait de coco",
+    "description": "À vérifier : Contenance de la boîte de lait concentré sucré et cuisson au bain-marie ou non non précisées (détails mineurs).\nSource carnet manuscrit : p.14 (20261216_203751.jpg)",
+    "recipeCategory": [
+      "Crèmes, Glaces & Desserts"
+    ],
+    "keywords": "flan, lait de coco, lait concentré sucré, dessert, four",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 boîte de lait concentré sucré",
+      "50 cl de lait de coco",
+      "4 œufs",
+      "1 petit verre de lait (facultatif)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger tous les ingrédients en commençant par les œufs, puis le lait concentré et le lait de coco."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au four à 200°C pendant 45 min."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Fricot d'artichaux",
+    "description": "Notes : Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette.\nÀ vérifier : Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre). | Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé.\nSource carnet manuscrit : p.15 (20261216_203800.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "fricot, artichauts, petit salé, pommes de terre, cocotte, mijoté",
+    "recipeYield": "",
+    "recipeIngredient": [],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Trier les artichauts et les tremper dans l'eau vinaigrée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire revenir les oignons et le petit salé."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les artichauts et les pommes de terre en dés."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire cuire un peu puis ajouter de l'eau, des herbes de Provence, du sel et du poivre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire en cocotte."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Poulet à l'indienne",
+    "description": "Notes : Accompagnement : 250 g de riz, 1 poignée d'amandes et 1 poignée de raisins gonflés dans l'eau.\nÀ vérifier : Quantité et découpe du poulet non précisées (« Poulet » sans poids ni nombre de morceaux). | L'eau (1/4 L) est mentionnée uniquement dans les étapes et non dans la liste des ingrédients. | La cuisson et l'assemblage de l'accompagnement (riz, amandes, raisins) ne sont pas décrits dans les étapes.\nSource carnet manuscrit : p.16 (20261216_203810.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "poulet, curry, indienne, banane, pomme, riz, amandes, raisins secs",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Poulet [quantité non précisée]",
+      "40 g beurre",
+      "1 c. à s. de farine",
+      "1 c. à s. de curry",
+      "2 tomates",
+      "2 oignons",
+      "1 gousse d'ail",
+      "1 banane",
+      "1 pomme",
+      "Sel, poivre",
+      "Bouquet garni",
+      "2 à 3 c. à s. de crème fraîche (facultatif)",
+      "1/4 L d'eau (mentionné dans les étapes)",
+      "Accompagnement : 250 g de riz",
+      "Accompagnement : 1 poignée d'amandes",
+      "Accompagnement : 1 poignée de raisins gonflés dans l'eau"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire revenir le poulet et les oignons dans le beurre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Saupoudrer de farine et de curry et mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les tomates en morceaux, l'ail écrasé puis 1/4 L d'eau, la banane et la pomme, le sel, le poivre et le bouquet garni."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir et laisser cuire environ 45 min à feu doux."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Retirer la viande et la tenir au chaud. Faire réduire la sauce si nécessaire à allure forte."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la crème, laisser bouillir et remettre le poulet."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Muesli Maison",
+    "description": "Notes : Deux utilisations possibles avec la même base : barres de céréales en moules rectangulaires ou muesli en morceaux sur plaque.\nÀ vérifier : Température écrite « 14°C » par étourderie pour la version barres de céréales (probablement 140°C comme indiqué deux lignes plus bas pour la version muesli). | Quantités non précisées pour les noix hachées, amandes, pépites et raisins.\nSource carnet manuscrit : p.17 (20261216_203820.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "muesli, barres de céréales, petit-déjeuner, avoine, miel",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "300 g flocons d'avoine",
+      "4 c. à s. huile neutre",
+      "10 c. à s. de miel",
+      "Noix hachées ou amandes (quantité non précisée)",
+      "Pépites, raisins... (facultatif, quantité non précisée)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les ingrédients."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Pour faire des barres de céréales : mettre dans des petits moules rectangulaires puis cuire à 140°C (écrit « 14°C » sur la fiche) pendant 15 à 20 min."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ou, pour du muesli petit-déjeuner : mettre sur une plaque et cuire 15 à 20 min à 140°C."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir puis découper en morceaux. Ajouter pépites, raisins..."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Gâteau / Bouchées au citron",
+    "description": "Notes : Deux variantes de crème sont proposées côte à côte séparées par « ou ».\nÀ vérifier : La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème. | Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule. | Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu). | Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier.\nSource carnet manuscrit : p.18 (20261216_203825.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "citron, gâteau, bouchées, crème au citron",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Pâte : 250 g (ou 200 g) farine",
+      "Pâte : 75 g sucre",
+      "Pâte : 175 g beurre ramolli",
+      "Crème (variante 1) : 3 œufs",
+      "Crème (variante 1) : 300 g sucre",
+      "Crème (variante 1) : 3 c. à s. farine",
+      "Crème (variante 1) : 4 c. à s. jus de citron",
+      "Crème (variante 1) : 5 c. à s. de sucre glace (pour le décor)",
+      "Crème (variante 2) : 4 œufs",
+      "Crème (variante 2) : 300 g sucre en poudre",
+      "Crème (variante 2) : 3 c. à s. farine",
+      "Crème (variante 2) : 1 c. à c. fécule de maïs",
+      "Crème (variante 2) : 20 cl jus de citron",
+      "Crème (variante 2) : sucre glace"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Cuisson de la pâte à 180°C pendant 10 min."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Puis mettre la crème [suite raturée : « et recuire »]."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Croquant aux amandes (Gisèle)",
+    "description": "Notes : Recette attribuée à Gisèle.\nÀ vérifier : Le façonnage avant la première cuisson (ex. boudins ou pâte étalée) n'est pas précisé. | La durée de la deuxième cuisson pour dorer après découpe n'est pas indiquée. | « 2 sachets de vanille » désigne probablement du sucre vanillé ; l'état du beurre (mou ou fondu) et des amandes (entières, émondées ou non) n'est pas précisé.\nSource carnet manuscrit : p.19 (20261216_203832.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "croquants, amandes, biscuits",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 kg de farine",
+      "450 g de sucre",
+      "6 œufs",
+      "250 g de beurre",
+      "2 sachets de levure",
+      "2 sachets de vanille",
+      "500 g d'amandes"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Bien mélanger tous les ingrédients."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire 15 min au four à 200°C."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Découper et repasser au four pour dorer."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Soupe de Champagne",
+    "description": "À vérifier : Aucune étape de préparation ni consigne de service (ex. temps de macération ou service frais) n'est inscrite. | « 1 verre » devant la crème de pêche a été ajouté en surcharge dans la marge gauche, et la contenance du « verre » n'est pas précisée. | Proportions à vérifier : 5 litres de Blanc de Blanc pétillant pour 1 verre de crème de pêche et 1 verre d'Amaretto.\nSource carnet manuscrit : p.20 (20261216_203843.jpg)",
+    "recipeCategory": [
+      "Boissons"
+    ],
+    "keywords": "cocktail, apéritif, pétillant, pêche, amaretto",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 verre crème de pêche",
+      "5 l de Blanc de Blanc pétillant",
+      "1 verre Amaretto",
+      "Sucre liquide de canne selon goût"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Meringue",
+    "description": "À vérifier : Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.). | Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre).\nSource carnet manuscrit : p.21 (20261216_203852.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "meringue, meringue italienne, base",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "4 blancs d'œufs",
+      "250 g de sucre",
+      "1 pincée de sel",
+      "10 cl d'eau"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Cuire l'eau et le sucre à 117°C."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Manti",
+    "description": "Notes : Suite de la recette (préparation du bouillon et fin de cuisson) sur la page 23.\nÀ vérifier : La quantité de beurre pour le plat et le dessus n'est pas précisée, ni la contenance des « verres » d'eau. | Durée de cuisson du bouillon à feu doux non précisée. | Matière grasse pour faire revenir l'oignon non mentionnée.\nSource carnet manuscrit : p.22 (20261216_203857.jpg), p.23 (20261216_203912.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "arménien, raviolis, bœuf, pâte maison, manti, bouillon, tomate",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "La pâte : 1 kg de farine",
+      "La pâte : 3 œufs",
+      "La pâte : 2 verres d'eau tiède",
+      "La pâte : 1 c. à c. de sel",
+      "La farce : 1 kg de bœuf haché",
+      "La farce : 400 g d'oignons hachés fins",
+      "La farce : 1 bouquet de persil haché",
+      "La farce : sel, poivre",
+      "Beurre (pour le plat et le dessus, quantité non précisée)",
+      "1 oignon",
+      "2 tomates râpées",
+      "1 l d'eau",
+      "1 bouillon de poule ou de bœuf"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les œufs, le sel, l'eau tiède et la farine. Laisser reposer 1 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les ingrédients de la farce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Abaisser la pâte à 2 mm d'épaisseur."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire des carrés de 3 cm environ. Déposer la farce et faire des petites barquettes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Beurrer un plat, y déposer les barquettes, mettre du beurre dessus et cuire à 180°C pendant 15 min."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préparation du bouillon :"
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire revenir 1 oignon, ajouter 2 tomates râpées et laisser revenir le temps de faire fondre les tomates."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter 1 l d'eau et 1 bouillon de poule ou de bœuf, laisser cuire à feu doux."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre un fond de bouillon dans les mantis et cuire encore 5 min au four."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Gatas (biscuits roulés arméniens)",
+    "description": "À vérifier : Surcharge sur la quantité de farine pour la farce : chiffre corrigé qui semble indiquer « 150 g » (à confirmer). | La préparation de la farce et le mode de façonnage (étalage, garnissage, roulage, découpe, dorure à l'œuf) ne sont pas détaillés.\nSource carnet manuscrit : p.24 (20261216_203920.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "arménien, biscuits, roulés, cannelle",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Pâte : 1 œuf",
+      "Pâte : 200 g de beurre mou",
+      "Pâte : 250 g de crème fraîche épaisse",
+      "Pâte : 450 à 480 g de farine",
+      "Pâte : 1 sachet de levure chimique",
+      "Pâte : 1 pincée de sel",
+      "Farce : 150 g de farine",
+      "Farce : 100 g de beurre fondu",
+      "Farce : 200 g de sucre",
+      "Farce : 1 sachet de sucre vanillé",
+      "Farce : 1 c. à s. de cannelle",
+      "Dorure : œuf pour la dorure"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol, mélanger le beurre et la farine."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le sel, l'œuf, la levure et la crème fraîche. Bien mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Façonner puis cuire 18 à 20 min à 180°C."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Frangipane Thermomix",
+    "description": "Notes : Les mesures en gobelet et la vitesse 12 correspondent vraisemblablement à un Thermomix TM21.\nÀ vérifier : Doute de lecture sur la durée de cuisson : « 4 mn » probable mais le chiffre est ambigu. | Quantité d'extrait d'amande amère non précisée et poids approximatif pour « 2 grosses poignées d'amandes entières ». | Durée du mixage final à vitesse 12 non indiquée (et l'ordre d'ajout des amandes / de l'extrait par rapport à « tous les ingrédients » est à clarifier). | Vitesse 12 surchargée à l'écriture (compatible TM21, mais à adapter si modèle plus récent plafonné à vitesse 10).\nSource carnet manuscrit : p.25 (20261216_203925.jpg)",
+    "recipeCategory": [
+      "Sauces, Confitures & Bases"
+    ],
+    "keywords": "frangipane, amande, thermomix, garniture, galette",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Extrait d'amande amère",
+      "2 grosses poignées d'amandes entières",
+      "1 càs de farine",
+      "1 œuf + 1 jaune",
+      "2 càc de sucre vanillé",
+      "1/2 gobelet de sucre",
+      "2 gobelets 1/2 de lait",
+      "1 pincée de sel"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre tous les ingrédients dans le bol : 4 min à 100°C, vitesse 1."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les amandes et l'extrait d'amande et mixer vitesse 12."
+      }
+    ],
+    "tool": [
+      "Thermomix"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Crevettes sauté à l'ail",
+    "description": "À vérifier : Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement).\nSource carnet manuscrit : p.26 (20261216_203929.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "crevettes, ail, gingembre, sauce soja, miel, asiatique",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "50 g de miel",
+      "30 ml de sauce soja",
+      "1 càs d'ail haché",
+      "1 càs de gingembre haché",
+      "500 g de crevettes crues",
+      "2 càc d'huile d'olive"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Cookies NY",
+    "description": "À vérifier : Température du four, temps de cuisson et façonnage des cookies manquants. | Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés).\nSource carnet manuscrit : p.26 (20261216_203929.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "cookies, chocolat, goûter, biscuits",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "340 g de farine",
+      "1 càc de levure chimique",
+      "1/2 càc de bicarbonate de soude",
+      "1/2 càc de sel",
+      "40 g de sucre blanc",
+      "220 g de sucre roux",
+      "170 g de beurre froid",
+      "1 œuf + 1 jaune",
+      "300 g de pépites de chocolat"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Cheese Cake au Spéculos",
+    "description": "À vérifier : Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement). | Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés. | Type de biscuits non précisé (probablement des spéculoos).\nSource carnet manuscrit : p.27 (20261216_203933.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "cheesecake, spéculoos, mascarpone, saint-moret, dessert",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "250 g de biscuits",
+      "100 g de beurre",
+      "100 g de crème liquide",
+      "100 g de sucre glace",
+      "300 g de St Moret",
+      "200 g de mascarpone",
+      "Extrait de vanille",
+      "Pot de crème spéculos"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Tarte au Citron",
+    "description": "Notes : Fiche recette Zôdio (http://www.zodio.fr/recette). Suite de la fiche recette Zôdio de la page 28.\nÀ vérifier : Les champs Temps et Difficulté sont laissés vides sur la fiche imprimée. | Le zeste de citron mentionné dans les étapes (page 29) est absent de la liste des ingrédients. | Suite de la page 28 (les ingrédients sont listés sur la page 28). | Temps de repos au frais et durée de précuisson du fond de tarte à 160°C non précisés. | Étapes de montage final (garnissage, pochage et cuisson/coloration de la meringue) absentes. | Le zeste de citron est mentionné dans la préparation de la crème citron mais ne figure pas dans la liste d'ingrédients en page 28.\nSource carnet manuscrit : p.28 (20261216_203943.jpg), p.29 (20261216_203957.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "tarte, citron, meringue, pâte sucrée, zôdio",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "Pâte sucrée : 125 g de beurre",
+      "Pâte sucrée : 115 g de sucre glace",
+      "Pâte sucrée : 100 g de jaune d'œuf",
+      "Pâte sucrée : 300 g de farine T55",
+      "Appareil au citron : 170 g de jus de citron",
+      "Appareil au citron : 75 g de sucre",
+      "Appareil au citron : 15 g de maïzena",
+      "Appareil au citron : 1 œuf",
+      "Appareil au citron : 50 g de beurre doux",
+      "Appareil au citron : 1 feuille de gélatine",
+      "Meringue française : 60 g de blancs d'œufs",
+      "Meringue française : 120 g de sucre"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Pâte sucrée : Crémer le beurre et le sucre sans l'émulsionner pour obtenir une masse homogène. Ajouter les jaunes d'œufs un à un. Incorporer la farine tamisée sans trop travailler la masse. Débarrasser, filmer et mettre au frais. Abaisser et foncer la pâte à la taille voulue puis précuire le fond de tarte à 160°C."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Crème citron : Mettre la feuille de gélatine à tremper dans l'eau froide. Blanchir ensemble l'œuf, le sucre et la maïzena. Faire chauffer le jus de citron avec le zeste. À ébullition, verser sur le mélange œuf-sucre-maïzena et remettre l'ensemble à feu doux. Quand ça bout, ajouter la gélatine essorée et bien mélanger puis ajouter le beurre coupé en petits morceaux. Bien mélanger et enlever du feu."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Meringue française : Mettre les blancs d'œufs et le sucre dans un batteur et monter les blancs en neige jusqu'à obtention du bec d'oiseau."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Recettes biscuit noix de coco",
+    "description": "Notes : Voir aussi la version aux amandes (variante noix de coco) en page 7.\nSource carnet manuscrit : p.30 (20261216_204003.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "biscuits, noix de coco, kitchenaid, presse à biscuits, goûter",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "250 g de beurre pommade",
+      "200 g de sucre",
+      "1 sachet de sucre vanillé",
+      "2 œufs",
+      "400 g de farine",
+      "1 sachet de levure",
+      "200 g de noix de coco"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du KitchenAid, mettre le beurre pommade. Mettre le robot à tourner puis incorporer dans l'ordre les autres ingrédients."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans un bol, recouvrir d'un film et laisser au frigo une nuit."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans la presse à biscuits puis cuire 5 min à 200°C."
+      }
+    ],
+    "tool": [
+      "KitchenAid"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Donuts au four",
+    "description": "À vérifier : Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement). | Quantité de sucre glace non précisée.\nSource carnet manuscrit : p.31 (20261216_204009.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "donuts, four, goûter, cannelle, levure boulangère",
+    "recipeYield": "18 donuts",
+    "recipeIngredient": [
+      "1 œuf",
+      "1 sachet de levure boulangère",
+      "450 g de farine",
+      "50 g de sucre",
+      "1 pincée de cannelle",
+      "1 pincée de noix de muscade",
+      "1 pincée de sel",
+      "90 g de beurre",
+      "20 cl de lait",
+      "Sucre glace"
+    ],
+    "recipeInstructions": [],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Poulenta Douce mamy Gaby",
+    "description": "Notes : Recette de Mamy Gaby.\nÀ vérifier : Non précisé s'il faut utiliser le jus ou le zeste du demi-citron. | Temps de cuisson de la semoule et matière grasse pour faire frire les tranches non indiqués. | Unité de « 8 sucres » non précisée (probablement 8 morceaux de sucre).\nSource carnet manuscrit : p.32 (20261216_204014.jpg)",
+    "recipeCategory": [
+      "Crèmes, Glaces & Desserts"
+    ],
+    "keywords": "polenta, semoule, dessert, citron, frit, recette de famille",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 l de lait",
+      "8 sucres",
+      "200 g de semoule de blé moyenne",
+      "2 œufs",
+      "1 pincée de sel",
+      "1/2 citron"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire bouillir le lait sucré, ajouter la semoule en pluie, ajouter le sel, puis les œufs entiers en dehors du feu."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Remettre sur le feu, ajouter le citron et bien mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Plus tard (le lendemain), découper en tranches et faire frire."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Cheese cake nutella",
+    "description": "Notes : Décoration indiquée : Rocher Suchard et cacahuètes. Voir aussi la version quasi complète en page 39 (Cheese cake Nutella).\nÀ vérifier : Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement). | Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage. | Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml). | Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot). | Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella.\nSource carnet manuscrit : p.33 (20261216_204019.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "cheesecake, nutella, chocolat, sans cuisson, dessert",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "200 g de gaufrettes",
+      "200 g de Nutella",
+      "400 g de fromage neutre",
+      "150 g de Nutella",
+      "50 g de sucre glace",
+      "300 ml de crème fraîche",
+      "100 g de chocolat",
+      "100 ml de crème fraîche",
+      "Déco : Rocher Suchard et cacahuètes"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Recette pâte à modeler",
+    "description": "Notes : Recette non alimentaire (pâte à modeler).\nÀ vérifier : Une ligne est rayée après la première étape (« Diluer quelques gouttes ») et l'incorporation de l'eau ainsi que des colorants/peinture (listés dans les ingrédients) n'est pas mentionnée dans les étapes. | Répétition manuscrite en début de première étape (« Mélanger ds une casserole, mélanger... »).\nSource carnet manuscrit : p.34 (20261216_204033.jpg)",
+    "recipeCategory": [
+      "Autre"
+    ],
+    "keywords": "pâte à modeler, non comestible, loisir créatif, enfants",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "1 tasse de farine",
+      "1/2 tasse de sel fin",
+      "1/2 tasse de maïzena",
+      "2 c. à s. d'huile de tournesol",
+      "1 tasse d'eau",
+      "Colorants alimentaires ou peinture à l'eau"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans une casserole, mélanger la farine, le sel et la maïzena à l'aide d'une cuillère en bois."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter l'huile et mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire cuire à feu doux et sans cesser de remuer."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Stopper la cuisson lorsque vous avez du mal à tourner la cuillère en bois et qu'il n'y a plus l'aspect mouillé ou liquide."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Navettes",
+    "description": "Notes : Si la pâte est collante, ajouter un peu de farine.\nÀ vérifier : Fin de la dernière phrase légèrement incomplète : « enfourner de nouveau pendt 10 » (l'unité « min » n'est pas écrite). | Le façonnage initial en navette et la première entaille au milieu ne sont pas explicitement décrits avant la cuisson, bien qu'il soit demandé de « refaire l'empreinte avec le trait au milieu » après 10 min.\nSource carnet manuscrit : p.35 (20261216_204044.jpg)",
+    "recipeCategory": [
+      "Biscuits & Goûters"
+    ],
+    "keywords": "navettes, biscuits, fleur d'oranger, provence",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "375 g de farine",
+      "1/2 paquet de levure chimique",
+      "35 g de beurre fondu",
+      "2 œufs battus",
+      "155 g de sucre",
+      "5 c. à s. d'eau de fleur d'oranger",
+      "1 pincée de sel"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans un saladier la farine et la levure, mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire une fontaine au milieu, verser le beurre fondu, les œufs battus, le sel, le sucre et les 5 c. à s. d'eau de fleur d'oranger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger le tout avec une cuillère en bois puis, quand la pâte a bien pris, mélanger avec les mains."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 220°C. Si la pâte est collante, ajouter de la farine."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Quand la pâte est prête, en prendre des morceaux plus ou moins gros comme on veut."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au four 10 min, sortir les navettes et refaire l'empreinte avec le trait au milieu."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner de nouveau pendant 10 [min]."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Pain au citron et graine de pavot pour 1 kg",
+    "description": "À vérifier : Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain). | Type de levure non précisé (probablement levure sèche de boulanger).\nSource carnet manuscrit : p.36 (20261216_204050.jpg)",
+    "recipeCategory": [
+      "Pâtes, Brioches & Pains"
+    ],
+    "keywords": "pain, citron, pavot, machine à pain",
+    "recipeYield": "1 pain de 1 kg",
+    "recipeIngredient": [
+      "415 ml d'eau",
+      "2 c. à s. d'huile",
+      "2 1/2 c. à s. de zeste de citron",
+      "3 c. à s. de graines de pavot",
+      "2 c. à c. de sel",
+      "1 c. à s. de sucre",
+      "680 g de farine",
+      "1 1/2 c. à c. de levure"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Gâteau au cacao",
+    "description": "À vérifier : Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain). | Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g).\nSource carnet manuscrit : p.36 (20261216_204050.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "gâteau, cacao, chocolat, machine à pain",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "80 ml de lait",
+      "3 œufs",
+      "60 g de beurre mou",
+      "200 g de farine",
+      "1 pincée de sel",
+      "16 g de levure chimique",
+      "150 g de sucre",
+      "95 g de cacao non sucré"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Pâte à Pizza",
+    "description": "À vérifier : Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain). | Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza).\nSource carnet manuscrit : p.36 (20261216_204050.jpg)",
+    "recipeCategory": [
+      "Pâtes, Brioches & Pains"
+    ],
+    "keywords": "pâte, pizza, machine à pain",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "290 ml d'eau",
+      "2 c. à s. d'huile d'olive",
+      "480 g de farine",
+      "1/2 c. à c. de sel"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Fougasse",
+    "description": "À vérifier : Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain). | Type de levure non précisé (probablement levure sèche de boulanger).\nSource carnet manuscrit : p.36 (20261216_204050.jpg)",
+    "recipeCategory": [
+      "Pâtes, Brioches & Pains"
+    ],
+    "keywords": "fougasse, pain, huile d'olive, machine à pain",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "250 g d'eau",
+      "1 c. à s. d'huile d'olive",
+      "1/2 c. à c. de sel",
+      "2 c. à s. de sucre",
+      "480 g de farine",
+      "1/2 c. à c. de levure"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Pâte à pâtes",
+    "description": "À vérifier : Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain).\nSource carnet manuscrit : p.36 (20261216_204050.jpg)",
+    "recipeCategory": [
+      "Pâtes, Brioches & Pains"
+    ],
+    "keywords": "pâte, pâtes fraîches, machine à pain",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "125 ml d'eau",
+      "4 œufs",
+      "500 g de farine",
+      "1/2 c. à c. de sel"
+    ],
+    "recipeInstructions": [],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Pompe à l'huile",
+    "description": "Notes : Possible d'utiliser du sucre en poudre ou roux, et de la levure fraîche ou sèche.\nSource carnet manuscrit : p.37 (20261216_204053.jpg)",
+    "recipeCategory": [
+      "Pâtes, Brioches & Pains"
+    ],
+    "keywords": "pompe à l'huile, provence, brioche, huile d'olive, fleur d'oranger, noël",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "500 g de farine T55",
+      "80 à 100 g de sucre (en poudre ou roux)",
+      "8 g de sel",
+      "20 à 30 g de levure fraîche (ou 10 g de levure sèche)",
+      "150 g d'huile d'olive",
+      "20 g de fleur d'oranger",
+      "Zeste d'une demi-orange ou d'un demi-citron",
+      "20 cl d'eau tiède"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Délayer la levure dans l'eau tiède et la laisser s'activer 10 min."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les autres ingrédients et remuer pour ne pas mettre en contact le sel et la levure."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la levure avec l'eau, mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser lever 1 h 30 à 2 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Façonner la pompe, l'entailler puis laisser reposer 30 min à 1 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Badigeonner d'huile d'olive et cuire à 180°C pendant 15 à 20 min."
+      }
+    ],
+    "tool": [
+      "Four"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Poivrons Amandes",
+    "description": "Notes : Recette de Magali.\nÀ vérifier : Quantité de raisins secs non précisée. | L'huile d'olive utilisée dans la première étape n'est pas listée dans les ingrédients (quantité non précisée). | Les 2 gousses d'ail listées dans les ingrédients ne sont pas mentionnées dans les étapes de préparation. | Découpe des poivrons et temps de cuisson non précisés.\nSource carnet manuscrit : p.38 (20261216_204103.jpg)",
+    "recipeCategory": [
+      "Plats salés"
+    ],
+    "keywords": "poivrons, amandes, raisins secs, sucré-salé, accompagnement",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "6 poivrons jaunes",
+      "2 gousses d'ail",
+      "20 g de sucre",
+      "30 g d'amandes effilées",
+      "3 c. à s. de vinaigre blanc",
+      "Raisins secs"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire revenir les poivrons dans l'huile d'olive jusqu'à caramélisation."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le sucre, les raisins secs et les amandes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Tourner quelques instants puis ajouter le vinaigre et faire évaporer."
+      }
+    ],
+    "tool": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "name": "Cheese cake Nutella",
+    "description": "Notes : Ajouter 30 g de beurre aux gaufrettes mixées si la base est trop sèche. Voir aussi la variante (liste d'ingrédients) en page 33.\nÀ vérifier : La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration). | Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients. | Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).\nSource carnet manuscrit : p.39 (20261216_204107.jpg)",
+    "recipeCategory": [
+      "Gâteaux & Pâtisseries"
+    ],
+    "keywords": "cheesecake, nutella, chocolat, sans cuisson, dessert",
+    "recipeYield": "",
+    "recipeIngredient": [
+      "200 g de gaufrettes chocolat",
+      "200 g de Nutella",
+      "400 g de cream cheese",
+      "300 g de crème fraîche",
+      "100 g de chocolat au lait (pour le glaçage)",
+      "100 g de crème fraîche (pour le glaçage)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mixer les 200 g de gaufrettes chocolat (ajouter 30 g de beurre si trop sec)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Tasser la préparation puis placer au réfrigérateur."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un saladier, détendre 400 g de cream cheese au batteur, ajouter le Nutella puis mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Monter 300 g de crème fraîche en chantilly."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Incorporer cette crème délicatement au mélange Nutella-fromage."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser la crème sur la base gaufrettes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer au frais pendant 4 h minimum."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Glaçage : faire fondre 100 g de chocolat au lait avec 100 g de crème fraîche, laisser tiédir et verser sur le cheesecake."
+      }
+    ],
+    "tool": []
+  }
+]
