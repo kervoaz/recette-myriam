@@ -3623,21 +3623,51 @@
     "name": "Gaufres",
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "gaufres, bière, goûter",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "6 personnes (env. 8 à 10 gaufres)",
+    "prepTime": "15 min",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "250 g de farine",
       "35 cl de bière",
       "75 g de sucre",
-      "4 œufs",
+      "4 œufs (blancs et jaunes séparés)",
       "1 c. à c. de sel",
-      "1 c. à c. de citron",
-      "50 g de margarine fondue",
-      "1 sachet de levure"
+      "1 c. à c. de jus de citron",
+      "50 g de margarine fondue (ou beurre)",
+      "1 sachet de levure chimique",
+      "Huile pour les plaques du gaufrier"
     ],
-    "recipeInstructions": [],
-    "description": "",
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Séparer les blancs des jaunes d'œufs."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un grand saladier, mélanger la farine, la levure chimique, le sucre et le sel."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Creuser un puits au centre, y ajouter les jaunes d'œufs, la margarine fondue et le jus de citron."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser la bière progressivement en fouettant vivement pour éviter les grumeaux, jusqu'à obtenir une pâte bien lisse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Monter les blancs en neige ferme, puis les incorporer délicatement à la pâte à l'aide d'une spatule."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser reposer la pâte environ 30 minutes à température ambiante."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer et huiler légèrement les plaques du gaufrier. Verser une louche de pâte et cuire environ 3 à 4 minutes par fournée, jusqu'à ce que les gaufres soient bien dorées et croustillantes."
+      }
+    ],
+    "description": "La bière combinée à la levure chimique et aux blancs montés en neige donne des gaufres particulièrement légères et croustillantes. | Appareil : Gaufrier",
     "image": [
       "images/page-070.jpg"
     ]

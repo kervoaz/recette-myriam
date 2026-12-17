@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **33 complètes** (prêtes à l'emploi)
+- 🟢 **34 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **25 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **24 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -39,12 +39,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Tajine de poulet aux amandes (p.050) — *Plats salés*
 - Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).
-
-### [ ] Gaufres (p.070) — *Biscuits & Goûters*
-- Aucune étape de préparation ni de cuisson sur la page.
-- « 1 c. à c. de citron » : jus ou zeste non précisé.
-- Type de levure (chimique ou boulangère) non précisé.
-- **Action** : dicter ou rédiger les étapes de préparation.
 
 ### [ ] Pop cakes (p.075) — *Gâteaux & Pâtisseries*
 - Titre « Recette Pop Cakes » presque effacé, lu au zoom.
