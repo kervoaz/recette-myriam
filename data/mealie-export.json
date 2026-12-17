@@ -6651,5 +6651,65 @@
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-2.jpg",
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-141",
+    "name": "Navettes à la fleur d'oranger",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "navettes, fleur d'oranger, biscuits, provence",
+    "recipeYield": "15 pièces (de 12 à 15 cm)",
+    "prepTime": "20 min",
+    "cookTime": "25 min",
+    "recipeIngredient": [
+      "100 ml d'eau",
+      "120 g de sucre",
+      "300 g de farine (+ 40 g à garder de côté au besoin)",
+      "4 g de sel",
+      "150 g de beurre pommade",
+      "2 cuillères à soupe d'eau de fleur d'oranger",
+      "Un peu de lait (pour badigeonner)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Portez à ébullition le sucre et l'eau pendant 5 minutes pour obtenir un sirop. Laissez-le complètement refroidir avant de l'utiliser."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du robot muni de la feuille (ou dans un saladier à la spatule puis à la main), mélangez les 300 g de farine, le sel et le beurre pommade jusqu'à obtenir un sable grossier."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajoutez le sirop de sucre bien refroidi et l'eau de fleur d'oranger, puis mélangez jusqu'à obtenir une pâte homogène. Si la pâte colle trop pour être mise en boule, ajoutez la farine restante cuillère par cuillère."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Formez une boule de pâte légèrement aplatie, filmez-la et placez-la au réfrigérateur pendant 2 heures."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffez le four à 180°C et recouvrez une plaque de papier cuisson."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Divisez la pâte au couteau en parts égales (comme les heures d'un cadran d'horloge). Façonnez chaque part en un boudin d'une quinzaine de centimètres de long, déposez-le sur la plaque et fendez-le dans la longueur en vous arrêtant à 2 cm de chaque extrémité."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Badigeonnez chaque navette d'un peu de lait."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfournez pour 25 minutes à 180°C. La navette doit être cuite à cœur tout en restant blanche sur le dessus."
+      }
+    ],
+    "description": "La navette doit rester blanche en surface avec seulement les bords délicatement dorés. | Variante : pour faire des navettes plus petites, divisez la pâte en deux pâtons égaux avant de façonner. | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-1.jpg",
+      "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-2.jpg",
+      "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-3.jpg"
+    ]
   }
 ]
