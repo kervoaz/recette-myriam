@@ -1,17 +1,13 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **27 complètes** (prêtes à l'emploi)
+- 🟢 **28 complètes** (prêtes à l'emploi)
 - 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **30 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **29 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Lapin ou poulet grillé (p.032) — *Plats salés*
-- Seule la marinade est décrite : aucune indication de cuisson (grill, temps).
-- Aucune quantité.
 
 ### [ ] Pâte Magalie (p.033) — *Pâtes, Brioches & Pains*
 - Titre lu « Pâte Magalie » (écrit « Pâti Magalie ») : pourrait aussi être « Pâté », mais les ingrédients (semoule, sel, eau) évoquent une pâte.

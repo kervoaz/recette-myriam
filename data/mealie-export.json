@@ -1757,26 +1757,39 @@
     "name": "Lapin ou poulet grillé",
     "recipeCategory": "Plats salés",
     "keywords": "lapin, poulet, grillé, marinade",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "4 à 6 personnes",
+    "prepTime": "20 min",
+    "cookTime": "40 min",
     "recipeIngredient": [
-      "Lapin ou poulet",
-      "Oignons",
-      "Ail",
-      "Persil",
-      "Carottes",
-      "Herbes de Provence",
-      "Sel, poivre",
-      "Huile et vinaigre de vin"
+      "1 lapin ou 1 poulet (coupé en morceaux)",
+      "2 oignons émincés",
+      "2 gousses d'ail hachées",
+      "2 carottes en fines rondelles",
+      "Quelques brins de persil",
+      "1 c. à soupe d'herbes de Provence",
+      "4 c. à soupe d'huile",
+      "2 c. à soupe de vinaigre de vin",
+      "Sel et poivre"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Marinade : 24 h au moins avec oignons, ail, persil, carottes, herbes de Provence ; salez, poivrez ; huile et vinaigre de vin."
+        "text": "Dans un grand plat, mélanger les oignons, l'ail, les carottes, le persil, les herbes de Provence, l'huile, le vinaigre, du sel et du poivre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les morceaux de poulet ou de lapin, bien les enrober de marinade, couvrir et laisser mariner au réfrigérateur pendant au moins 24 heures en retournant les morceaux de temps en temps."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Le jour même, égoutter les morceaux de viande."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire griller au barbecue, à la braise ou au four (environ 200°C) pendant 35 à 45 minutes, en retournant régulièrement et en arrosant d'un peu de marinade jusqu'à ce que la viande soit bien dorée et cuite à cœur."
       }
     ],
-    "description": "",
+    "description": "Proportions classiques et mode de cuisson complétés pour une préparation au grill, à la braise ou au four. | Température : 200°C | Appareil : Four ou Barbecue / Grill",
     "image": [
       "images/page-032.jpg"
     ]
