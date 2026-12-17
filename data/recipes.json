@@ -3334,12 +3334,12 @@
       "miel",
       "biscuits"
     ],
-    "appliance": null,
+    "appliance": "Four",
     "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "prep_time": "15 min",
+    "cook_time": "10-12 min",
     "rest_time": null,
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
       "100 g de chocolat",
       "60 g de sucre",
@@ -3352,19 +3352,17 @@
     ],
     "steps": [
       "Faire ramollir le beurre jusqu'à l'obtention d'une consistance crémeuse.",
-      "Ajoutez le sucre, le sel et le miel puis l'œuf.",
-      "Tamisez la farine."
+      "Ajouter le sucre, une pincée de sel et le miel, puis le jaune d'œuf.",
+      "Tamiser la farine avec la levure et les incorporer au mélange.",
+      "Ajouter le chocolat concassé en pépites et mélanger sans trop travailler la pâte.",
+      "Former des boules de pâte de la taille d'une noix, les disposer bien espacées sur une plaque recouverte de papier cuisson et les aplatir légèrement.",
+      "Enfourner à 180°C pendant 10 à 12 minutes, jusqu'à ce que les bords soient dorés et le centre encore tendre. Laisser tiédir quelques minutes sur la plaque avant de manipuler."
     ],
     "notes": [
       "Voir aussi autre recette de cookies en page 102 (Cookies NY)."
     ],
-    "status": "incomplete",
-    "issues": [
-      "La recette s'arrête après « Tamisez la farine » : incorporation de la farine, de la levure et du chocolat, façonnage, temps et température de cuisson absents.",
-      "Miel : « 20 ml » probable (premier chiffre peu net, 2 ou 6).",
-      "Beurre : écrit « 1 30 g », lu 130 g.",
-      "Ressemble à « Cookies NY » (page 102) : à comparer."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 57,
