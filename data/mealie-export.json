@@ -6429,5 +6429,43 @@
     "image": [
       "images/ajout-mac-cheese-cremeux-au-thermomix-mxre8kdx.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-137",
+    "name": "Biscuits « Digestif » sans farine",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "biscuits, sans farine, dattes, amande",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
+    "recipeIngredient": [
+      "2 œufs",
+      "40 g de beurre",
+      "50 g de dattes",
+      "Poudre d'amandes (quantité à préciser)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du mixeur, mettre 2 œufs, 40 g de beurre et 50 g de dattes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mixer l'ensemble."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser et réserver dans un saladier (avec la poudre)."
+      }
+    ],
+    "description": "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). | Appareil : Four",
+    "image": [
+      "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-1.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-2.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-3.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-4.jpg"
+    ]
   }
 ]
