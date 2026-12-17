@@ -2,8 +2,8 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **19 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **38 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **37 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -16,12 +16,6 @@ Sur **129 recettes** extraites :
 - Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes).
 - La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits.
 - Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles.
-
-### [ ] Olives vertes avec oignons (p.003) — *Autre*
-- Seule la liste d'ingrédients est écrite : aucune étape.
-- Les oignons du titre ne figurent pas dans la liste ; les olives non plus.
-- Aucune quantité.
-- **Action** : dicter ou rédiger les étapes de préparation.
 
 ### [ ] Nems (p.006) — *Plats salés*
 - Pas de titre sur la page : titre « Nems » repris de la version au propre (page 11).
@@ -238,6 +232,10 @@ Sur **129 recettes** extraites :
 - Préparation écrite à la suite des olives noires, introduite par « Olives vertes : » (pas de titre séparé) ; titre complété « (ail et menthe) » pour la distinguer.
 - « écrasées » porte une surcharge sur la fin du mot.
 - Nombre de gousses d'ail et durée de macération non indiqués.
+
+### [ ] Olives vertes avec oignons (p.003) — *Entrées, Quiches & Tartes salées*
+- Préciser éventuellement les quantités (nombre d'olives, d'oignons, cuillères d'huile/épices)
+- Temps de repos conseillé au frais avant de déguster ?
 
 ### [ ] Croquants (p.005) — *Biscuits & Goûters*
 - Titre écrit « Croquanto. », lu « Croquants ».
