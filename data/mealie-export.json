@@ -295,7 +295,11 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Bien malaxer et mettre au four à 200°, 1/4 d'heure."
+        "text": "Mélanger la farine et le sucre, puis incorporer le saindoux en petits morceaux et bien malaxer jusqu'à ce que tout soit bien incorporé et ressemble à une pâte sablée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au four à 200°C pendant 15 minutes."
       }
     ],
     "description": "Température : 200°C | Appareil : Four",
