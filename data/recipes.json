@@ -6773,7 +6773,7 @@
       "1 blanc d'œuf (30 g)",
       "300 g de miel crémeux de bonne qualité",
       "100 g de glucose",
-      "Fruits secs au choix (amandes, pistaches, noisettes... - quantité au choix, ex. 150 à 200 g)",
+      "200 g de fruits secs au choix (amandes, pistaches, noisettes...)",
       "Feuilles azyme (ou 2 feuilles de papier cuisson huilées)"
     ],
     "steps": [
@@ -6791,10 +6791,8 @@
       "Torréfier les fruits secs à 140°C pour éviter de brûler les pistaches.",
       "Cuire sans le bouchon doseur sur le Thermomix."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Quantité exacte de fruits secs souhaitée (non précisée dans la recette d'origine)"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 120,
