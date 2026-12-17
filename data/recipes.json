@@ -6803,5 +6803,56 @@
     ],
     "source_type": "photo",
     "source_title": "zone_culinaire"
+  },
+  {
+    "id": "r-135",
+    "slug": "florentins-aux-amandes",
+    "title": "Florentins aux amandes",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "florentins",
+      "amandes",
+      "chocolat",
+      "miel",
+      "biscuits"
+    ],
+    "appliance": "Four",
+    "servings": null,
+    "prep_time": null,
+    "cook_time": "10 à 12 min",
+    "rest_time": null,
+    "temperature": "180°C",
+    "ingredients": [
+      "190 g d'amandes effilées",
+      "120 g de sucre glace",
+      "2 blancs d'œufs",
+      "30 g de miel",
+      "Chocolat noir (pour le décor)"
+    ],
+    "steps": [
+      "Mélanger les amandes effilées, le sucre glace, les blancs d'œufs et le miel.",
+      "Répartir dans un moule en silicone à empreintes rondes.",
+      "Enfourner à 180°C pendant 10 à 12 minutes, jusqu'à obtenir une belle coloration dorée.",
+      "Laisser refroidir complètement avant de démouler.",
+      "Faire fondre le chocolat noir et décorer de fins traits à l'aide d'une poche à douille.",
+      "Laisser figer le chocolat avant de déguster."
+    ],
+    "notes": [
+      "Le moule en silicone facilite grandement le démoulage.",
+      "Bien surveiller la fin de cuisson pour éviter que les florentins ne brûlent.",
+      "Possibilité de varier le décor avec du chocolat au lait ou blanc."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 121,
+        "image": "images/ajout-florentins-aux-amandes-mxre25f6.jpg",
+        "original_file": "ajout-florentins-aux-amandes-mxre25f6.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo"
   }
 ]
