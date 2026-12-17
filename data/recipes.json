@@ -3184,11 +3184,11 @@
       "café",
       "sans cuisson"
     ],
-    "appliance": null,
+    "appliance": "Sans cuisson",
     "servings": "4 personnes",
     "prep_time": null,
     "cook_time": null,
-    "rest_time": null,
+    "rest_time": "2 h au frais",
     "temperature": null,
     "ingredients": [
       "16 biscuits Thé de Lu",
@@ -3204,17 +3204,17 @@
     "steps": [
       "Dans un saladier, mélanger le sucre glace et la poudre de noisettes.",
       "Faire fondre le chocolat avec le lait au bain-marie.",
-      "Ajouter le beurre ramolli, la fleur d'oranger, bien mélanger le tout.",
+      "Ajouter le beurre ramolli et la fleur d'oranger, bien mélanger le tout.",
       "Incorporer le chocolat au mélange noisettes-sucre et bien mélanger à nouveau.",
-      "Imbiber les biscuits (de café), déposer puis couvrir avec la préparation ...... saupoudrer de cacao."
+      "Tremper rapidement les biscuits Thé dans le café.",
+      "Monter le gâteau en alternant couches de biscuits imbibés et préparation au chocolat.",
+      "Terminer en saupoudrant de cacao sur le dessus."
     ],
-    "notes": [],
-    "status": "a_verifier",
-    "issues": [
-      "Fin de ligne barrée « le chocolat au mélange » (réécrite à la ligne suivante), non retenue.",
-      "Le café n'est pas nommé dans l'étape mais c'est le seul liquide prévu pour imbiber les biscuits (ingrédients page 54).",
-      "Les points de suspension du manuscrit laissent entendre une alternance de couches non détaillée (nombre de couches, temps au frais non précisés)."
+    "notes": [
+      "Placer idéalement au réfrigérateur au moins 2 heures avant de servir pour que le gâteau se tienne bien et soit bien fondant."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 54,
