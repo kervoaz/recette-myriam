@@ -6590,5 +6590,51 @@
       "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-2.jpg",
       "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-140",
+    "name": "Pompe à huile de Marie-Laure",
+    "recipeCategory": "Pâtes, Brioches & Pains",
+    "keywords": "Pompe à huile, Provence, 13 desserts, Brioche, Fleur d'oranger, Huile d'olive",
+    "recipeYield": "4 personnes (3 pompes)",
+    "prepTime": "20 min",
+    "cookTime": "30 min",
+    "recipeIngredient": [
+      "125 g de farine T45",
+      "27 g de levure de boulanger fraîche",
+      "125 g d'eau de source",
+      "550 g de farine T45",
+      "100 g d'eau de source",
+      "60 g d'eau de fleur d'oranger",
+      "170 g de sucre",
+      "140 g d'huile d'olive AOC Provence"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Étape 1 (J-1) : Dans un saladier, délayer à la fourchette la levure émiettée dans l'eau de source tiède. Ajouter la farine et mélanger pour obtenir un levain homogène. Couvrir et laisser lever 30 à 35 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 2 (J-1) : Lorsque le levain est bien monté, le recouvrir avec la farine tamisée, façonner un puits. Ajouter le sucre, l'eau, la fleur d'oranger et l'huile d'olive."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 3 (J-1) : Pétrir l'ensemble 15 minutes environ à la main ou au crochet du robot. Laisser reposer une nuit entière au réfrigérateur."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois."
+      }
+    ],
+    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Appareil : Four",
+    "image": [
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-3.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg"
+    ]
   }
 ]
