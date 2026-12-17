@@ -6820,5 +6820,59 @@
       "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-2.jpg",
       "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-144",
+    "name": "Les Zézettes de Sète",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "zézettes, Sète, biscuits, muscat, huile d'olive",
+    "recipeYield": "Environ 80 pièces",
+    "prepTime": "20 min",
+    "cookTime": "12 à 15 min",
+    "recipeIngredient": [
+      "20 cl de muscat",
+      "20 cl d'huile d'olive",
+      "200 g de sucre",
+      "1 sachet de sucre vanillé",
+      "0,5 g de vanille en poudre",
+      "1 pincée de sel",
+      "500 g de farine (un peu plus si la pâte est trop molle)",
+      "1 sachet de levure chimique",
+      "De la cassonade (pour l'enrobage)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Sans robot : dans un saladier, mélanger le muscat, l'huile d'olive, les sucres et la pincée de sel. Ajouter la vanille en poudre et la levure, puis incorporer petit à petit la farine jusqu'à obtenir une pâte homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Au robot (Cook Expert Magimix) : dans la cuve munie du pétrin XL, mélanger tous les ingrédients en mode Expert pendant 2 minutes à vitesse 9 (0°)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 180°C."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Détailler la pâte en boudins de la grosseur d'un petit doigt et d'environ 15 cm de long."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Rouler les boudins de pâte dans la cassonade et les déposer sur une plaque à pâtisserie garnie de papier sulfurisé."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire cuire entre 12 et 15 minutes : les zézettes doivent être dorées, mais pas trop !"
+      }
+    ],
+    "description": "Mon petit grain de sel en plus : ajouter des zestes d'orange et de citron pour le goût ! | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/ajout-les-zezettes-de-sete-mxrvpbqv-1.jpg",
+      "images/ajout-les-zezettes-de-sete-mxrvpbqv-2.jpg",
+      "images/ajout-les-zezettes-de-sete-mxrvpbqv-3.jpg"
+    ]
   }
 ]
