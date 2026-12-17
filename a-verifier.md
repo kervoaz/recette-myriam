@@ -250,8 +250,7 @@ Sur **129 recettes** extraites :
 - Séchage noté « th 1 : 30°C » : lecture probable th. 1 = 30°C, à confirmer.
 - Forme des amandes (entières, hachées) et façonnage (boudins, plaque) non précisés.
 
-### [ ] Monté Kail (p.005) — *Biscuits & Goûters*
-- Titre lu « Monté Kail » (probablement les mantecaos / montecaos), orthographe du manuscrit conservée.
+### [ ] Montecao (p.005) — *Biscuits & Goûters*
 - Unité des « 1/2 » de saindoux et de sucre non écrite (1/2 kg ? 1/2 livre ?).
 - Façonnage des biscuits non décrit.
 
