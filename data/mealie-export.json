@@ -6483,5 +6483,56 @@
       "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-3.jpg",
       "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-4.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-138",
+    "name": "One pot pasta crémeux à la viande hachée",
+    "recipeCategory": "Plats salés",
+    "keywords": "Thermomix, One pot pasta, Pâtes, Viande hachée, Express",
+    "recipeYield": "4 personnes",
+    "prepTime": "5 min",
+    "cookTime": "20 min",
+    "recipeIngredient": [
+      "20 g d’huile d’olive",
+      "300 g de viande hachée",
+      "350 g de pâtes",
+      "30 g de concentré de tomate",
+      "1 pot de sauce tomate Panzani",
+      "500 g d’eau",
+      "150 g de crème liquide entière",
+      "Sel, poivre",
+      "Paprika",
+      "Ail en poudre",
+      "Épices italiennes",
+      "Persil frais"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre l’huile d’olive et la viande hachée dans le bol. Cuire 8 min à 120°C, sens inverse, vitesse cuillère."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le concentré de tomate, les épices, la sauce tomate et l’eau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les pâtes et programmer le temps indiqué sur le paquet de pâtes à 100°C, sens inverse, vitesse cuillère."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la crème liquide et mélanger 2 min à 90°C, sens inverse, vitesse cuillère."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Parsemer de persil frais et déguster aussitôt !"
+      }
+    ],
+    "description": "Temps de cuisson des pâtes à ajuster selon l’indication sur le paquet. | Température : 120°C / 100°C / 90°C | Appareil : Thermomix",
+    "image": [
+      "images/ajout-one-pot-pasta-cremeux-a-la-viande-hachee-mxrpfxx7.jpg"
+    ]
   }
 ]
