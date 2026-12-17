@@ -7296,5 +7296,74 @@
     ],
     "source_type": "photo",
     "source_title": "La Pintade Aixoise"
+  },
+  {
+    "id": "r-142",
+    "slug": "sables-aux-jaunes-d-oeufs",
+    "title": "Sablés aux jaunes d'œufs",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "sablés",
+      "biscuits",
+      "jaunes d'œufs",
+      "goûter"
+    ],
+    "appliance": "Four",
+    "servings": "20 petits sablés",
+    "prep_time": "15 min",
+    "cook_time": "30 min",
+    "rest_time": "1 h",
+    "temperature": null,
+    "ingredients": [
+      "250 g de farine standard (à pâtisserie classique)",
+      "140 g de beurre salé (ou demi-sel)",
+      "140 g de sucre en poudre",
+      "4 jaunes d'œuf"
+    ],
+    "steps": [
+      "Mettre la farine et le beurre demi-sel coupé en petits morceaux dans un saladier.",
+      "Mélanger l'ensemble entre les paumes des mains en les frottant et les pressant suffisamment jusqu'à l'obtention d'un sablage.",
+      "Mêler le sucre à cet assemblage.",
+      "Ajouter les jaunes d'œuf en pétrissant la pâte sans trop insister.",
+      "Recouvrir d'un film alimentaire et placer au frais pendant 1 heure.",
+      "Placer la boule de pâte sur une feuille de papier sulfurisé, la fariner un peu sur le dessus et l'aplatir au rouleau sur une épaisseur d'environ 8 mm."
+    ],
+    "notes": [
+      "Recette idéale pour écouler des jaunes d'œufs."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Il manque la fin des étapes (la découpe des sablés, la température du four et les détails de cuisson).",
+      "Dans l'étape 6 d'origine, le texte indiquait par erreur « 8 minutes » au lieu de « 8 mm » d'épaisseur."
+    ],
+    "source_pages": [
+      {
+        "page": 138,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-1.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 138,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-2.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 138,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-3.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-3.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 138,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "PtitChef"
   }
 ]
