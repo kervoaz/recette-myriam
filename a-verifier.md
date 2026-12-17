@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **17 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **18 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **39 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -249,10 +249,6 @@ Sur **129 recettes** extraites :
 - Tache d'encre devant « 1 œuf » : quantité lue « 1 ».
 - Séchage noté « th 1 : 30°C » : lecture probable th. 1 = 30°C, à confirmer.
 - Forme des amandes (entières, hachées) et façonnage (boudins, plaque) non précisés.
-
-### [ ] Montecao (p.005) — *Biscuits & Goûters*
-- Unité des « 1/2 » de saindoux et de sucre non écrite (1/2 kg ? 1/2 livre ?).
-- Façonnage des biscuits non décrit.
 
 ### [ ] Galette aux noix (p.005) — *Biscuits & Goûters*
 - « à feu doux » : mode de cuisson (four doux ?) et durée non précisés.
