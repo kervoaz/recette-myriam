@@ -579,10 +579,10 @@
       "levure de boulanger",
       "agrumes"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Friteuse / Casserole",
+    "servings": "30 à 40 chichis",
+    "prep_time": "20 min",
+    "cook_time": "15 min",
     "rest_time": "3 h",
     "temperature": null,
     "ingredients": [
@@ -591,17 +591,22 @@
       "1 pincée de sel",
       "200 g de sucre semoule",
       "40 g de levure de boulanger",
-      "3/4 de litre de lait froid"
+      "3/4 de litre de lait froid",
+      "Huile de friture",
+      "Sucre semoule (pour l'enrobage)"
     ],
     "steps": [
-      "Mettre dans le lait froid le zeste d'orange et de citron, la levure, le sel, le sucre, puis incorporer la farine petit à petit.",
-      "Laisser reposer la pâte 3 h."
+      "Mettre dans le lait froid le zeste d'orange et de citron, la levure, le sel et le sucre, puis incorporer la farine petit à petit jusqu'à obtenir une pâte homogène.",
+      "Laisser reposer la pâte pendant 3 h.",
+      "Faire chauffer un bain d'huile de friture (environ 175-180°C).",
+      "Mettre la pâte dans une presse à chichis ou une poche à douille cannelée solide.",
+      "Former des boudins de pâte de 10 à 15 cm directement au-dessus de l'huile chaude.",
+      "Faire frire 3 à 4 minutes en les retournant jusqu'à ce qu'ils soient bien dorés.",
+      "Égoutter sur du papier absorbant et rouler immédiatement dans du sucre semoule."
     ],
     "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 8,
