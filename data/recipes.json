@@ -7073,5 +7073,70 @@
     ],
     "source_type": "photo",
     "source_title": "Instagram @by_meryame"
+  },
+  {
+    "id": "r-139",
+    "slug": "brownies-chocolat-et-noix-au-thermomix",
+    "title": "Brownies chocolat et noix au Thermomix",
+    "title_inferred": false,
+    "category": "Gâteaux & Pâtisseries",
+    "tags": [
+      "brownie",
+      "chocolat",
+      "noix",
+      "thermomix",
+      "goûter"
+    ],
+    "appliance": "Thermomix",
+    "servings": null,
+    "prep_time": null,
+    "cook_time": "20 min",
+    "rest_time": null,
+    "temperature": "180°C",
+    "ingredients": [
+      "200 g de chocolat noir",
+      "150 g de noix hachées",
+      "60 g de farine",
+      "125 g de beurre",
+      "100 g de sucre en poudre",
+      "3 œufs",
+      "2 pincées de cannelle"
+    ],
+    "steps": [
+      "Préchauffer le four à 180°C et beurrer un moule carré à cake.",
+      "Mettre le chocolat en morceaux dans le bol du Thermomix et mixer 12 secondes à vitesse 10.",
+      "Ajouter le beurre et programmer 5 minutes à 80°C, vitesse 1.",
+      "Ajouter la farine, les œufs, le sucre, 2 pincées de cannelle et la moitié des noix hachées, puis mixer 40 secondes à vitesse 5.",
+      "Verser la pâte dans le moule, l'étaler à la spatule et saupoudrer avec le reste des noix hachées.",
+      "Enfourner pour 20 minutes de cuisson.",
+      "Laisser refroidir puis découper en carrés."
+    ],
+    "notes": [
+      "Prévoir un moule carré à cake beurré."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 132,
+        "image": "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-1.jpg",
+        "original_file": "ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 132,
+        "image": "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-2.jpg",
+        "original_file": "ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 132,
+        "image": "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-3.jpg",
+        "original_file": "ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-3.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "recette360.com"
   }
 ]
