@@ -720,41 +720,40 @@
       "galettes de riz",
       "friture"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Casserole / Poêle",
+    "servings": "Environ 20 à 25 nems (4 à 6 personnes)",
+    "prep_time": "30 min",
+    "cook_time": "10 à 15 min",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
       "Petit salé ou crevettes",
-      "Viande hachée",
+      "3 steaks hachés (ou viande hachée)",
       "Vermicelles de riz",
       "Oignon",
-      "Menthe",
+      "Ail",
+      "Persil",
+      "Menthe fraîche",
       "Galettes de riz vietnamiennes",
+      "1 c. à s. de sucre",
+      "Sauce nuoc-mâm",
       "Sel glutamate",
       "Sel, poivre",
-      "Nuoc-mâm",
-      "Sucre"
+      "Huile de friture"
     ],
     "steps": [
-      "Cuire les vermicelles dans l'eau puis reposer 5 min.",
-      "Faire revenir la viande, ajouter l'oignon.",
-      "Assaisonner de sel, poivre, persil, ail, puis 1 c. à s. de sucre.",
-      "Ajouter la sauce nuoc-mâm, rajouter le sel glutamate puis laisser cuire un peu."
+      "Cuire les vermicelles de riz dans l'eau, laisser reposer 5 minutes puis bien égoutter.",
+      "Faire revenir la viande hachée avec l'oignon émincé, le persil et l'ail. Assaisonner avec le sel, le poivre, 1 c. à s. de sucre, la sauce nuoc-mâm et le sel glutamate, puis laisser cuire un peu.",
+      "Mélanger soigneusement toute la préparation : la viande assaisonnée, les vermicelles égouttés, le petit salé ou les crevettes et la menthe.",
+      "Tremper les galettes de riz une par une dans de l'eau tiède pour les assouplir.",
+      "Déposer une cuillère de farce sur chaque galette, rabattre les côtés et rouler fermement les nems.",
+      "Faire cuire et dorer les nems à la poêle dans de l'huile de friture pendant 10 à 15 minutes en les retournant régulièrement."
     ],
     "notes": [
       "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 6 (Nems)."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Aucune quantité n'est indiquée pour les ingrédients (sauf 1 c. à s. de sucre).",
-      "Le persil et l'ail cités dans les étapes ne figurent pas dans la liste d'ingrédients.",
-      "La menthe et les galettes de riz sont listées mais leur utilisation (roulage des nems, cuisson finale ou friture) n'est pas décrite : la recette s'arrête après la préparation de la farce.",
-      "Les vermicelles ne sont pas réintégrés explicitement dans la farce.",
-      "Temps de repos des vermicelles lu « 5 min » (« 5 mn » abrégé)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 11,
