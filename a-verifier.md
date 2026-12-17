@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **19 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **20 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **37 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -232,10 +232,6 @@ Sur **129 recettes** extraites :
 - Préparation écrite à la suite des olives noires, introduite par « Olives vertes : » (pas de titre séparé) ; titre complété « (ail et menthe) » pour la distinguer.
 - « écrasées » porte une surcharge sur la fin du mot.
 - Nombre de gousses d'ail et durée de macération non indiqués.
-
-### [ ] Olives vertes avec oignons (p.003) — *Entrées, Quiches & Tartes salées*
-- Préciser éventuellement les quantités (nombre d'olives, d'oignons, cuillères d'huile/épices)
-- Temps de repos conseillé au frais avant de déguster ?
 
 ### [ ] Croquants (p.005) — *Biscuits & Goûters*
 - Titre écrit « Croquanto. », lu « Croquants ».
