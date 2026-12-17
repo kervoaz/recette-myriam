@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **26 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **27 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **30 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -300,9 +300,6 @@ Sur **129 recettes** extraites :
 - Mention « (350 g) » ajoutée dans une autre encre.
 - Durée de pétrissage à vitesse 8 non indiquée (« regarder »).
 - Étape 1 reformulée : le manuscrit place simplement « Vitesse 1 quelques secondes » après la première ligne d'ingrédients.
-
-### [ ] Pâte à pizza Sylvie (p.031) — *Pâtes, Brioches & Pains*
-- Étapes de pétrissage, levée et cuisson reconstituées selon la méthode classique : à valider par Myriam.
 
 ### [ ] Le civet (p.032) — *Plats salés*
 - Aucune quantité ni temps de cuisson.
