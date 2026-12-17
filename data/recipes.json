@@ -470,7 +470,7 @@
     "appliance": "Casserole / Poêle",
     "servings": null,
     "prep_time": null,
-    "cook_time": null,
+    "cook_time": "10 à 15 min",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -489,7 +489,8 @@
       "Légumes à la vietnamienne",
       "Gingembre",
       "2 ou 3 gousses d'ail",
-      "Persil"
+      "Persil",
+      "Huile de friture"
     ],
     "steps": [
       "Faire cuire les vermicelles dans l'eau 1 min puis laisser reposer 5 min dans l'eau, puis égoutter.",
@@ -499,7 +500,7 @@
       "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu.",
       "Mélanger l'ensemble de la préparation avec les vermicelles, le chop suey, les légumes et le gingembre pour former la farce.",
       "Tremper les galettes de riz dans de l'eau tiède pour les assouplir, déposer une cuillère de farce, rabattre les côtés et rouler les nems bien serrés.",
-      "Faire dorer les nems à la poêle dans de l'huile chaude sur toutes les faces.",
+      "Faire dorer les nems à la poêle dans un fond d'huile de friture bien chaude pendant 10 à 15 minutes, en les retournant régulièrement pour qu'ils soient bien dorés et croustillants sur toutes les faces.",
       "Servir chaud avec des feuilles de menthe et la sauce aigre-douce."
     ],
     "notes": [
@@ -507,7 +508,6 @@
     ],
     "status": "a_verifier",
     "issues": [
-      "Préciser le temps de cuisson à la poêle et s'il faut de l'huile de friture ou de cuisson.",
       "Nombre de personnes ou de nems obtenu."
     ],
     "source_pages": [
