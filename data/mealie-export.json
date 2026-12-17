@@ -58,34 +58,51 @@
     "keywords": "gâteau, galettes, café, sans cuisson, beurre, thé brun",
     "recipeYield": "",
     "prepTime": "",
-    "cookTime": "",
+    "cookTime": "Sans cuisson",
     "recipeIngredient": [
-      "250 g de beurre",
-      "28 c. à c. de sucre ou 150 g",
+      "250 g de beurre (ramolli)",
+      "150 g de sucre",
       "4 jaunes d'œufs",
-      "Les blancs d'œufs (battus en neige)",
-      "4 paquets de galettes",
-      "Café bien fort"
+      "4 blancs d'œufs (battus en neige)",
+      "4 paquets de biscuits Thé Brun",
+      "Café bien fort",
+      "Cacao en poudre (pour le dessus)"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Mélanger le beurre, le sucre et les jaunes d'œufs."
+        "text": "Travailler le beurre mou avec le sucre et les 4 jaunes d'œufs jusqu'à obtenir un mélange crémeux."
       },
       {
         "@type": "HowToStep",
-        "text": "Battre les blancs en neige et les mélanger à la pâte."
+        "text": "Monter les 4 blancs d'œufs en neige ferme et les incorporer délicatement à la préparation au beurre."
       },
       {
         "@type": "HowToStep",
-        "text": "Prendre 4 paquets de galettes, les tremper dans le café bien fort."
+        "text": "Préparer un café bien fort et le laisser tiédir."
       },
       {
         "@type": "HowToStep",
-        "text": "Étendre une couche de galette, une couche de crème..."
+        "text": "Tremper rapidement les biscuits Thé Brun dans le café fort."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un plat, disposer une première couche de biscuits trempés, puis recouvrir d'une couche de crème."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Répéter l'opération en alternant couches de biscuits et couches de crème, en terminant par une couche de crème."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Saupoudrer généreusement la surface de cacao en poudre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer au réfrigérateur toute la nuit avant de déguster."
       }
     ],
-    "description": "",
+    "description": "Appareil : Sans cuisson",
     "image": [
       "images/page-002.jpg"
     ]

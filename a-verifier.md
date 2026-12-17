@@ -2,20 +2,12 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **21 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **36 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **35 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Gâteau Thé Brun (p.002) — *Gâteaux & Pâtisseries*
-- Titre écrit « Gâteau Thé Brum » sur la fiche : il s'agit du gâteau aux biscuits LU Thé Brun (les « galettes » de la recette).
-- Quantité de sucre lue « 28 c. à c. » : chiffre à confirmer (« 28 » ou « 8 »).
-- Une quantité barrée (probablement « 250 g ») après « ou » est remplacée par « 150 g » ajouté à droite.
-- Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes).
-- La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits.
-- Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles.
 
 ### [ ] Chichi (p.008) — *Biscuits & Goûters*
 - La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante.
@@ -210,6 +202,9 @@ Sur **129 recettes** extraites :
 - Le liquide de trempage des olives (7 à 10 jours) n'est pas précisé, ni s'il faut le renouveler.
 - Deux étapes successives semblent décrire deux saumures (eau, fenouil et sel refroidie, puis infusion d'aromates) : l'enchaînement exact n'est pas clair.
 - Aucune quantité indiquée.
+
+### [ ] Gâteau Thé Brun (p.002) — *Gâteaux & Pâtisseries*
+- Confirmer la quantité de sucre (150 g retenus).
 
 ### [ ] Flan aux œufs (p.002) — *Crèmes, Glaces & Desserts*
 - « dessus » partiellement masqué par une tache (lecture « des... » puis lettres effacées).
