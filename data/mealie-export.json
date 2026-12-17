@@ -6721,7 +6721,7 @@
     "keywords": "sablés, biscuits, jaunes d'œufs, goûter",
     "recipeYield": "20 petits sablés",
     "prepTime": "15 min",
-    "cookTime": "30 min",
+    "cookTime": "20 min",
     "recipeIngredient": [
       "250 g de farine standard (à pâtisserie classique)",
       "140 g de beurre salé (ou demi-sel)",
@@ -6752,14 +6752,20 @@
       {
         "@type": "HowToStep",
         "text": "Placer la boule de pâte sur une feuille de papier sulfurisé, la fariner un peu sur le dessus et l'aplatir au rouleau sur une épaisseur d'environ 8 mm."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Découper des ronds de 6 cm de diamètre, les placer sur une plaque et les enfourner pendant 20 minutes à 180°C."
       }
     ],
-    "description": "Recette idéale pour écouler des jaunes d'œufs. | Appareil : Four",
+    "description": "Recette idéale pour écouler des jaunes d'œufs. | Température : 180°C | Appareil : Four",
     "image": [
       "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-1.jpg",
       "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-2.jpg",
       "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-3.jpg",
-      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg"
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg",
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-1.jpg",
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-2.jpg"
     ]
   }
 ]
