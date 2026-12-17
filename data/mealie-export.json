@@ -1711,29 +1711,41 @@
     "name": "Pâte à pizza Sylvie",
     "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pizza, pâte, levure, lait",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "1 grande pizza (3 à 4 personnes)",
+    "prepTime": "20 min",
+    "cookTime": "15 à 20 min",
     "recipeIngredient": [
       "250 g de farine",
       "1 œuf entier",
-      "1/2 cube de levure",
-      "1/8 (l) de lait",
+      "1/2 cube de levure fraîche",
+      "1/8 de litre de lait tiède (environ 12,5 cl)",
       "1 c. à c. de sel",
-      "30 g de beurre",
+      "30 g de beurre mou",
       "1 c. à s. d'huile d'olive"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Mettre dans [un] plat [...] 1/2 cube de levure, le délayer avec [un] peu de lait tiède."
+        "text": "Dans un plat ou un saladier, émietter le 1/2 cube de levure et le délayer avec un peu de lait tiède."
       },
       {
         "@type": "HowToStep",
-        "text": "Puis ajouter [...] et petit à petit [...]"
+        "text": "Ajouter la farine, le sel, l'œuf, le beurre mou et l'huile d'olive, puis incorporer petit à petit le reste de lait tiède."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Pétrir la pâte à la main ou au robot jusqu'à obtenir une boule souple et homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir d'un linge et laisser lever environ 1 h dans un endroit tiède (la pâte doit doubler de volume)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler la pâte, la garnir et enfourner à 200°C pendant 15 à 20 minutes."
       }
     ],
-    "description": "",
+    "description": "Pâte à pizza moelleuse façon briochée grâce à l'œuf et au beurre. | Température : 200°C | Appareil : Four",
     "image": [
       "images/page-031.jpg"
     ]

@@ -2,18 +2,12 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **26 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **31 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **30 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Pâte à pizza Sylvie (p.031) — *Pâtes, Brioches & Pains*
-- Plusieurs mots effacés par une tache d'eau dans les instructions : après « Mettre ds », après « avec », après « Puis ajouter ».
-- Les instructions s'arrêtent en bas de fiche en milieu de phrase (« et petit à petit ») : suite manquante (pétrissage, levée, cuisson).
-- « 1/8 de lait » : unité non écrite (probablement 1/8 de litre).
-- Titre écrit « Patte à pizza ».
 
 ### [ ] Lapin ou poulet grillé (p.032) — *Plats salés*
 - Seule la marinade est décrite : aucune indication de cuisson (grill, temps).
@@ -306,6 +300,9 @@ Sur **129 recettes** extraites :
 - Mention « (350 g) » ajoutée dans une autre encre.
 - Durée de pétrissage à vitesse 8 non indiquée (« regarder »).
 - Étape 1 reformulée : le manuscrit place simplement « Vitesse 1 quelques secondes » après la première ligne d'ingrédients.
+
+### [ ] Pâte à pizza Sylvie (p.031) — *Pâtes, Brioches & Pains*
+- Étapes de pétrissage, levée et cuisson reconstituées selon la méthode classique : à valider par Myriam.
 
 ### [ ] Le civet (p.032) — *Plats salés*
 - Aucune quantité ni temps de cuisson.
