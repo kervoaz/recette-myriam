@@ -6767,5 +6767,58 @@
       "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-1.jpg",
       "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-2.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-143",
+    "name": "Madeleines au beurre noisette",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "madeleines, goûter, beurre noisette, amande",
+    "recipeYield": "4 personnes",
+    "prepTime": "10 min",
+    "cookTime": "15 min",
+    "recipeIngredient": [
+      "120 g de beurre demi-sel",
+      "2 œufs",
+      "50 g de sucre roux",
+      "50 g de sucre en poudre",
+      "1 sachet de sucre vanillé",
+      "100 g de farine",
+      "40 g de poudre d'amande",
+      "1/3 de sachet de levure chimique"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire cuire tout doucement le beurre jusqu'à coloration noisette (ou faute de temps, le passer au micro-ondes sans le faire complètement fondre)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un saladier, battre les œufs avec les sucres (sucre, sucre roux et sucre vanillé), sans battre trop énergiquement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Tamiser et mélanger doucement la farine, la poudre d'amande et la levure au-dessus de la préparation."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le beurre noisette et bien mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Si possible, laisser reposer 2 heures au réfrigérateur."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 180°C. Verser la pâte dans des moules à madeleines beurrés et enfourner pendant environ 12 à 15 minutes."
+      }
+    ],
+    "description": "Pour obtenir une belle bosse, ne pas hésiter à bien laisser reposer la pâte au réfrigérateur avant cuisson. | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-1.jpg",
+      "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-2.jpg",
+      "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-3.jpg"
+    ]
   }
 ]
