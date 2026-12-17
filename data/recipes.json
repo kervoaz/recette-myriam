@@ -7375,5 +7375,69 @@
     ],
     "source_type": "photo",
     "source_title": "Ptitchef"
+  },
+  {
+    "id": "r-143",
+    "slug": "madeleines-au-beurre-noisette",
+    "title": "Madeleines au beurre noisette",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "madeleines",
+      "goûter",
+      "beurre noisette",
+      "amande"
+    ],
+    "appliance": "Four",
+    "servings": "4 personnes",
+    "prep_time": "10 min",
+    "cook_time": "15 min",
+    "rest_time": "2 h",
+    "temperature": "180°C",
+    "ingredients": [
+      "120 g de beurre demi-sel",
+      "2 œufs",
+      "50 g de sucre roux",
+      "50 g de sucre en poudre",
+      "1 sachet de sucre vanillé",
+      "100 g de farine",
+      "40 g de poudre d'amande",
+      "1/3 de sachet de levure chimique"
+    ],
+    "steps": [
+      "Faire cuire tout doucement le beurre jusqu'à coloration noisette (ou faute de temps, le passer au micro-ondes sans le faire complètement fondre).",
+      "Dans un saladier, battre les œufs avec les sucres (sucre, sucre roux et sucre vanillé), sans battre trop énergiquement.",
+      "Tamiser et mélanger doucement la farine, la poudre d'amande et la levure au-dessus de la préparation.",
+      "Ajouter le beurre noisette et bien mélanger.",
+      "Si possible, laisser reposer 2 heures au réfrigérateur.",
+      "Préchauffer le four à 180°C. Verser la pâte dans des moules à madeleines beurrés et enfourner pendant environ 12 à 15 minutes."
+    ],
+    "notes": [
+      "Pour obtenir une belle bosse, ne pas hésiter à bien laisser reposer la pâte au réfrigérateur avant cuisson."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 141,
+        "image": "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-1.jpg",
+        "original_file": "ajout-madeleines-au-beurre-noisette-mxrviqr5-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 141,
+        "image": "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-2.jpg",
+        "original_file": "ajout-madeleines-au-beurre-noisette-mxrviqr5-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 141,
+        "image": "images/ajout-madeleines-au-beurre-noisette-mxrviqr5-3.jpg",
+        "original_file": "ajout-madeleines-au-beurre-noisette-mxrviqr5-3.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Journal des Femmes"
   }
 ]
