@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **38 complètes** (prêtes à l'emploi)
+- 🟢 **39 complètes** (prêtes à l'emploi)
 - 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **21 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **20 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -44,12 +44,6 @@ Sur **129 recettes** extraites :
 - Aucune quantité ni étape de préparation sur la page.
 - « Persyl » écrit pour persil.
 - **Action** : dicter ou rédiger les étapes de préparation.
-
-### [ ] Sablés à la presse, biscuits chocolat (p.082) — *Biscuits & Goûters*
-- Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé).
-- « 5 c. à c. » : un mot barré après « c. à c. » (illisible), le 5 est surchargé.
-- Dans la seconde version, un mot ou nombre barré après « beurre mou 1/2 sel » (non repris).
-- Aucun temps ni température de cuisson, ni façonnage à la presse indiqué.
 
 ### [ ] Fricot d'artichaux (p.091) — *Plats salés*
 - Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre).

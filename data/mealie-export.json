@@ -4168,9 +4168,9 @@
     "name": "Sablés à la presse, biscuits chocolat",
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "sablés, chocolat, cacao, presse à biscuits, biscuits",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "environ 30 biscuits",
+    "prepTime": "15 min",
+    "cookTime": "10 à 12 min",
     "recipeIngredient": [
       "200 g de farine",
       "175 g de beurre mou demi-sel",
@@ -4181,14 +4181,34 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Dans le bol, mélanger le beurre, le sel, le sucre, ajouter le cacao puis le jaune d'œuf."
+        "text": "Dans un saladier ou le bol du robot, battre le beurre bien mou avec le sucre jusqu'à obtenir un mélange souple et crémeux."
       },
       {
         "@type": "HowToStep",
-        "text": "Incorporer la farine petit à petit."
+        "text": "Ajouter le cacao en poudre puis le jaune d'œuf, et mélanger intimement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Incorporer la farine petit à petit sans trop travailler la pâte, afin qu'elle reste bien souple pour la presse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Remplir la presse à biscuits munie de l'embout ou du disque de ton choix."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Poser la presse bien verticalement directement sur une plaque froide non beurrée et sans papier cuisson (c'est le secret pour que le biscuit adhère à la plaque quand on relève la presse)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Actionner la presse pour déposer chaque biscuit en les espaçant d'environ 2 cm."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant 10 à 12 minutes. Laisser tiédir avant de décoller délicatement à la spatule."
       }
     ],
-    "description": "Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement.",
+    "description": "Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement. | Température : 180°C | Appareil : Four",
     "image": [
       "images/page-082.jpg"
     ]
