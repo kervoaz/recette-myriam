@@ -6280,5 +6280,57 @@
     "image": [
       "images/ajout-baghrir-crepes-mille-trous-mxrdtj5w.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-134",
+    "name": "Nougat maison au Thermomix",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "nougat, thermomix, fêtes, miel, confiserie",
+    "recipeYield": "",
+    "prepTime": "15 min",
+    "cookTime": "1 h 15 min",
+    "recipeIngredient": [
+      "1 blanc d'œuf (30 g)",
+      "300 g de miel crémeux de bonne qualité",
+      "100 g de glucose",
+      "Fruits secs au choix (amandes, pistaches, noisettes... - quantité au choix, ex. 150 à 200 g)",
+      "Feuilles azyme (ou 2 feuilles de papier cuisson huilées)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 140°C et enfourner les fruits secs pendant 15 minutes pour les torréfier. Laisser refroidir."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du Thermomix propre et bien sec, insérer le fouet, ajouter le blanc d'œuf et fouetter 10 secondes à vitesse 3."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les 300 g de miel crémeux et les 100 g de glucose."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire 60 minutes à 100°C, vitesse 2, sans le bouchon doseur (très important)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Incorporer les fruits secs torréfiés et mélanger pour bien les répartir dans la pâte à nougat."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler et couler la préparation entre deux feuilles azyme (ou entre deux feuilles de papier cuisson huilées), puis bien tasser et lisser."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer au frais au minimum 4 à 5 heures, ou idéalement toute la nuit au réfrigérateur avant de découper en morceaux."
+      }
+    ],
+    "description": "Privilégier les feuilles azyme car le nougat reste un peu collant. | Utiliser impérativement un miel crémeux. | Torréfier les fruits secs à 140°C pour éviter de brûler les pistaches. | Cuire sans le bouchon doseur sur le Thermomix. | Température : 100°C (Thermomix) / 140°C (Four) | Appareil : Thermomix",
+    "image": [
+      "images/ajout-nougat-maison-au-thermomix-mxrdzxnp.jpg"
+    ]
   }
 ]
