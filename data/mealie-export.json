@@ -1456,16 +1456,16 @@
     "name": "Encornets ou supions",
     "recipeCategory": "Plats salés",
     "keywords": "encornets, supions, calamars, fruits de mer, câpres",
-    "recipeYield": "",
+    "recipeYield": "3 à 4 personnes",
     "prepTime": "",
     "cookTime": "",
     "recipeIngredient": [
-      "3/4 de kg d'encornets ou supions",
+      "750 g d'encornets ou supions",
       "Huile",
-      "Câpres",
-      "Ail",
-      "Persil",
-      "Oignons",
+      "Câpres (au goût)",
+      "Ail (au goût)",
+      "Persil (au goût)",
+      "Oignons (au goût)",
       "Sel et poivre"
     ],
     "recipeInstructions": [
@@ -1486,7 +1486,7 @@
         "text": "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
       }
     ],
-    "description": "",
+    "description": "Recette manuscrite arrêtée sur « => suite » : à servir en poêlée simple en faisant revenir à feu doux jusqu'à ce que les supions soient bien tendres. | Appareil : Casserole / Poêle",
     "image": [
       "images/page-027.jpg"
     ]

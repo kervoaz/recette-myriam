@@ -2,17 +2,12 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **25 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **32 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **31 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Encornets ou supions (p.027) — *Plats salés*
-- La fiche se termine par « => suite » : la suite de la recette manque (non trouvée en page 28).
-- Quantités absentes sauf « 3/4 de kg » (rapporté aux encornets).
-- Titre écrit « soupions » : orthographe courante « supions ».
 
 ### [ ] Pâte à pizza Sylvie (p.031) — *Pâtes, Brioches & Pains*
 - Plusieurs mots effacés par une tache d'eau dans les instructions : après « Mettre ds », après « avec », après « Puis ajouter ».
@@ -284,6 +279,9 @@ Sur **129 recettes** extraites :
 - Pas de liste d'ingrédients ni de quantités pour le thon, l'oignon, l'ail, le persil et le coulis : ingrédients reconstitués depuis le texte.
 - « coulis » : le manuscrit ne précise pas de quel coulis il s'agit (tomate probable, non écrit).
 - Quantité d'eau pour délayer le coulis non précisée.
+
+### [ ] Encornets ou supions (p.027) — *Plats salés*
+- Fin de cuisson manquante sur le carnet d'origine (poursuivre à feu doux jusqu'à tendreté)
 
 ### [ ] Encornets farcis (p.028) — *Plats salés*
 - Aucune quantité ni temps de cuisson indiqués.
