@@ -6534,5 +6534,61 @@
     "image": [
       "images/ajout-one-pot-pasta-cremeux-a-la-viande-hachee-mxrpfxx7.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-139",
+    "name": "Brownies chocolat et noix au Thermomix",
+    "recipeCategory": "Gâteaux & Pâtisseries",
+    "keywords": "brownie, chocolat, noix, thermomix, goûter",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "20 min",
+    "recipeIngredient": [
+      "200 g de chocolat noir",
+      "150 g de noix hachées",
+      "60 g de farine",
+      "125 g de beurre",
+      "100 g de sucre en poudre",
+      "3 œufs",
+      "2 pincées de cannelle"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 180°C et beurrer un moule carré à cake."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre le chocolat en morceaux dans le bol du Thermomix et mixer 12 secondes à vitesse 10."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le beurre et programmer 5 minutes à 80°C, vitesse 1."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la farine, les œufs, le sucre, 2 pincées de cannelle et la moitié des noix hachées, puis mixer 40 secondes à vitesse 5."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser la pâte dans le moule, l'étaler à la spatule et saupoudrer avec le reste des noix hachées."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner pour 20 minutes de cuisson."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir puis découper en carrés."
+      }
+    ],
+    "description": "Prévoir un moule carré à cake beurré. | Température : 180°C | Appareil : Thermomix",
+    "image": [
+      "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-1.jpg",
+      "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-2.jpg",
+      "images/ajout-brownies-chocolat-et-noix-au-thermomix-mxruqe1b-3.jpg"
+    ]
   }
 ]
