@@ -6596,5 +6596,59 @@
     ],
     "source_type": "photo",
     "source_title": "Instagram @margaukitchen"
+  },
+  {
+    "id": "r-131",
+    "slug": "sables-maison-aux-amandes",
+    "title": "Sablés maison aux amandes",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "sablés",
+      "biscuits",
+      "goûter",
+      "chocolat",
+      "amande"
+    ],
+    "appliance": "Four",
+    "servings": "70 à 100 biscuits",
+    "prep_time": "25 min",
+    "cook_time": "15 min",
+    "rest_time": "2 h à 1 nuit",
+    "temperature": "160°C (chaleur tournante)",
+    "ingredients": [
+      "260 g de beurre demi-sel mou",
+      "160 g de sucre glace",
+      "60 g de poudre d'amande",
+      "2 gros œufs (110 g)",
+      "430 g de farine (idéalement de blé ancien type épeautre)",
+      "Vanille liquide ou en poudre"
+    ],
+    "steps": [
+      "La veille ou quelques heures avant, battre le beurre mou, le sucre glace et la poudre d'amande.",
+      "Ajouter les œufs et la vanille.",
+      "Incorporer la farine en 3 fois. Mélanger juste assez pour obtenir une pâte homogène sans trop la travailler.",
+      "Diviser la pâte selon le nombre de sortes de sablés voulues. Mettre en boules, les aplatir légèrement, filmer et placer au réfrigérateur au moins 2 h (ou toute une nuit).",
+      "Étaler la pâte sur 2 à 3 mm d'épaisseur et détailler les biscuits à l'emporte-pièce selon les formes choisies.",
+      "Enfourner à 160°C en chaleur tournante pendant environ 15 min, jusqu'à ce que les sablés soient bien dorés."
+    ],
+    "notes": [
+      "Idées de déclinaisons :",
+      "- Sablés ronds trempés dans du chocolat fondu (avec 1 c. à café d'huile pour le lisser), parsemés de noisettes hachées ou perles de sucre.",
+      "- Sablés cœur garnis de pâte de spéculoos ou de confiture de fraise.",
+      "- Sablés parfumés à la cannelle en poudre (dans la pâte et saupoudrée dessus avant cuisson).",
+      "Conservation : plusieurs semaines dans une boîte bien hermétique."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 118,
+        "image": "images/ajout-sables-maison-aux-amandes-mxrat14w.jpg",
+        "original_file": "ajout-sables-maison-aux-amandes-mxrat14w.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo"
   }
 ]
