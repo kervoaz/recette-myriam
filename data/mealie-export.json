@@ -6711,5 +6711,55 @@
       "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-2.jpg",
       "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-142",
+    "name": "Sablés aux jaunes d'œufs",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "sablés, biscuits, jaunes d'œufs, goûter",
+    "recipeYield": "20 petits sablés",
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "recipeIngredient": [
+      "250 g de farine standard (à pâtisserie classique)",
+      "140 g de beurre salé (ou demi-sel)",
+      "140 g de sucre en poudre",
+      "4 jaunes d'œuf"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre la farine et le beurre demi-sel coupé en petits morceaux dans un saladier."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger l'ensemble entre les paumes des mains en les frottant et les pressant suffisamment jusqu'à l'obtention d'un sablage."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mêler le sucre à cet assemblage."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les jaunes d'œuf en pétrissant la pâte sans trop insister."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Recouvrir d'un film alimentaire et placer au frais pendant 1 heure."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer la boule de pâte sur une feuille de papier sulfurisé, la fariner un peu sur le dessus et l'aplatir au rouleau sur une épaisseur d'environ 8 mm."
+      }
+    ],
+    "description": "Recette idéale pour écouler des jaunes d'œufs. | Appareil : Four",
+    "image": [
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-1.jpg",
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-2.jpg",
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-3.jpg",
+      "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg"
+    ]
   }
 ]
