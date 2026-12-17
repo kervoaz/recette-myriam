@@ -189,41 +189,33 @@
     "name": "Olives vertes avec oignons",
     "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "olives, oignons, épices, apéritif",
-    "recipeYield": "4 à 6 personnes",
+    "recipeYield": "",
     "prepTime": "10 min",
     "cookTime": "",
     "recipeIngredient": [
-      "250 g d'olives vertes dénoyautées (égouttées)",
-      "1 petit oignon, très finement émincé",
-      "1 à 2 gousses d'ail hachées",
-      "3 à 4 c. à soupe d'huile d'olive",
-      "1/2 c. à café de cumin",
-      "1/2 c. à café de curry",
-      "1 c. à café d'herbes de Provence"
+      "Olives vertes dénoyautées",
+      "Oignon",
+      "Ail",
+      "Huile d'olive",
+      "Cumin",
+      "Curry",
+      "Herbes de Provence"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Émincer très finement l'oignon et hacher l'ail."
+        "text": "Émincer l'oignon et hacher l'ail."
       },
       {
         "@type": "HowToStep",
-        "text": "Dans un bocal ou un bol, déposer les olives vertes dénoyautées, l'oignon émincé et l'ail haché."
+        "text": "Dans un bocal ou un bol, mélanger les olives vertes dénoyautées avec l'oignon, l'ail, l'huile d'olive, le cumin, le curry et les herbes de Provence."
       },
       {
         "@type": "HowToStep",
-        "text": "Arroser d'huile d'olive, puis ajouter le cumin, le curry et les herbes de Provence."
-      },
-      {
-        "@type": "HowToStep",
-        "text": "Bien mélanger le tout pour bien enrober les olives."
-      },
-      {
-        "@type": "HowToStep",
-        "text": "Fermer le bocal ou couvrir le bol et laisser mariner au frais au moins 2 heures (l'idéal étant de préparer la veille pour le lendemain). Servir frais pour l'apéritif."
+        "text": "Couvrir et laisser mariner au frais avant de servir pour l'apéritif."
       }
     ],
-    "description": "Appareil : Sans cuisson",
+    "description": "Proportions indicatives pour un bocal apéritif (4 à 6 personnes) : 250 g d'olives, 1 petit oignon émincé, 1 à 2 gousses d'ail hachées, 3 à 4 c. à soupe d'huile d'olive, 1/2 c. à café de cumin, 1/2 c. à café de curry, 1 c. à café d'herbes de Provence. Laisser mariner au moins 2 heures au frais. | Appareil : Sans cuisson",
     "image": [
       "images/page-003.jpg"
     ]
