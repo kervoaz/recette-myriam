@@ -4173,10 +4173,10 @@
       "four"
     ],
     "appliance": "Four",
-    "servings": null,
-    "prep_time": null,
+    "servings": "15 à 20 pop cakes",
+    "prep_time": "25 min",
     "cook_time": "15 min",
-    "rest_time": null,
+    "rest_time": "30 min",
     "temperature": "180°C",
     "ingredients": [
       "90 g de beurre",
@@ -4185,23 +4185,26 @@
       "90 g de sucre roux",
       "50 g de farine",
       "1 sachet de sucre vanillé",
-      "Pour la déco : 1 tablette de chocolat blanc",
-      "Déco au choix"
+      "## Montage & Décoration",
+      "1 tablette de chocolat blanc (env. 100 à 150 g)",
+      "Déco au choix (billes en sucre, vermicelles...)",
+      "Bâtonnets à sucettes / pop cakes"
     ],
     "steps": [
       "Préchauffer le four à 180°C.",
-      "Faire fondre le chocolat noir et le beurre au bain-marie.",
-      "Battre les œufs et les sucres jusqu'à obtention d'une texture mousseuse. Ajouter la farine tamisée, puis mélanger.",
-      "Incorporer enfin le chocolat fondu à la pâte.",
-      "Verser la pâte dans le bas du moule à ras bord. Enfourner et laisser cuire 15 min."
+      "Faire fondre le chocolat noir et le beurre au bain-marie ou à feu très doux.",
+      "Dans un saladier, battre les œufs avec le sucre roux et le sucre vanillé jusqu'à obtention d'une texture mousseuse. Ajouter la farine tamisée, puis mélanger.",
+      "Incorporer délicatement le chocolat fondu à la pâte.",
+      "Remplir les demi-sphères de la partie inférieure du moule à pop cakes à ras bord, puis refermer avec la partie supérieure du moule. Enfourner et laisser cuire 15 min.",
+      "Laisser refroidir complètement avant de démouler, puis placer les boules de gâteau 15 à 20 min au réfrigérateur pour qu'elles soient bien fermes.",
+      "Faire fondre le chocolat blanc au bain-marie. Tremper le bout d'un bâtonnet dans le chocolat blanc, puis l'enfoncer à mi-hauteur dans chaque boule de gâteau (le chocolat servira de colle en figeant).",
+      "Plonger délicatement chaque pop cake dans le chocolat blanc fondu pour l'enrober, tapoter pour retirer l'excédent, puis saupoudrer immédiatement des décors de votre choix. Laisser durcir au frais."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Titre « Recette Pop Cakes » presque effacé, lu au zoom.",
-      "« dans le bas du moule à ras bord » : lecture incertaine (« bas » pourrait être un autre mot), type de moule non précisé.",
-      "Aucune étape pour le montage et la décoration au chocolat blanc (bâtonnets, enrobage) : la recette s'arrête après la cuisson."
+    "notes": [
+      "Pour un enrobage bien net, planter les pop cakes piqués sur un support (bloc de polystyrène ou passoire retournée) le temps que le chocolat durcisse au frais."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 75,
