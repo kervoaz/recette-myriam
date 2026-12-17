@@ -6749,5 +6749,61 @@
     ],
     "source_type": "photo",
     "source_title": "Instagram habiba_cooks"
+  },
+  {
+    "id": "r-134",
+    "slug": "nougat-maison-au-thermomix",
+    "title": "Nougat maison au Thermomix",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "nougat",
+      "thermomix",
+      "fêtes",
+      "miel",
+      "confiserie"
+    ],
+    "appliance": "Thermomix",
+    "servings": null,
+    "prep_time": "15 min",
+    "cook_time": "1 h 15 min",
+    "rest_time": "4 h à 5 h (ou 1 nuit au frais)",
+    "temperature": "100°C (Thermomix) / 140°C (Four)",
+    "ingredients": [
+      "1 blanc d'œuf (30 g)",
+      "300 g de miel crémeux de bonne qualité",
+      "100 g de glucose",
+      "Fruits secs au choix (amandes, pistaches, noisettes... - quantité au choix, ex. 150 à 200 g)",
+      "Feuilles azyme (ou 2 feuilles de papier cuisson huilées)"
+    ],
+    "steps": [
+      "Préchauffer le four à 140°C et enfourner les fruits secs pendant 15 minutes pour les torréfier. Laisser refroidir.",
+      "Dans le bol du Thermomix propre et bien sec, insérer le fouet, ajouter le blanc d'œuf et fouetter 10 secondes à vitesse 3.",
+      "Ajouter les 300 g de miel crémeux et les 100 g de glucose.",
+      "Cuire 60 minutes à 100°C, vitesse 2, sans le bouchon doseur (très important).",
+      "Incorporer les fruits secs torréfiés et mélanger pour bien les répartir dans la pâte à nougat.",
+      "Étaler et couler la préparation entre deux feuilles azyme (ou entre deux feuilles de papier cuisson huilées), puis bien tasser et lisser.",
+      "Placer au frais au minimum 4 à 5 heures, ou idéalement toute la nuit au réfrigérateur avant de découper en morceaux."
+    ],
+    "notes": [
+      "Privilégier les feuilles azyme car le nougat reste un peu collant.",
+      "Utiliser impérativement un miel crémeux.",
+      "Torréfier les fruits secs à 140°C pour éviter de brûler les pistaches.",
+      "Cuire sans le bouchon doseur sur le Thermomix."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Quantité exacte de fruits secs souhaitée (non précisée dans la recette d'origine)"
+    ],
+    "source_pages": [
+      {
+        "page": 120,
+        "image": "images/ajout-nougat-maison-au-thermomix-mxrdzxnp.jpg",
+        "original_file": "ajout-nougat-maison-au-thermomix-mxrdzxnp.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "zone_culinaire"
   }
 ]
