@@ -1,16 +1,13 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **140 recettes** extraites :
-- 🟢 **69 complètes** (prêtes à l'emploi)
+- 🟢 **70 complètes** (prêtes à l'emploi)
 - 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **1 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Pompe à huile de Marie-Laure (ajoutée depuis une photo) — *Pâtes, Brioches & Pains*
-- Suite des étapes manquante après la division de la pâte (façonnage, temps de pousse le jour J, température du four et fin de cuisson).
 
 ---
 

@@ -6597,10 +6597,10 @@
     "identifier": "r-140",
     "name": "Pompe à huile de Marie-Laure",
     "recipeCategory": "Pâtes, Brioches & Pains",
-    "keywords": "Pompe à huile, Provence, 13 desserts, Brioche, Fleur d'oranger, Huile d'olive",
+    "keywords": "pompe à huile, provençale, 13 desserts, brioche, tradition",
     "recipeYield": "4 personnes (3 pompes)",
     "prepTime": "20 min",
-    "cookTime": "30 min",
+    "cookTime": "25-30 min",
     "recipeIngredient": [
       "125 g de farine T45",
       "27 g de levure de boulanger fraîche",
@@ -6626,15 +6626,30 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois."
+        "text": "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois pâtons."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 5 : Sur une feuille de papier sulfurisé posée sur la plaque du four, aplatir à la main chaque pâton et façonner 3 entailles dans la pâte. Étirer la pâte à la main pour agrandir le diamètre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 6 : Recouvrir les pompes d'un torchon et laisser monter 2 h 30 environ dans une pièce tempérée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 7 : Enfourner dans un four à 160°C pendant 25 à 30 minutes."
       }
     ],
-    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Appareil : Four",
+    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Température : 160°C | Appareil : Four",
     "image": [
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-3.jpg",
-      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg"
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-1.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-2.jpg",
+      "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-3.jpg"
     ]
   }
 ]
