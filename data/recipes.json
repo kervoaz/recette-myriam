@@ -6925,9 +6925,9 @@
     "appliance": "Four",
     "servings": null,
     "prep_time": null,
-    "cook_time": null,
+    "cook_time": "15 min",
     "rest_time": null,
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
       "2 œufs",
       "40 g de beurre",
@@ -6939,15 +6939,14 @@
       "Dans le bol du mixeur, mettre 2 œufs, 40 g de beurre et 50 g de dattes, puis mixer l'ensemble.",
       "Dans un saladier, verser 100 g de poudre d'amandes, 100 g de flocons d'avoine et le mélange liquide mixé.",
       "Bien mélanger le tout jusqu'à obtenir une pâte homogène.",
-      "Sur une plaque recouverte de papier cuisson, former des galettes rondes à l'aide d'un grand emporte-pièce."
+      "Sur une plaque recouverte de papier cuisson, former des galettes rondes à l'aide d'un grand emporte-pièce.",
+      "Enfourner à 180°C pendant environ 15 minutes."
     ],
     "notes": [
       "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). Façonnage réalisé avec un grand emporte-pièce rond sur une plaque avec papier cuisson."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Température et temps de cuisson au four"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 123,
