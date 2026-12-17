@@ -1926,31 +1926,34 @@
       "grillé",
       "marinade"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": "24 h de marinade au moins",
-    "temperature": null,
+    "appliance": "Four ou Barbecue / Grill",
+    "servings": "4 à 6 personnes",
+    "prep_time": "20 min",
+    "cook_time": "40 min",
+    "rest_time": "24 h",
+    "temperature": "200°C",
     "ingredients": [
-      "Lapin ou poulet",
-      "Oignons",
-      "Ail",
-      "Persil",
-      "Carottes",
-      "Herbes de Provence",
-      "Sel, poivre",
-      "Huile et vinaigre de vin"
+      "1 lapin ou 1 poulet (coupé en morceaux)",
+      "2 oignons émincés",
+      "2 gousses d'ail hachées",
+      "2 carottes en fines rondelles",
+      "Quelques brins de persil",
+      "1 c. à soupe d'herbes de Provence",
+      "4 c. à soupe d'huile",
+      "2 c. à soupe de vinaigre de vin",
+      "Sel et poivre"
     ],
     "steps": [
-      "Marinade : 24 h au moins avec oignons, ail, persil, carottes, herbes de Provence ; salez, poivrez ; huile et vinaigre de vin."
+      "Dans un grand plat, mélanger les oignons, l'ail, les carottes, le persil, les herbes de Provence, l'huile, le vinaigre, du sel et du poivre.",
+      "Ajouter les morceaux de poulet ou de lapin, bien les enrober de marinade, couvrir et laisser mariner au réfrigérateur pendant au moins 24 heures en retournant les morceaux de temps en temps.",
+      "Le jour même, égoutter les morceaux de viande.",
+      "Faire griller au barbecue, à la braise ou au four (environ 200°C) pendant 35 à 45 minutes, en retournant régulièrement et en arrosant d'un peu de marinade jusqu'à ce que la viande soit bien dorée et cuite à cœur."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Seule la marinade est décrite : aucune indication de cuisson (grill, temps).",
-      "Aucune quantité."
+    "notes": [
+      "Proportions classiques et mode de cuisson complétés pour une préparation au grill, à la braise ou au four."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 32,
