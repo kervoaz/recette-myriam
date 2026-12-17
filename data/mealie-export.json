@@ -2886,7 +2886,7 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Ajouter le beurre ramolli, la fleur d'oranger, bien mélanger le tout."
+        "text": "Ajouter le beurre ramolli et la fleur d'oranger, bien mélanger le tout."
       },
       {
         "@type": "HowToStep",
@@ -2894,10 +2894,18 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Imbiber les biscuits (de café), déposer puis couvrir avec la préparation ...... saupoudrer de cacao."
+        "text": "Tremper rapidement les biscuits Thé dans le café."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Monter le gâteau en alternant couches de biscuits imbibés et préparation au chocolat."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Terminer en saupoudrant de cacao sur le dessus."
       }
     ],
-    "description": "",
+    "description": "Placer idéalement au réfrigérateur au moins 2 heures avant de servir pour que le gâteau se tienne bien et soit bien fondant. | Appareil : Sans cuisson",
     "image": [
       "images/page-054.jpg",
       "images/page-055.jpg"

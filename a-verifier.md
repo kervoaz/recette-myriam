@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **28 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **29 complètes** (prêtes à l'emploi)
+- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **29 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -362,11 +362,6 @@ Sur **129 recettes** extraites :
 ### [ ] Salade 7 étages de Martina (p.052) — *Entrées, Quiches & Tartes salées*
 - Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés.
 - Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »).
-
-### [ ] Millethé au chocolat noir (p.054, p.055) — *Crèmes, Glaces & Desserts*
-- Fin de ligne barrée « le chocolat au mélange » (réécrite à la ligne suivante), non retenue.
-- Le café n'est pas nommé dans l'étape mais c'est le seul liquide prévu pour imbiber les biscuits (ingrédients page 54).
-- Les points de suspension du manuscrit laissent entendre une alternance de couches non détaillée (nombre de couches, temps au frais non précisés).
 
 ### [ ] Canard à l'ananas (p.058) — *Plats salés*
 - « 1/2 v de jus d'ananas » : « v » lu comme « verre ».
