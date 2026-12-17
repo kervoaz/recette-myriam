@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **37 complètes** (prêtes à l'emploi)
-- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **38 complètes** (prêtes à l'emploi)
+- 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **21 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -382,13 +382,6 @@ Sur **129 recettes** extraites :
 - Mots barrés non repris : « par » et « noix de » dans la phrase sur le remplacement des noix, et « Petite astuce si vous » avant « Tamisez ».
 - La vanille n'est pas mentionnée dans les étapes.
 - « dans le mélange de banane » : mot « banane » surchargé.
-
-### [ ] Focaccia (p.078) — *Pâtes, Brioches & Pains*
-- Fin de la recette écrite en petit en bas de page, partiellement masquée par les anneaux.
-- « repos 20 mn » : chiffre surchargé (20 probable).
-- Un mot barré avant « 20 mn » dans « étaler l'émulsion ... 20 mn » (sans doute « pose » ou « repos ») : non repris, le sens de ces 20 min (repos) reste à confirmer.
-- « Dans le robot » : type de robot non précisé.
-- Huile et eau en grammes (15 g, 300 g, 30 g) comme sur le manuscrit.
 
 ### [ ] Pâtes aux légumes (p.079) — *Plats salés*
 - Titre écrit « Pâte aux légumes ».

@@ -3964,55 +3964,55 @@
     "name": "Focaccia",
     "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "focaccia, pain, huile d'olive, romarin, italien, four",
-    "recipeYield": "",
-    "prepTime": "",
+    "recipeYield": "6 à 8 personnes",
+    "prepTime": "20 min",
     "cookTime": "20 min",
     "recipeIngredient": [
       "500 g de farine",
-      "10 g de levure de boulanger",
+      "10 g de levure boulangère fraîche",
       "8 g de sel",
       "15 g d'huile d'olive",
       "300 g d'eau tiède",
-      "Pour l'émulsion : 30 g d'eau",
-      "Pour l'émulsion : 30 g d'huile d'olive",
-      "Pour l'émulsion : 1 c. à c. de sel",
-      "Pour l'émulsion : romarin"
+      "30 g d'eau",
+      "30 g d'huile d'olive",
+      "1 c. à c. de sel",
+      "Romarin frais (ou olives au choix)"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Dans le robot, émiettez la levure et mélangez-la à l'eau tiède."
+        "text": "Dans le bol du robot (ou un saladier), émiettez la levure boulangère et délayez-la dans l'eau tiède."
       },
       {
         "@type": "HowToStep",
-        "text": "Ajoutez la farine puis l'huile et le sel."
+        "text": "Ajoutez la farine, l'huile d'olive et le sel."
       },
       {
         "@type": "HowToStep",
-        "text": "Pétrissez longuement puis incorporez (romarin, olive...)."
+        "text": "Pétrissez longuement jusqu'à obtenir une pâte souple et élastique. Si vous le souhaitez, incorporez dès à présent des brins de romarin ou des morceaux d'olives."
       },
       {
         "@type": "HowToStep",
-        "text": "Mettez la pâte en boule, huilez-la légèrement et déposez-la dans un saladier, puis couvrez et laissez reposer 10 min."
+        "text": "Formez une boule de pâte, huilez-la légèrement en surface, déposez-la dans un saladier recouvert d'un linge et laissez reposer 10 minutes."
       },
       {
         "@type": "HowToStep",
-        "text": "Posez la pâte sur la plaque du four sur papier sulfurisé et laissez reposer 10 min."
+        "text": "Déposez le pâton sur une plaque de four recouverte de papier sulfurisé et laissez reposer à nouveau 10 minutes."
       },
       {
         "@type": "HowToStep",
-        "text": "Étalez puis laissez reposer 20 min."
+        "text": "Étalez délicatement la pâte avec les mains sans trop l'écraser, puis laissez reposer 20 minutes."
       },
       {
         "@type": "HowToStep",
-        "text": "Faites l'émulsion, faites des trous dans la pâte puis étalez l'émulsion, 20 min."
+        "text": "Préparez l'émulsion en fouettant vivement l'eau, l'huile d'olive et la cuillère de sel. Avec les doigts, faites des trous bien marqués dans la pâte, versez toute l'émulsion pour remplir les creux, parsemez de romarin, puis laissez lever une dernière fois 20 minutes."
       },
       {
         "@type": "HowToStep",
-        "text": "Cuire à 200°C, 20 min."
+        "text": "Enfournez à 200°C pendant environ 20 minutes jusqu'à ce que la focaccia soit joliment dorée et crousti-moelleuse."
       }
     ],
-    "description": "Température : 200°C | Appareil : Four",
+    "description": "Pour une focaccia bien moelleuse et alvéolée, enfoncez franchement la pulpe des doigts dans la pâte avant de verser l'émulsion d'huile et d'eau. | Température : 200°C | Appareil : Four",
     "image": [
       "images/page-078.jpg"
     ]
