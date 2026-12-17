@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
-Sur **132 recettes** extraites :
+Sur **133 recettes** extraites :
 - 🟢 **62 complètes** (prêtes à l'emploi)
-- 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -387,3 +387,7 @@ Sur **132 recettes** extraites :
 - La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).
 - Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.
 - Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).
+
+### [ ] Baghrir (crêpes mille trous) (ajoutée depuis une photo) — *Biscuits & Goûters*
+- Temps et vitesse de mixage au Thermomix (ou blender) à préciser
+- Temps de repos éventuel de la pâte avant cuisson

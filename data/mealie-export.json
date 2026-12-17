@@ -6234,5 +6234,47 @@
     ],
     "description": "Le beurre doit être bien mou (pommade) pour que la pâte passe facilement dans la douille cannelée. | Température : 180°C | Appareil : Thermomix",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-133",
+    "name": "Baghrir (crêpes mille trous)",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "baghrir, crepes, marocain, gouter, thermomix",
+    "recipeYield": "",
+    "prepTime": "10 min",
+    "cookTime": "15 min",
+    "recipeIngredient": [
+      "2 verres de semoule extra fine",
+      "1 verre de farine",
+      "1 cuillère à soupe de sucre",
+      "15 g de levure boulangère fraîche (ou 1 c. à soupe rase de levure boulangère sèche)",
+      "1 sachet de levure chimique",
+      "1 pincée de sel",
+      "4 verres d'eau tiède"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Verser l'eau tiède et l'ensemble des ingrédients (semoule, farine, sucre, levure boulangère, levure chimique, sel) dans le bol du Thermomix ou dans un blender."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mixer jusqu'à l'obtention d'une pâte bien lisse, homogène et mousseuse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire chauffer une poêle antiadhésive (sans matière grasse)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser une louche de pâte et laisser cuire sur feu moyen, uniquement sur une face, jusqu'à ce que les trous se forment et que la surface soit sèche."
+      }
+    ],
+    "description": "Recette partagée par @habiba_cooks sur Instagram. | Cuisson sur une seule face dans une poêle antiadhésive bien chaude jusqu'à disparition de l'humidité. | Appareil : Thermomix / Poêle",
+    "image": [
+      "images/ajout-baghrir-crepes-mille-trous-mxrdtj5w.jpg"
+    ]
   }
 ]
