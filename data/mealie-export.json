@@ -2920,7 +2920,7 @@
     "keywords": "brioche, boulangerie",
     "recipeYield": "",
     "prepTime": "20 min",
-    "cookTime": "",
+    "cookTime": "25 à 30 min",
     "recipeIngredient": [
       "500 g de farine",
       "25 cl de lait tiédi",
@@ -2938,18 +2938,30 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Dans le bol du robot, verser la farine, le sel, le reste de sucre, l'œuf et le mélange de lait avec la levure."
+        "text": "Dans le bol du robot, verser la farine, le sel, le sucre (60 à 70 g), l'œuf et le mélange de lait avec la levure."
       },
       {
         "@type": "HowToStep",
-        "text": "Pétrir au robot jusqu'à obtenir une pâte homogène, puis incorporer le beurre mou en morceaux. Pétrir jusqu'à ce que la pâte soit bien souple et se détache des parois."
+        "text": "Pétrir au robot jusqu'à ce que la pâte soit homogène, puis incorporer les 60 g de beurre mou en morceaux. Pétrir jusqu'à ce que la pâte soit bien souple et se détache des parois."
       },
       {
         "@type": "HowToStep",
         "text": "Couvrir le bol d'un linge propre et laisser lever environ 2 heures dans un endroit tiède à l'abri des courants d'air."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dégazer délicatement la pâte sur le plan de travail, la façonner selon l'envie (en boules dans un moule ou tressée), puis laisser lever à nouveau environ 30 à 45 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Badigeonner de dorure (jaune d'œuf ou un peu de lait)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant 25 à 30 minutes, jusqu'à ce que la brioche soit bien dorée."
       }
     ],
-    "description": "Pétrissage au robot. Laisser lever la pâte environ 2 heures. | Appareil : Robot pétrin / Four",
+    "description": "Pétrissage au robot. Deux pousses : première pousse d'environ 2 h, puis seconde pousse de 30 à 45 min après façonnage. | Température : 180°C | Appareil : Robot pétrin / Four",
     "image": [
       "images/page-056.jpg"
     ]

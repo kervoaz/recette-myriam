@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **29 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **30 complètes** (prêtes à l'emploi)
+- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **28 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -356,10 +356,6 @@ Sur **129 recettes** extraites :
 ### [ ] Salade 7 étages de Martina (p.052) — *Entrées, Quiches & Tartes salées*
 - Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés.
 - Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »).
-
-### [ ] Brioche (p.056) — *Pâtes, Brioches & Pains*
-- Préciser la durée et la température de cuisson au four.
-- Préciser s'il y a un façonnage et une deuxième pousse après les 2 h.
 
 ### [ ] Canard à l'ananas (p.058) — *Plats salés*
 - « 1/2 v de jus d'ananas » : « v » lu comme « verre ».
