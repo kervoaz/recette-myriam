@@ -3241,9 +3241,9 @@
     "appliance": "Robot pétrin / Four",
     "servings": null,
     "prep_time": "20 min",
-    "cook_time": null,
-    "rest_time": "2 h",
-    "temperature": null,
+    "cook_time": "25 à 30 min",
+    "rest_time": "2 h 45 min",
+    "temperature": "180°C",
     "ingredients": [
       "500 g de farine",
       "25 cl de lait tiédi",
@@ -3256,18 +3256,18 @@
     ],
     "steps": [
       "Délayer la levure de boulanger dans le lait tiède avec un peu de sucre.",
-      "Dans le bol du robot, verser la farine, le sel, le reste de sucre, l'œuf et le mélange de lait avec la levure.",
-      "Pétrir au robot jusqu'à obtenir une pâte homogène, puis incorporer le beurre mou en morceaux. Pétrir jusqu'à ce que la pâte soit bien souple et se détache des parois.",
-      "Couvrir le bol d'un linge propre et laisser lever environ 2 heures dans un endroit tiède à l'abri des courants d'air."
+      "Dans le bol du robot, verser la farine, le sel, le sucre (60 à 70 g), l'œuf et le mélange de lait avec la levure.",
+      "Pétrir au robot jusqu'à ce que la pâte soit homogène, puis incorporer les 60 g de beurre mou en morceaux. Pétrir jusqu'à ce que la pâte soit bien souple et se détache des parois.",
+      "Couvrir le bol d'un linge propre et laisser lever environ 2 heures dans un endroit tiède à l'abri des courants d'air.",
+      "Dégazer délicatement la pâte sur le plan de travail, la façonner selon l'envie (en boules dans un moule ou tressée), puis laisser lever à nouveau environ 30 à 45 minutes.",
+      "Badigeonner de dorure (jaune d'œuf ou un peu de lait).",
+      "Enfourner à 180°C pendant 25 à 30 minutes, jusqu'à ce que la brioche soit bien dorée."
     ],
     "notes": [
-      "Pétrissage au robot. Laisser lever la pâte environ 2 heures."
+      "Pétrissage au robot. Deux pousses : première pousse d'environ 2 h, puis seconde pousse de 30 à 45 min après façonnage."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Préciser la durée et la température de cuisson au four.",
-      "Préciser s'il y a un façonnage et une deuxième pousse après les 2 h."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 56,
