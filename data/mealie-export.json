@@ -1266,15 +1266,15 @@
     "identifier": "r-30",
     "name": "Coujdes",
     "recipeCategory": "Biscuits & Goûters",
-    "keywords": "pâtisserie, huile d'olive, vin blanc, four",
-    "recipeYield": "",
-    "prepTime": "",
+    "keywords": "biscuits, vin blanc, traditionnel, coujoles",
+    "recipeYield": "40 à 50 biscuits",
+    "prepTime": "20 min",
     "cookTime": "25 min",
     "recipeIngredient": [
       "1 kg de farine",
       "1 verre d'huile d'olive",
       "1 verre d'huile d'arachide",
-      "2 paquets de levure",
+      "2 sachets de levure chimique",
       "1 pincée de sel",
       "2 verres de vin blanc",
       "150 g de sucre"
@@ -1282,10 +1282,26 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Cuire 25 min sur thermostat 6."
+        "text": "Préchauffer le four à 180°C (thermostat 6)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un grand saladier, mélanger le vin blanc, l'huile d'olive, l'huile d'arachide et le sucre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la levure chimique et la pincée de sel, puis verser la farine petit à petit en pétrissant jusqu'à obtenir une pâte souple et homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Prélever des morceaux de pâte, les rouler en boudins et former des petites couronnes (ou les couper en biseau)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Disposer sur une plaque recouverte de papier cuisson et enfourner pour 25 minutes, jusqu'à ce que les biscuits soient légèrement dorés et bien croustillants."
       }
     ],
-    "description": "Température : Thermostat 6 | Appareil : Four",
+    "description": "Température : 180°C (th. 6) | Appareil : Four",
     "image": [
       "images/page-023.jpg"
     ]

@@ -1,19 +1,13 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **24 complètes** (prêtes à l'emploi)
+- 🟢 **25 complètes** (prêtes à l'emploi)
 - 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **33 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **32 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Coujdes (p.023) — *Biscuits & Goûters*
-- Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).
-- Aucune étape de préparation (mélange, façonnage) n'est écrite : seule la cuisson est indiquée.
-- « 2 v de vin blanc » interprété comme 2 verres.
-- Type de levure non précisé (« 2 paquet de levures »).
 
 ### [ ] Encornets ou supions (p.027) — *Plats salés*
 - La fiche se termine par « => suite » : la suite de la recette manque (non trouvée en page 28).
