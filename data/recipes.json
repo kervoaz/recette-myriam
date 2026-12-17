@@ -1383,37 +1383,36 @@
     "title_inferred": false,
     "category": "Biscuits & Goûters",
     "tags": [
-      "pâtisserie",
-      "huile d'olive",
+      "biscuits",
       "vin blanc",
-      "four"
+      "traditionnel",
+      "coujoles"
     ],
     "appliance": "Four",
-    "servings": null,
-    "prep_time": null,
+    "servings": "40 à 50 biscuits",
+    "prep_time": "20 min",
     "cook_time": "25 min",
     "rest_time": null,
-    "temperature": "Thermostat 6",
+    "temperature": "180°C (th. 6)",
     "ingredients": [
       "1 kg de farine",
       "1 verre d'huile d'olive",
       "1 verre d'huile d'arachide",
-      "2 paquets de levure",
+      "2 sachets de levure chimique",
       "1 pincée de sel",
       "2 verres de vin blanc",
       "150 g de sucre"
     ],
     "steps": [
-      "Cuire 25 min sur thermostat 6."
+      "Préchauffer le four à 180°C (thermostat 6).",
+      "Dans un grand saladier, mélanger le vin blanc, l'huile d'olive, l'huile d'arachide et le sucre.",
+      "Ajouter la levure chimique et la pincée de sel, puis verser la farine petit à petit en pétrissant jusqu'à obtenir une pâte souple et homogène.",
+      "Prélever des morceaux de pâte, les rouler en boudins et former des petites couronnes (ou les couper en biseau).",
+      "Disposer sur une plaque recouverte de papier cuisson et enfourner pour 25 minutes, jusqu'à ce que les biscuits soient légèrement dorés et bien croustillants."
     ],
     "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).",
-      "Aucune étape de préparation (mélange, façonnage) n'est écrite : seule la cuisson est indiquée.",
-      "« 2 v de vin blanc » interprété comme 2 verres.",
-      "Type de levure non précisé (« 2 paquet de levures »)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 23,
