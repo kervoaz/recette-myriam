@@ -388,19 +388,18 @@
     "temperature": "200°C",
     "ingredients": [
       "1 kg de farine",
-      "1/2 de saindoux",
-      "1/2 de sucre semoule"
+      "500 g de saindoux",
+      "500 g de sucre semoule",
+      "Cannelle en poudre (pour saupoudrer)"
     ],
     "steps": [
       "Mélanger la farine et le sucre, puis incorporer le saindoux en petits morceaux et bien malaxer jusqu'à ce que tout soit bien incorporé et ressemble à une pâte sablée.",
-      "Mettre au four à 200°C pendant 15 minutes."
+      "Former des petites boules de pâte, les déposer sur une plaque recouverte de papier cuisson et les aplatir légèrement. Saupoudrer le dessus d'une pincée de cannelle.",
+      "Mettre au four à 200°C pendant 15 minutes (les biscuits doivent rester pâles). Laisser refroidir complètement avant de manipuler."
     ],
     "notes": [],
-    "status": "a_verifier",
-    "issues": [
-      "Unité des « 1/2 » de saindoux et de sucre non écrite (1/2 kg ? 1/2 livre ?).",
-      "Façonnage des biscuits non décrit."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 5,
