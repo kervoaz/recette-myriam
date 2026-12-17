@@ -468,7 +468,7 @@
       "brouillon"
     ],
     "appliance": "Casserole / Poêle",
-    "servings": null,
+    "servings": "Environ 20 à 25 nems (4 à 6 personnes)",
     "prep_time": null,
     "cook_time": "10 à 15 min",
     "rest_time": null,
@@ -506,10 +506,8 @@
     "notes": [
       "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems)."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Nombre de personnes ou de nems obtenu."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 6,
