@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **35 complètes** (prêtes à l'emploi)
+- 🟢 **36 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **23 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **22 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -51,13 +51,6 @@ Sur **129 recettes** extraites :
 - « 1/8 carré de levure » : fraction lue 1/8 (pourrait être 1/2).
 - Mention rouge « Faire des p...es de 350.400 g » : mot lu « pâtons » ou « pâtes » (lecture incertaine), 350 à 400 g.
 - « 50 g de sel » pour la sauce : quantité très élevée mais bien écrite ainsi, à vérifier (5 g ?).
-
-### [ ] Gaufres de Liège (p.081) — *Biscuits & Goûters*
-- Titre écrit « Gaufre de Liège ».
-- Aucune étape de cuisson (gaufrier, temps) sur la page.
-- Quantité de sel illisible : texte effacé/bavé après « sel ».
-- « 75 g de cassonade » : premier chiffre légèrement ambigu (75 ou 95).
-- Encre bavée sur « levure » et « farine », lecture néanmoins sûre.
 
 ### [ ] Sablés à la presse, biscuits chocolat (p.082) — *Biscuits & Goûters*
 - Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé).

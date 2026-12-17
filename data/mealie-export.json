@@ -4093,38 +4093,50 @@
     "name": "Gaufres de Liège",
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "gaufres, liège, sucre perlé, brioche, goûter",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "environ 10 à 12 gaufres",
+    "prepTime": "25 min",
+    "cookTime": "4 min par fournée",
     "recipeIngredient": [
-      "20 cl de lait",
-      "20 g de levure fraîche",
+      "20 cl de lait tiède",
+      "20 g de levure boulangère fraîche",
       "500 g de farine",
       "2 œufs",
       "75 g de cassonade",
-      "Sel",
-      "225 g de sucre en grains",
-      "300 g de beurre pommade"
+      "1 pincée de sel",
+      "300 g de beurre pommade (mou)",
+      "225 g de sucre en grains (sucre perlé)"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Mélanger dans l'ordre tout sauf le sucre en grains et le beurre."
+        "text": "Délayer la levure fraîche dans le lait tiède (pas trop chaud pour ne pas tuer la levure)."
       },
       {
         "@type": "HowToStep",
-        "text": "À la fin du mélange, incorporer le beurre. Mélanger puis laisser reposer jusqu'à doubler de volume."
+        "text": "Dans le bol du robot ou un saladier, verser la farine, la cassonade et le sel. Ajouter les œufs et le mélange lait-levure. Pétrir jusqu'à obtenir une pâte homogène."
       },
       {
         "@type": "HowToStep",
-        "text": "Ensuite dégazer, puis incorporer le sucre en grains avec un peu de farine."
+        "text": "Incorporer le beurre pommade morceau par morceau en pétrissant bien, jusqu'à ce que le beurre soit parfaitement intégré."
       },
       {
         "@type": "HowToStep",
-        "text": "Former des petites boules et laisser encore reposer 15 min."
+        "text": "Couvrir le bol d'un linge propre et laisser reposer dans un endroit tiède jusqu'à ce que la pâte double de volume (environ 1 h)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dégazer la pâte en appuyant dessus pour chasser l'air, puis incorporer délicatement le sucre en grains avec un léger voile de farine."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Former des petites boules de pâte (environ 80 à 90 g) et les laisser reposer encore 15 minutes sur le plan de travail."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire chauffer le gaufrier (plaques à grosses mailles). Déposer une boule de pâte au centre de chaque empreinte, refermer et cuire 3 à 4 minutes jusqu'à ce que les gaufres soient bien dorées et caramélisées."
       }
     ],
-    "description": "",
+    "description": "Attention en sortant les gaufres : le sucre perlé fondu en surface est brûlant ! Laisse tiédir quelques instants sur une grille avant de déguster. | Appareil : Gaufrier",
     "image": [
       "images/page-081.jpg"
     ]
