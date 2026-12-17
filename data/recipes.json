@@ -467,7 +467,7 @@
       "porc",
       "brouillon"
     ],
-    "appliance": null,
+    "appliance": "Casserole / Poêle",
     "servings": null,
     "prep_time": null,
     "cook_time": null,
@@ -492,23 +492,23 @@
       "Persil"
     ],
     "steps": [
-      "Faire cuire les vermicelles dans l'eau 1 min puis reposer 5 min dans l'eau.",
-      "Faire revenir le petit salé, 2 ou 3 gousses d'ail.",
-      "Puis à part les steaks hachés, puis ajouter l'oignon.",
-      "Assaisonner de sel, poivre, persil, ail puis 1 c. à s. de sucre.",
-      "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu."
+      "Faire cuire les vermicelles dans l'eau 1 min puis laisser reposer 5 min dans l'eau, puis égoutter.",
+      "Faire revenir le petit salé avec 2 ou 3 gousses d'ail hachées.",
+      "À part, faire revenir les steaks hachés, puis ajouter l'oignon émincé.",
+      "Assaisonner de sel, poivre, persil, ail, puis 1 c. à soupe de sucre.",
+      "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu.",
+      "Mélanger l'ensemble de la préparation avec les vermicelles, le chop suey, les légumes et le gingembre pour former la farce.",
+      "Tremper les galettes de riz dans de l'eau tiède pour les assouplir, déposer une cuillère de farce, rabattre les côtés et rouler les nems bien serrés.",
+      "Faire dorer les nems à la poêle dans de l'huile chaude sur toutes les faces.",
+      "Servir chaud avec des feuilles de menthe et la sauce aigre-douce."
     ],
     "notes": [
       "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems)."
     ],
-    "status": "incomplete",
+    "status": "a_verifier",
     "issues": [
-      "Pas de titre sur la page : titre « Nems » repris de la version au propre (page 11).",
-      "Un mot barré avant « Nuoc mam » (premier essai d'écriture de « nuoc mam »), non repris.",
-      "« 2 paquets moyens » : le chiffre ressemble à un « 2 » mal formé.",
-      "Persil et ail apparaissent seulement dans les étapes.",
-      "Rôle de la sauce aigre-douce, du chop suey, des légumes et du gingembre non précisé.",
-      "Le roulage dans les galettes de riz et la cuisson des nems ne sont pas décrits."
+      "Préciser le temps de cuisson à la poêle et s'il faut de l'huile de friture ou de cuisson.",
+      "Nombre de personnes ou de nems obtenu."
     ],
     "source_pages": [
       {
