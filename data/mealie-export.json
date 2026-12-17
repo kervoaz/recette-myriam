@@ -6261,15 +6261,19 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Mixer jusqu'à l'obtention d'une pâte bien lisse, homogène et mousseuse."
+        "text": "Mixer pendant 1 à 2 minutes (vitesse 6 à 8) jusqu'à l'obtention d'une pâte bien lisse, homogène et mousseuse."
       },
       {
         "@type": "HowToStep",
-        "text": "Faire chauffer une poêle antiadhésive (sans matière grasse)."
+        "text": "Laisser reposer la pâte pendant 10 à 15 minutes à température ambiante, couverte d'un torchon, jusqu'à apparition de petites bulles."
       },
       {
         "@type": "HowToStep",
-        "text": "Verser une louche de pâte et laisser cuire sur feu moyen, uniquement sur une face, jusqu'à ce que les trous se forment et que la surface soit sèche."
+        "text": "Faire chauffer une poêle antiadhésive sans aucune matière grasse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser une louche de pâte et laisser cuire sur feu moyen, uniquement sur une face, jusqu'à ce que tous les petits trous se forment et que la surface soit bien sèche."
       }
     ],
     "description": "Recette partagée par @habiba_cooks sur Instagram. | Cuisson sur une seule face dans une poêle antiadhésive bien chaude jusqu'à disparition de l'humidité. | Appareil : Thermomix / Poêle",
