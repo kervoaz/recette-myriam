@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **137 recettes** extraites :
-- 🟢 **66 complètes** (prêtes à l'emploi)
-- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **67 complètes** (prêtes à l'emploi)
+- 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -387,6 +387,3 @@ Sur **137 recettes** extraites :
 - La toute dernière ligne en bas de la page est coupée par le cadrage de la photo (après « verser sur le cheesecake. », suite illisible, probablement une consigne de réfrigération ou de décoration).
 - Les 30 g de beurre optionnels mentionnés dans la première étape ne figurent pas dans la liste des ingrédients.
 - Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).
-
-### [ ] Biscuits « Digestif » sans farine (importée depuis une vidéo) — *Biscuits & Goûters*
-- Température et temps de cuisson au four

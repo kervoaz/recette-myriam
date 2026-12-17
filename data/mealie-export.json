@@ -6439,7 +6439,7 @@
     "keywords": "biscuits, sans farine, dattes, amande",
     "recipeYield": "",
     "prepTime": "",
-    "cookTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "2 œufs",
       "40 g de beurre",
@@ -6463,9 +6463,13 @@
       {
         "@type": "HowToStep",
         "text": "Sur une plaque recouverte de papier cuisson, former des galettes rondes à l'aide d'un grand emporte-pièce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant environ 15 minutes."
       }
     ],
-    "description": "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). Façonnage réalisé avec un grand emporte-pièce rond sur une plaque avec papier cuisson. | Appareil : Four",
+    "description": "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). Façonnage réalisé avec un grand emporte-pièce rond sur une plaque avec papier cuisson. | Température : 180°C | Appareil : Four",
     "image": [
       "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-1.jpg",
       "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-2.jpg",
