@@ -7439,5 +7439,71 @@
     ],
     "source_type": "photo",
     "source_title": "Journal des Femmes"
+  },
+  {
+    "id": "r-144",
+    "slug": "les-zezettes-de-sete",
+    "title": "Les Zézettes de Sète",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "zézettes",
+      "Sète",
+      "biscuits",
+      "muscat",
+      "huile d'olive"
+    ],
+    "appliance": "Four",
+    "servings": "Environ 80 pièces",
+    "prep_time": "20 min",
+    "cook_time": "12 à 15 min",
+    "rest_time": null,
+    "temperature": "180°C",
+    "ingredients": [
+      "20 cl de muscat",
+      "20 cl d'huile d'olive",
+      "200 g de sucre",
+      "1 sachet de sucre vanillé",
+      "0,5 g de vanille en poudre",
+      "1 pincée de sel",
+      "500 g de farine (un peu plus si la pâte est trop molle)",
+      "1 sachet de levure chimique",
+      "De la cassonade (pour l'enrobage)"
+    ],
+    "steps": [
+      "Sans robot : dans un saladier, mélanger le muscat, l'huile d'olive, les sucres et la pincée de sel. Ajouter la vanille en poudre et la levure, puis incorporer petit à petit la farine jusqu'à obtenir une pâte homogène.",
+      "Au robot (Cook Expert Magimix) : dans la cuve munie du pétrin XL, mélanger tous les ingrédients en mode Expert pendant 2 minutes à vitesse 9 (0°).",
+      "Préchauffer le four à 180°C.",
+      "Détailler la pâte en boudins de la grosseur d'un petit doigt et d'environ 15 cm de long.",
+      "Rouler les boudins de pâte dans la cassonade et les déposer sur une plaque à pâtisserie garnie de papier sulfurisé.",
+      "Faire cuire entre 12 et 15 minutes : les zézettes doivent être dorées, mais pas trop !"
+    ],
+    "notes": [
+      "Mon petit grain de sel en plus : ajouter des zestes d'orange et de citron pour le goût !"
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 142,
+        "image": "images/ajout-les-zezettes-de-sete-mxrvpbqv-1.jpg",
+        "original_file": "ajout-les-zezettes-de-sete-mxrvpbqv-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 142,
+        "image": "images/ajout-les-zezettes-de-sete-mxrvpbqv-2.jpg",
+        "original_file": "ajout-les-zezettes-de-sete-mxrvpbqv-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 142,
+        "image": "images/ajout-les-zezettes-de-sete-mxrvpbqv-3.jpg",
+        "original_file": "ajout-les-zezettes-de-sete-mxrvpbqv-3.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Mamie Caillou"
   }
 ]
