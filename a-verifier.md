@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **18 complètes** (prêtes à l'emploi)
+- 🟢 **19 complètes** (prêtes à l'emploi)
 - 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **39 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **38 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -40,11 +40,6 @@ Sur **129 recettes** extraites :
 - La menthe et les galettes de riz sont listées mais leur utilisation (roulage des nems, cuisson finale ou friture) n'est pas décrite : la recette s'arrête après la préparation de la farce.
 - Les vermicelles ne sont pas réintégrés explicitement dans la farce.
 - Temps de repos des vermicelles lu « 5 min » (« 5 mn » abrégé).
-
-### [ ] Biscuits au babeurre (p.015) — *Pâtes, Brioches & Pains*
-- La farine est utilisée dans les étapes mais absente de la liste d'ingrédients : quantité inconnue.
-- Température lue « 230°C » (le premier chiffre pourrait aussi se lire 2 ou 8 ; 230°C est le plus plausible).
-- Épaisseur de l'abaisse lue « 2 cm ».
 
 ### [ ] Coujdes (p.023) — *Biscuits & Goûters*
 - Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).
