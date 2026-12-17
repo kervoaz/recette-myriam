@@ -7138,5 +7138,79 @@
     ],
     "source_type": "photo",
     "source_title": "recette360.com"
+  },
+  {
+    "id": "r-140",
+    "slug": "pompe-a-huile-de-marie-laure",
+    "title": "Pompe à huile de Marie-Laure",
+    "title_inferred": false,
+    "category": "Pâtes, Brioches & Pains",
+    "tags": [
+      "Pompe à huile",
+      "Provence",
+      "13 desserts",
+      "Brioche",
+      "Fleur d'oranger",
+      "Huile d'olive"
+    ],
+    "appliance": "Four",
+    "servings": "4 personnes (3 pompes)",
+    "prep_time": "20 min",
+    "cook_time": "30 min",
+    "rest_time": "1 nuit",
+    "temperature": null,
+    "ingredients": [
+      "## Pour le levain",
+      "125 g de farine T45",
+      "27 g de levure de boulanger fraîche",
+      "125 g d'eau de source",
+      "## Pour la pâte",
+      "550 g de farine T45",
+      "100 g d'eau de source",
+      "60 g d'eau de fleur d'oranger",
+      "170 g de sucre",
+      "140 g d'huile d'olive AOC Provence"
+    ],
+    "steps": [
+      "Étape 1 (J-1) : Dans un saladier, délayer à la fourchette la levure émiettée dans l'eau de source tiède. Ajouter la farine et mélanger pour obtenir un levain homogène. Couvrir et laisser lever 30 à 35 minutes.",
+      "Étape 2 (J-1) : Lorsque le levain est bien monté, le recouvrir avec la farine tamisée, façonner un puits. Ajouter le sucre, l'eau, la fleur d'oranger et l'huile d'olive.",
+      "Étape 3 (J-1) : Pétrir l'ensemble 15 minutes environ à la main ou au crochet du robot. Laisser reposer une nuit entière au réfrigérateur.",
+      "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois."
+    ],
+    "notes": [
+      "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat."
+    ],
+    "status": "incomplete",
+    "issues": [
+      "Suite des étapes manquante après la division de la pâte (façonnage, temps de pousse le jour J, température du four et fin de cuisson)."
+    ],
+    "source_pages": [
+      {
+        "page": 133,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 133,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 133,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-3.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-3.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 133,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "MyProvence"
   }
 ]
