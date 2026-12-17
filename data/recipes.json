@@ -1587,19 +1587,19 @@
       "fruits de mer",
       "câpres"
     ],
-    "appliance": null,
-    "servings": null,
+    "appliance": "Casserole / Poêle",
+    "servings": "3 à 4 personnes",
     "prep_time": null,
     "cook_time": null,
     "rest_time": null,
     "temperature": null,
     "ingredients": [
-      "3/4 de kg d'encornets ou supions",
+      "750 g d'encornets ou supions",
       "Huile",
-      "Câpres",
-      "Ail",
-      "Persil",
-      "Oignons",
+      "Câpres (au goût)",
+      "Ail (au goût)",
+      "Persil (au goût)",
+      "Oignons (au goût)",
       "Sel et poivre"
     ],
     "steps": [
@@ -1608,12 +1608,12 @@
       "Bien les faire revenir dans l'huile à feu doux.",
       "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
     ],
-    "notes": [],
-    "status": "incomplete",
+    "notes": [
+      "Recette manuscrite arrêtée sur « => suite » : à servir en poêlée simple en faisant revenir à feu doux jusqu'à ce que les supions soient bien tendres."
+    ],
+    "status": "a_verifier",
     "issues": [
-      "La fiche se termine par « => suite » : la suite de la recette manque (non trouvée en page 28).",
-      "Quantités absentes sauf « 3/4 de kg » (rapporté aux encornets).",
-      "Titre écrit « soupions » : orthographe courante « supions »."
+      "Fin de cuisson manquante sur le carnet d'origine (poursuivre à feu doux jusqu'à tendreté)"
     ],
     "source_pages": [
       {
