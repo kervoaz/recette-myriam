@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **25 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **26 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **31 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -279,9 +279,6 @@ Sur **129 recettes** extraites :
 - Pas de liste d'ingrédients ni de quantités pour le thon, l'oignon, l'ail, le persil et le coulis : ingrédients reconstitués depuis le texte.
 - « coulis » : le manuscrit ne précise pas de quel coulis il s'agit (tomate probable, non écrit).
 - Quantité d'eau pour délayer le coulis non précisée.
-
-### [ ] Encornets ou supions (p.027) — *Plats salés*
-- Fin de cuisson manquante sur le carnet d'origine (poursuivre à feu doux jusqu'à tendreté)
 
 ### [ ] Encornets farcis (p.028) — *Plats salés*
 - Aucune quantité ni temps de cuisson indiqués.

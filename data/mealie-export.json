@@ -1471,7 +1471,7 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Ouvrir en 2, enlever la tête, les vider complètement."
+        "text": "Ouvrir en deux, enlever la tête et bien les vider."
       },
       {
         "@type": "HowToStep",
@@ -1479,14 +1479,14 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Bien les faire revenir dans l'huile à feu doux."
+        "text": "Faire revenir les morceaux dans un filet d'huile à feu doux."
       },
       {
         "@type": "HowToStep",
-        "text": "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
+        "text": "Hacher les câpres, l'ail, le persil et les oignons, assaisonner de sel et de poivre, et poursuivre la cuisson doucement à feu doux jusqu'à ce que les supions soient bien tendres."
       }
     ],
-    "description": "Recette manuscrite arrêtée sur « => suite » : à servir en poêlée simple en faisant revenir à feu doux jusqu'à ce que les supions soient bien tendres. | Appareil : Casserole / Poêle",
+    "description": "Surveiller la cuisson pour que les supions restent bien tendres et fondants sans devenir caoutchouteux. | Appareil : Casserole / Poêle",
     "image": [
       "images/page-027.jpg"
     ]
