@@ -6697,5 +6697,59 @@
     "source_pages": [],
     "source_type": "web",
     "source_title": "Thermomix Cookidoo"
+  },
+  {
+    "id": "r-133",
+    "slug": "baghrir-crepes-mille-trous",
+    "title": "Baghrir (crêpes mille trous)",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "baghrir",
+      "crepes",
+      "marocain",
+      "gouter",
+      "thermomix"
+    ],
+    "appliance": "Thermomix / Poêle",
+    "servings": null,
+    "prep_time": "10 min",
+    "cook_time": "15 min",
+    "rest_time": null,
+    "temperature": null,
+    "ingredients": [
+      "2 verres de semoule extra fine",
+      "1 verre de farine",
+      "1 cuillère à soupe de sucre",
+      "15 g de levure boulangère fraîche (ou 1 c. à soupe rase de levure boulangère sèche)",
+      "1 sachet de levure chimique",
+      "1 pincée de sel",
+      "4 verres d'eau tiède"
+    ],
+    "steps": [
+      "Verser l'eau tiède et l'ensemble des ingrédients (semoule, farine, sucre, levure boulangère, levure chimique, sel) dans le bol du Thermomix ou dans un blender.",
+      "Mixer jusqu'à l'obtention d'une pâte bien lisse, homogène et mousseuse.",
+      "Faire chauffer une poêle antiadhésive (sans matière grasse).",
+      "Verser une louche de pâte et laisser cuire sur feu moyen, uniquement sur une face, jusqu'à ce que les trous se forment et que la surface soit sèche."
+    ],
+    "notes": [
+      "Recette partagée par @habiba_cooks sur Instagram.",
+      "Cuisson sur une seule face dans une poêle antiadhésive bien chaude jusqu'à disparition de l'humidité."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Temps et vitesse de mixage au Thermomix (ou blender) à préciser",
+      "Temps de repos éventuel de la pâte avant cuisson"
+    ],
+    "source_pages": [
+      {
+        "page": 119,
+        "image": "images/ajout-baghrir-crepes-mille-trous-mxrdtj5w.jpg",
+        "original_file": "ajout-baghrir-crepes-mille-trous-mxrdtj5w.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Instagram habiba_cooks"
   }
 ]
