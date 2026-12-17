@@ -2,8 +2,8 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **29 complètes** (prêtes à l'emploi)
-- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **29 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **28 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -39,12 +39,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Tajine de poulet aux amandes (p.050) — *Plats salés*
 - Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).
-
-### [ ] Brioche (p.056) — *Pâtes, Brioches & Pains*
-- Aucune étape, temps de pousse, temps ni température de cuisson.
-- Sucre : « 70 g » écrit en surcharge sur « 60 g ».
-- Beurre : « 60 g » ou « 50 g » (premier chiffre empâté).
-- **Action** : dicter ou rédiger les étapes de préparation.
 
 ### [ ] Saucisson brioché (p.056) — *Entrées, Quiches & Tartes salées*
 - Aucune étape, temps ni température de cuisson.
@@ -362,6 +356,10 @@ Sur **129 recettes** extraites :
 ### [ ] Salade 7 étages de Martina (p.052) — *Entrées, Quiches & Tartes salées*
 - Préparation très succincte : la découpe des ingrédients, l'ordre exact des couches, la quantité de mayonnaise et le mode de préparation des poireaux (crus ou cuits) ne sont pas précisés.
 - Doute mineur de lecture sur le prénom dans le titre : « Martina » (ou « Martine »).
+
+### [ ] Brioche (p.056) — *Pâtes, Brioches & Pains*
+- Préciser la durée et la température de cuisson au four.
+- Préciser s'il y a un façonnage et une deuxième pousse après les 2 h.
 
 ### [ ] Canard à l'ananas (p.058) — *Plats salés*
 - « 1/2 v de jus d'ananas » : « v » lu comme « verre ».

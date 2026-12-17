@@ -2919,20 +2919,37 @@
     "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "brioche, boulangerie",
     "recipeYield": "",
-    "prepTime": "",
+    "prepTime": "20 min",
     "cookTime": "",
     "recipeIngredient": [
       "500 g de farine",
-      "25 cl de lait",
+      "25 cl de lait tiédi",
       "1 œuf",
       "60 g de beurre à température ambiante",
-      "70 g de sucre en poudre",
+      "60 à 70 g de sucre en poudre",
       "2 c. à c. de sel",
-      "20 g de levure de boulanger",
-      "Dorure"
+      "20 g de levure de boulanger fraîche",
+      "Dorure (jaune d'œuf ou un peu de lait)"
     ],
-    "recipeInstructions": [],
-    "description": "",
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Délayer la levure de boulanger dans le lait tiède avec un peu de sucre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du robot, verser la farine, le sel, le reste de sucre, l'œuf et le mélange de lait avec la levure."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Pétrir au robot jusqu'à obtenir une pâte homogène, puis incorporer le beurre mou en morceaux. Pétrir jusqu'à ce que la pâte soit bien souple et se détache des parois."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir le bol d'un linge propre et laisser lever environ 2 heures dans un endroit tiède à l'abri des courants d'air."
+      }
+    ],
+    "description": "Pétrissage au robot. Laisser lever la pâte environ 2 heures. | Appareil : Robot pétrin / Four",
     "image": [
       "images/page-056.jpg"
     ]
