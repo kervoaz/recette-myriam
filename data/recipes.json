@@ -6650,5 +6650,52 @@
       }
     ],
     "source_type": "photo"
+  },
+  {
+    "id": "r-132",
+    "slug": "spritz-au-thermomix",
+    "title": "Spritz au Thermomix",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "spritz",
+      "sablés",
+      "biscuits",
+      "thermomix",
+      "chocolat",
+      "goûter"
+    ],
+    "appliance": "Thermomix",
+    "servings": "Environ 20 à 25 biscuits",
+    "prep_time": "20 min",
+    "cook_time": "15 min",
+    "rest_time": null,
+    "temperature": "180°C",
+    "ingredients": [
+      "190 g de beurre doux, bien mou (à température ambiante)",
+      "75 g de sucre glace",
+      "1 sachet de sucre vanillé",
+      "1 pincée de sel",
+      "30 g de blanc d'œuf (environ 1 blanc)",
+      "250 g de farine de blé",
+      "100 g de chocolat noir (pour l'enrobage)"
+    ],
+    "steps": [
+      "Préchauffer le four à 180°C et tapisser une plaque de papier cuisson.",
+      "Mettre dans le bol le beurre très mou, le sucre glace, le sucre vanillé et la pincée de sel. Mixer 1 min / Vitesse 3,5 pour obtenir une crème onctueuse.",
+      "Ajouter le blanc d'œuf et mélanger 30 sec / Vitesse 3,5.",
+      "Ajouter la farine et mélanger 40 sec / Vitesse 3.",
+      "Transvaser la pâte dans une poche munie d'une grosse douille cannelée. Dresser les biscuits en forme de « W » ou de bâtonnets sur la plaque.",
+      "Enfourner 12 à 15 minutes à 180°C, jusqu'à ce que les bords soient légèrement dorés. Laisser refroidir complètement.",
+      "Faire fondre le chocolat noir au bain-marie ou au micro-ondes. Tremper le bout de chaque biscuit dans le chocolat fondu et laisser figer sur une feuille de papier cuisson."
+    ],
+    "notes": [
+      "Le beurre doit être bien mou (pommade) pour que la pâte passe facilement dans la douille cannelée."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [],
+    "source_type": "web",
+    "source_title": "Thermomix Cookidoo"
   }
 ]
