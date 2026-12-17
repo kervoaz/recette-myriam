@@ -6182,5 +6182,57 @@
     "image": [
       "images/ajout-sables-maison-aux-amandes-mxrat14w.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-132",
+    "name": "Spritz au Thermomix",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "spritz, sablés, biscuits, thermomix, chocolat, goûter",
+    "recipeYield": "Environ 20 à 25 biscuits",
+    "prepTime": "20 min",
+    "cookTime": "15 min",
+    "recipeIngredient": [
+      "190 g de beurre doux, bien mou (à température ambiante)",
+      "75 g de sucre glace",
+      "1 sachet de sucre vanillé",
+      "1 pincée de sel",
+      "30 g de blanc d'œuf (environ 1 blanc)",
+      "250 g de farine de blé",
+      "100 g de chocolat noir (pour l'enrobage)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 180°C et tapisser une plaque de papier cuisson."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre dans le bol le beurre très mou, le sucre glace, le sucre vanillé et la pincée de sel. Mixer 1 min / Vitesse 3,5 pour obtenir une crème onctueuse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le blanc d'œuf et mélanger 30 sec / Vitesse 3,5."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la farine et mélanger 40 sec / Vitesse 3."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Transvaser la pâte dans une poche munie d'une grosse douille cannelée. Dresser les biscuits en forme de « W » ou de bâtonnets sur la plaque."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner 12 à 15 minutes à 180°C, jusqu'à ce que les bords soient légèrement dorés. Laisser refroidir complètement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre le chocolat noir au bain-marie ou au micro-ondes. Tremper le bout de chaque biscuit dans le chocolat fondu et laisser figer sur une feuille de papier cuisson."
+      }
+    ],
+    "description": "Le beurre doit être bien mou (pommade) pour que la pâte passe facilement dans la douille cannelée. | Température : 180°C | Appareil : Thermomix",
+    "image": []
   }
 ]
