@@ -6332,5 +6332,53 @@
     "image": [
       "images/ajout-nougat-maison-au-thermomix-mxrdzxnp.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-135",
+    "name": "Florentins aux amandes",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "florentins, amandes, chocolat, miel, biscuits",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "10 à 12 min",
+    "recipeIngredient": [
+      "190 g d'amandes effilées",
+      "120 g de sucre glace",
+      "2 blancs d'œufs",
+      "30 g de miel",
+      "Chocolat noir (pour le décor)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les amandes effilées, le sucre glace, les blancs d'œufs et le miel."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Répartir dans un moule en silicone à empreintes rondes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant 10 à 12 minutes, jusqu'à obtenir une belle coloration dorée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir complètement avant de démouler."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre le chocolat noir et décorer de fins traits à l'aide d'une poche à douille."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser figer le chocolat avant de déguster."
+      }
+    ],
+    "description": "Le moule en silicone facilite grandement le démoulage. | Bien surveiller la fin de cuisson pour éviter que les florentins ne brûlent. | Possibilité de varier le décor avec du chocolat au lait ou blanc. | Température : 180°C | Appareil : Four",
+    "image": [
+      "images/ajout-florentins-aux-amandes-mxre25f6.jpg"
+    ]
   }
 ]
