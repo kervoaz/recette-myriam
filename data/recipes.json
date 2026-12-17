@@ -246,28 +246,28 @@
       "apéritif"
     ],
     "appliance": "Sans cuisson",
-    "servings": "4 à 6 personnes",
+    "servings": null,
     "prep_time": "10 min",
     "cook_time": null,
-    "rest_time": "2 h",
+    "rest_time": "Au frais",
     "temperature": null,
     "ingredients": [
-      "250 g d'olives vertes dénoyautées (égouttées)",
-      "1 petit oignon, très finement émincé",
-      "1 à 2 gousses d'ail hachées",
-      "3 à 4 c. à soupe d'huile d'olive",
-      "1/2 c. à café de cumin",
-      "1/2 c. à café de curry",
-      "1 c. à café d'herbes de Provence"
+      "Olives vertes dénoyautées",
+      "Oignon",
+      "Ail",
+      "Huile d'olive",
+      "Cumin",
+      "Curry",
+      "Herbes de Provence"
     ],
     "steps": [
-      "Émincer très finement l'oignon et hacher l'ail.",
-      "Dans un bocal ou un bol, déposer les olives vertes dénoyautées, l'oignon émincé et l'ail haché.",
-      "Arroser d'huile d'olive, puis ajouter le cumin, le curry et les herbes de Provence.",
-      "Bien mélanger le tout pour bien enrober les olives.",
-      "Fermer le bocal ou couvrir le bol et laisser mariner au frais au moins 2 heures (l'idéal étant de préparer la veille pour le lendemain). Servir frais pour l'apéritif."
+      "Émincer l'oignon et hacher l'ail.",
+      "Dans un bocal ou un bol, mélanger les olives vertes dénoyautées avec l'oignon, l'ail, l'huile d'olive, le cumin, le curry et les herbes de Provence.",
+      "Couvrir et laisser mariner au frais avant de servir pour l'apéritif."
     ],
-    "notes": [],
+    "notes": [
+      "Proportions indicatives pour un bocal apéritif (4 à 6 personnes) : 250 g d'olives, 1 petit oignon émincé, 1 à 2 gousses d'ail hachées, 3 à 4 c. à soupe d'huile d'olive, 1/2 c. à café de cumin, 1/2 c. à café de curry, 1 c. à café d'herbes de Provence. Laisser mariner au moins 2 heures au frais."
+    ],
     "status": "complete",
     "issues": [],
     "source_pages": [
