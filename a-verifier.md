@@ -2,8 +2,8 @@
 
 Sur **129 recettes** extraites :
 - 🟢 **20 complètes** (prêtes à l'emploi)
-- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **37 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **36 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -16,14 +16,6 @@ Sur **129 recettes** extraites :
 - Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes).
 - La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits.
 - Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles.
-
-### [ ] Nems (p.006) — *Plats salés*
-- Pas de titre sur la page : titre « Nems » repris de la version au propre (page 11).
-- Un mot barré avant « Nuoc mam » (premier essai d'écriture de « nuoc mam »), non repris.
-- « 2 paquets moyens » : le chiffre ressemble à un « 2 » mal formé.
-- Persil et ail apparaissent seulement dans les étapes.
-- Rôle de la sauce aigre-douce, du chop suey, des légumes et du gingembre non précisé.
-- Le roulage dans les galettes de riz et la cuisson des nems ne sont pas décrits.
 
 ### [ ] Chichi (p.008) — *Biscuits & Goûters*
 - La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante.
@@ -242,6 +234,11 @@ Sur **129 recettes** extraites :
 ### [ ] Galette aux noix (p.005) — *Biscuits & Goûters*
 - « à feu doux » : mode de cuisson (four doux ?) et durée non précisés.
 - Nombre de noix non indiqué (une par morceau d'après le texte, soit 8).
+
+### [ ] Nems (p.006) — *Plats salés*
+- *Titre absent sur le carnet (titre proposé automatiquement à valider).*
+- Préciser le temps de cuisson à la poêle et s'il faut de l'huile de friture ou de cuisson.
+- Nombre de personnes ou de nems obtenu.
 
 ### [ ] Blanquette (p.007) — *Plats salés*
 - Type de viande non précisé.

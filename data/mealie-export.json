@@ -393,26 +393,42 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Faire cuire les vermicelles dans l'eau 1 min puis reposer 5 min dans l'eau."
+        "text": "Faire cuire les vermicelles dans l'eau 1 min puis laisser reposer 5 min dans l'eau, puis égoutter."
       },
       {
         "@type": "HowToStep",
-        "text": "Faire revenir le petit salé, 2 ou 3 gousses d'ail."
+        "text": "Faire revenir le petit salé avec 2 ou 3 gousses d'ail hachées."
       },
       {
         "@type": "HowToStep",
-        "text": "Puis à part les steaks hachés, puis ajouter l'oignon."
+        "text": "À part, faire revenir les steaks hachés, puis ajouter l'oignon émincé."
       },
       {
         "@type": "HowToStep",
-        "text": "Assaisonner de sel, poivre, persil, ail puis 1 c. à s. de sucre."
+        "text": "Assaisonner de sel, poivre, persil, ail, puis 1 c. à soupe de sucre."
       },
       {
         "@type": "HowToStep",
         "text": "Ajouter la sauce soja et le nuoc mam, rajouter le petit salé et laisser cuire un peu."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger l'ensemble de la préparation avec les vermicelles, le chop suey, les légumes et le gingembre pour former la farce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Tremper les galettes de riz dans de l'eau tiède pour les assouplir, déposer une cuillère de farce, rabattre les côtés et rouler les nems bien serrés."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire dorer les nems à la poêle dans de l'huile chaude sur toutes les faces."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Servir chaud avec des feuilles de menthe et la sauce aigre-douce."
       }
     ],
-    "description": "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems).",
+    "description": "Voir aussi autre version des Nems (brouillon p. 6, copie au propre p. 11) en page 11 (Nems). | Appareil : Casserole / Poêle",
     "image": [
       "images/page-006.jpg"
     ]
