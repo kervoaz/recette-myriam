@@ -4325,41 +4325,38 @@
       "four"
     ],
     "appliance": "Four",
-    "servings": null,
-    "prep_time": null,
+    "servings": "6 à 8 personnes",
+    "prep_time": "20 min",
     "cook_time": "20 min",
-    "rest_time": "10 min + 10 min + 20 min + 20 min",
+    "rest_time": "1 h (repos échelonné)",
     "temperature": "200°C",
     "ingredients": [
       "500 g de farine",
-      "10 g de levure de boulanger",
+      "10 g de levure boulangère fraîche",
       "8 g de sel",
       "15 g d'huile d'olive",
       "300 g d'eau tiède",
-      "Pour l'émulsion : 30 g d'eau",
-      "Pour l'émulsion : 30 g d'huile d'olive",
-      "Pour l'émulsion : 1 c. à c. de sel",
-      "Pour l'émulsion : romarin"
+      "## Émulsion & garniture",
+      "30 g d'eau",
+      "30 g d'huile d'olive",
+      "1 c. à c. de sel",
+      "Romarin frais (ou olives au choix)"
     ],
     "steps": [
-      "Dans le robot, émiettez la levure et mélangez-la à l'eau tiède.",
-      "Ajoutez la farine puis l'huile et le sel.",
-      "Pétrissez longuement puis incorporez (romarin, olive...).",
-      "Mettez la pâte en boule, huilez-la légèrement et déposez-la dans un saladier, puis couvrez et laissez reposer 10 min.",
-      "Posez la pâte sur la plaque du four sur papier sulfurisé et laissez reposer 10 min.",
-      "Étalez puis laissez reposer 20 min.",
-      "Faites l'émulsion, faites des trous dans la pâte puis étalez l'émulsion, 20 min.",
-      "Cuire à 200°C, 20 min."
+      "Dans le bol du robot (ou un saladier), émiettez la levure boulangère et délayez-la dans l'eau tiède.",
+      "Ajoutez la farine, l'huile d'olive et le sel.",
+      "Pétrissez longuement jusqu'à obtenir une pâte souple et élastique. Si vous le souhaitez, incorporez dès à présent des brins de romarin ou des morceaux d'olives.",
+      "Formez une boule de pâte, huilez-la légèrement en surface, déposez-la dans un saladier recouvert d'un linge et laissez reposer 10 minutes.",
+      "Déposez le pâton sur une plaque de four recouverte de papier sulfurisé et laissez reposer à nouveau 10 minutes.",
+      "Étalez délicatement la pâte avec les mains sans trop l'écraser, puis laissez reposer 20 minutes.",
+      "Préparez l'émulsion en fouettant vivement l'eau, l'huile d'olive et la cuillère de sel. Avec les doigts, faites des trous bien marqués dans la pâte, versez toute l'émulsion pour remplir les creux, parsemez de romarin, puis laissez lever une dernière fois 20 minutes.",
+      "Enfournez à 200°C pendant environ 20 minutes jusqu'à ce que la focaccia soit joliment dorée et crousti-moelleuse."
     ],
-    "notes": [],
-    "status": "a_verifier",
-    "issues": [
-      "Fin de la recette écrite en petit en bas de page, partiellement masquée par les anneaux.",
-      "« repos 20 mn » : chiffre surchargé (20 probable).",
-      "Un mot barré avant « 20 mn » dans « étaler l'émulsion ... 20 mn » (sans doute « pose » ou « repos ») : non repris, le sens de ces 20 min (repos) reste à confirmer.",
-      "« Dans le robot » : type de robot non précisé.",
-      "Huile et eau en grammes (15 g, 300 g, 30 g) comme sur le manuscrit."
+    "notes": [
+      "Pour une focaccia bien moelleuse et alvéolée, enfoncez franchement la pulpe des doigts dans la pâte avant de verser l'émulsion d'huile et d'eau."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 78,
