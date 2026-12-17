@@ -7146,19 +7146,18 @@
     "title_inferred": false,
     "category": "Pâtes, Brioches & Pains",
     "tags": [
-      "Pompe à huile",
-      "Provence",
+      "pompe à huile",
+      "provençale",
       "13 desserts",
-      "Brioche",
-      "Fleur d'oranger",
-      "Huile d'olive"
+      "brioche",
+      "tradition"
     ],
     "appliance": "Four",
     "servings": "4 personnes (3 pompes)",
     "prep_time": "20 min",
-    "cook_time": "30 min",
-    "rest_time": "1 nuit",
-    "temperature": null,
+    "cook_time": "25-30 min",
+    "rest_time": "1 nuit + 2 h 30",
+    "temperature": "160°C",
     "ingredients": [
       "## Pour le levain",
       "125 g de farine T45",
@@ -7175,15 +7174,16 @@
       "Étape 1 (J-1) : Dans un saladier, délayer à la fourchette la levure émiettée dans l'eau de source tiède. Ajouter la farine et mélanger pour obtenir un levain homogène. Couvrir et laisser lever 30 à 35 minutes.",
       "Étape 2 (J-1) : Lorsque le levain est bien monté, le recouvrir avec la farine tamisée, façonner un puits. Ajouter le sucre, l'eau, la fleur d'oranger et l'huile d'olive.",
       "Étape 3 (J-1) : Pétrir l'ensemble 15 minutes environ à la main ou au crochet du robot. Laisser reposer une nuit entière au réfrigérateur.",
-      "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois."
+      "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois pâtons.",
+      "Étape 5 : Sur une feuille de papier sulfurisé posée sur la plaque du four, aplatir à la main chaque pâton et façonner 3 entailles dans la pâte. Étirer la pâte à la main pour agrandir le diamètre.",
+      "Étape 6 : Recouvrir les pompes d'un torchon et laisser monter 2 h 30 environ dans une pièce tempérée.",
+      "Étape 7 : Enfourner dans un four à 160°C pendant 25 à 30 minutes."
     ],
     "notes": [
       "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Suite des étapes manquante après la division de la pâte (façonnage, temps de pousse le jour J, température du four et fin de cuisson)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 133,
@@ -7208,9 +7208,27 @@
         "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg",
         "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-4.jpg",
         "kind": "imported"
+      },
+      {
+        "page": 134,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-1.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 135,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-2.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 136,
+        "image": "images/ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-3.jpg",
+        "original_file": "ajout-pompe-a-huile-de-marie-laure-mxrv4w2h-3.jpg",
+        "kind": "imported"
       }
     ],
-    "source_type": "photo",
+    "source_type": "web",
     "source_title": "MyProvence"
   }
 ]
