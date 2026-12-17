@@ -2973,20 +2973,49 @@
     "name": "Saucisson brioché",
     "recipeCategory": "Entrées, Quiches & Tartes salées",
     "keywords": "saucisson, brioche, salé",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "6 personnes",
+    "prepTime": "25 min",
+    "cookTime": "35 min",
     "recipeIngredient": [
       "250 g de farine",
-      "1 œuf + 1 jaune",
+      "1 œuf + 1 jaune (pour la dorure)",
       "1/2 c. à c. de sel",
       "12,5 cl de lait",
-      "25 g de beurre",
+      "25 g de beurre mou",
       "1 saucisson à cuire",
-      "1 sachet de levure briochin"
+      "1 sachet de levure Briochin"
     ],
-    "recipeInstructions": [],
-    "description": "",
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Pocher le saucisson à cuire dans une casserole d'eau frémissante pendant 20 à 25 minutes. L'égoutter, retirer la peau et le laisser tiédir."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans le robot ou un saladier, délayer la levure dans le lait tiédi. Ajouter la farine, le sel et 1 œuf entier. Pétrir puis incorporer le beurre mou jusqu'à obtenir une pâte souple."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir d'un linge et laisser lever 1 h à 1 h 30 dans un endroit tiède jusqu'à ce que la pâte double de volume."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dégazer la pâte et l'étaler en rectangle. Fariner légèrement le saucisson pour que la pâte adhère, puis l'envelopper en soudant bien les bords."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Déposer dans un moule à cake beurré (ou sur une plaque). Laisser lever à nouveau pendant 30 à 40 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dorer le dessus avec le jaune d'œuf."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant 30 à 35 minutes jusqu'à ce que la brioche soit bien dorée. Servir tiède."
+      }
+    ],
+    "description": "Température : 180°C | Appareil : Four",
     "image": [
       "images/page-056.jpg"
     ]

@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **30 complètes** (prêtes à l'emploi)
+- 🟢 **31 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **28 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **27 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -39,12 +39,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Tajine de poulet aux amandes (p.050) — *Plats salés*
 - Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).
-
-### [ ] Saucisson brioché (p.056) — *Entrées, Quiches & Tartes salées*
-- Aucune étape, temps ni température de cuisson.
-- « 1 œuf » écrit en surcharge (sur « 2 » ?).
-- « levure briochin » : nom de levure spéciale brioche, lecture probable.
-- **Action** : dicter ou rédiger les étapes de préparation.
 
 ### [ ] Cookies (p.057) — *Biscuits & Goûters*
 - La recette s'arrête après « Tamisez la farine » : incorporation de la farine, de la levure et du chocolat, façonnage, temps et température de cuisson absents.
