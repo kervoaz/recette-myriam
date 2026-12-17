@@ -7230,5 +7230,71 @@
     ],
     "source_type": "web",
     "source_title": "MyProvence"
+  },
+  {
+    "id": "r-141",
+    "slug": "navettes-a-la-fleur-d-oranger",
+    "title": "Navettes à la fleur d'oranger",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "navettes",
+      "fleur d'oranger",
+      "biscuits",
+      "provence"
+    ],
+    "appliance": "Four",
+    "servings": "15 pièces (de 12 à 15 cm)",
+    "prep_time": "20 min",
+    "cook_time": "25 min",
+    "rest_time": "2 h",
+    "temperature": "180°C",
+    "ingredients": [
+      "100 ml d'eau",
+      "120 g de sucre",
+      "300 g de farine (+ 40 g à garder de côté au besoin)",
+      "4 g de sel",
+      "150 g de beurre pommade",
+      "2 cuillères à soupe d'eau de fleur d'oranger",
+      "Un peu de lait (pour badigeonner)"
+    ],
+    "steps": [
+      "Portez à ébullition le sucre et l'eau pendant 5 minutes pour obtenir un sirop. Laissez-le complètement refroidir avant de l'utiliser.",
+      "Dans le bol du robot muni de la feuille (ou dans un saladier à la spatule puis à la main), mélangez les 300 g de farine, le sel et le beurre pommade jusqu'à obtenir un sable grossier.",
+      "Ajoutez le sirop de sucre bien refroidi et l'eau de fleur d'oranger, puis mélangez jusqu'à obtenir une pâte homogène. Si la pâte colle trop pour être mise en boule, ajoutez la farine restante cuillère par cuillère.",
+      "Formez une boule de pâte légèrement aplatie, filmez-la et placez-la au réfrigérateur pendant 2 heures.",
+      "Préchauffez le four à 180°C et recouvrez une plaque de papier cuisson.",
+      "Divisez la pâte au couteau en parts égales (comme les heures d'un cadran d'horloge). Façonnez chaque part en un boudin d'une quinzaine de centimètres de long, déposez-le sur la plaque et fendez-le dans la longueur en vous arrêtant à 2 cm de chaque extrémité.",
+      "Badigeonnez chaque navette d'un peu de lait.",
+      "Enfournez pour 25 minutes à 180°C. La navette doit être cuite à cœur tout en restant blanche sur le dessus."
+    ],
+    "notes": [
+      "La navette doit rester blanche en surface avec seulement les bords délicatement dorés.",
+      "Variante : pour faire des navettes plus petites, divisez la pâte en deux pâtons égaux avant de façonner."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 137,
+        "image": "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-1.jpg",
+        "original_file": "ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 137,
+        "image": "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-2.jpg",
+        "original_file": "ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 137,
+        "image": "images/ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-3.jpg",
+        "original_file": "ajout-navettes-a-la-fleur-d-oranger-mxrvaniw-3.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "La Pintade Aixoise"
   }
 ]
