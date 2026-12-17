@@ -371,7 +371,7 @@
     "keywords": "nems, vietnamien, vermicelles de riz, porc, brouillon",
     "recipeYield": "",
     "prepTime": "",
-    "cookTime": "",
+    "cookTime": "10 à 15 min",
     "recipeIngredient": [
       "Petit salé ou crevettes",
       "Viande hachée (3 steaks)",
@@ -388,7 +388,8 @@
       "Légumes à la vietnamienne",
       "Gingembre",
       "2 ou 3 gousses d'ail",
-      "Persil"
+      "Persil",
+      "Huile de friture"
     ],
     "recipeInstructions": [
       {
@@ -421,7 +422,7 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Faire dorer les nems à la poêle dans de l'huile chaude sur toutes les faces."
+        "text": "Faire dorer les nems à la poêle dans un fond d'huile de friture bien chaude pendant 10 à 15 minutes, en les retournant régulièrement pour qu'ils soient bien dorés et croustillants sur toutes les faces."
       },
       {
         "@type": "HowToStep",

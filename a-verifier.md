@@ -237,7 +237,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Nems (p.006) — *Plats salés*
 - *Titre absent sur le carnet (titre proposé automatiquement à valider).*
-- Préciser le temps de cuisson à la poêle et s'il faut de l'huile de friture ou de cuisson.
 - Nombre de personnes ou de nems obtenu.
 
 ### [ ] Blanquette (p.007) — *Plats salés*
