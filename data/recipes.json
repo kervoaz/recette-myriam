@@ -7312,9 +7312,9 @@
     "appliance": "Four",
     "servings": "20 petits sablés",
     "prep_time": "15 min",
-    "cook_time": "30 min",
+    "cook_time": "20 min",
     "rest_time": "1 h",
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
       "250 g de farine standard (à pâtisserie classique)",
       "140 g de beurre salé (ou demi-sel)",
@@ -7327,16 +7327,14 @@
       "Mêler le sucre à cet assemblage.",
       "Ajouter les jaunes d'œuf en pétrissant la pâte sans trop insister.",
       "Recouvrir d'un film alimentaire et placer au frais pendant 1 heure.",
-      "Placer la boule de pâte sur une feuille de papier sulfurisé, la fariner un peu sur le dessus et l'aplatir au rouleau sur une épaisseur d'environ 8 mm."
+      "Placer la boule de pâte sur une feuille de papier sulfurisé, la fariner un peu sur le dessus et l'aplatir au rouleau sur une épaisseur d'environ 8 mm.",
+      "Découper des ronds de 6 cm de diamètre, les placer sur une plaque et les enfourner pendant 20 minutes à 180°C."
     ],
     "notes": [
       "Recette idéale pour écouler des jaunes d'œufs."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Il manque la fin des étapes (la découpe des sablés, la température du four et les détails de cuisson).",
-      "Dans l'étape 6 d'origine, le texte indiquait par erreur « 8 minutes » au lieu de « 8 mm » d'épaisseur."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 138,
@@ -7361,9 +7359,21 @@
         "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg",
         "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrve6jj-4.jpg",
         "kind": "imported"
+      },
+      {
+        "page": 139,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-1.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 140,
+        "image": "images/ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-2.jpg",
+        "original_file": "ajout-sables-aux-jaunes-d-oeufs-mxrvfo2x-2.jpg",
+        "kind": "imported"
       }
     ],
     "source_type": "photo",
-    "source_title": "PtitChef"
+    "source_title": "Ptitchef"
   }
 ]
