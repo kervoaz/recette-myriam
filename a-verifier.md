@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **34 complètes** (prêtes à l'emploi)
+- 🟢 **35 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **24 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **23 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -39,11 +39,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Tajine de poulet aux amandes (p.050) — *Plats salés*
 - Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).
-
-### [ ] Pop cakes (p.075) — *Gâteaux & Pâtisseries*
-- Titre « Recette Pop Cakes » presque effacé, lu au zoom.
-- « dans le bas du moule à ras bord » : lecture incertaine (« bas » pourrait être un autre mot), type de moule non précisé.
-- Aucune étape pour le montage et la décoration au chocolat blanc (bâtonnets, enrobage) : la recette s'arrête après la cuisson.
 
 ### [ ] Sauce pour thon (p.076) — *Sauces, Confitures & Bases*
 - Aucune quantité ni étape de préparation sur la page.
