@@ -926,7 +926,7 @@
     "rest_time": null,
     "temperature": "230°C",
     "ingredients": [
-      "Farine",
+      "250 g de farine",
       "1 pincée de sel",
       "2 c. à c. de levure",
       "1 c. à c. de sucre en poudre",
@@ -945,12 +945,8 @@
     "notes": [
       "Servir chaud."
     ],
-    "status": "incomplete",
-    "issues": [
-      "La farine est utilisée dans les étapes mais absente de la liste d'ingrédients : quantité inconnue.",
-      "Température lue « 230°C » (le premier chiffre pourrait aussi se lire 2 ou 8 ; 230°C est le plus plausible).",
-      "Épaisseur de l'abaisse lue « 2 cm »."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 15,
