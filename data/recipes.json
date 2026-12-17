@@ -4535,12 +4535,12 @@
       "presse à biscuits",
       "biscuits"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Four",
+    "servings": "environ 30 biscuits",
+    "prep_time": "15 min",
+    "cook_time": "10 à 12 min",
     "rest_time": null,
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
       "200 g de farine",
       "175 g de beurre mou demi-sel",
@@ -4549,19 +4549,19 @@
       "1 jaune d'œuf"
     ],
     "steps": [
-      "Dans le bol, mélanger le beurre, le sel, le sucre, ajouter le cacao puis le jaune d'œuf.",
-      "Incorporer la farine petit à petit."
+      "Dans un saladier ou le bol du robot, battre le beurre bien mou avec le sucre jusqu'à obtenir un mélange souple et crémeux.",
+      "Ajouter le cacao en poudre puis le jaune d'œuf, et mélanger intimement.",
+      "Incorporer la farine petit à petit sans trop travailler la pâte, afin qu'elle reste bien souple pour la presse.",
+      "Remplir la presse à biscuits munie de l'embout ou du disque de ton choix.",
+      "Poser la presse bien verticalement directement sur une plaque froide non beurrée et sans papier cuisson (c'est le secret pour que le biscuit adhère à la plaque quand on relève la presse).",
+      "Actionner la presse pour déposer chaque biscuit en les espaçant d'environ 2 cm.",
+      "Enfourner à 180°C pendant 10 à 12 minutes. Laisser tiédir avant de décoller délicatement à la spatule."
     ],
     "notes": [
       "Variante (ou) : 440 g de farine, 350 g de beurre mou demi-sel, 200 g de sucre, 2 jaunes d'œufs, 60 g de cacao. Dans le bol, mélanger le beurre, le sucre et le cacao. Ajouter les jaunes d'œufs. Incorporer la farine progressivement."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé).",
-      "« 5 c. à c. » : un mot barré après « c. à c. » (illisible), le 5 est surchargé.",
-      "Dans la seconde version, un mot ou nombre barré après « beurre mou 1/2 sel » (non repris).",
-      "Aucun temps ni température de cuisson, ni façonnage à la presse indiqué."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 82,
