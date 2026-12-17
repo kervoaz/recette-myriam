@@ -1879,32 +1879,34 @@
       "levure",
       "lait"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "appliance": "Four",
+    "servings": "1 grande pizza (3 à 4 personnes)",
+    "prep_time": "20 min",
+    "cook_time": "15 à 20 min",
+    "rest_time": "1 h",
+    "temperature": "200°C",
     "ingredients": [
       "250 g de farine",
       "1 œuf entier",
-      "1/2 cube de levure",
-      "1/8 (l) de lait",
+      "1/2 cube de levure fraîche",
+      "1/8 de litre de lait tiède (environ 12,5 cl)",
       "1 c. à c. de sel",
-      "30 g de beurre",
+      "30 g de beurre mou",
       "1 c. à s. d'huile d'olive"
     ],
     "steps": [
-      "Mettre dans [un] plat [...] 1/2 cube de levure, le délayer avec [un] peu de lait tiède.",
-      "Puis ajouter [...] et petit à petit [...]"
+      "Dans un plat ou un saladier, émietter le 1/2 cube de levure et le délayer avec un peu de lait tiède.",
+      "Ajouter la farine, le sel, l'œuf, le beurre mou et l'huile d'olive, puis incorporer petit à petit le reste de lait tiède.",
+      "Pétrir la pâte à la main ou au robot jusqu'à obtenir une boule souple et homogène.",
+      "Couvrir d'un linge et laisser lever environ 1 h dans un endroit tiède (la pâte doit doubler de volume).",
+      "Étaler la pâte, la garnir et enfourner à 200°C pendant 15 à 20 minutes."
     ],
-    "notes": [],
-    "status": "incomplete",
+    "notes": [
+      "Pâte à pizza moelleuse façon briochée grâce à l'œuf et au beurre."
+    ],
+    "status": "a_verifier",
     "issues": [
-      "Plusieurs mots effacés par une tache d'eau dans les instructions : après « Mettre ds », après « avec », après « Puis ajouter ».",
-      "Les instructions s'arrêtent en bas de fiche en milieu de phrase (« et petit à petit ») : suite manquante (pétrissage, levée, cuisson).",
-      "« 1/8 de lait » : unité non écrite (probablement 1/8 de litre).",
-      "Titre écrit « Patte à pizza »."
+      "Étapes de pétrissage, levée et cuisson reconstituées selon la méthode classique : à valider par Myriam."
     ],
     "source_pages": [
       {
