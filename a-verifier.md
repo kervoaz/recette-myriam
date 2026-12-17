@@ -1,16 +1,13 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **23 complètes** (prêtes à l'emploi)
+- 🟢 **24 complètes** (prêtes à l'emploi)
 - 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **34 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **33 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Chichi (p.008) — *Biscuits & Goûters*
-- La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante.
 
 ### [ ] Coujdes (p.023) — *Biscuits & Goûters*
 - Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).

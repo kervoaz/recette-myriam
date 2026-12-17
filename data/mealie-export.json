@@ -505,28 +505,50 @@
     "name": "Chichi",
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "chichi, beignets, levure de boulanger, agrumes",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "30 à 40 chichis",
+    "prepTime": "20 min",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "1 kg de farine",
       "1 zeste de citron et d'orange",
       "1 pincée de sel",
       "200 g de sucre semoule",
       "40 g de levure de boulanger",
-      "3/4 de litre de lait froid"
+      "3/4 de litre de lait froid",
+      "Huile de friture",
+      "Sucre semoule (pour l'enrobage)"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Mettre dans le lait froid le zeste d'orange et de citron, la levure, le sel, le sucre, puis incorporer la farine petit à petit."
+        "text": "Mettre dans le lait froid le zeste d'orange et de citron, la levure, le sel et le sucre, puis incorporer la farine petit à petit jusqu'à obtenir une pâte homogène."
       },
       {
         "@type": "HowToStep",
-        "text": "Laisser reposer la pâte 3 h."
+        "text": "Laisser reposer la pâte pendant 3 h."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire chauffer un bain d'huile de friture (environ 175-180°C)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre la pâte dans une presse à chichis ou une poche à douille cannelée solide."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Former des boudins de pâte de 10 à 15 cm directement au-dessus de l'huile chaude."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire frire 3 à 4 minutes en les retournant jusqu'à ce qu'ils soient bien dorés."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Égoutter sur du papier absorbant et rouler immédiatement dans du sucre semoule."
       }
     ],
-    "description": "",
+    "description": "Appareil : Friteuse / Casserole",
     "image": [
       "images/page-008.jpg"
     ]
