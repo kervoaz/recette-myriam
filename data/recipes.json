@@ -68,14 +68,14 @@
       "thé brun"
     ],
     "appliance": "Sans cuisson",
-    "servings": null,
+    "servings": "6 à 8 personnes",
     "prep_time": null,
     "cook_time": "Sans cuisson",
     "rest_time": "Une nuit (au frais)",
     "temperature": null,
     "ingredients": [
       "250 g de beurre (ramolli)",
-      "150 g de sucre",
+      "125 g de sucre",
       "4 jaunes d'œufs",
       "4 blancs d'œufs (battus en neige)",
       "4 paquets de biscuits Thé Brun",
@@ -93,10 +93,8 @@
       "Placer au réfrigérateur toute la nuit avant de déguster."
     ],
     "notes": [],
-    "status": "a_verifier",
-    "issues": [
-      "Confirmer la quantité de sucre (150 g retenus)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 2,
