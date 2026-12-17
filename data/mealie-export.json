@@ -6133,5 +6133,54 @@
     "image": [
       "images/ajout-pommes-de-terre-a-la-graisse-de-canard-mxrajnrt.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-131",
+    "name": "Sablés maison aux amandes",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "sablés, biscuits, goûter, chocolat, amande",
+    "recipeYield": "70 à 100 biscuits",
+    "prepTime": "25 min",
+    "cookTime": "15 min",
+    "recipeIngredient": [
+      "260 g de beurre demi-sel mou",
+      "160 g de sucre glace",
+      "60 g de poudre d'amande",
+      "2 gros œufs (110 g)",
+      "430 g de farine (idéalement de blé ancien type épeautre)",
+      "Vanille liquide ou en poudre"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "La veille ou quelques heures avant, battre le beurre mou, le sucre glace et la poudre d'amande."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les œufs et la vanille."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Incorporer la farine en 3 fois. Mélanger juste assez pour obtenir une pâte homogène sans trop la travailler."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Diviser la pâte selon le nombre de sortes de sablés voulues. Mettre en boules, les aplatir légèrement, filmer et placer au réfrigérateur au moins 2 h (ou toute une nuit)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler la pâte sur 2 à 3 mm d'épaisseur et détailler les biscuits à l'emporte-pièce selon les formes choisies."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 160°C en chaleur tournante pendant environ 15 min, jusqu'à ce que les sablés soient bien dorés."
+      }
+    ],
+    "description": "Idées de déclinaisons : | - Sablés ronds trempés dans du chocolat fondu (avec 1 c. à café d'huile pour le lisser), parsemés de noisettes hachées ou perles de sucre. | - Sablés cœur garnis de pâte de spéculoos ou de confiture de fraise. | - Sablés parfumés à la cannelle en poudre (dans la pâte et saupoudrée dessus avant cuisson). | Conservation : plusieurs semaines dans une boîte bien hermétique. | Température : 160°C (chaleur tournante) | Appareil : Four",
+    "image": [
+      "images/ajout-sables-maison-aux-amandes-mxrat14w.jpg"
+    ]
   }
 ]
