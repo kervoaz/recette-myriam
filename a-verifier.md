@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **20 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **21 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **36 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -234,10 +234,6 @@ Sur **129 recettes** extraites :
 ### [ ] Galette aux noix (p.005) — *Biscuits & Goûters*
 - « à feu doux » : mode de cuisson (four doux ?) et durée non précisés.
 - Nombre de noix non indiqué (une par morceau d'après le texte, soit 8).
-
-### [ ] Nems (p.006) — *Plats salés*
-- *Titre absent sur le carnet (titre proposé automatiquement à valider).*
-- Nombre de personnes ou de nems obtenu.
 
 ### [ ] Blanquette (p.007) — *Plats salés*
 - Type de viande non précisé.
