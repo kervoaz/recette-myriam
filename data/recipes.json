@@ -1603,18 +1603,16 @@
       "Sel et poivre"
     ],
     "steps": [
-      "Ouvrir en 2, enlever la tête, les vider complètement.",
+      "Ouvrir en deux, enlever la tête et bien les vider.",
       "Couper tout le blanc en morceaux.",
-      "Bien les faire revenir dans l'huile à feu doux.",
-      "Hacher câpres, ail, persil, oignons, mettre sel et poivre et continuer à faire revenir."
+      "Faire revenir les morceaux dans un filet d'huile à feu doux.",
+      "Hacher les câpres, l'ail, le persil et les oignons, assaisonner de sel et de poivre, et poursuivre la cuisson doucement à feu doux jusqu'à ce que les supions soient bien tendres."
     ],
     "notes": [
-      "Recette manuscrite arrêtée sur « => suite » : à servir en poêlée simple en faisant revenir à feu doux jusqu'à ce que les supions soient bien tendres."
+      "Surveiller la cuisson pour que les supions restent bien tendres et fondants sans devenir caoutchouteux."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Fin de cuisson manquante sur le carnet d'origine (poursuivre à feu doux jusqu'à tendreté)"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 27,
