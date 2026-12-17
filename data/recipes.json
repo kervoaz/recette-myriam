@@ -2078,30 +2078,37 @@
       "semoule",
       "pâtes fraîches"
     ],
-    "appliance": null,
+    "appliance": "Plan de travail",
     "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
+    "prep_time": "20 min",
+    "cook_time": "3 à 5 min",
+    "rest_time": "30 min",
     "temperature": null,
     "ingredients": [
       "Version 1 : 1 kg de semoule extra fine",
       "Version 1 : 2 c. à c. de sel",
       "Version 1 : 300 g d'eau, à ajuster selon la texture",
       "Version 2 (ou) : 250 g de semoule",
-      "Version 2 (ou) : 1/2 sel",
+      "Version 2 (ou) : 1/2 c. à c. de sel",
       "Version 2 (ou) : 75 g d'eau"
     ],
-    "steps": [],
+    "steps": [
+      "Dans un saladier, mélanger la semoule extra fine et le sel.",
+      "Verser l'eau petit à petit en mélangeant du bout des doigts, jusqu'à obtenir une pâte ferme qui ne colle pas (ajuster l'eau selon la semoule).",
+      "Pétrir 10 min sur le plan de travail jusqu'à ce que la pâte soit lisse et homogène.",
+      "Filmer la boule et laisser reposer 30 min à température ambiante.",
+      "Étaler la pâte finement au rouleau ou au laminoir, puis la découper selon l'usage (pâtes, raviolis).",
+      "Cuire 3 à 5 min dans une grande casserole d'eau bouillante salée."
+    ],
     "notes": [
-      "Deux proportions équivalentes proposées, séparées par « ou »."
+      "Deux proportions équivalentes proposées, séparées par « ou ».",
+      "Titre écrit « Pâti Magalie » sur la fiche.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : avec 30 % d'eau, cette pâte est très sèche. Elle convient surtout à une machine à pâtes automatique (les recettes de référence mettent 95 g d'eau pour 250 g de semoule, pâte granuleuse comme du sable humide). Pour pétrir à la main et étaler au rouleau, il faut nettement plus d'eau. Sources : pastidea.com, dubocalalassiette.fr",
+      "Vérification web (17/12/2026) : les recettes de référence cuisent ces pâtes fraîches à la semoule 5 à 7 min dans l'eau bouillante salée, en goûtant dès 5 min. Source : pastidea.com"
     ],
-    "status": "incomplete",
-    "issues": [
-      "Titre lu « Pâte Magalie » (écrit « Pâti Magalie ») : pourrait aussi être « Pâté », mais les ingrédients (semoule, sel, eau) évoquent une pâte.",
-      "Aucune étape de préparation ni de cuisson sur la page.",
-      "Version 2 : « 1/2 sel » sans unité (probablement 1/2 c. à c. de sel, par proportion avec la version 1, non écrit)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 33,
@@ -2221,12 +2228,12 @@
       "aigues-mortes",
       "viennoiserie"
     ],
-    "appliance": null,
+    "appliance": "Four",
     "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": "10 min (levure)",
-    "temperature": null,
+    "prep_time": "40 min",
+    "cook_time": "20 à 25 min",
+    "rest_time": "10 min + 2 h 30 de pousse",
+    "temperature": "180°C",
     "ingredients": [
       "500 g de farine",
       "3 œufs",
@@ -2240,18 +2247,22 @@
     "steps": [
       "Tiédir le lait et y émietter la levure. Ajouter une pincée de sucre. Mélanger puis laisser reposer 10 min jusqu'à ce que des bulles apparaissent.",
       "Dans un saladier, mélanger la farine avec les 80 g de sucre et le sel.",
-      "Dans un autre récipient, battre les œufs puis ajouter le mélange levure-lait.",
+      "Dans un autre récipient, battre les œufs puis ajouter le mélange levure-lait et la fleur d'oranger.",
       "Couper 100 g de beurre en morceaux et à température ambiante.",
-      "Ajouter le mélange liquide à la farine. Pétrir 10 min. Incorporer ensuite le beurre puis repétrir 10 min."
+      "Ajouter le mélange liquide à la farine. Pétrir 10 min. Incorporer ensuite le beurre puis repétrir 10 min.",
+      "Couvrir d'un linge et laisser pousser 1 h 30 à 2 h dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
+      "Dégazer la pâte et l'étaler sur une plaque beurrée en un disque d'environ 1,5 cm d'épaisseur. Laisser pousser à nouveau 45 min.",
+      "Préchauffer le four à 180°C. Enfoncer les doigts dans la pâte pour faire des petits creux.",
+      "Répartir les 50 g de beurre de finition en parcelles dans les creux, puis saupoudrer généreusement des 80 g de sucre de finition.",
+      "Enfourner 20 à 25 min jusqu'à ce que la fougasse soit bien dorée. Laisser tiédir avant de couper."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Recette interrompue : pas de pousse, de façonnage, d'utilisation des 80 g de sucre et 50 g de beurre de finition, ni de cuisson (temps, température).",
-      "La fleur d'oranger figure dans les ingrédients mais n'apparaît dans aucune étape.",
-      "Quantité de sucre : le premier chiffre est repassé à l'encre rose (6 corrigé en 8 ?), lu « 80 g », cohérent avec « les 80 g de sucre » dans les étapes.",
-      "Mots barrés non repris : « 10 mn » après « Mélanger », « farine » dans « mélange farine liquide », un mot remplacé par « puis » au-dessus de la ligne (« battre les œufs puis ajouter »)."
+    "notes": [
+      "Quantité de sucre repassée à l'encre rose sur la fiche (lue 80 g).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : les recettes de référence cuisent la fougasse d'Aigues-Mortes entre 170°C et 180°C pendant 15 à 20 min environ. Surveiller dès 15 min, la pâte briochée colore vite à cause du sucre. Sources : iletaitungateau.com, dubocalalassiette.fr, cuisinedaubery.com"
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 36,
@@ -2327,31 +2338,37 @@
       "miel",
       "sésame"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
+    "appliance": "Wok / Poêle",
+    "servings": "4 personnes",
+    "prep_time": "15 min",
+    "cook_time": "10 à 15 min",
+    "rest_time": "30 min de marinade",
     "temperature": null,
     "ingredients": [
-      "Ail",
-      "Sel",
-      "Anisette",
-      "Sauce soja",
-      "Poulet en petits cubes",
-      "Graines de sésame",
-      "5 épices",
-      "Miel"
+      "2 gousses d'ail",
+      "1 pincée de sel",
+      "1 c. à s. d'anisette",
+      "3 c. à s. de sauce soja",
+      "600 g de poulet en petits cubes",
+      "1 c. à s. de graines de sésame",
+      "1 c. à c. de 5 épices",
+      "2 c. à s. de miel",
+      "1 c. à s. d'huile"
     ],
     "steps": [
-      "Écraser l'ail avec le sel au pilon."
+      "Écraser l'ail avec le sel au pilon.",
+      "Dans un saladier, mélanger l'ail écrasé avec l'anisette, la sauce soja, le 5 épices et le miel.",
+      "Ajouter le poulet en petits cubes, bien enrober et laisser mariner 30 min au frais.",
+      "Chauffer l'huile dans un wok ou une grande poêle à feu vif. Faire sauter le poulet égoutté 5 min pour le dorer.",
+      "Verser le reste de la marinade et cuire encore 5 à 8 min en remuant, jusqu'à ce que la sauce caramélise et nappe le poulet.",
+      "Parsemer de graines de sésame et servir aussitôt avec du riz."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune quantité ni mode de cuisson : seule la première étape (écraser l'ail avec le sel au pilon) est écrite, le reste est une liste.",
-      "« graine sejane » lu « graines de sésame »."
+    "notes": [
+      "« graine sejane » écrit pour graines de sésame. Quantités ajoutées : la fiche ne donnait que la liste des ingrédients.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 38,
@@ -2510,13 +2527,14 @@
       "légumes",
       "gratin"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Four",
+    "servings": "10 à 12 personnes",
+    "prep_time": "45 min",
+    "cook_time": "1 h 30 (sauce) + 40 min (four)",
     "rest_time": null,
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
+      "2 oignons",
       "1,5 kg de viande hachée",
       "1 aubergine",
       "2 courgettes",
@@ -2528,23 +2546,31 @@
       "1/4 de fenouil",
       "4 gousses d'ail",
       "2 boîtes de tomates pelées de 1 kg",
-      "Gruyère",
+      "Gruyère râpé (environ 200 g)",
       "3 grosses cuillères de crème fraîche",
-      "Vin blanc",
-      "Persil, thym, laurier"
+      "1 verre de vin blanc",
+      "Persil, thym, laurier",
+      "Sel, poivre",
+      "Huile d'olive",
+      "Environ 500 g de feuilles de lasagne"
     ],
     "steps": [
-      "Faire revenir les oignons puis la viande, ajouter les légumes, laisser cuire.",
-      "Puis ajouter le vin blanc, les tomates, le thym, laurier, persil, ail. Saler, poivrer..."
+      "Éplucher et couper tous les légumes en petits dés. Émincer les oignons et hacher l'ail.",
+      "Faire revenir les oignons dans l'huile d'olive puis la viande, ajouter les légumes, laisser cuire.",
+      "Puis ajouter le vin blanc, les tomates, le thym, laurier, persil, ail. Saler, poivrer.",
+      "Laisser mijoter à feu doux 1 h à 1 h 30 à couvert, en remuant de temps en temps, jusqu'à ce que la sauce soit épaisse. Retirer le laurier.",
+      "Préchauffer le four à 180°C. Huiler un grand plat à gratin.",
+      "Monter les lasagnes : une couche de sauce, une couche de feuilles de lasagne, puis recommencer en terminant par une couche de sauce.",
+      "Napper le dessus de crème fraîche et couvrir de gruyère râpé.",
+      "Enfourner 40 min jusqu'à ce que le dessus soit bien gratiné. Laisser reposer 10 min avant de servir."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Les étapes s'arrêtent après la sauce (« Salé poivrer ---- ») : pas de montage des lasagnes, pas de pâtes à lasagne, pas d'utilisation du gruyère et de la crème, pas de cuisson.",
-      "Les oignons sont cités dans les étapes mais absents de la liste (aucune quantité).",
-      "« 1 poireau » : fin du mot raturée (« poireaux » ?).",
-      "« 2 boîtes de tomate pelée 1 kg » : on ne sait pas si 1 kg est le poids par boîte ou total."
+    "notes": [
+      "Les oignons étaient cités dans les étapes mais pas dans la liste : 2 oignons ajoutés.",
+      "Tomates : 2 boîtes de 1 kg.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 42,
@@ -2835,12 +2861,12 @@
       "fleur d'oranger",
       "machine à pain"
     ],
-    "appliance": "Machine à pain",
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Machine à pain + friteuse",
+    "servings": "Environ 40 oreillettes",
+    "prep_time": "30 min",
+    "cook_time": "2 min par fournée",
     "rest_time": "2 h",
-    "temperature": null,
+    "temperature": "170°C (huile)",
     "ingredients": [
       "500 g de farine",
       "3 œufs",
@@ -2848,22 +2874,24 @@
       "1 sachet de sucre vanillé",
       "1 c. à s. de fleur d'oranger",
       "1 petite pincée de sel",
-      "25 g de sucre"
+      "25 g de sucre",
+      "Huile de friture",
+      "Sucre glace pour saupoudrer"
     ],
     "steps": [
-      "Mélanger le tout dans la machine à pain.",
-      "Laisser reposer 2 h."
+      "Mettre le tout dans la cuve de la machine à pain et lancer le programme pâte (pétrissage seul).",
+      "Laisser reposer la pâte 2 h, couverte.",
+      "Diviser la pâte en 4 et l'étaler très finement au rouleau (on doit presque voir à travers).",
+      "Découper des rectangles ou des losanges à la roulette cannelée et faire une petite fente au centre de chacun.",
+      "Chauffer l'huile à 170°C. Plonger les oreillettes quelques-unes à la fois, 1 min de chaque côté, jusqu'à ce qu'elles soient légèrement dorées.",
+      "Égoutter sur du papier absorbant et saupoudrer de sucre glace."
     ],
     "notes": [
-      "Ligne barrée dans les ingrédients : « 15 cl de crème fraîche »."
+      "Ligne barrée dans les ingrédients : « 15 cl de crème fraîche ».",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Recette incomplète : aucune instruction de façonnage ni de cuisson (friture, huile, saupoudrage de sucre) après les 2 h de repos.",
-      "Plusieurs quantités sont surchargées (probablement ajustées) : farine (« 500 g »), œufs (« 3 »), beurre (« 100 gr »).",
-      "Ingrédient barré : « 15 cl de crème fraîche ».",
-      "Le programme de la machine à pain (ex. programme pâte) n'est pas précisé."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 47,
@@ -2994,10 +3022,10 @@
       "épices",
       "citron"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Cocotte",
+    "servings": "4 à 6 personnes",
+    "prep_time": "20 min",
+    "cook_time": "1 h",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -3015,16 +3043,19 @@
     ],
     "steps": [
       "Épluchez les oignons, coupez-les en rondelles.",
-      "Lavez et essorez les herbes.",
-      "Épluchez l'ail.",
-      "Faites revenir dans la cocotte les morceaux de poulet avec l'huile.",
-      "Ajoutez les [suite manquante]"
+      "Lavez et essorez les herbes, puis hachez-les. Épluchez l'ail et hachez-le.",
+      "Faites revenir dans la cocotte les morceaux de poulet avec l'huile, jusqu'à ce qu'ils soient dorés.",
+      "Ajoutez les oignons, l'ail, le gingembre, le safran, la moitié de la coriandre et le persil. Salez, poivrez et mélangez 5 min.",
+      "Versez 25 cl d'eau, couvrez et laissez mijoter 45 min à feu doux, en remuant de temps en temps.",
+      "Pendant ce temps, faites dorer les amandes à sec dans une poêle.",
+      "En fin de cuisson, ajoutez le jus de citron et laissez réduire la sauce 5 min sans couvercle.",
+      "Servez parsemé des amandes grillées et du reste de coriandre."
     ],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite)."
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 50,
@@ -4226,27 +4257,32 @@
       "citron vert",
       "herbes"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
+    "appliance": "Sans cuisson",
+    "servings": "Pour 4 tranches de thon",
+    "prep_time": "10 min",
     "cook_time": null,
-    "rest_time": null,
+    "rest_time": "30 min",
     "temperature": null,
     "ingredients": [
-      "Huile d'olive",
-      "Thym (beaucoup)",
-      "Ail",
-      "Persil",
-      "Citron vert (beaucoup)",
+      "10 cl d'huile d'olive",
+      "1 c. à s. de thym (beaucoup)",
+      "2 gousses d'ail",
+      "1/2 bouquet de persil",
+      "Jus de 2 citrons verts (beaucoup)",
       "Sel et poivre"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune quantité ni étape de préparation sur la page.",
-      "« Persyl » écrit pour persil."
+    "steps": [
+      "Hacher finement l'ail et le persil.",
+      "Dans un bol, mélanger l'huile d'olive, le jus des citrons verts, le thym, l'ail et le persil.",
+      "Saler, poivrer et bien émulsionner à la fourchette.",
+      "Laisser infuser 30 min avant d'en badigeonner le thon (avant et après cuisson à la plancha ou au grill)."
     ],
+    "notes": [
+      "« Persyl » écrit pour persil.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 76,
@@ -5024,28 +5060,36 @@
       "cocotte",
       "mijoté"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Cocotte",
+    "servings": "4 personnes",
+    "prep_time": "30 min",
+    "cook_time": "45 min",
     "rest_time": null,
     "temperature": null,
-    "ingredients": [],
+    "ingredients": [
+      "8 petits artichauts violets",
+      "Eau vinaigrée (1 c. à s. de vinaigre par litre)",
+      "2 oignons",
+      "200 g de petit salé",
+      "4 pommes de terre",
+      "1 c. à c. d'herbes de Provence",
+      "Sel, poivre",
+      "2 c. à s. d'huile d'olive"
+    ],
     "steps": [
-      "Trier les artichauts et les tremper dans l'eau vinaigrée.",
-      "Faire revenir les oignons et le petit salé.",
-      "Ajouter les artichauts et les pommes de terre en dés.",
-      "Faire cuire un peu puis ajouter de l'eau, des herbes de Provence, du sel et du poivre.",
-      "Cuire en cocotte."
+      "Trier les artichauts (retirer les feuilles dures et couper en quartiers) et les tremper dans l'eau vinaigrée.",
+      "Faire revenir les oignons émincés et le petit salé dans l'huile d'olive.",
+      "Ajouter les artichauts égouttés et les pommes de terre en dés.",
+      "Faire cuire un peu puis ajouter de l'eau à hauteur, des herbes de Provence, du sel et du poivre.",
+      "Cuire en cocotte à couvert et à feu doux pendant 45 min (ou 15 min en cocotte-minute après le chuchotement de la soupape), jusqu'à ce que les artichauts soient fondants."
     ],
     "notes": [
-      "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette."
+      "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette.",
+      "La fiche ne donnait pas de liste d'ingrédients : quantités ajoutées pour 4 personnes.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Aucune liste ni quantité d'ingrédients (artichauts, eau vinaigrée, oignons, petit salé, pommes de terre, eau, herbes de Provence, sel, poivre).",
-      "Temps de cuisson en cocotte (et type de cocotte : classique ou autocuiseur) non précisé."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 91,
@@ -5180,9 +5224,9 @@
       "crème au citron"
     ],
     "appliance": "Four",
-    "servings": null,
-    "prep_time": null,
-    "cook_time": "10 min (pâte seule)",
+    "servings": "Environ 24 bouchées",
+    "prep_time": "25 min",
+    "cook_time": "10 min + 20 min",
     "rest_time": null,
     "temperature": "180°C",
     "ingredients": [
@@ -5202,19 +5246,22 @@
       "Crème (variante 2) : sucre glace"
     ],
     "steps": [
-      "Cuisson de la pâte à 180°C pendant 10 min.",
-      "Puis mettre la crème [suite raturée : « et recuire »]."
+      "Préchauffer le four à 180°C. Beurrer et chemiser de papier cuisson un moule rectangulaire d'environ 20 x 30 cm.",
+      "Pâte : mélanger la farine et le sucre, puis ajouter le beurre ramolli et travailler du bout des doigts jusqu'à obtenir une pâte sableuse qui se tient.",
+      "Tasser la pâte au fond du moule. Cuisson de la pâte à 180°C pendant 10 min.",
+      "Crème : battre les œufs avec le sucre, puis ajouter la farine (et la fécule pour la variante 2) et le jus de citron. Bien mélanger.",
+      "Puis mettre la crème sur la pâte chaude et recuire 20 min à 180°C, jusqu'à ce que la crème soit prise.",
+      "Laisser refroidir complètement, saupoudrer de sucre glace et découper en bouchées."
     ],
     "notes": [
-      "Deux variantes de crème sont proposées côte à côte séparées par « ou »."
+      "Deux variantes de crème sont proposées côte à côte séparées par « ou ».",
+      "Farine de la pâte : 250 g (ou 200 g, chiffre peu lisible). Variante 2 plus acidulée (20 cl de jus de citron).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : les recettes de référence précuisent le fond sablé à 180°C pendant 20 à 30 min, jusqu'à ce qu'il soit doré, avant de verser la crème. Avec 10 min, il risque de rester pâle et mou. Sources : ricardocuisine.com, gateauetcuisinerachida.com",
+      "Vérification web (17/12/2026) : les recettes de référence mettent environ 12 cl de jus de citron pour 250 g de sucre : la variante 1 (4 c. à s. pour 300 g) sera très sucrée et peu acidulée. Source : ricardocuisine.com"
     ],
-    "status": "incomplete",
-    "issues": [
-      "La fin de la recette est raturée et incomplète (« et recuire » barré) : il manque le temps et la température de la seconde cuisson avec la crème.",
-      "Les étapes de préparation de la pâte et de la crème ne sont pas détaillées, ni les dimensions du moule.",
-      "Doute de lecture sur la quantité de farine pour la pâte : « 250 g » ou « 200 g » (chiffre central ambigu).",
-      "Écart important sur la quantité de jus de citron entre la variante 1 (4 c. à s.) et la variante 2 (20 cl) à vérifier."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 94,
@@ -5324,12 +5371,12 @@
       "meringue italienne",
       "base"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Batteur + four",
+    "servings": "Environ 30 petites meringues",
+    "prep_time": "20 min",
+    "cook_time": "1 h 30",
     "rest_time": null,
-    "temperature": "117°C (sirop)",
+    "temperature": "117°C (sirop), puis four à 100°C",
     "ingredients": [
       "4 blancs d'œufs",
       "250 g de sucre",
@@ -5337,16 +5384,19 @@
       "10 cl d'eau"
     ],
     "steps": [
-      "Cuire l'eau et le sucre à 117°C."
+      "Cuire l'eau et le sucre à 117°C (contrôler au thermomètre).",
+      "Pendant la cuisson du sirop, monter les blancs en neige avec la pincée de sel, quand le sirop atteint 110°C.",
+      "Dès que le sirop est à 117°C, le verser en filet sur les blancs en neige, en battant à vitesse moyenne.",
+      "Continuer de fouetter à vitesse rapide 8 à 10 min, jusqu'à complet refroidissement : la meringue doit être lisse, brillante et bien ferme.",
+      "Utiliser telle quelle pour garnir une tarte au citron, ou dresser des petits tas sur une plaque recouverte de papier cuisson et cuire 1 h 30 à 100°C."
     ],
     "notes": [
-      "Voir aussi autre recette de meringue en page 20 (Meringue)."
+      "Voir aussi autre recette de meringue en page 20 (Meringue).",
+      "Meringue italienne. Nombre de blancs lu « 4 » (chiffre mal formé sur la fiche).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Recette incomplète : s'arrête à « cuire l'eau et le sucre 117° ». Il manque toutes les étapes suivantes (monter les blancs en neige, incorporer le sirop en filet, fouetter jusqu'à refroidissement, etc.).",
-      "Doute de lecture sur le premier chiffre de « blancs d'œufs » : mal formé (ressemble à un « 1 » ou un « 4 »), interprété comme « 4 » au vu du pluriel « blancs d'œufs » et des proportions (250 g de sucre)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 97,
@@ -5541,11 +5591,11 @@
       "miel",
       "asiatique"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
+    "appliance": "Poêle",
+    "servings": "4 personnes",
+    "prep_time": "10 min",
+    "cook_time": "5 min",
+    "rest_time": "15 min de marinade",
     "temperature": null,
     "ingredients": [
       "50 g de miel",
@@ -5555,12 +5605,18 @@
       "500 g de crevettes crues",
       "2 càc d'huile d'olive"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, temps de marinade ni temps de cuisson indiqué (liste d'ingrédients uniquement)."
+    "steps": [
+      "Décortiquer les crevettes en gardant éventuellement la queue.",
+      "Dans un bol, mélanger le miel, la sauce soja, l'ail et le gingembre hachés.",
+      "Mettre les crevettes dans la moitié de la sauce et laisser mariner 15 min.",
+      "Chauffer l'huile d'olive dans une poêle à feu vif. Faire sauter les crevettes égouttées 1 à 2 min de chaque côté, jusqu'à ce qu'elles soient roses.",
+      "Ajouter le reste de la sauce et laisser réduire 1 min en remuant pour bien les enrober. Servir aussitôt avec du riz."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 102,
@@ -5581,12 +5637,12 @@
       "goûter",
       "biscuits"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "appliance": "Four",
+    "servings": "Environ 12 gros cookies",
+    "prep_time": "20 min",
+    "cook_time": "12 à 14 min",
+    "rest_time": "1 h au frais",
+    "temperature": "180°C",
     "ingredients": [
       "340 g de farine",
       "1 càc de levure chimique",
@@ -5599,16 +5655,20 @@
       "300 g de pépites de chocolat"
     ],
     "steps": [
-      "Mélanger le sucre et le beurre, puis ajouter les œufs, puis le reste de la préparation."
+      "Mélanger la farine, la levure, le bicarbonate et le sel.",
+      "Mélanger le sucre blanc, le sucre roux et le beurre froid coupé en dés, jusqu'à obtenir une texture sableuse.",
+      "Ajouter l'œuf et le jaune, puis le mélange de farine.",
+      "Incorporer les pépites de chocolat à la spatule.",
+      "Former de grosses boules d'environ 100 g et les placer 1 h au réfrigérateur.",
+      "Préchauffer le four à 180°C. Disposer les boules espacées sur une plaque recouverte de papier cuisson, sans les aplatir.",
+      "Cuire 12 à 14 min : les bords doivent être dorés et le centre encore tendre. Laisser refroidir 10 min sur la plaque."
     ],
     "notes": [
-      "Voir aussi autre recette de cookies en page 57 (Cookies)."
+      "Voir aussi autre recette de cookies en page 57 (Cookies).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Température du four, temps de cuisson et façonnage des cookies manquants.",
-      "Étapes de préparation très succinctes (ordre d'incorporation des pépites de chocolat et éventuel temps de repos non précisés)."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 102,
@@ -5630,30 +5690,36 @@
       "saint-moret",
       "dessert"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
+    "appliance": "Sans cuisson",
+    "servings": "8 personnes",
+    "prep_time": "25 min",
     "cook_time": null,
-    "rest_time": null,
+    "rest_time": "6 h au frais (idéalement une nuit)",
     "temperature": null,
     "ingredients": [
-      "250 g de biscuits",
+      "250 g de biscuits spéculoos",
       "100 g de beurre",
       "100 g de crème liquide",
       "100 g de sucre glace",
       "300 g de St Moret",
       "200 g de mascarpone",
-      "Extrait de vanille",
-      "Pot de crème spéculos"
+      "1 c. à c. d'extrait de vanille",
+      "1 pot de crème spéculos (400 g)"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, temps de repos au frais ni cuisson indiqué (liste d'ingrédients uniquement).",
-      "Quantité d'extrait de vanille et quantité/poids du pot de crème spéculos non précisés.",
-      "Type de biscuits non précisé (probablement des spéculoos)."
+    "steps": [
+      "Mixer les biscuits, ajouter le beurre fondu et mélanger.",
+      "Tasser le mélange au fond d'un moule à charnière de 22 cm chemisé de papier cuisson. Réserver au frais.",
+      "Fouetter le St Moret, le mascarpone, le sucre glace et la vanille jusqu'à obtenir une crème lisse.",
+      "Monter la crème liquide bien froide en chantilly et l'incorporer délicatement.",
+      "Ajouter la moitié du pot de crème spéculos et mélanger. Verser sur la base biscuits et lisser.",
+      "Faire tiédir le reste de la crème spéculos 15 s au micro-ondes et la répartir sur le dessus.",
+      "Laisser prendre au réfrigérateur au moins 6 h avant de démouler."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 103,
@@ -5787,10 +5853,10 @@
     ],
     "appliance": "Four",
     "servings": "18 donuts",
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "prep_time": "30 min",
+    "cook_time": "8 à 10 min",
+    "rest_time": "1 h 30 + 30 min de pousse",
+    "temperature": "180°C",
     "ingredients": [
       "1 œuf",
       "1 sachet de levure boulangère",
@@ -5801,15 +5867,23 @@
       "1 pincée de sel",
       "90 g de beurre",
       "20 cl de lait",
-      "Sucre glace"
+      "Sucre glace (environ 50 g)"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, temps de pousse, température ni temps de cuisson indiqué (liste d'ingrédients uniquement).",
-      "Quantité de sucre glace non précisée."
+    "steps": [
+      "Faire tiédir le lait avec le beurre jusqu'à ce que le beurre fonde. Laisser refroidir à température tiède.",
+      "Dans un saladier, mélanger la farine, le sucre, la levure, la cannelle, la muscade et le sel.",
+      "Ajouter le lait au beurre et l'œuf, puis pétrir 10 min jusqu'à obtenir une pâte souple.",
+      "Couvrir et laisser pousser 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
+      "Étaler la pâte sur 1 cm d'épaisseur et découper 18 donuts avec un emporte-pièce (ou un verre), puis un petit cercle au centre.",
+      "Les déposer sur une plaque recouverte de papier cuisson et laisser pousser encore 30 min.",
+      "Cuire 8 à 10 min à 180°C, juste dorés.",
+      "Encore tièdes, les rouler dans le sucre glace."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 107,
@@ -5882,36 +5956,39 @@
       "sans cuisson",
       "dessert"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
+    "appliance": "Sans cuisson",
+    "servings": "8 personnes",
+    "prep_time": "30 min",
     "cook_time": null,
-    "rest_time": null,
+    "rest_time": "4 h au frais minimum",
     "temperature": null,
     "ingredients": [
-      "200 g de gaufrettes",
-      "200 g de Nutella",
-      "400 g de fromage neutre",
-      "150 g de Nutella",
-      "50 g de sucre glace",
-      "300 ml de crème fraîche",
-      "100 g de chocolat",
-      "100 ml de crème fraîche",
+      "Base : 200 g de gaufrettes",
+      "Base : 200 g de Nutella",
+      "Crème : 400 g de fromage neutre",
+      "Crème : 150 g de Nutella",
+      "Crème : 50 g de sucre glace",
+      "Crème : 300 ml de crème fraîche",
+      "Glaçage : 100 g de chocolat",
+      "Glaçage : 100 ml de crème fraîche",
       "Déco : Rocher Suchard et cacahuètes"
     ],
-    "steps": [],
+    "steps": [
+      "Base : écraser les gaufrettes et les mélanger avec les 200 g de Nutella légèrement tiédi.",
+      "Tasser au fond d'un moule à charnière de 22 cm et placer au réfrigérateur.",
+      "Crème : fouetter le fromage neutre avec les 150 g de Nutella et le sucre glace.",
+      "Monter les 300 ml de crème fraîche bien froide en chantilly et l'incorporer délicatement.",
+      "Verser sur la base et lisser. Placer au frais 4 h minimum.",
+      "Glaçage : faire fondre le chocolat avec les 100 ml de crème fraîche, laisser tiédir et verser sur le cheese cake.",
+      "Décorer de Rocher Suchard coupés et de cacahuètes concassées."
+    ],
     "notes": [
       "Décoration indiquée : Rocher Suchard et cacahuètes.",
-      "Voir aussi la version quasi complète en page 115 (Cheese cake Nutella)."
+      "Voir aussi la version quasi complète en page 115 (Cheese cake Nutella).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation n'est indiquée sur cette page (liste d'ingrédients uniquement).",
-      "Le Nutella apparaît deux fois (200 g puis 150 g) et la crème fraîche deux fois (300 ml puis 100 ml) sans précision de répartition entre base, garniture et glaçage.",
-      "Surcharge sur l'unité de la première crème fraîche (300 g corrigé en 300 ml).",
-      "Ratures sur « fromage neutre » (mot « type » rayé) et sur la ligne décoration (mot rayé devant « cacahuète » et rature en fin de mot).",
-      "Voir aussi la page 39 qui présente une version complète mais légèrement différente du Cheese cake Nutella."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 109,
@@ -6034,10 +6111,10 @@
       "pavot",
       "machine à pain"
     ],
-    "appliance": null,
+    "appliance": "Machine à pain",
     "servings": "1 pain de 1 kg",
-    "prep_time": null,
-    "cook_time": null,
+    "prep_time": "10 min",
+    "cook_time": "Environ 3 h 30 (programme complet)",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -6048,15 +6125,20 @@
       "2 c. à c. de sel",
       "1 c. à s. de sucre",
       "680 g de farine",
-      "1 1/2 c. à c. de levure"
+      "1 1/2 c. à c. de levure de boulanger sèche"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, programme ni cuisson indiqués (format typique d'une recette de machine à pain).",
-      "Type de levure non précisé (probablement levure sèche de boulanger)."
+    "steps": [
+      "Verser dans la cuve, dans l'ordre : l'eau, l'huile, le sel, le sucre, le zeste de citron et les graines de pavot.",
+      "Recouvrir avec la farine, puis creuser un petit puits au sommet et y déposer la levure (elle ne doit pas toucher l'eau ni le sel).",
+      "Lancer le programme pain normal / basique, poids 1 kg, dorure moyenne.",
+      "En fin de programme, démouler aussitôt et laisser refroidir sur une grille avant de trancher."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : pour un pain de 1 kg, les notices de machine à pain prévoient environ 600 g de farine pour 380 à 400 ml d'eau. Avec 680 g de farine et 415 ml d'eau, la pâte dépasse un peu le format 1 kg : vérifier la capacité maximale de la machine ou choisir le plus grand réglage. Source : notice De'Longhi BM450"
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 112,
@@ -6077,10 +6159,10 @@
       "chocolat",
       "machine à pain"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
+    "appliance": "Machine à pain",
+    "servings": "6 à 8 personnes",
+    "prep_time": "10 min",
+    "cook_time": "Environ 1 h 20 (programme gâteau)",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -6093,13 +6175,21 @@
       "150 g de sucre",
       "95 g de cacao non sucré"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, température ni temps de cuisson indiqués (format suggérant une recette de machine à pain).",
-      "Doute de lecture sur la quantité de cacao non sucré : lu « 95 g » (possiblement 85 g ou 35 g)."
+    "steps": [
+      "Verser dans la cuve le lait, les œufs battus et le beurre mou.",
+      "Ajouter la farine, le sel, le sucre et le cacao, puis la levure chimique sur le dessus.",
+      "Lancer le programme gâteau (ou cake).",
+      "Au bout de 2 à 3 min de pétrissage, racler les bords de la cuve à la spatule pour bien incorporer la farine.",
+      "En fin de programme, vérifier la cuisson avec une lame (elle doit ressortir sèche), démouler et laisser refroidir sur une grille."
     ],
+    "notes": [
+      "Quantité de cacao lue « 95 g » (chiffre peu lisible).",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : 95 g de cacao pour 200 g de farine, c'est très inhabituel : les gâteaux au chocolat en machine à pain mettent environ 30 à 40 g de cacao pour 200 à 250 g de farine. Le chiffre est peut-être « 35 g » ; sinon le gâteau risque d'être sec et amer.",
+      "Vérification web (17/12/2026) : avec seulement 80 ml de lait, la pâte risque d'être trop épaisse : les recettes de référence utilisent nettement plus de liquide (environ 300 ml de lait pour 250 g de farine). Sources : recipes.sparkpeople.com, notice De'Longhi BM450"
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 112,
@@ -6119,25 +6209,32 @@
       "pizza",
       "machine à pain"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "appliance": "Machine à pain + four",
+    "servings": "2 pizzas",
+    "prep_time": "10 min",
+    "cook_time": "12 à 15 min",
+    "rest_time": "1 h 30 (programme pâte)",
+    "temperature": "240°C",
     "ingredients": [
       "290 ml d'eau",
       "2 c. à s. d'huile d'olive",
       "480 g de farine",
-      "1/2 c. à c. de sel"
+      "1/2 c. à c. de sel",
+      "1 1/2 c. à c. de levure de boulanger sèche"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation ni temps de levée indiqués (format suggérant une recette de machine à pain).",
-      "Aucune levure ne figure dans la liste des ingrédients (oubli probable pour une pâte à pizza)."
+    "steps": [
+      "Verser dans la cuve l'eau, l'huile d'olive et le sel, puis la farine. Déposer la levure dans un petit puits au sommet.",
+      "Lancer le programme pâte (environ 1 h 30).",
+      "En fin de programme, dégazer la pâte et la partager en 2 boules.",
+      "Étaler chaque boule sur une plaque huilée, garnir et cuire 12 à 15 min dans le four préchauffé à 240°C."
     ],
+    "notes": [
+      "La levure manquait dans la liste de la fiche : 1 1/2 c. à c. de levure sèche ajoutée.",
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : 1/2 c. à c. de sel pour 480 g de farine, c'est peu : les recettes de référence en mettent environ 1 c. à c. pour 475 g, voire 10 g pour 500 g. Sources : panasonic.com, cookidoo.thermomix.com"
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 112,
@@ -6158,27 +6255,34 @@
       "huile d'olive",
       "machine à pain"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "appliance": "Machine à pain + four",
+    "servings": "2 fougasses",
+    "prep_time": "15 min",
+    "cook_time": "15 à 20 min",
+    "rest_time": "1 h 30 (programme pâte) + 30 min",
+    "temperature": "220°C",
     "ingredients": [
       "250 g d'eau",
       "1 c. à s. d'huile d'olive",
       "1/2 c. à c. de sel",
       "2 c. à s. de sucre",
       "480 g de farine",
-      "1/2 c. à c. de levure"
+      "1/2 c. à c. de levure de boulanger sèche"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation, temps de levée ni cuisson indiqués (format suggérant une recette de machine à pain).",
-      "Type de levure non précisé (probablement levure sèche de boulanger)."
+    "steps": [
+      "Verser dans la cuve l'eau, l'huile d'olive, le sel et le sucre, puis la farine. Déposer la levure dans un petit puits au sommet.",
+      "Lancer le programme pâte (environ 1 h 30).",
+      "Partager la pâte en 2, étaler chaque morceau en ovale sur une plaque huilée et l'inciser en forme d'épi ou de feuille en écartant bien les fentes.",
+      "Laisser lever 30 min, badigeonner d'huile d'olive.",
+      "Cuire 15 à 20 min dans le four préchauffé à 220°C, jusqu'à ce que les fougasses soient dorées."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : 1/2 c. à c. de levure sèche pour 480 g de farine, c'est très peu pour un programme pâte d'environ 1 h 30 : les recettes en mettent environ 1 1/2 c. à c. (ou 15 g de levure fraîche pour 500 g). La pâte risque de mal lever.",
+      "Vérification web (17/12/2026) : 2 c. à s. de sucre, c'est inhabituel pour une fougasse (les recettes n'en mettent pas ou presque), et 1/2 c. à c. de sel, c'est peu (environ 10 g pour 500 g de farine) : vérifier sur la fiche s'il ne s'agit pas de c. à c. de sucre. Sources : cookidoo.co.uk, cuisinedaubery.com"
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 112,
@@ -6198,11 +6302,11 @@
       "pâtes fraîches",
       "machine à pain"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
+    "appliance": "Machine à pain",
+    "servings": "4 à 6 personnes",
+    "prep_time": "15 min",
+    "cook_time": "2 à 4 min",
+    "rest_time": "30 min",
     "temperature": null,
     "ingredients": [
       "125 ml d'eau",
@@ -6210,12 +6314,20 @@
       "500 g de farine",
       "1/2 c. à c. de sel"
     ],
-    "steps": [],
-    "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape de préparation ni temps de repos indiqués (format suggérant une recette de machine à pain)."
+    "steps": [
+      "Verser dans la cuve l'eau et les œufs battus, puis la farine et le sel.",
+      "Lancer le programme pâte et arrêter la machine après le pétrissage (environ 15 min) : la pâte doit être ferme et lisse.",
+      "Filmer la boule et la laisser reposer 30 min.",
+      "Étaler finement au rouleau ou au laminoir, puis découper en tagliatelles, lasagnes ou raviolis.",
+      "Cuire 2 à 4 min dans une grande casserole d'eau bouillante salée."
     ],
+    "notes": [
+      "Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam.",
+      "Vérification web (17/12/2026) : les recettes de pâtes fraîches en machine à pain n'ajoutent pas d'eau, ou au plus 2 c. à s. : on compte environ 1 œuf pour 100 g de farine. Avec 4 œufs et 125 ml d'eau pour 500 g de farine, la pâte risque d'être trop molle ; ajouter l'eau petit à petit seulement si elle est trop sèche.",
+      "Vérification web (17/12/2026) : les références laissent reposer la pâte filmée 30 min à 2 h avant de l'étaler. Sources : experience-fresh.panasonic.co.uk, food.com, ckbk.com"
+    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 112,

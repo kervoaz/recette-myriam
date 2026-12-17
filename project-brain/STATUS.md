@@ -6,7 +6,7 @@
 
 ## 📌 Phase Actuelle
 **Jalon actuel** : Passe 4 terminée — La PWA **Carnet de Recettes de Myriam** permet désormais d'**ajouter des recettes depuis 1 à 4 photos ou depuis un lien URL (page web/texte, image, PDF ou vidéo YouTube / Shorts / TikTok / Instagram)** ainsi que via le menu **Partager** du téléphone (`ADR-008`).  
-**Date de dernière mise à jour** : 2026-12-16
+**Date de dernière mise à jour** : 2026-12-17
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 📊 État du corpus (128 recettes / 115 pages)
-- 🟢 **Complètes** : 16
-- 🟠 **À vérifier** : 73
-- 🔴 **Incomplètes** : 39
+## 📊 État du corpus (129 recettes / 115 pages)
+- 🟢 **Complètes** : 59 (dont 20 complétées le 2026-12-17, `ADR-009`)
+- 🟠 **À vérifier** : 70
+- 🔴 **Incomplètes** : 0

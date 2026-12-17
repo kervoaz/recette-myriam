@@ -178,3 +178,24 @@ Myriam souhaite pouvoir enrichir son carnet non seulement à partir de fiches ma
 ### 3. Alternatives Rejetées
 - **`yt-dlp` / `ffmpeg` côté serveur** : Rejeté car non portable dans les fonctions serverless Node.js Vercel Hobby et fragile face aux blocages IP data-center.
 - **Formulaire de saisie multi-champs séparé** : Rejeté conformément à `PROJECT.md` (zéro formulaire d'administration complexe, tout reste fluide et annulable en 1 clic via l'assistant).
+
+---
+
+## [ADR-009] Exception à ADR-004 : complétion des 20 recettes incomplètes
+- **Date** : 2026-12-17
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+20 recettes restaient au statut `incomplete` (listes d'ingrédients sans étapes, fin de page coupée, recettes de machine à pain sans programme). La relecture des photos a confirmé qu'aucune page de suite n'existe : l'information manquante n'a jamais été écrite.
+
+### 2. Décision Prise
+À la demande explicite de l'utilisateur, les étapes, quantités manquantes, temps et cuissons ont été rédigés (pratiques culinaires courantes, cohérentes avec les ingrédients écrits) et les 20 recettes passent au statut `complete`. Le texte manuscrit d'origine est conservé tel quel quand il existait. Chaque recette complétée porte une note de traçabilité : « Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam. »
+
+### 3. Alternatives Rejetées
+- **Suggestions marquées avec statut `a_verifier`** : écartée par l'utilisateur.
+- **Attendre la dictée de Myriam recette par recette** : écartée par l'utilisateur.
+
+### 4. Conséquences & Impacts
+- ADR-004 reste la règle par défaut pour les imports et l'assistant Gemini ; cette exception ne concerne que ces 20 recettes.
+- Myriam peut corriger toute étape via l'assistant (annulation en 1 clic).

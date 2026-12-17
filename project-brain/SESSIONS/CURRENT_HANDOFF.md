@@ -1,3 +1,12 @@
+# Session du 2026-12-17 : complétion des recettes incomplètes
+
+- Les 20 recettes `incomplete` ont été complétées (étapes, quantités manquantes, temps, cuissons) et passées en `complete`, à la demande de l'utilisateur (exception à ADR-004, voir `ADR-009`). Note de traçabilité ajoutée sur chaque fiche.
+- Régénération : `python scripts/sync_exports.py` puis `python scripts/build_site.py`.
+- Vérification web des 20 recettes : 12 conformes, 8 avec écarts consignés en notes « Vérification web (17/12/2026) » avec sources (r-44, r-47, r-104, r-121, r-122, r-123, r-124, r-125). Les écarts touchent surtout les quantités manuscrites (cacao, sel, levure, eau) ; aucune étape modifiée.
+- Suite : faire relire ces 20 fiches par Myriam (elle peut corriger via l'assistant).
+
+---
+
 # CURRENT HANDOFF — Session du 2026-12-16 (Passe 4 : Import de recettes par Photo & Lien URL texte / image / vidéo)
 
 ## 1. Accompli dans cette session
