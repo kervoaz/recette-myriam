@@ -6909,5 +6909,72 @@
     ],
     "source_type": "photo",
     "source_title": "Instagram (mixwithfatma)"
+  },
+  {
+    "id": "r-137",
+    "slug": "biscuits-digestif-sans-farine",
+    "title": "Biscuits « Digestif » sans farine",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "biscuits",
+      "sans farine",
+      "dattes",
+      "amande"
+    ],
+    "appliance": "Four",
+    "servings": null,
+    "prep_time": null,
+    "cook_time": null,
+    "rest_time": null,
+    "temperature": null,
+    "ingredients": [
+      "2 œufs",
+      "40 g de beurre",
+      "50 g de dattes",
+      "Poudre d'amandes (quantité à préciser)"
+    ],
+    "steps": [
+      "Dans le bol du mixeur, mettre 2 œufs, 40 g de beurre et 50 g de dattes.",
+      "Mixer l'ensemble.",
+      "Verser et réserver dans un saladier (avec la poudre)."
+    ],
+    "notes": [
+      "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »)."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Quantité de poudre (d'amandes ?) et autres ingrédients éventuels",
+      "Façonnage des biscuits",
+      "Température et temps de cuisson"
+    ],
+    "source_pages": [
+      {
+        "page": 123,
+        "image": "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-1.jpg",
+        "original_file": "ajout-biscuits-digestif-sans-farine-mxrezcn6-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 123,
+        "image": "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-2.jpg",
+        "original_file": "ajout-biscuits-digestif-sans-farine-mxrezcn6-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 123,
+        "image": "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-3.jpg",
+        "original_file": "ajout-biscuits-digestif-sans-farine-mxrezcn6-3.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 123,
+        "image": "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-4.jpg",
+        "original_file": "ajout-biscuits-digestif-sans-farine-mxrezcn6-4.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "video",
+    "source_title": "Vidéo Instagram (Elisabeth Loncke)"
   }
 ]
