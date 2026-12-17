@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **21 complètes** (prêtes à l'emploi)
-- 🟠 **73 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟢 **22 complètes** (prêtes à l'emploi)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **35 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -202,9 +202,6 @@ Sur **129 recettes** extraites :
 - Le liquide de trempage des olives (7 à 10 jours) n'est pas précisé, ni s'il faut le renouveler.
 - Deux étapes successives semblent décrire deux saumures (eau, fenouil et sel refroidie, puis infusion d'aromates) : l'enchaînement exact n'est pas clair.
 - Aucune quantité indiquée.
-
-### [ ] Gâteau Thé Brun (p.002) — *Gâteaux & Pâtisseries*
-- Confirmer la quantité de sucre (150 g retenus).
 
 ### [ ] Flan aux œufs (p.002) — *Crèmes, Glaces & Desserts*
 - « dessus » partiellement masqué par une tache (lecture « des... » puis lettres effacées).
