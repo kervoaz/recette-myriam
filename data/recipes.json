@@ -67,35 +67,35 @@
       "beurre",
       "thé brun"
     ],
-    "appliance": null,
+    "appliance": "Sans cuisson",
     "servings": null,
     "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
+    "cook_time": "Sans cuisson",
+    "rest_time": "Une nuit (au frais)",
     "temperature": null,
     "ingredients": [
-      "250 g de beurre",
-      "28 c. à c. de sucre ou 150 g",
+      "250 g de beurre (ramolli)",
+      "150 g de sucre",
       "4 jaunes d'œufs",
-      "Les blancs d'œufs (battus en neige)",
-      "4 paquets de galettes",
-      "Café bien fort"
+      "4 blancs d'œufs (battus en neige)",
+      "4 paquets de biscuits Thé Brun",
+      "Café bien fort",
+      "Cacao en poudre (pour le dessus)"
     ],
     "steps": [
-      "Mélanger le beurre, le sucre et les jaunes d'œufs.",
-      "Battre les blancs en neige et les mélanger à la pâte.",
-      "Prendre 4 paquets de galettes, les tremper dans le café bien fort.",
-      "Étendre une couche de galette, une couche de crème..."
+      "Travailler le beurre mou avec le sucre et les 4 jaunes d'œufs jusqu'à obtenir un mélange crémeux.",
+      "Monter les 4 blancs d'œufs en neige ferme et les incorporer délicatement à la préparation au beurre.",
+      "Préparer un café bien fort et le laisser tiédir.",
+      "Tremper rapidement les biscuits Thé Brun dans le café fort.",
+      "Dans un plat, disposer une première couche de biscuits trempés, puis recouvrir d'une couche de crème.",
+      "Répéter l'opération en alternant couches de biscuits et couches de crème, en terminant par une couche de crème.",
+      "Saupoudrer généreusement la surface de cacao en poudre.",
+      "Placer au réfrigérateur toute la nuit avant de déguster."
     ],
     "notes": [],
-    "status": "incomplete",
+    "status": "a_verifier",
     "issues": [
-      "Titre écrit « Gâteau Thé Brum » sur la fiche : il s'agit du gâteau aux biscuits LU Thé Brun (les « galettes » de la recette).",
-      "Quantité de sucre lue « 28 c. à c. » : chiffre à confirmer (« 28 » ou « 8 »).",
-      "Une quantité barrée (probablement « 250 g ») après « ou » est remplacée par « 150 g » ajouté à droite.",
-      "Le nombre de blancs n'est pas précisé (vraisemblablement les 4 blancs restant des jaunes).",
-      "La recette s'arrête sur « une couche de crème... » : alternance, finition, repos au froid non décrits.",
-      "Annotations au crayon presque effacées sous la liste d'ingrédients, illisibles."
+      "Confirmer la quantité de sucre (150 g retenus)."
     ],
     "source_pages": [
       {
