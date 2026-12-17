@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **32 complètes** (prêtes à l'emploi)
+- 🟢 **33 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **26 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **25 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -39,9 +39,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Tajine de poulet aux amandes (p.050) — *Plats salés*
 - Recette interrompue en milieu de phrase en bas de page (« Ajoutez les ») : la fin des étapes et le temps de cuisson manquent (verso probable non photographié à la suite).
-
-### [ ] Churros (p.059) — *Biscuits & Goûters*
-- Aucune étape de cuisson (friture, température de l'huile) ni de façonnage ; le « réservoir » suggère une poche ou un appareil à churros non précisé.
 
 ### [ ] Gaufres (p.070) — *Biscuits & Goûters*
 - Aucune étape de préparation ni de cuisson sur la page.

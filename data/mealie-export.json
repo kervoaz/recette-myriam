@@ -3122,36 +3122,50 @@
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "churros, pâte, goûter, friture",
     "recipeYield": "4 personnes",
-    "prepTime": "",
-    "cookTime": "",
+    "prepTime": "15 min",
+    "cookTime": "15 min",
     "recipeIngredient": [
-      "2 tasses de farine = 250 g",
-      "2 tasses d'eau = 250 g",
-      "2 pincées de sel"
+      "250 g de farine",
+      "250 g d'eau",
+      "2 pincées de sel (environ 1/2 c. à café)",
+      "Huile de friture (tournesol ou pépin de raisin)",
+      "Sucre en poudre pour l'enrobage (facultatif : 1 pincée de cannelle)"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Faire bouillir l'eau avec le sel."
+        "text": "Porter l'eau à ébullition avec le sel dans une casserole."
       },
       {
         "@type": "HowToStep",
-        "text": "Mettre la farine dans le récipient où l'on va faire la pâte."
+        "text": "Mettre la farine dans un saladier. Verser l'eau bouillante d'un coup sur la farine."
       },
       {
         "@type": "HowToStep",
-        "text": "Versez l'eau bouillante et remuez le mélange jusqu'à ce qu'il ne reste plus de farine sèche, moins de 30 secondes."
+        "text": "Remuer vivement à la cuillère en bois jusqu'à ce qu'il n'y ait plus de farine sèche (moins de 30 secondes). La pâte doit être bien compacte et épaisse. Laisser tiédir 5 minutes."
       },
       {
         "@type": "HowToStep",
-        "text": "Les grumeaux n'ont pas d'importance, ils vont disparaître avec la pression à l'intérieur du réservoir."
+        "text": "Faire chauffer un bain d'huile de friture à 180°C dans une sauteuse ou une friteuse."
       },
       {
         "@type": "HowToStep",
-        "text": "La pâte doit avoir une consistance épaisse, jamais molle ni liquide."
+        "text": "Mettre la pâte dans une poche munie d'une grosse douille cannelée (étoilée)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Presser la poche au-dessus de l'huile chaude, couper des tronçons de 10 à 12 cm à l'aide d'un ciseau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire frire 3 à 4 minutes en les retournant à mi-cuisson, jusqu'à ce qu'ils soient bien dorés et croustillants."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Égoutter sur du papier absorbant, puis les rouler immédiatement dans le sucre en poudre. Déguster bien chaud !"
       }
     ],
-    "description": "Des churros plus raffinés : changer l'eau par le lait. On peut aussi ajouter du beurre ou des œufs.",
+    "description": "Règle de sécurité indispensable : utilisez toujours une douille étoilée / cannelée (ou un appareil à churros) et une poche bien solide. Les stries cannelées permettent à la vapeur de s'échapper et empêchent les churros d'éclater dans l'huile chaude ! | Variante plus gourmande : vous pouvez remplacer l'eau par du lait, ou faire fondre 30 g de beurre dans le liquide pour une texture plus moelleuse. | Température : 180°C (huile) | Appareil : Friteuse / Casserole",
     "image": [
       "images/page-059.jpg"
     ]
