@@ -6082,5 +6082,56 @@
     ],
     "isBasedOn": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx",
     "orgURL": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-130",
+    "name": "Pommes de terre à la graisse de canard",
+    "recipeCategory": "Plats salés",
+    "keywords": "pommes de terre, graisse de canard, four, accompagnement, noël",
+    "recipeYield": "4 personnes",
+    "prepTime": "15 min",
+    "cookTime": "1 h 20 min",
+    "recipeIngredient": [
+      "1 kg de pommes de terre",
+      "4 c. à soupe de graisse de canard",
+      "Sel",
+      "Persil"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Éplucher et couper les pommes de terre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Les faire cuire à l'eau bouillante pendant une dizaine de minutes (elles doivent être cuites mais pas trop)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre la graisse de canard dans un plat allant au four pendant quelques minutes au four."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Égoutter les pommes de terre puis secouer la passoire pour les arrondir."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Les ajouter dans le plat et les mélanger délicatement avec la graisse de canard fondue."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner pendant 1h20 à 200°C en les remuant toutes les 20 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "À la sortie du four, saler et parsemer de persil avant de servir."
+      }
+    ],
+    "description": "Astuce de la recette : secouer les pommes de terre précuites dans la passoire pour les arrondir avant de les enrober de graisse. | Température : 200°C | Appareil : Four",
+    "image": [
+      "images/ajout-pommes-de-terre-a-la-graisse-de-canard-mxrajnrt.jpg"
+    ]
   }
 ]
