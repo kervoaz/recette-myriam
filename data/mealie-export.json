@@ -3906,33 +3906,53 @@
     "name": "Pizza Tony",
     "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pizza, pâte à pizza, sauce tomate",
-    "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "recipeYield": "3 à 4 pizzas (pâtons de 350 à 400 g)",
+    "prepTime": "30 min",
+    "cookTime": "10 à 12 min",
     "recipeIngredient": [
-      "Pâte : 1 kg de farine type 55",
-      "Pâte : 1/8 de carré de levure de boulanger",
-      "Pâte : 20 g de sel",
-      "Pâte : 1/2 verre d'huile",
-      "Pâte : 1/2 litre d'eau tiède",
-      "Sauce : 1 grosse boîte de tomates concassées",
-      "Sauce : 50 g de sel",
-      "Sauce : 1 c. à c. de poivre",
-      "Sauce : 30 g d'ail (à mixer)",
-      "Sauce : 2 c. à s. rases d'herbes de Provence",
-      "Sauce : 3 morceaux de sucre"
+      "1 kg de farine type 55",
+      "1/2 carré de levure fraîche de boulanger (env. 20 g)",
+      "20 g de sel",
+      "1/2 verre d'huile",
+      "1/2 litre d'eau tiède",
+      "1 grosse boîte de tomates concassées (800 g)",
+      "50 g de sucre",
+      "5 g de sel (1 c. à café)",
+      "1 c. à café de poivre",
+      "30 g d'ail (à mixer)",
+      "2 c. à soupe rases d'herbes de Provence"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Pâte : faire des pâtons de 350 à 400 g."
+        "text": "Pâte : Délayer le demi-carré de levure dans un peu d'eau tiède."
       },
       {
         "@type": "HowToStep",
-        "text": "Sauce : il est préférable de tout mixer pour un mélange parfait."
+        "text": "Dans un grand récipient ou la cuve du robot, mélanger la farine et les 20 g de sel. Verser l'huile, le reste d'eau tiède et la levure délayée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Pétrir une dizaine de minutes jusqu'à obtenir une pâte souple, lisse et non collante."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir le saladier d'un linge propre et laisser lever environ 1h30 à 2h à température ambiante, jusqu'à ce que la pâte double de volume."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dégazer la pâte puis former des pâtons de 350 à 400 g. Les bouler et laisser détendre 15 à 20 minutes sous un linge."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Sauce : Dans le mixeur, mettre les tomates concassées (800 g), l'ail, le sel (5 g), le poivre, les herbes de Provence et le sucre (50 g). Mixer le tout pour obtenir un mélange bien lisse et parfait."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Garniture et cuisson : Préchauffer le four au maximum (240°C à 250°C). Étaler un pâton, napper de sauce tomate, ajouter la garniture de ton choix et enfourner pour 10 à 12 minutes jusqu'à ce que les bords soient bien dorés et croustillants."
       }
     ],
-    "description": "",
+    "description": "Avec 1 kg de farine, on obtient 3 à 4 belles pizzas généreuses (pâtons de 350 à 400 g). | La sauce se mixe entièrement crue : c'est simple, rapide et savoureux. | Température : 240°C - 250°C | Appareil : Four",
     "image": [
       "images/page-077.jpg"
     ]

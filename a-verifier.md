@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **36 complètes** (prêtes à l'emploi)
+- 🟢 **37 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **22 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **21 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -44,13 +44,6 @@ Sur **129 recettes** extraites :
 - Aucune quantité ni étape de préparation sur la page.
 - « Persyl » écrit pour persil.
 - **Action** : dicter ou rédiger les étapes de préparation.
-
-### [ ] Pizza Tony (p.077) — *Pâtes, Brioches & Pains*
-- Titre écrit « Recette pizza Tony ».
-- Aucune étape pour la pâte (pétrissage, levée), ni pour la garniture et la cuisson (temps, température).
-- « 1/8 carré de levure » : fraction lue 1/8 (pourrait être 1/2).
-- Mention rouge « Faire des p...es de 350.400 g » : mot lu « pâtons » ou « pâtes » (lecture incertaine), 350 à 400 g.
-- « 50 g de sel » pour la sauce : quantité très élevée mais bien écrite ainsi, à vérifier (5 g ?).
 
 ### [ ] Sablés à la presse, biscuits chocolat (p.082) — *Biscuits & Goûters*
 - Titre écrit « Sablé presse biscuits chocolat » (« presse » mal formé).
