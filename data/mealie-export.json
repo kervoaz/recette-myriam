@@ -3028,8 +3028,8 @@
     "recipeCategory": "Biscuits & Goûters",
     "keywords": "cookies, chocolat, miel, biscuits",
     "recipeYield": "",
-    "prepTime": "",
-    "cookTime": "",
+    "prepTime": "15 min",
+    "cookTime": "10-12 min",
     "recipeIngredient": [
       "100 g de chocolat",
       "60 g de sucre",
@@ -3047,14 +3047,26 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Ajoutez le sucre, le sel et le miel puis l'œuf."
+        "text": "Ajouter le sucre, une pincée de sel et le miel, puis le jaune d'œuf."
       },
       {
         "@type": "HowToStep",
-        "text": "Tamisez la farine."
+        "text": "Tamiser la farine avec la levure et les incorporer au mélange."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le chocolat concassé en pépites et mélanger sans trop travailler la pâte."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Former des boules de pâte de la taille d'une noix, les disposer bien espacées sur une plaque recouverte de papier cuisson et les aplatir légèrement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 180°C pendant 10 à 12 minutes, jusqu'à ce que les bords soient dorés et le centre encore tendre. Laisser tiédir quelques minutes sur la plaque avant de manipuler."
       }
     ],
-    "description": "Voir aussi autre recette de cookies en page 102 (Cookies NY).",
+    "description": "Voir aussi autre recette de cookies en page 102 (Cookies NY). | Température : 180°C | Appareil : Four",
     "image": [
       "images/page-057.jpg"
     ]
