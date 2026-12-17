@@ -1,9 +1,9 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **129 recettes** extraites :
-- 🟢 **22 complètes** (prêtes à l'emploi)
+- 🟢 **23 complètes** (prêtes à l'emploi)
 - 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **35 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **34 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
@@ -11,13 +11,6 @@ Sur **129 recettes** extraites :
 
 ### [ ] Chichi (p.008) — *Biscuits & Goûters*
 - La suite (façonnage et friture des chichis) n'est pas écrite, ni sur cette page ni sur la suivante.
-
-### [ ] Nems (p.011) — *Plats salés*
-- Aucune quantité n'est indiquée pour les ingrédients (sauf 1 c. à s. de sucre).
-- Le persil et l'ail cités dans les étapes ne figurent pas dans la liste d'ingrédients.
-- La menthe et les galettes de riz sont listées mais leur utilisation (roulage des nems, cuisson finale ou friture) n'est pas décrite : la recette s'arrête après la préparation de la farce.
-- Les vermicelles ne sont pas réintégrés explicitement dans la farce.
-- Temps de repos des vermicelles lu « 5 min » (« 5 mn » abrégé).
 
 ### [ ] Coujdes (p.023) — *Biscuits & Goûters*
 - Titre lu « Coujdes » (lecture incertaine du nom, mot rare ou régional ; autres lectures possibles : « Coujoles », « Couïdes »).
