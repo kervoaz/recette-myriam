@@ -6444,23 +6444,28 @@
       "2 œufs",
       "40 g de beurre",
       "50 g de dattes",
-      "Poudre d'amandes (quantité à préciser)"
+      "100 g de poudre d'amandes",
+      "100 g de flocons d'avoine"
     ],
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Dans le bol du mixeur, mettre 2 œufs, 40 g de beurre et 50 g de dattes."
+        "text": "Dans le bol du mixeur, mettre 2 œufs, 40 g de beurre et 50 g de dattes, puis mixer l'ensemble."
       },
       {
         "@type": "HowToStep",
-        "text": "Mixer l'ensemble."
+        "text": "Dans un saladier, verser 100 g de poudre d'amandes, 100 g de flocons d'avoine et le mélange liquide mixé."
       },
       {
         "@type": "HowToStep",
-        "text": "Verser et réserver dans un saladier (avec la poudre)."
+        "text": "Bien mélanger le tout jusqu'à obtenir une pâte homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Sur une plaque recouverte de papier cuisson, former des galettes rondes à l'aide d'un grand emporte-pièce."
       }
     ],
-    "description": "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). | Appareil : Four",
+    "description": "D'après une vidéo d'Elisabeth Loncke (« Biscuits digestif sans farine »). Façonnage réalisé avec un grand emporte-pièce rond sur une plaque avec papier cuisson. | Appareil : Four",
     "image": [
       "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-1.jpg",
       "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-2.jpg",
@@ -6468,7 +6473,11 @@
       "images/ajout-biscuits-digestif-sans-farine-mxrezcn6-4.jpg",
       "images/ajout-biscuits-digestif-sans-farine-mxrezxyg-1.jpg",
       "images/ajout-biscuits-digestif-sans-farine-mxrezxyg-2.jpg",
-      "images/ajout-biscuits-digestif-sans-farine-mxrezxyg-3.jpg"
+      "images/ajout-biscuits-digestif-sans-farine-mxrezxyg-3.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-1.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-2.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-3.jpg",
+      "images/ajout-biscuits-digestif-sans-farine-mxrf0xma-4.jpg"
     ]
   }
 ]

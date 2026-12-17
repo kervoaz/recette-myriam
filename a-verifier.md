@@ -389,6 +389,4 @@ Sur **137 recettes** extraites :
 - Recette très proche de la liste d'ingrédients de la page 33 (sans le sucre glace ni la seconde dose de Nutella).
 
 ### [ ] Biscuits « Digestif » sans farine (importée depuis une vidéo) — *Biscuits & Goûters*
-- Quantité de poudre (d'amandes ?) et autres ingrédients éventuels
-- Façonnage des biscuits
-- Température et temps de cuisson
+- Température et temps de cuisson au four
