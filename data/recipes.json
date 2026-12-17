@@ -6546,5 +6546,55 @@
     "source_url": "https://www.marmiton.org/recettes/recette_cheese-naan_13041.aspx",
     "source_type": "web",
     "source_title": "Marmiton"
+  },
+  {
+    "id": "r-130",
+    "slug": "pommes-de-terre-a-la-graisse-de-canard",
+    "title": "Pommes de terre à la graisse de canard",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [
+      "pommes de terre",
+      "graisse de canard",
+      "four",
+      "accompagnement",
+      "noël"
+    ],
+    "appliance": "Four",
+    "servings": "4 personnes",
+    "prep_time": "15 min",
+    "cook_time": "1 h 20 min",
+    "rest_time": null,
+    "temperature": "200°C",
+    "ingredients": [
+      "1 kg de pommes de terre",
+      "4 c. à soupe de graisse de canard",
+      "Sel",
+      "Persil"
+    ],
+    "steps": [
+      "Éplucher et couper les pommes de terre.",
+      "Les faire cuire à l'eau bouillante pendant une dizaine de minutes (elles doivent être cuites mais pas trop).",
+      "Faire fondre la graisse de canard dans un plat allant au four pendant quelques minutes au four.",
+      "Égoutter les pommes de terre puis secouer la passoire pour les arrondir.",
+      "Les ajouter dans le plat et les mélanger délicatement avec la graisse de canard fondue.",
+      "Enfourner pendant 1h20 à 200°C en les remuant toutes les 20 minutes.",
+      "À la sortie du four, saler et parsemer de persil avant de servir."
+    ],
+    "notes": [
+      "Astuce de la recette : secouer les pommes de terre précuites dans la passoire pour les arrondir avant de les enrober de graisse."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 117,
+        "image": "images/ajout-pommes-de-terre-a-la-graisse-de-canard-mxrajnrt.jpg",
+        "original_file": "ajout-pommes-de-terre-a-la-graisse-de-canard-mxrajnrt.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Instagram @margaukitchen"
   }
 ]
