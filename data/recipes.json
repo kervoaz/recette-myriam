@@ -7017,5 +7017,61 @@
     ],
     "source_type": "video",
     "source_title": "Vidéo Instagram (Elisabeth Loncke)"
+  },
+  {
+    "id": "r-138",
+    "slug": "one-pot-pasta-cremeux-a-la-viande-hachee",
+    "title": "One pot pasta crémeux à la viande hachée",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [
+      "Thermomix",
+      "One pot pasta",
+      "Pâtes",
+      "Viande hachée",
+      "Express"
+    ],
+    "appliance": "Thermomix",
+    "servings": "4 personnes",
+    "prep_time": "5 min",
+    "cook_time": "20 min",
+    "rest_time": null,
+    "temperature": "120°C / 100°C / 90°C",
+    "ingredients": [
+      "20 g d’huile d’olive",
+      "300 g de viande hachée",
+      "350 g de pâtes",
+      "30 g de concentré de tomate",
+      "1 pot de sauce tomate Panzani",
+      "500 g d’eau",
+      "150 g de crème liquide entière",
+      "Sel, poivre",
+      "Paprika",
+      "Ail en poudre",
+      "Épices italiennes",
+      "Persil frais"
+    ],
+    "steps": [
+      "Mettre l’huile d’olive et la viande hachée dans le bol. Cuire 8 min à 120°C, sens inverse, vitesse cuillère.",
+      "Ajouter le concentré de tomate, les épices, la sauce tomate et l’eau.",
+      "Ajouter les pâtes et programmer le temps indiqué sur le paquet de pâtes à 100°C, sens inverse, vitesse cuillère.",
+      "Ajouter la crème liquide et mélanger 2 min à 90°C, sens inverse, vitesse cuillère.",
+      "Parsemer de persil frais et déguster aussitôt !"
+    ],
+    "notes": [
+      "Temps de cuisson des pâtes à ajuster selon l’indication sur le paquet."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 131,
+        "image": "images/ajout-one-pot-pasta-cremeux-a-la-viande-hachee-mxrpfxx7.jpg",
+        "original_file": "ajout-one-pot-pasta-cremeux-a-la-viande-hachee-mxrpfxx7.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Instagram @by_meryame"
   }
 ]
