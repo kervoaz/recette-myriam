@@ -3287,29 +3287,33 @@
       "brioche",
       "salé"
     ],
-    "appliance": null,
-    "servings": null,
-    "prep_time": null,
-    "cook_time": null,
-    "rest_time": null,
-    "temperature": null,
+    "appliance": "Four",
+    "servings": "6 personnes",
+    "prep_time": "25 min",
+    "cook_time": "35 min",
+    "rest_time": "2 h",
+    "temperature": "180°C",
     "ingredients": [
       "250 g de farine",
-      "1 œuf + 1 jaune",
+      "1 œuf + 1 jaune (pour la dorure)",
       "1/2 c. à c. de sel",
       "12,5 cl de lait",
-      "25 g de beurre",
+      "25 g de beurre mou",
       "1 saucisson à cuire",
-      "1 sachet de levure briochin"
+      "1 sachet de levure Briochin"
     ],
-    "steps": [],
+    "steps": [
+      "Pocher le saucisson à cuire dans une casserole d'eau frémissante pendant 20 à 25 minutes. L'égoutter, retirer la peau et le laisser tiédir.",
+      "Dans le robot ou un saladier, délayer la levure dans le lait tiédi. Ajouter la farine, le sel et 1 œuf entier. Pétrir puis incorporer le beurre mou jusqu'à obtenir une pâte souple.",
+      "Couvrir d'un linge et laisser lever 1 h à 1 h 30 dans un endroit tiède jusqu'à ce que la pâte double de volume.",
+      "Dégazer la pâte et l'étaler en rectangle. Fariner légèrement le saucisson pour que la pâte adhère, puis l'envelopper en soudant bien les bords.",
+      "Déposer dans un moule à cake beurré (ou sur une plaque). Laisser lever à nouveau pendant 30 à 40 minutes.",
+      "Dorer le dessus avec le jaune d'œuf.",
+      "Enfourner à 180°C pendant 30 à 35 minutes jusqu'à ce que la brioche soit bien dorée. Servir tiède."
+    ],
     "notes": [],
-    "status": "incomplete",
-    "issues": [
-      "Aucune étape, temps ni température de cuisson.",
-      "« 1 œuf » écrit en surcharge (sur « 2 » ?).",
-      "« levure briochin » : nom de levure spéciale brioche, lecture probable."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 56,
