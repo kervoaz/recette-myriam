@@ -6854,5 +6854,60 @@
       }
     ],
     "source_type": "photo"
+  },
+  {
+    "id": "r-136",
+    "slug": "mac-cheese-cremeux-au-thermomix",
+    "title": "Mac & Cheese crémeux au Thermomix",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [
+      "pâtes",
+      "fromage",
+      "mac and cheese",
+      "thermomix",
+      "rapide"
+    ],
+    "appliance": "Thermomix",
+    "servings": "4 personnes",
+    "prep_time": "5 min",
+    "cook_time": "20 min",
+    "rest_time": null,
+    "temperature": "100°C",
+    "ingredients": [
+      "500 g de pâtes au choix",
+      "500 g d'eau",
+      "100 g de lait",
+      "200 g de crème liquide (crème à fouetter)",
+      "1 filet de jus d'un demi-citron",
+      "Un peu d'ail en poudre",
+      "Un peu de beurre",
+      "Sel (selon le goût)",
+      "Cheddar râpé (selon le goût)",
+      "Gouda râpé (selon le goût)"
+    ],
+    "steps": [
+      "Mettre les pâtes, l'eau, le lait, la crème liquide, le jus d'un demi-citron, l'ail en poudre, le sel et le beurre dans le bol du Thermomix.",
+      "Cuire 10 min / 100 °C / Sens inverse / Vitesse cuillère.",
+      "Ajouter le cheddar et le gouda.",
+      "Prolonger la cuisson de 8 à 10 min / 100 °C / Sens inverse / Vitesse cuillère, jusqu'à ce que les pâtes soient cuites et le fromage bien crémeux.",
+      "Servir chaud et déguster !"
+    ],
+    "notes": [
+      "Recette issue du compte Instagram mixwithfatma.",
+      "Ajuster la quantité de fromage selon l'intensité et le crémeux souhaités."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 122,
+        "image": "images/ajout-mac-cheese-cremeux-au-thermomix-mxre8kdx.jpg",
+        "original_file": "ajout-mac-cheese-cremeux-au-thermomix-mxre8kdx.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Instagram (mixwithfatma)"
   }
 ]
