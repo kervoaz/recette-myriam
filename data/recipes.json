@@ -1904,10 +1904,8 @@
     "notes": [
       "Pâte à pizza moelleuse façon briochée grâce à l'œuf et au beurre."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Étapes de pétrissage, levée et cuisson reconstituées selon la méthode classique : à valider par Myriam."
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 31,
