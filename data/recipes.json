@@ -238,7 +238,7 @@
     "slug": "olives-vertes-avec-oignons",
     "title": "Olives vertes avec oignons",
     "title_inferred": false,
-    "category": "Autre",
+    "category": "Entrées, Quiches & Tartes salées",
     "tags": [
       "olives",
       "oignons",
@@ -252,19 +252,25 @@
     "rest_time": null,
     "temperature": null,
     "ingredients": [
-      "Huile d'olive",
+      "Olives vertes dénoyautées",
+      "Oignons émincés",
       "Ail haché",
-      "Curry, cumin",
-      "Épices de Provence",
+      "Huile d'olive",
+      "Curry",
+      "Cumin",
       "Herbes de Provence"
     ],
-    "steps": [],
+    "steps": [
+      "Émincer finement les oignons et hacher l'ail.",
+      "Dans un bocal ou un bol, mélanger les olives vertes dénoyautées avec les oignons émincés et l'ail haché.",
+      "Arroser généreusement d'huile d'olive, puis ajouter le curry, le cumin et les herbes de Provence.",
+      "Bien mélanger le tout et laisser mariner au frais avant de servir pour l'apéritif."
+    ],
     "notes": [],
-    "status": "incomplete",
+    "status": "a_verifier",
     "issues": [
-      "Seule la liste d'ingrédients est écrite : aucune étape.",
-      "Les oignons du titre ne figurent pas dans la liste ; les olives non plus.",
-      "Aucune quantité."
+      "Préciser éventuellement les quantités (nombre d'olives, d'oignons, cuillères d'huile/épices)",
+      "Temps de repos conseillé au frais avant de déguster ?"
     ],
     "source_pages": [
       {
