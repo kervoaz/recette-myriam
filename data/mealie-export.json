@@ -6925,5 +6925,65 @@
       "images/ajout-sables-escargots-mxsmkzjk.jpg",
       "images/ajout-sables-escargots-mxsmm9l2.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-146",
+    "name": "Sablés classiques à la vanille (pour emporte-pièce)",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "sablés, biscuits, vanille, emporte-pièce, goûter",
+    "recipeYield": "13 à 15 sablés (environ 7-8 cm)",
+    "prepTime": "20 min",
+    "cookTime": "11-12 min",
+    "recipeIngredient": [
+      "227 g de beurre doux, ramolli",
+      "200 g de sucre en poudre",
+      "1 gros œuf",
+      "2 c. à café d'extrait de vanille",
+      "1/4 c. à café de levure chimique",
+      "1 c. à soupe (8 g) de fécule de maïs (Maïzena)",
+      "1/2 c. à café de sel",
+      "350 g de farine de blé"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Battre le beurre ramolli et le sucre pendant 1 minute, juste le temps qu'ils soient bien amalgamés (sans trop insister)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter l'œuf, l'extrait de vanille, la levure chimique, la fécule de maïs et le sel. Mélanger jusqu'à incorporation complète."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter progressivement la farine à petite vitesse jusqu'à ce que la pâte se rassemble et commence à former une boule au centre (ce n'est pas grave si elle colle un peu aux parois). Si le mélange devient trop lourd, terminer de pétrir à la main."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Envelopper la boule de pâte dans du film alimentaire et la placer au congélateur pendant au moins 1 heure."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser décongeler la pâte pendant 1 à 2 heures à température ambiante avant de l'étaler."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler la pâte sur environ 1 cm d'épaisseur. Découper les formes à l'emporte-pièce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer les biscuits découpés au congélateur pendant 10 à 15 minutes avant d'enfourner (cela garantit qu'ils gardent des contours parfaits)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 177°C (ou 180°C) pendant 11 à 12 minutes."
+      }
+    ],
+    "description": "Ne pas trop battre le beurre et le sucre ensemble pour éviter que les biscuits ne s'étalent à la cuisson. | Bien racler le fond du bol pour incorporer les éventuels amas de farine. | Découper un maximum de formes dès le premier étalage pour ne pas trop travailler les chutes de pâte. | Astuce cuisson : à 7 minutes de cuisson, jeter un œil aux biscuits. S'ils ont un peu perdu leur forme, sortir la plaque, redresser délicatement les bords avec une spatule plate ou une règle, puis remettre au four. | Après refroidissement, il est possible d'égaliser les bords avec une râpe fine (microplane) pour un contour parfait. | Température : 177°C | Appareil : Robot pâtissier ou Batteur électrique",
+    "image": [
+      "images/ajout-sables-classiques-a-la-vanille-pour-emporte-piece-mxsnglit-1.jpg",
+      "images/ajout-sables-classiques-a-la-vanille-pour-emporte-piece-mxsnglit-2.jpg"
+    ]
   }
 ]
