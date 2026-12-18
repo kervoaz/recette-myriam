@@ -6874,5 +6874,35 @@
       "images/ajout-les-zezettes-de-sete-mxrvpbqv-2.jpg",
       "images/ajout-les-zezettes-de-sete-mxrvpbqv-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-145",
+    "name": "Sablés escargots",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "sablés, biscuit, chocolat, goûter",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
+    "recipeIngredient": [
+      "2 œufs",
+      "100 g de sucre",
+      "1 sachet de sucre vanillé",
+      "¾ de verre d'huile",
+      "3 à 4 verres de farine",
+      "1 sachet de levure chimique",
+      "1 bonne cuillère à soupe de cacao non sucré"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger les œufs avec le sucre et le sucre vanillé."
+      }
+    ],
+    "description": "Recette partagée par le compte justeunkiff_ sur Instagram.",
+    "image": [
+      "images/ajout-sables-escargots-mxsmkzjk.jpg"
+    ]
   }
 ]
