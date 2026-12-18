@@ -1,17 +1,13 @@
 # Recettes à vérifier ou compléter avec Myriam
 
 Sur **145 recettes** extraites :
-- 🟢 **74 complètes** (prêtes à l'emploi)
+- 🟢 **75 complètes** (prêtes à l'emploi)
 - 🟠 **70 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **1 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Sablés escargots (ajoutée depuis une photo) — *Biscuits & Goûters*
-- Suite des étapes de préparation (la capture s'arrête à la première étape)
-- Temps et température de cuisson
 
 ---
 

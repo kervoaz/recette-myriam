@@ -6884,7 +6884,7 @@
     "keywords": "sablés, biscuit, chocolat, goûter",
     "recipeYield": "",
     "prepTime": "",
-    "cookTime": "",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "2 œufs",
       "100 g de sucre",
@@ -6898,11 +6898,32 @@
       {
         "@type": "HowToStep",
         "text": "Mélanger les œufs avec le sucre et le sucre vanillé."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter l'huile en alternant avec la farine, puis incorporer la levure chimique."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Diviser la pâte en deux. Dans l'une des deux moitiés, ajouter le cacao et bien mélanger."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler les deux pâtes en rectangles, les superposer et rouler en boudin pour former les escargots."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Découper les sablés en tranches."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner 15 minutes à 180°C."
       }
     ],
-    "description": "Recette partagée par le compte justeunkiff_ sur Instagram.",
+    "description": "Recette partagée par le compte justeunkiff_ sur Instagram. | Température : 180°C | Appareil : Four",
     "image": [
-      "images/ajout-sables-escargots-mxsmkzjk.jpg"
+      "images/ajout-sables-escargots-mxsmkzjk.jpg",
+      "images/ajout-sables-escargots-mxsmm9l2.jpg"
     ]
   }
 ]
