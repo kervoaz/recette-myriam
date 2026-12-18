@@ -7518,12 +7518,12 @@
       "chocolat",
       "goûter"
     ],
-    "appliance": null,
+    "appliance": "Four",
     "servings": null,
     "prep_time": null,
-    "cook_time": null,
+    "cook_time": "15 min",
     "rest_time": null,
-    "temperature": null,
+    "temperature": "180°C",
     "ingredients": [
       "2 œufs",
       "100 g de sucre",
@@ -7534,21 +7534,29 @@
       "1 bonne cuillère à soupe de cacao non sucré"
     ],
     "steps": [
-      "Mélanger les œufs avec le sucre et le sucre vanillé."
+      "Mélanger les œufs avec le sucre et le sucre vanillé.",
+      "Ajouter l'huile en alternant avec la farine, puis incorporer la levure chimique.",
+      "Diviser la pâte en deux. Dans l'une des deux moitiés, ajouter le cacao et bien mélanger.",
+      "Étaler les deux pâtes en rectangles, les superposer et rouler en boudin pour former les escargots.",
+      "Découper les sablés en tranches.",
+      "Enfourner 15 minutes à 180°C."
     ],
     "notes": [
       "Recette partagée par le compte justeunkiff_ sur Instagram."
     ],
-    "status": "incomplete",
-    "issues": [
-      "Suite des étapes de préparation (la capture s'arrête à la première étape)",
-      "Temps et température de cuisson"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 143,
         "image": "images/ajout-sables-escargots-mxsmkzjk.jpg",
         "original_file": "ajout-sables-escargots-mxsmkzjk.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 144,
+        "image": "images/ajout-sables-escargots-mxsmm9l2.jpg",
+        "original_file": "ajout-sables-escargots-mxsmm9l2.jpg",
         "kind": "imported"
       }
     ],
