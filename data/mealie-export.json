@@ -6985,5 +6985,63 @@
       "images/ajout-sables-classiques-a-la-vanille-pour-emporte-piece-mxsnglit-1.jpg",
       "images/ajout-sables-classiques-a-la-vanille-pour-emporte-piece-mxsnglit-2.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-147",
+    "name": "Sablés diamants au Thermomix",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "sablés, diamants, thermomix, biscuits, goûter",
+    "recipeYield": "Environ 30 sablés",
+    "prepTime": "15 min",
+    "cookTime": "15 à 18 min",
+    "recipeIngredient": [
+      "100 g de sucre blanc",
+      "80 g de beurre demi-sel",
+      "150 g de beurre doux",
+      "300 g de farine",
+      "Sucre cristal (ou éclats de sucre) pour l'enrobage"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mettre les 100 g de sucre blanc dans le bol du Thermomix et pulvériser 10 sec / vitesse 10 pour le transformer en sucre glace (ou le laisser tel quel selon la texture souhaitée)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les 80 g de beurre demi-sel et les 150 g de beurre doux coupés en morceaux. Mélanger 30 sec / vitesse 3,5 pour obtenir une crème onctueuse."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les 300 g de farine et mélanger 20 à 25 sec / vitesse 4, juste assez pour amalgamer la pâte sans trop la travailler."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Sortir la pâte du bol et façonner 2 boudins réguliers d'environ 3 à 4 cm de diamètre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Rouler chaque boudin dans les éclats de sucre (ou sucre cristal) tout autour pour créer le tour diamant."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Envelopper dans du film alimentaire et réserver au réfrigérateur pendant au moins 1 h pour que la pâte durcisse bien."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 170°C. Découper les boudins en rondelles d'environ 1 cm d'épaisseur à l'aide d'un couteau bien tranchant."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Disposer les sablés sur une plaque tapissée de papier cuisson et enfourner 15 à 18 minutes (ils doivent rester bien blonds)."
+      }
+    ],
+    "description": "Astuce Thermomix : mixer le sucre blanc en sucre glace au début donne une texture encore plus fondante. | Le mélange beurre demi-sel et beurre doux apporte exactement la petite touche de sel idéale sans avoir besoin d'en rajouter. | Température : 170°C | Appareil : Thermomix",
+    "image": [
+      "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-1.jpg",
+      "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-2.jpg",
+      "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-3.jpg"
+    ]
   }
 ]
