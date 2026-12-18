@@ -7626,5 +7626,72 @@
       }
     ],
     "source_type": "photo"
+  },
+  {
+    "id": "r-147",
+    "slug": "sables-diamants-au-thermomix",
+    "title": "Sablés diamants au Thermomix",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "sablés",
+      "diamants",
+      "thermomix",
+      "biscuits",
+      "goûter"
+    ],
+    "appliance": "Thermomix",
+    "servings": "Environ 30 sablés",
+    "prep_time": "15 min",
+    "cook_time": "15 à 18 min",
+    "rest_time": "1 h",
+    "temperature": "170°C",
+    "ingredients": [
+      "100 g de sucre blanc",
+      "80 g de beurre demi-sel",
+      "150 g de beurre doux",
+      "300 g de farine",
+      "Sucre cristal (ou éclats de sucre) pour l'enrobage"
+    ],
+    "steps": [
+      "Mettre les 100 g de sucre blanc dans le bol du Thermomix et pulvériser 10 sec / vitesse 10 pour le transformer en sucre glace (ou le laisser tel quel selon la texture souhaitée).",
+      "Ajouter les 80 g de beurre demi-sel et les 150 g de beurre doux coupés en morceaux. Mélanger 30 sec / vitesse 3,5 pour obtenir une crème onctueuse.",
+      "Ajouter les 300 g de farine et mélanger 20 à 25 sec / vitesse 4, juste assez pour amalgamer la pâte sans trop la travailler.",
+      "Sortir la pâte du bol et façonner 2 boudins réguliers d'environ 3 à 4 cm de diamètre.",
+      "Rouler chaque boudin dans les éclats de sucre (ou sucre cristal) tout autour pour créer le tour diamant.",
+      "Envelopper dans du film alimentaire et réserver au réfrigérateur pendant au moins 1 h pour que la pâte durcisse bien.",
+      "Préchauffer le four à 170°C. Découper les boudins en rondelles d'environ 1 cm d'épaisseur à l'aide d'un couteau bien tranchant.",
+      "Disposer les sablés sur une plaque tapissée de papier cuisson et enfourner 15 à 18 minutes (ils doivent rester bien blonds)."
+    ],
+    "notes": [
+      "Astuce Thermomix : mixer le sucre blanc en sucre glace au début donne une texture encore plus fondante.",
+      "Le mélange beurre demi-sel et beurre doux apporte exactement la petite touche de sel idéale sans avoir besoin d'en rajouter."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Temps et température de cuisson à confirmer (classiquement 15 à 18 min à 170°C)."
+    ],
+    "source_pages": [
+      {
+        "page": 146,
+        "image": "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-1.jpg",
+        "original_file": "ajout-sables-diamants-au-thermomix-mxt4j3j6-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 146,
+        "image": "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-2.jpg",
+        "original_file": "ajout-sables-diamants-au-thermomix-mxt4j3j6-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 146,
+        "image": "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-3.jpg",
+        "original_file": "ajout-sables-diamants-au-thermomix-mxt4j3j6-3.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Message partagé"
   }
 ]
