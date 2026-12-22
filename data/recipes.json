@@ -7693,5 +7693,63 @@
     ],
     "source_type": "photo",
     "source_title": "Message partagé"
+  },
+  {
+    "id": "r-148",
+    "slug": "pieds-et-paquets",
+    "title": "Pieds et paquets",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [
+      "provençal",
+      "traditionnel",
+      "mijoté"
+    ],
+    "appliance": "Casserole / Poêle",
+    "servings": null,
+    "prep_time": null,
+    "cook_time": "8 h",
+    "rest_time": null,
+    "temperature": "Feu doux",
+    "ingredients": [
+      "Pieds",
+      "Paquets",
+      "Oignons",
+      "Petit salé",
+      "Coulis (tomate)",
+      "Vin blanc",
+      "Couenne",
+      "Muscade",
+      "Fenouil en branche",
+      "Ail",
+      "Persil",
+      "Sel",
+      "Poivre"
+    ],
+    "steps": [
+      "Faire revenir les oignons et le petit salé.",
+      "Ajouter le coulis et le vin blanc, puis faire flamber.",
+      "Ajouter la couenne, puis les paquets, et faire cuire pendant 1 heure.",
+      "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil.",
+      "Faire cuire à petit feu pendant 7 heures."
+    ],
+    "notes": [
+      "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates."
+    ],
+    "status": "a_verifier",
+    "issues": [
+      "Préciser les quantités des ingrédients (nombre de paquets et de pieds, quantité de coulis, vin blanc, etc.)",
+      "Confirmer s'il s'agit bien de « petit salé » au début"
+    ],
+    "source_pages": [
+      {
+        "page": 147,
+        "image": "images/ajout-pieds-et-paquets-mxzas6sq.jpg",
+        "original_file": "ajout-pieds-et-paquets-mxzas6sq.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo",
+    "source_title": "Note manuscrite"
   }
 ]
