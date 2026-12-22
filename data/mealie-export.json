@@ -7043,5 +7043,57 @@
       "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-2.jpg",
       "images/ajout-sables-diamants-au-thermomix-mxt4j3j6-3.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-148",
+    "name": "Pieds et paquets",
+    "recipeCategory": "Plats salés",
+    "keywords": "provençal, traditionnel, mijoté",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "8 h",
+    "recipeIngredient": [
+      "Pieds",
+      "Paquets",
+      "Oignons",
+      "Petit salé",
+      "Coulis (tomate)",
+      "Vin blanc",
+      "Couenne",
+      "Muscade",
+      "Fenouil en branche",
+      "Ail",
+      "Persil",
+      "Sel",
+      "Poivre"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire revenir les oignons et le petit salé."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le coulis et le vin blanc, puis faire flamber."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter la couenne, puis les paquets, et faire cuire pendant 1 heure."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire cuire à petit feu pendant 7 heures."
+      }
+    ],
+    "description": "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates. | Température : Feu doux | Appareil : Casserole / Poêle",
+    "image": [
+      "images/ajout-pieds-et-paquets-mxzas6sq.jpg"
+    ]
   }
 ]

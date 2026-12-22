@@ -1,8 +1,8 @@
 # Recettes à vérifier ou compléter avec Myriam
 
-Sur **147 recettes** extraites :
+Sur **148 recettes** extraites :
 - 🟢 **76 complètes** (prêtes à l'emploi)
-- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
@@ -390,3 +390,7 @@ Sur **147 recettes** extraites :
 
 ### [ ] Sablés diamants au Thermomix (ajoutée depuis une photo) — *Biscuits & Goûters*
 - Temps et température de cuisson à confirmer (classiquement 15 à 18 min à 170°C).
+
+### [ ] Pieds et paquets (ajoutée depuis une photo) — *Plats salés*
+- Préciser les quantités des ingrédients (nombre de paquets et de pieds, quantité de coulis, vin blanc, etc.)
+- Confirmer s'il s'agit bien de « petit salé » au début
