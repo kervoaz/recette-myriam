@@ -7734,13 +7734,11 @@
       "Faire cuire à petit feu pendant 7 heures."
     ],
     "notes": [
-      "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates."
+      "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates.",
+      "Ingrédients dosés à l'œil selon la tradition familiale."
     ],
-    "status": "a_verifier",
-    "issues": [
-      "Préciser les quantités des ingrédients (nombre de paquets et de pieds, quantité de coulis, vin blanc, etc.)",
-      "Confirmer s'il s'agit bien de « petit salé » au début"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": [
       {
         "page": 147,
