@@ -7571,5 +7571,59 @@
     ],
     "description": "Format : idéal pour remplir 2 tubes de stick à lèvres (ou 2 petits pots de 5 à 10 ml). | Texture : la cire d'abeille permet au stick de ne pas fondre dans la poche ou le sac. | Conservation : 6 mois à température ambiante, à l'abri de la chaleur directe. | Parfum gourmand : le beurre de cacao non raffiné et le miel donnent un parfum naturel de chocolat miellé sans aucun arôme artificiel. | Température : Feu doux | Appareil : Bain-marie",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-158",
+    "name": "Baume fondant corps au cacao et miel",
+    "recipeCategory": "Cosmétiques",
+    "keywords": "baume, corps, cacao, miel, maison",
+    "recipeYield": "1 pot de 100 ml",
+    "prepTime": "15 min",
+    "cookTime": "5 min",
+    "recipeIngredient": [
+      "50 g de beurre de cacao",
+      "30 g d'huile végétale d'amande douce (ou jojoba)",
+      "15 g de beurre de karité (ou huile de coco)",
+      "1 c. à café rase de miel liquide (environ 5 g)",
+      "4 gouttes de vitamine E"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Désinfecter le matériel, les ustensiles et un pot en verre propre de 100 ml avec un peu d'alcool à 70°."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Au bain-marie doux, faire fondre le beurre de cacao coupé en morceaux avec le beurre de karité et l'huile végétale."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Retirer du feu dès que tout est bien fondu et laisser tiédir environ 5 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le miel liquide et la vitamine E."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Fouetter vivement au petit fouet pendant le refroidissement pour bien émulsionner le miel dans les beurres."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser dans le pot en verre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer au réfrigérateur pendant 1 heure (sans couvercle) pour que la texture fige vite et reste bien lisse, sans petits grains."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Fermer le pot une fois le baume bien pris."
+      }
+    ],
+    "description": "Utilisation : baume ultra-nourrissant pour le corps, les mains gercées, les coudes et les talons. Il fond délicatement au contact de la peau. | Conservation : environ 6 mois à l'abri de la chaleur et de la lumière. | Température : Feu doux | Appareil : Bain-marie",
+    "image": []
   }
 ]
