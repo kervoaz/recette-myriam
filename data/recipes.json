@@ -8151,5 +8151,51 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-157",
+    "slug": "baume-fondant-au-beurre-de-cacao-et-miel",
+    "title": "Baume fondant au beurre de cacao et miel",
+    "title_inferred": false,
+    "category": "Cosmétiques",
+    "tags": [
+      "Cosmétiques",
+      "Soin corps",
+      "Beurre de cacao",
+      "Miel",
+      "Baume",
+      "Fait maison"
+    ],
+    "appliance": "Bain-marie",
+    "servings": "1 pot de 100 ml",
+    "prep_time": "15 min",
+    "cook_time": "5 min",
+    "rest_time": "1 h (au frais)",
+    "temperature": null,
+    "ingredients": [
+      "50 g de beurre de cacao",
+      "30 g d'huile végétale d'amande douce (ou jojoba)",
+      "15 g de beurre de karité (ou huile de coco)",
+      "1 c. à café rase de miel liquide (environ 5 g)",
+      "4 gouttes de vitamine E (antioxydant naturel pour les huiles)"
+    ],
+    "steps": [
+      "Désinfecter le matériel, les ustensiles et un pot en verre propre de 100 ml à l'alcool à 70°.",
+      "Dans un bol résistant à la chaleur, faire fondre doucement au bain-marie le beurre de cacao coupé en morceaux, le beurre de karité et l'huile d'amande douce, sans surchauffer.",
+      "Dès que l'ensemble est fondu, retirer le bol du bain-marie et laisser tiédir 5 minutes.",
+      "Ajouter le miel liquide et la vitamine E.",
+      "Fouetter vivement au petit fouet à main pendant le refroidissement pour que le miel s'incorpore de manière bien homogène aux huiles.",
+      "Verser le baume dans le pot en verre.",
+      "Placer le pot au réfrigérateur pendant 1 heure sans le couvercle pour une prise rapide et bien lisse (cela évite que le beurre de cacao ne cristallise en petits grains).",
+      "Fermer le pot une fois le baume bien figé."
+    ],
+    "notes": [
+      "Idéal pour nourrir le corps, les zones très sèches (coudes, talons) et les lèvres.",
+      "Conservation : 6 mois à température ambiante, à l'abri de la chaleur et de l'humidité. Prélever avec les doigts propres et secs.",
+      "Astuce texture chantilly : quand le mélange est semi-solide au frais, le fouetter au batteur électrique pendant 2 à 3 minutes pour une texture mousseuse et aérienne."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
