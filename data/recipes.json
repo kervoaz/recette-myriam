@@ -8013,5 +8013,55 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-154",
+    "slug": "savon-100-coco-ultra-moussant-a-la-lessive-de-soude",
+    "title": "Savon 100 % coco ultra-moussant (à la lessive de soude)",
+    "title_inferred": false,
+    "category": "Cosmétiques",
+    "tags": [
+      "Savon",
+      "Coco",
+      "Lessive de soude",
+      "Cosmétiques",
+      "Fait maison"
+    ],
+    "appliance": "Mixeur plongeant",
+    "servings": "5 à 6 savons (environ 700 g)",
+    "prep_time": "20 min",
+    "cook_time": "0 min",
+    "rest_time": "4 semaines (cure)",
+    "temperature": "non précisée",
+    "ingredients": [
+      "## Huile (100 % coco)",
+      "500 g d'huile de coco (ou graisse de coco / coprah)",
+      "## Solution alcaline (surgras 20 %)",
+      "238 g de lessive de soude liquide prête à l'emploi (à 30 % ou 30,5 %)"
+    ],
+    "steps": [
+      "S'équiper impérativement de gants de ménage, de lunettes de protection et de vêtements longs.",
+      "Peser précisément au gramme près 500 g d'huile de coco dans un grand récipient résistant (en inox ou plastique adapté, jamais d'aluminium).",
+      "Faire fondre doucement l'huile de coco à feu très doux ou au bain-marie. Laisser tiédir autour de 35-40°C (légèrement tiède au toucher).",
+      "Peser avec une grande précision les 238 g de lessive de soude liquide à 30 % dans un récipient dédié.",
+      "Verser délicatement la lessive de soude dans l'huile de coco fondue et tiédie.",
+      "Plonger le mixeur plongeant bien au fond. Mixer par brèves impulsions de 5 à 10 secondes tout en mélangeant manuellement. Attention : la trace arrive très vite avec 100 % coco !",
+      "Dès que le mélange blanchit et prend la consistance d'une pâte à crêpes fluide (trace très fine), arrêter aussitôt de mixer.",
+      "Couler sans attendre la pâte dans des moules individuels en silicone (ou un moule à cake chemisé).",
+      "Surveiller le durcissement : démouler (et couper si grand moule) rapidement, souvent au bout de 4 à 8 heures, dès que le savon a refroidi et durci. N'attends pas le lendemain, il deviendrait cassant !",
+      "Poser les savons espacés sur du papier sulfurisé ou une clayette, à l'abri de l'humidité et de la lumière. Laisser sécher pendant 4 semaines (la cure) avant la première utilisation."
+    ],
+    "notes": [
+      "Surgras indispensable : à 100 % coco, un surgras élevé (ici 20 %) est obligatoire pour obtenir un savon doux pour la peau et non décapant.",
+      "Lessive de soude : bouteille liquide du commerce prête à l'emploi (30 % ou 30,5 %). Peser très précisément au gramme près.",
+      "Trace très rapide : la saponification de la coco pure démarre très vite. Ne pas sur-mixer, verser en moule dès que la pâte commence à épaissir.",
+      "Démoulage et découpe précoces : ce savon durcit extrêmement vite ! Démouler et découper au bout de 4 à 8 heures maximum, sinon il deviendra trop dur et cassant à la coupe.",
+      "Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [],
+    "source_type": "web",
+    "source_title": "Recette artisanale"
   }
 ]
