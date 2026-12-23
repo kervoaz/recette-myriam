@@ -1,7 +1,7 @@
 # Recettes à vérifier ou compléter avec Myriam
 
-Sur **153 recettes** extraites :
-- 🟢 **82 complètes** (prêtes à l'emploi)
+Sur **154 recettes** extraites :
+- 🟢 **83 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
 - 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
