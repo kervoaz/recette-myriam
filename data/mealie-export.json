@@ -7437,5 +7437,46 @@
     ],
     "description": "Surgras indispensable : à 100 % coco, un surgras élevé (ici 20 %) est obligatoire pour obtenir un savon doux pour la peau et non décapant. | Lessive de soude : bouteille liquide du commerce prête à l'emploi (30 % ou 30,5 %). Peser très précisément au gramme près. | Trace très rapide : la saponification de la coco pure démarre très vite. Ne pas sur-mixer, verser en moule dès que la pâte commence à épaissir. | Parfum : l'« huile essentielle de coco » n'existe pas dans la nature (la noix de coco ne se distille pas en huile essentielle). On utilise une fragrance cosmétique naturelle spéciale savonnerie (dosée ici à 3 %, soit 15 g pour 500 g d'huile). | Démoulage et découpe précoces : ce savon durcit extrêmement vite ! Démouler et découper au bout de 4 à 8 heures maximum, sinon il deviendra trop dur et cassant à la coupe. | Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation. | Température : non précisée | Appareil : Mixeur plongeant",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-155",
+    "name": "Chouchous au Thermomix",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "chouchous, cacahuètes, thermomix, fête foraine, goûter, caramel",
+    "recipeYield": "1 bocal (environ 300 g)",
+    "prepTime": "5 min",
+    "cookTime": "20 min",
+    "recipeIngredient": [
+      "200 g de cacahuètes crues non salées (avec la peau, ou amandes)",
+      "100 g de sucre en poudre (ou cassonade)",
+      "1 sachet de sucre vanillé (ou une pincée de cannelle)",
+      "15 g d'eau (1 cuillère à soupe)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du Thermomix, mettre les cacahuètes, le sucre, le sucre vanillé et l'eau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Programmer 20 min / Varoma / sens inverse / vitesse 1, sans le gobelet doseur et en posant le panier cuisson sur le couvercle pour éviter les projections."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "À la sonnerie, verser immédiatement les chouchous sur une plaque recouverte de papier sulfurisé."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Séparer rapidement les cacahuètes à l'aide de deux fourchettes avant que le caramel ne fige."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir complètement pour qu'ils deviennent bien croquants."
+      }
+    ],
+    "description": "Fonctionne aussi parfaitement avec des amandes ou des noisettes entières non salées. | Pendant la cuisson, le sucre va d'abord sabler (blanchir) avant de caraméliser, c'est tout à fait normal ! | Appareil : Thermomix",
+    "image": []
   }
 ]
