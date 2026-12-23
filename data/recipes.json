@@ -2759,7 +2759,7 @@
   {
     "id": "r-58",
     "slug": "roses-des-sables",
-    "title": "Roses des sables",
+    "title": "Roses des sables au chocolat au lait",
     "title_inferred": false,
     "category": "Biscuits & Goûters",
     "tags": [
@@ -7828,5 +7828,44 @@
       }
     ],
     "source_type": "photo"
+  },
+  {
+    "id": "r-150",
+    "slug": "roses-des-sables-au-chocolat-blanc",
+    "title": "Roses des sables au chocolat blanc",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "chocolat blanc",
+      "huile de coco",
+      "pétales de maïs",
+      "sans cuisson",
+      "goûter",
+      "biscuits"
+    ],
+    "appliance": "Sans cuisson",
+    "servings": null,
+    "prep_time": "15 min",
+    "cook_time": null,
+    "rest_time": "1 à 2 h",
+    "temperature": null,
+    "ingredients": [
+      "200 g de chocolat blanc à pâtisser",
+      "30 à 40 g d'huile de coco",
+      "100 g de pétales de maïs (corn flakes)"
+    ],
+    "steps": [
+      "Casser le chocolat blanc en morceaux et le faire fondre très doucement avec l'huile de coco au bain-marie ou au micro-ondes à faible puissance en remuant régulièrement.",
+      "Verser les pétales de maïs dans un saladier.",
+      "Verser le chocolat fondu par-dessus et mélanger délicatement à la spatule pour bien enrober les pétales sans les écraser.",
+      "Former des petits tas sur une feuille de papier cuisson ou dans des petites caissettes en papier.",
+      "Placer au réfrigérateur pendant 1 à 2 heures pour faire figer."
+    ],
+    "notes": [
+      "L'huile de coco permet de faire fondre le chocolat blanc tout en douceur et apporte une texture fondante."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
