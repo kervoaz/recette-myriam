@@ -7749,5 +7749,80 @@
     ],
     "source_type": "photo",
     "source_title": "Note manuscrite"
+  },
+  {
+    "id": "r-149",
+    "slug": "panettone-au-chocolat",
+    "title": "Panettone au chocolat",
+    "title_inferred": false,
+    "category": "Pâtes, Brioches & Pains",
+    "tags": [
+      "panettone",
+      "chocolat",
+      "brioche",
+      "fêtes",
+      "italien"
+    ],
+    "appliance": "Four (robot pâtissier)",
+    "servings": "1 grand panettone (18 cm)",
+    "prep_time": "35 min",
+    "cook_time": "40 à 45 min",
+    "rest_time": "5 h",
+    "temperature": "175°C",
+    "ingredients": [
+      "500 g de farine de gruau T45 (ou moitié T45, moitié T55)",
+      "100 g de sucre en poudre",
+      "15 g de levure de boulanger fraîche (ou 1 sachet de 7 g de levure sèche active)",
+      "1 c. à café de sel fin",
+      "120 ml de lait tiède",
+      "2 œufs entiers + 2 jaunes d'œufs (à température ambiante)",
+      "140 g de beurre doux très mou coupé en dés (+ 1 noisette pour la cuisson)",
+      "180 g de pépites de chocolat noir (60-70 % de cacao, placées 30 min au congélateur)",
+      "Zestes finement râpés d'1 orange non traitée",
+      "1 c. à soupe de miel liquide",
+      "1 c. à café d'extrait de vanille"
+    ],
+    "steps": [
+      "Activer la levure et pétrir : délayer la levure dans le lait tiède avec une pincée de sucre et laisser reposer 10 minutes. Dans le bol du robot muni du crochet, verser la farine, le reste du sucre, le sel, les œufs, les jaunes, le miel, la vanille, les zestes d'orange et le mélange lait-levure. Pétrir à vitesse lente pendant 5 minutes jusqu'à former une boule.",
+      "Incorporer le beurre : ajouter le beurre mou en plusieurs fois tout en pétrissant à vitesse moyenne pendant 10 à 12 minutes. La pâte doit devenir très lisse, brillante, élastique et se décoller des parois du bol.",
+      "Première pousse : former une boule avec la pâte, la déposer dans un grand saladier légèrement huilé, couvrir d'un film alimentaire et laisser lever dans un endroit tiède pendant 1h30 à 2h (elle doit doubler voire tripler de volume).",
+      "Ajouter les pépites : dégazer délicatement la pâte sur un plan de travail légèrement fariné. Étaler grossièrement avec les mains, répartir les pépites de chocolat bien froides, puis replier la pâte sur elle-même plusieurs fois pour bien les incorporer sans déchirer le réseau de gluten.",
+      "Deuxième pousse : bouler la pâte bien serrée en ramenant les bords vers le dessous. Déposer dans un moule haut en papier spécial panettone de 18 cm. Laisser pousser à nouveau 1h15 à 1h30, jusqu'à ce que la pâte arrive à 1 cm du bord.",
+      "Cuisson : préchauffer le four à 175 °C. Inciser délicatement le sommet en croix à l'aide d'une lame très fine et déposer une noisette de beurre au centre. Enfourner en bas du four pour 40 à 45 minutes (couvrir d'une feuille d'aluminium à mi-cuisson si le dessus dore trop vite).",
+      "Refroidissement tête en bas : à la sortie du four, transpercer la base du moule de part en part avec deux longues brochettes (ou aiguilles à tricoter). Retourner immédiatement le panettone tête en bas en posant les brochettes sur le rebord d'une grande marmite et laisser refroidir complètement pendant 2 heures afin que la mie garde toute sa hauteur."
+    ],
+    "notes": [
+      "Placer les pépites de chocolat 30 minutes au congélateur avant de les incorporer pour éviter qu'elles ne fondent dans la pâte.",
+      "Pour le refroidissement tête en bas : transpercer le bas du moule avec deux longues brochettes en bois ou aiguilles à tricoter, et poser en équilibre sur une grande marmite pendant 2 heures pour garder une mie bien haute et aérée."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 148,
+        "image": "images/ajout-panettone-au-chocolat-my01dhh5-1.jpg",
+        "original_file": "ajout-panettone-au-chocolat-my01dhh5-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 148,
+        "image": "images/ajout-panettone-au-chocolat-my01dhh5-2.jpg",
+        "original_file": "ajout-panettone-au-chocolat-my01dhh5-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 148,
+        "image": "images/ajout-panettone-au-chocolat-my01dhh5-3.jpg",
+        "original_file": "ajout-panettone-au-chocolat-my01dhh5-3.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 148,
+        "image": "images/ajout-panettone-au-chocolat-my01dhh5-4.jpg",
+        "original_file": "ajout-panettone-au-chocolat-my01dhh5-4.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_type": "photo"
   }
 ]
