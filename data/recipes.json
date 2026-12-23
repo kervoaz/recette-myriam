@@ -8109,5 +8109,47 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-156",
+    "slug": "creme-visage-a-l-aloe-vera-et-karite",
+    "title": "Crème visage à l'aloe vera et karité",
+    "title_inferred": false,
+    "category": "Autre",
+    "tags": [
+      "Cosmétique",
+      "Soin visage",
+      "Fait maison",
+      "Naturel"
+    ],
+    "appliance": "Bain-marie",
+    "servings": "1 pot d'environ 60 g",
+    "prep_time": "15 min",
+    "cook_time": "5 min",
+    "rest_time": "Refroidissement",
+    "temperature": null,
+    "ingredients": [
+      "15 g de beurre de karité",
+      "20 g d'huile végétale (jojoba, argan ou amande douce)",
+      "4 g de cire d'abeille (en pépites)",
+      "20 g de gel d'aloe vera pur (à température ambiante)",
+      "1/2 cuillère à café d'huile de germe de blé (antioxydant naturel)",
+      "4 à 5 gouttes d'huile essentielle douce (Lavande vraie ou Bois de Hô)"
+    ],
+    "steps": [
+      "Désinfecter soigneusement le plan de travail, les ustensiles (bol, petit fouet) et le pot en verre.",
+      "Faire fondre au bain-marie à feu doux la cire d'abeille, le beurre de karité et l'huile végétale. Retirer du feu dès que tout est fondu et laisser tiédir.",
+      "Ajouter le gel d'aloe vera petit à petit en fouettant vivement pour créer l'émulsion, jusqu'à obtenir une belle texture crémeuse.",
+      "Une fois la crème refroidie, incorporer l'huile de germe de blé et les gouttes d'huile essentielle, puis mélanger une dernière fois.",
+      "Transvaser dans le pot hermétique propre."
+    ],
+    "notes": [
+      "Conservation : au réfrigérateur, à utiliser dans les 3 à 4 semaines.",
+      "L'huile de germe de blé remplace la vitamine E pour aider à préserver les huiles du rancissement.",
+      "Précautions : toujours faire un test de tolérance dans le pli du coude 24 h avant la première application."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
