@@ -7157,5 +7157,49 @@
       "images/ajout-panettone-au-chocolat-my01dhh5-3.jpg",
       "images/ajout-panettone-au-chocolat-my01dhh5-4.jpg"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-150",
+    "name": "Roses des sables au chocolat blanc et huile de coco",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "chocolat blanc, coco, goûter, sans cuisson",
+    "recipeYield": "",
+    "prepTime": "15 min",
+    "cookTime": "5 min",
+    "recipeIngredient": [
+      "200 g de chocolat blanc à pâtisser",
+      "30 à 40 g d'huile de coco",
+      "100 g de pétales de maïs (corn flakes)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Casser le chocolat blanc en morceaux et ajouter l'huile de coco."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre très doucement au bain-marie ou au micro-ondes à faible puissance en remuant régulièrement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser les pétales de maïs dans un saladier, puis ajouter le chocolat blanc fondu par-dessus."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mélanger très délicatement à la spatule pour bien enrober les pétales sans les briser."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Former des petits tas sur une plaque recouverte de papier cuisson (ou dans de petites caissettes)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mettre au réfrigérateur pendant 1 à 2 heures pour que les roses des sables durcissent bien."
+      }
+    ],
+    "description": "L'huile de coco apporte une texture fondante et permet au chocolat blanc de fondre en douceur sans grainer. | Appareil : Sans cuisson",
+    "image": []
   }
 ]
