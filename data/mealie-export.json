@@ -7254,5 +7254,58 @@
     ],
     "description": "L'astuce du plat chemisé de papier sulfurisé permet d'obtenir une épaisseur bien régulière et un démoulage facile en soulevant les bords. | Découper impérativement le nougat pendant qu'il est encore tiède : une fois refroidi, il durcit et devient cassant. | Conserver dans une boîte hermétique à l'abri de l'humidité. | Température : 160°C (Four) / Varoma (Thermomix) | Appareil : Thermomix",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-152",
+    "name": "Nougat blanc traditionnel de Provence (100 % miel)",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "nougat, provence, miel, thermomix, friandise, noël",
+    "recipeYield": "1 moule carré (environ 600 g)",
+    "prepTime": "15 min",
+    "cookTime": "1 h 15 min",
+    "recipeIngredient": [
+      "1 blanc d'œuf (environ 30 g)",
+      "400 g de miel crémeux (idéalement de lavande ou toutes fleurs de Provence)",
+      "200 g de fruits secs au choix (amandes entières, noisettes, pistaches)",
+      "Feuilles d'azyme (pain azyme)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 140°C. Étaler les fruits secs sur une plaque et les enfourner 15 minutes pour les torréfier doucement sans les brûler. Laisser refroidir."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans le bol du Thermomix bien propre et sec, insérer le fouet. Ajouter le blanc d'œuf et fouetter 10 secondes à vitesse 3."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les 400 g de miel crémeux."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuire 60 minutes à 100°C, vitesse 2, en retirant impérativement le bouchon doseur pour permettre à l'humidité du miel de s'évaporer complètement."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "À la fin de la cuisson, retirer le fouet. Ajouter les fruits secs torréfiés et mélanger délicatement à la spatule pour bien les enrober."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Déposer une feuille d'azyme au fond d'un moule carré d'environ 18 × 18 cm. Verser la préparation encore chaude, bien étaler et recouvrir d'une seconde feuille d'azyme en tassant fermement à plat."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir à température ambiante, puis placer au réfrigérateur toute une nuit (12 heures) pour qu'il prenne sa tenue."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Découper en carrés ou en barres avec un grand couteau à lame fine légèrement huilée. Conserver dans une boîte hermétique au frais."
+      }
+    ],
+    "description": "Recette provençale authentique 100 % miel, sans glucose ni sucre ajouté. | Le nougat 100 % miel est naturellement plus tendre, fondant et très parfumé. | Il est indispensable de cuire sans le gobelet doseur pour que l'eau du miel s'évapore bien. | Les feuilles d'azyme dessus et dessous sont indispensables pour une manipulation et une découpe faciles sans coller. | Température : 100°C (Thermomix) / 140°C (Four) | Appareil : Thermomix",
+    "image": []
   }
 ]
