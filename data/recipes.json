@@ -8198,5 +8198,49 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-158",
+    "slug": "baume-fondant-corps-au-cacao-et-miel",
+    "title": "Baume fondant corps au cacao et miel",
+    "title_inferred": false,
+    "category": "Cosmétiques",
+    "tags": [
+      "baume",
+      "corps",
+      "cacao",
+      "miel",
+      "maison"
+    ],
+    "appliance": "Bain-marie",
+    "servings": "1 pot de 100 ml",
+    "prep_time": "15 min",
+    "cook_time": "5 min",
+    "rest_time": "1 h",
+    "temperature": "Feu doux",
+    "ingredients": [
+      "50 g de beurre de cacao",
+      "30 g d'huile végétale d'amande douce (ou jojoba)",
+      "15 g de beurre de karité (ou huile de coco)",
+      "1 c. à café rase de miel liquide (environ 5 g)",
+      "4 gouttes de vitamine E"
+    ],
+    "steps": [
+      "Désinfecter le matériel, les ustensiles et un pot en verre propre de 100 ml avec un peu d'alcool à 70°.",
+      "Au bain-marie doux, faire fondre le beurre de cacao coupé en morceaux avec le beurre de karité et l'huile végétale.",
+      "Retirer du feu dès que tout est bien fondu et laisser tiédir environ 5 minutes.",
+      "Ajouter le miel liquide et la vitamine E.",
+      "Fouetter vivement au petit fouet pendant le refroidissement pour bien émulsionner le miel dans les beurres.",
+      "Verser dans le pot en verre.",
+      "Placer au réfrigérateur pendant 1 heure (sans couvercle) pour que la texture fige vite et reste bien lisse, sans petits grains.",
+      "Fermer le pot une fois le baume bien pris."
+    ],
+    "notes": [
+      "Utilisation : baume ultra-nourrissant pour le corps, les mains gercées, les coudes et les talons. Il fond délicatement au contact de la peau.",
+      "Conservation : environ 6 mois à l'abri de la chaleur et de la lumière."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
