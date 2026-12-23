@@ -8,15 +8,15 @@
   "font_scale": "normal",
   "heading_style": "serif",
   "colors": {
-    "bg": "#FAF6F0",
+    "bg": "#121212",
     "surface": "#FFFFFF",
     "surface_soft": "#F3ECE2",
     "ink": "#2A211B",
     "ink_muted": "#6E6055",
     "border": "#E5DACB",
-    "accent": "#B8533A",
+    "accent": "#FFFFFF",
     "accent_soft": "#F8E8E3"
   },
-  "custom_css": "",
+  "custom_css": ":root {\n  --color-bg: #121212 !important;\n  --color-surface: #1E1E1E !important;\n  --color-surface-soft: #282828 !important;\n  --color-border: #383838 !important;\n  --color-ink: #FFFFFF !important;\n  --color-ink-muted: #B8B8B8 !important;\n  --bg: #121212 !important;\n  --surface: #1E1E1E !important;\n  --surface-soft: #282828 !important;\n  --border: #383838 !important;\n  --ink: #FFFFFF !important;\n  --ink-muted: #B8B8B8 !important;\n}\n\nbody, html {\n  background-color: #121212 !important;\n  color: #FFFFFF !important;\n}\n\nh1, h2, h3, h4, h5, h6, p, span, li, dt, dd, label, strong {\n  color: #FFFFFF !important;\n}\n\ndiv[class*=\"card\"], article, header, section, [class*=\"modal\"], [class*=\"panel\"] {\n  background-color: #1E1E1E !important;\n  border-color: #383838 !important;\n}\n\ninput, textarea, select {\n  background-color: #242424 !important;\n  color: #FFFFFF !important;\n  border-color: #444444 !important;\n}",
   "assistant_name": "Assistant du Carnet"
 }
