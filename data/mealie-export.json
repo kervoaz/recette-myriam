@@ -7062,6 +7062,7 @@
       "Coulis (tomate)",
       "Vin blanc",
       "Couenne",
+      "Eau (pour mouiller à hauteur)",
       "Muscade",
       "Fenouil en branche",
       "Ail",
@@ -7084,14 +7085,14 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil."
+        "text": "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil. Mouiller à hauteur avec de l'eau."
       },
       {
         "@type": "HowToStep",
-        "text": "Faire cuire à petit feu pendant 7 heures."
+        "text": "Faire cuire à petit feu pendant 7 heures (rajouter un peu d'eau en cours de route si la sauce réduit trop)."
       }
     ],
-    "description": "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates. | Ingrédients dosés à l'œil selon la tradition familiale. | Température : Feu doux | Appareil : Casserole / Poêle",
+    "description": "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates. | Ingrédients dosés à l'œil selon la tradition familiale. | Surveiller le niveau de sauce pendant la cuisson et rajouter un peu d'eau tiède si nécessaire. | Température : Feu doux | Appareil : Casserole / Poêle",
     "image": [
       "images/ajout-pieds-et-paquets-mxzas6sq.jpg"
     ]
