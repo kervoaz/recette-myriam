@@ -7960,5 +7960,58 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-153",
+    "slug": "savon-douceur-au-miel-a-la-lessive-de-soude",
+    "title": "Savon douceur au miel (à la lessive de soude)",
+    "title_inferred": false,
+    "category": "Autre",
+    "tags": [
+      "Cosmétiques",
+      "Savon",
+      "Miel",
+      "Saponification à froid",
+      "Lessive de soude",
+      "Fait maison"
+    ],
+    "appliance": "Mixeur plongeant",
+    "servings": "5 à 6 savons (500 g d'huiles)",
+    "prep_time": "30 min",
+    "cook_time": "0 min",
+    "rest_time": "4 semaines (cure)",
+    "temperature": null,
+    "ingredients": [
+      "## Huiles et beurres",
+      "300 g d'huile d'olive",
+      "125 g d'huile de coco",
+      "75 g de beurre de karité",
+      "## Solution alcaline",
+      "219 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
+      "## Ajout à la trace",
+      "1 c. à soupe rase de miel (environ 15 g)"
+    ],
+    "steps": [
+      "S'équiper impérativement de gants, de lunettes de protection et de vêtements longs.",
+      "Peser précisément au gramme près les huiles et beurres dans un grand récipient (en inox ou plastique résistant, jamais d'aluminium).",
+      "Faire fondre doucement le beurre de karité et l'huile de coco à feu très doux ou au bain-marie. Ajouter l'huile d'olive et laisser tiédir l'ensemble autour de 35-40°C (tiède au toucher).",
+      "Prélever 1 cuillère à soupe de ce mélange d'huiles tièdes dans une tasse, y ajouter le miel et bien délayer pour le fluidifier. Réserver.",
+      "Peser avec précision les 219 g de lessive de soude liquide.",
+      "Verser délicatement la lessive de soude dans les huiles tièdes.",
+      "Plonger le mixeur plongeant au fond. Mixer par petites impulsions de 15 à 20 secondes en alternant avec des tours manuels jusqu'à obtenir une trace légère (consistance d'une crème anglaise fluide).",
+      "Verser le miel délayé et donner quelques coups de mixeur ou de fouet manuel pour bien l'incorporer de manière homogène.",
+      "Couler sans attendre la pâte à savon dans des moules individuels en silicone.",
+      "Ne pas couvrir les moules (le miel fait naturellement chauffer la pâte) et placer dans un endroit frais pendant 24 à 48 heures.",
+      "Démouler délicatement les savons et les poser sur une clayette ou du papier sulfurisé dans un endroit sec et aéré. Laissez sécher pendant 4 semaines minimum (la cure) avant de les utiliser."
+    ],
+    "notes": [
+      "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi (ne pas confondre avec les perles de soude pure).",
+      "Sécurité indispensable : gants, lunettes de protection et manches longues.",
+      "Le sucre du miel fait monter la température : ne pas couvrir le moule, laisser prendre dans un endroit frais.",
+      "Cure de séchage : respecter impérativement 4 semaines de repos avant la première utilisation pour un savon doux et bien durci."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
