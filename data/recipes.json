@@ -8242,5 +8242,108 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-159",
+    "slug": "savon-cremeux-au-lait-de-coco-a-la-lessive-de-soude",
+    "title": "Savon crémeux au lait de coco (à la lessive de soude)",
+    "title_inferred": false,
+    "category": "Cosmétiques",
+    "tags": [
+      "savon",
+      "saponification à froid",
+      "lait de coco",
+      "lessive de soude",
+      "cosmétique maison"
+    ],
+    "appliance": "Mixeur plongeant",
+    "servings": "5 à 6 savons (environ 700 g)",
+    "prep_time": "30 min",
+    "cook_time": "0 min",
+    "rest_time": "4 semaines",
+    "temperature": null,
+    "ingredients": [
+      "## Huiles et beurres",
+      "250 g d'huile d'olive",
+      "150 g d'huile de coco",
+      "100 g de beurre de karité",
+      "## Solution alcaline",
+      "222 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
+      "## Ajout à la trace",
+      "30 g de lait ou crème de coco bien riche (très froid)"
+    ],
+    "steps": [
+      "S'équiper impérativement de gants, lunettes de protection et vêtements longs.",
+      "Peser précisément au gramme près les huiles et beurres dans un grand récipient (en inox ou plastique résistant, jamais d'aluminium).",
+      "Faire fondre doucement le beurre de karité et l'huile de coco à feu très doux ou au bain-marie. Ajouter l'huile d'olive et laisser tiédir le tout autour de 35°C (tiède au toucher).",
+      "Peser avec précision les 222 g de lessive de soude liquide dans un récipient dédié.",
+      "Verser délicatement la lessive de soude dans les huiles tièdes.",
+      "Plonger le mixeur plongeant au fond. Mixer par petites impulsions de 15 à 20 secondes en alternant avec des tours manuels jusqu'à obtenir une trace très légère (consistance d'une pâte à crêpes fluide).",
+      "Ajouter les 30 g de lait de coco bien froid et donner quelques tours de mixeur ou de fouet manuel pour bien homogénéiser la pâte.",
+      "Couler sans attendre la pâte dans des moules individuels en silicone.",
+      "Laisser durcir 24 à 48 heures dans une pièce tempérée sans couvrir.",
+      "Démouler délicatement les savons et les poser sur une clayette ou du papier sulfurisé dans un endroit sec et aéré. Laisser sécher pendant 4 semaines minimum (la cure) avant la première utilisation."
+    ],
+    "notes": [
+      "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi.",
+      "Sécurité obligatoire : gants, lunettes de protection et manches longues.",
+      "Le lait de coco doit être bien froid pour éviter la surchauffe à la trace.",
+      "Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
+  },
+  {
+    "id": "r-160",
+    "slug": "savon-precieux-au-lait-d-anesse-a-la-lessive-de-soude",
+    "title": "Savon précieux au lait d'ânesse (à la lessive de soude)",
+    "title_inferred": false,
+    "category": "Cosmétiques",
+    "tags": [
+      "savon",
+      "saponification à froid",
+      "lait d'ânesse",
+      "lessive de soude",
+      "cosmétique maison",
+      "peaux sensibles"
+    ],
+    "appliance": "Mixeur plongeant",
+    "servings": "5 à 6 savons (environ 700 g)",
+    "prep_time": "30 min",
+    "cook_time": "0 min",
+    "rest_time": "4 semaines",
+    "temperature": null,
+    "ingredients": [
+      "## Huiles et beurres",
+      "250 g d'huile d'olive",
+      "125 g d'huile de coco",
+      "125 g de beurre de karité",
+      "## Solution alcaline",
+      "218 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
+      "## Ajout à la trace",
+      "25 g de lait d'ânesse liquide très froid (ou 10 g en poudre délayés dans 1 c. à soupe d'huile tiède)"
+    ],
+    "steps": [
+      "S'équiper impérativement de gants, lunettes de protection et vêtements longs.",
+      "Peser précisément au gramme près les huiles et beurres dans un grand récipient (en inox ou plastique résistant, jamais d'aluminium).",
+      "Faire fondre doucement le beurre de karité et l'huile de coco à feu très doux ou au bain-marie. Ajouter l'huile d'olive et laisser tiédir autour de 30-35°C (à peine tiède).",
+      "Peser avec précision les 218 g de lessive de soude liquide dans un récipient dédié.",
+      "Verser délicatement la lessive de soude dans les huiles.",
+      "Plonger le mixeur plongeant au fond. Mixer par petites impulsions de 15 à 20 secondes en alternant avec des tours manuels jusqu'à obtenir une trace très légère.",
+      "Ajouter les 25 g de lait d'ânesse très froid (ou en poudre délayé) et mélanger délicatement au fouet ou quelques secondes au mixeur pour bien incorporer.",
+      "Couler rapidement dans des moules individuels en silicone.",
+      "Ne pas couvrir le moule (les sucres du lait font chauffer naturellement la pâte) et placer dans un endroit frais pendant 24 à 48 heures.",
+      "Démouler délicatement et laisser sécher les savons sur une clayette dans un endroit sec et aéré pendant 4 semaines minimum (la cure) avant utilisation."
+    ],
+    "notes": [
+      "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi.",
+      "Sécurité obligatoire : gants, lunettes de protection et manches longues.",
+      "Travailler à basse température (huiles à 30-35°C max) et lait très froid pour préserver les bienfaits du lait d'ânesse. Ne pas couvrir le moule.",
+      "Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
