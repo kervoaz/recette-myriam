@@ -7521,5 +7521,59 @@
     ],
     "description": "Conservation : au réfrigérateur, à utiliser dans les 3 à 4 semaines. | L'huile de germe de blé remplace la vitamine E pour aider à préserver les huiles du rancissement. | Précautions : toujours faire un test de tolérance dans le pli du coude 24 h avant la première application. | Appareil : Bain-marie",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-157",
+    "name": "Baume fondant au beurre de cacao et miel",
+    "recipeCategory": "Cosmétiques",
+    "keywords": "Cosmétiques, Soin corps, Beurre de cacao, Miel, Baume, Fait maison",
+    "recipeYield": "1 pot de 100 ml",
+    "prepTime": "15 min",
+    "cookTime": "5 min",
+    "recipeIngredient": [
+      "50 g de beurre de cacao",
+      "30 g d'huile végétale d'amande douce (ou jojoba)",
+      "15 g de beurre de karité (ou huile de coco)",
+      "1 c. à café rase de miel liquide (environ 5 g)",
+      "4 gouttes de vitamine E (antioxydant naturel pour les huiles)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Désinfecter le matériel, les ustensiles et un pot en verre propre de 100 ml à l'alcool à 70°."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dans un bol résistant à la chaleur, faire fondre doucement au bain-marie le beurre de cacao coupé en morceaux, le beurre de karité et l'huile d'amande douce, sans surchauffer."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dès que l'ensemble est fondu, retirer le bol du bain-marie et laisser tiédir 5 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le miel liquide et la vitamine E."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Fouetter vivement au petit fouet à main pendant le refroidissement pour que le miel s'incorpore de manière bien homogène aux huiles."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser le baume dans le pot en verre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer le pot au réfrigérateur pendant 1 heure sans le couvercle pour une prise rapide et bien lisse (cela évite que le beurre de cacao ne cristallise en petits grains)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Fermer le pot une fois le baume bien figé."
+      }
+    ],
+    "description": "Idéal pour nourrir le corps, les zones très sèches (coudes, talons) et les lèvres. | Conservation : 6 mois à température ambiante, à l'abri de la chaleur et de l'humidité. Prélever avec les doigts propres et secs. | Astuce texture chantilly : quand le mélange est semi-solide au frais, le fouetter au batteur électrique pendant 2 à 3 minutes pour une texture mousseuse et aérienne. | Appareil : Bain-marie",
+    "image": []
   }
 ]
