@@ -7641,7 +7641,8 @@
       "150 g d'huile de coco",
       "100 g de beurre de karité",
       "222 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
-      "30 g de lait ou crème de coco bien riche (très froid)"
+      "30 g de lait ou crème de coco bien riche (très froid)",
+      "10 à 12 g d'huiles essentielles au choix (facultatif : ex. lavande vraie, orange douce, petit grain bigarade)"
     ],
     "recipeInstructions": [
       {
@@ -7670,7 +7671,7 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Ajouter les 30 g de lait de coco bien froid et donner quelques tours de mixeur ou de fouet manuel pour bien homogénéiser la pâte."
+        "text": "Ajouter les 30 g de lait de coco bien froid (et les 10 à 12 g d'huiles essentielles si souhaité) et donner quelques tours de mixeur ou de fouet manuel pour bien homogénéiser la pâte."
       },
       {
         "@type": "HowToStep",
@@ -7685,7 +7686,7 @@
         "text": "Démouler délicatement les savons et les poser sur une clayette ou du papier sulfurisé dans un endroit sec et aéré. Laisser sécher pendant 4 semaines minimum (la cure) avant la première utilisation."
       }
     ],
-    "description": "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi. | Sécurité obligatoire : gants, lunettes de protection et manches longues. | Le lait de coco doit être bien froid pour éviter la surchauffe à la trace. | Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation. | Appareil : Mixeur plongeant",
+    "description": "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi. | Sécurité obligatoire : gants, lunettes de protection et manches longues. | Le lait de coco doit être bien froid pour éviter la surchauffe à la trace. | Parfum facultatif : sans parfum, le savon sent naturellement le propre et le crémeux. Si tu souhaites le parfumer, compte 10 à 12 g d'huiles essentielles (2 à 2,5 % du poids des huiles). | Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation. | Appareil : Mixeur plongeant",
     "image": []
   },
   {
@@ -7703,7 +7704,8 @@
       "125 g d'huile de coco",
       "125 g de beurre de karité",
       "218 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
-      "25 g de lait d'ânesse liquide très froid (ou 10 g en poudre délayés dans 1 c. à soupe d'huile tiède)"
+      "25 g de lait d'ânesse liquide très froid (ou 10 g en poudre délayés dans 1 c. à soupe d'huile tiède)",
+      "10 g d'huile essentielle de lavande vraie ou petit grain bigarade (facultatif)"
     ],
     "recipeInstructions": [
       {
@@ -7732,7 +7734,7 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Ajouter les 25 g de lait d'ânesse très froid (ou en poudre délayé) et mélanger délicatement au fouet ou quelques secondes au mixeur pour bien incorporer."
+        "text": "Ajouter les 25 g de lait d'ânesse très froid (ou en poudre délayé) et éventuellement les 10 g d'huiles essentielles, puis mélanger délicatement au fouet ou quelques secondes au mixeur pour bien incorporer."
       },
       {
         "@type": "HowToStep",
@@ -7747,7 +7749,7 @@
         "text": "Démouler délicatement et laisser sécher les savons sur une clayette dans un endroit sec et aéré pendant 4 semaines minimum (la cure) avant utilisation."
       }
     ],
-    "description": "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi. | Sécurité obligatoire : gants, lunettes de protection et manches longues. | Travailler à basse température (huiles à 30-35°C max) et lait très froid pour préserver les bienfaits du lait d'ânesse. Ne pas couvrir le moule. | Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation. | Appareil : Mixeur plongeant",
+    "description": "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi. | Sécurité obligatoire : gants, lunettes de protection et manches longues. | Travailler à basse température (huiles à 30-35°C max) et lait très froid pour préserver les bienfaits du lait d'ânesse. Ne pas couvrir le moule. | Parfum facultatif : pour les peaux très sensibles, réactives, atopiques, les enfants ou les femmes enceintes, il est vivement conseillé de le laisser 100 % nature (sans huiles essentielles). Sans parfum, il a une délicate odeur propre et lactée. Si tu souhaites le parfumer, 10 g de lavande vraie ou de petit grain bigarade sont très bien tolérés. | Cure de séchage : 4 semaines minimum dans un endroit sec et aéré avant utilisation. | Appareil : Mixeur plongeant",
     "image": []
   }
 ]
