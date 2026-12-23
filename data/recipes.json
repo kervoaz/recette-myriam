@@ -7866,5 +7866,53 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-151",
+    "slug": "nougat-noir-au-thermomix",
+    "title": "Nougat noir au Thermomix",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "nougat",
+      "nougat noir",
+      "miel",
+      "amandes",
+      "thermomix",
+      "noël",
+      "provence"
+    ],
+    "appliance": "Thermomix",
+    "servings": "6 à 8 personnes",
+    "prep_time": "15 min",
+    "cook_time": "30 min",
+    "rest_time": null,
+    "temperature": "160°C (Four) / Varoma (Thermomix)",
+    "ingredients": [
+      "250 g d'amandes entières (non mondées)",
+      "250 g de miel (de lavande ou toutes fleurs)",
+      "50 g de sucre en poudre",
+      "2 feuilles de pain azyme"
+    ],
+    "steps": [
+      "Préchauffer le four à 160°C. Répartir les amandes sur une plaque et les enfourner pendant 15 minutes en remuant à mi-cuisson pour les torréfier. Laisser tiédir.",
+      "Dans le bol du Thermomix, mettre le miel et le sucre.",
+      "Cuire 25 minutes à température Varoma (ou 120°C), vitesse 2, sans le gobelet doseur (poser le panier de cuisson sur le couvercle pour éviter les projections). Le miel doit mousser et bien caraméliser.",
+      "Ajouter les amandes torréfiées dans le bol et mélanger 5 minutes à 100°C, sens inverse, vitesse 1, pour bien les enrober de caramel chaud.",
+      "Chemiser un plat (carré ou rectangulaire) avec une feuille de papier sulfurisé en laissant dépasser les bords, puis déposer la première feuille azyme au fond.",
+      "Verser immédiatement le nougat bien chaud par-dessus et étaler rapidement.",
+      "Déposer la seconde feuille azyme sur le dessus et tasser fermement (avec le fond plat d'un verre ou d'un petit bocal) pour bien égaliser.",
+      "Démouler et couper en morceaux au couteau pendant que le nougat est encore tiède."
+    ],
+    "notes": [
+      "L'astuce du plat chemisé de papier sulfurisé permet d'obtenir une épaisseur bien régulière et un démoulage facile en soulevant les bords.",
+      "Découper impérativement le nougat pendant qu'il est encore tiède : une fois refroidi, il durcit et devient cassant.",
+      "Conserver dans une boîte hermétique à l'abri de l'humidité."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [],
+    "source_type": "web",
+    "source_title": "Thermomix"
   }
 ]
