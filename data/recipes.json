@@ -7719,6 +7719,7 @@
       "Coulis (tomate)",
       "Vin blanc",
       "Couenne",
+      "Eau (pour mouiller à hauteur)",
       "Muscade",
       "Fenouil en branche",
       "Ail",
@@ -7730,12 +7731,13 @@
       "Faire revenir les oignons et le petit salé.",
       "Ajouter le coulis et le vin blanc, puis faire flamber.",
       "Ajouter la couenne, puis les paquets, et faire cuire pendant 1 heure.",
-      "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil.",
-      "Faire cuire à petit feu pendant 7 heures."
+      "Ajouter les pieds, la muscade, le sel, le poivre, le fenouil en branche, l'ail et le persil. Mouiller à hauteur avec de l'eau.",
+      "Faire cuire à petit feu pendant 7 heures (rajouter un peu d'eau en cours de route si la sauce réduit trop)."
     ],
     "notes": [
       "Cuisson très lente : 1 h d'abord pour les paquets, puis 7 h à petit feu après ajout des pieds et aromates.",
-      "Ingrédients dosés à l'œil selon la tradition familiale."
+      "Ingrédients dosés à l'œil selon la tradition familiale.",
+      "Surveiller le niveau de sauce pendant la cuisson et rajouter un peu d'eau tiède si nécessaire."
     ],
     "status": "complete",
     "issues": [],
