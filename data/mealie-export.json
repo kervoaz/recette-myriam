@@ -7307,5 +7307,71 @@
     ],
     "description": "Recette provençale authentique 100 % miel, sans glucose ni sucre ajouté. | Le nougat 100 % miel est naturellement plus tendre, fondant et très parfumé. | Il est indispensable de cuire sans le gobelet doseur pour que l'eau du miel s'évapore bien. | Les feuilles d'azyme dessus et dessous sont indispensables pour une manipulation et une découpe faciles sans coller. | Température : 100°C (Thermomix) / 140°C (Four) | Appareil : Thermomix",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-153",
+    "name": "Savon douceur au miel (à la lessive de soude)",
+    "recipeCategory": "Autre",
+    "keywords": "Cosmétiques, Savon, Miel, Saponification à froid, Lessive de soude, Fait maison",
+    "recipeYield": "5 à 6 savons (500 g d'huiles)",
+    "prepTime": "30 min",
+    "cookTime": "0 min",
+    "recipeIngredient": [
+      "300 g d'huile d'olive",
+      "125 g d'huile de coco",
+      "75 g de beurre de karité",
+      "219 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
+      "1 c. à soupe rase de miel (environ 15 g)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "S'équiper impérativement de gants, de lunettes de protection et de vêtements longs."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Peser précisément au gramme près les huiles et beurres dans un grand récipient (en inox ou plastique résistant, jamais d'aluminium)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre doucement le beurre de karité et l'huile de coco à feu très doux ou au bain-marie. Ajouter l'huile d'olive et laisser tiédir l'ensemble autour de 35-40°C (tiède au toucher)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Prélever 1 cuillère à soupe de ce mélange d'huiles tièdes dans une tasse, y ajouter le miel et bien délayer pour le fluidifier. Réserver."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Peser avec précision les 219 g de lessive de soude liquide."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser délicatement la lessive de soude dans les huiles tièdes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Plonger le mixeur plongeant au fond. Mixer par petites impulsions de 15 à 20 secondes en alternant avec des tours manuels jusqu'à obtenir une trace légère (consistance d'une crème anglaise fluide)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser le miel délayé et donner quelques coups de mixeur ou de fouet manuel pour bien l'incorporer de manière homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couler sans attendre la pâte à savon dans des moules individuels en silicone."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ne pas couvrir les moules (le miel fait naturellement chauffer la pâte) et placer dans un endroit frais pendant 24 à 48 heures."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Démouler délicatement les savons et les poser sur une clayette ou du papier sulfurisé dans un endroit sec et aéré. Laissez sécher pendant 4 semaines minimum (la cure) avant de les utiliser."
+      }
+    ],
+    "description": "Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi (ne pas confondre avec les perles de soude pure). | Sécurité indispensable : gants, lunettes de protection et manches longues. | Le sucre du miel fait monter la température : ne pas couvrir le moule, laisser prendre dans un endroit frais. | Cure de séchage : respecter impérativement 4 semaines de repos avant la première utilisation pour un savon doux et bien durci. | Appareil : Mixeur plongeant",
+    "image": []
   }
 ]
