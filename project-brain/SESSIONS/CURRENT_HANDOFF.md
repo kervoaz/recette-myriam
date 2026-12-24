@@ -1,3 +1,11 @@
+# CURRENT HANDOFF : Session du 2026-12-24 (assistant de cuisine)
+
+- **Mealie abandonné** et retiré de Home Assistant (`ADR-011`).
+- **Piste du mode cuisine vocal** (`ADR-012`) : page `docs/essai-ecoute.html` publiée et essayée sur la tablette Lenovo. Elle fonctionne, mais reste à améliorer.
+- **Prochaines étapes** : obtenir les défauts constatés (bouton « Copier le résultat » de la page), les corriger, puis intégrer le bouton « Cuisiner » dans `scripts/build_site.py`. Choisir ensuite la solution de liste de courses.
+
+---
+
 # Session du 2026-12-24 : recettes en cours en parallèle (`ADR-010`)
 
 - Barre « En cuisine » persistante (onglets par recette, progression « Étape n/N », bouton `+`), swipe et flèches ← → entre fiches, étapes cochables avec surlignage de l'étape suivante, bouton « Terminé » avec annulation, progression mémorisée en `localStorage`.

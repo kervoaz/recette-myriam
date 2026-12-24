@@ -14,6 +14,7 @@
 | `docs/index.html` | Application web / PWA générée (données initiales embarquées + synchro live `/api/state` + assistant Gemini intégré) |
 | `docs/manifest.webmanifest` | Manifeste PWA pour installation plein écran + `share_target` pour partage direct de liens depuis le téléphone |
 | `docs/sw.js` | Service Worker PWA (consultation hors-ligne des recettes et photos, réseau-d'abord sur `/api/*`) |
+| `docs/essai-ecoute.html` | Page d'essai temporaire de l'écoute continue (`ADR-012`), non liée depuis le carnet, à supprimer ensuite |
 | `docs/icons/` | Icônes d'application PWA (SVG / PNG 192 & 512 + Apple Touch Icon) |
 | `docs/images/page-001.jpg` … `page-115.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées/importées via le chat |
 | `data/recipes.json` | **Source de vérité des recettes** : les 128 recettes consolidées + nouvelles recettes importées (photo / URL texte, image, vidéo) |

@@ -22,6 +22,8 @@
 5. [x] **Publication sur `origin/main`** : commit et push sur `kervoaz/recette-myriam` (déclenche le déploiement automatique Vercel).
 6. [x] **Recettes en cours en parallèle (`ADR-010`)** : barre « En cuisine », swipe entre fiches, étapes cochables, progression mémorisée.
 7. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
+8. [ ] **Mode cuisine vocal (`ADR-012`, piste)** : premier essai concluant mais imparfait sur la tablette Lenovo (`docs/essai-ecoute.html`). Ensuite : relever les défauts, puis intégrer un bouton « Cuisiner » aux fiches.
+9. [ ] **Liste de courses** : solution à choisir depuis l'abandon de Mealie (`ADR-011`) : dans le carnet, Bring! ou Home Assistant.
 
 ---
 

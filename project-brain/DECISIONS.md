@@ -248,3 +248,32 @@ Mealie est abandonné et retiré de Home Assistant. Le carnet est la seule sourc
 ### 4. Conséquences & Impacts
 - L'export `data/mealie-export.json` est conservé comme format d'échange standard (`schema.org/Recipe`). Aucun changement de code.
 - La liste de courses, portée jusque-là par Mealie, n'a plus de support : solution à choisir (dans le carnet, Bring! ou Home Assistant).
+
+---
+
+## [ADR-012] Mode cuisine vocal dans le carnet (piste à l'essai)
+- **Date** : 2026-12-24
+- **Statut** : Proposé. Premier essai concluant sur tablette, à améliorer avant intégration
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+Besoin : que la recette soit lue à voix haute et qu'on avance sans les mains (« suivant », « répète »), sur une ancienne tablette Lenovo Tab M10 FHD Plus (TB-X606F) dédiée à la cuisine.
+
+### 2. Piste retenue
+Tout faire dans le carnet, avec les fonctions vocales du navigateur (reconnaissance et synthèse vocales, maintien de l'écran allumé). Un bouton « Cuisiner » sur la fiche lancerait la lecture étape par étape. Pas de phrase d'écoute nécessaire : la page écoute en continu entre deux lectures, micro coupé pendant qu'elle parle.
+
+Page d'essai temporaire : `docs/essai-ecoute.html` (recette d'exemple, non liée depuis le carnet).
+
+**Résultat du premier essai (2026-12-24)** : « ça fonctionne, pas parfait pour l'instant, mais c'est une piste » (utilisateur). Les défauts précis et les mesures de la page n'ont pas été relevés.
+
+### 3. Alternatives étudiées
+- **Google Nest Hub** : écarté par l'utilisateur, pas personnalisable (seul « Ok Google » l'active, applications vocales tierces arrêtées par Google en 2023).
+- **Home Assistant comme moteur du pas à pas** : plus de pièces pour le même résultat, et ne sert pas sur le téléphone de Myriam. Reste utile pour les courses, la musique et la maison (projet `assistant-maison`).
+- **Flasher la tablette** : inutile, la phrase d'écoute dépend de l'application et non d'Android.
+- **Replis si l'écoute continue gêne** : détection de mots embarquée dans la page, ou gros bouton « Parler ».
+
+### 4. Conséquences & Points à surveiller
+- Chrome peut envoyer le son du micro à Google pour la transcription ; connexion probablement nécessaire.
+- À préciser : bips à chaque relance du micro, distance, bruit de hotte, déclenchements involontaires, qualité de la voix.
+- Pour les recettes `a_verifier`, le signaler à voix haute avant de commencer.
+- Supprimer `docs/essai-ecoute.html` une fois le mode cuisine intégré.
