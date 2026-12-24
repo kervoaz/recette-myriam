@@ -228,3 +228,23 @@ Myriam réalise souvent plusieurs recettes en parallèle (typiquement un plat et
 ### 4. Conséquences & Impacts
 - Aucun changement backend ni de données ; tout est local à l'appareil.
 - Consulter une fiche « pour voir » l'ajoute aussi aux recettes en cours (plafond de 4 et expiration 12 h pour limiter l'encombrement).
+
+---
+
+## [ADR-011] Abandon de Mealie : le carnet est la seule source des recettes
+- **Date** : 2026-12-24
+- **Statut** : Accepté (amende `ADR-002` sur la cible Mealie)
+- **Dépôts impactés** : `recette-myriam`, `assistant-maison`, `infra-maison`
+
+### 1. Contexte & Problème
+Mealie avait été installé pour test dans Home Assistant et prévu comme destination possible des recettes. L'application ne convient pas à l'utilisateur, ce qui a motivé la création de ce carnet.
+
+### 2. Décision Prise
+Mealie est abandonné et retiré de Home Assistant. Le carnet est la seule source des recettes, sans copie ni synchronisation vers Mealie.
+
+### 3. Alternatives Rejetées
+- **Synchroniser le carnet vers Mealie** : deux copies à garder alignées, pour une application dont l'utilisateur ne veut pas.
+
+### 4. Conséquences & Impacts
+- L'export `data/mealie-export.json` est conservé comme format d'échange standard (`schema.org/Recipe`). Aucun changement de code.
+- La liste de courses, portée jusque-là par Mealie, n'a plus de support : solution à choisir (dans le carnet, Bring! ou Home Assistant).

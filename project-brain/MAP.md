@@ -18,7 +18,7 @@
 | `docs/images/page-001.jpg` … `page-115.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées/importées via le chat |
 | `data/recipes.json` | **Source de vérité des recettes** : les 128 recettes consolidées + nouvelles recettes importées (photo / URL texte, image, vidéo) |
 | `data/site-config.json` | **Source de vérité de l'apparence** : titre, sous-titre, message d'accueil, thème/couleurs, taille de texte et CSS personnalisé |
-| `data/mealie-export.json` | Export JSON-LD `schema.org/Recipe` (incluant `orgURL` / `isBasedOn`) prêt pour import dans Mealie |
+| `data/mealie-export.json` | Export JSON-LD `schema.org/Recipe` (incluant `orgURL` / `isBasedOn`) : format d'échange standard. Nom historique, Mealie est abandonné (`ADR-011`) |
 | `data/pages.json` / `data/batch_01..12.json` | Métadonnées des 115 pages et transcriptions OCR brutes |
 | `a-verifier.md` | Rapport markdown des recettes à vérifier / incomplètes (maintenu à jour automatiquement) |
 | `api/_lib/github.js` | Client GitHub API atomique (lecture, commits multi-fichiers via Git Data API, rollback du dernier commit assistant) |
