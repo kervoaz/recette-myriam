@@ -215,7 +215,7 @@ Myriam réalise souvent plusieurs recettes en parallèle (typiquement un plat et
 - **Barre « En cuisine »** fixe en bas d'écran, visible sur la grille et sur la fiche : un onglet par recette (titre + « Étape 3/9 »), onglet actif en couleur d'accent, bouton `+` (sur la fiche) qui ferme la fiche et place le curseur dans la recherche.
 - **Swipe horizontal** sur la fiche (et flèches ← → au clavier) pour passer d'une recette en cours à l'autre, avec animation de glissement ; astuce affichée une seule fois sur écran tactile.
 - **Étapes cochables** (toucher une étape faite) : l'étape suivante est surlignée pour reprendre d'un coup d'œil.
-- Bouton **Terminé** sur la fiche pour retirer une recette (bascule sur l'autre recette en cours), avec toast « Annuler ». Le × ferme la fiche sans la retirer.
+- Bouton **Terminé** sur la fiche pour retirer une recette (bascule sur l'autre recette en cours), avec toast « Annuler ». Le même bouton est répété sous la dernière étape (« Recette terminée »), là où l'on se trouve en fin de cuisson. Le × ferme la fiche sans la retirer.
 - Changer de recette utilise `history.replaceState` : le bouton retour referme la fiche au lieu de remonter tout l'historique des bascules.
 - Styles des nouveaux éléments blindés (`!important`, sélecteurs à 2 classes) contre le CSS personnalisable du site, qui repeint tous les `button` et `li`.
 

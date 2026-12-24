@@ -294,6 +294,7 @@
     }
 
     .results-meta {
+      scroll-margin-top: 14px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -1455,6 +1456,17 @@
       box-shadow: inset 3px 0 0 var(--accent);
     }
 
+    .btn-finish-bottom {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      max-width: 68ch;
+      min-height: 48px;
+      margin: 0 0 22px;
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+
     /* Transition lors du passage d'une recette en cours à l'autre */
     @keyframes cookSlideFromRight { from { opacity: 0.2; transform: translateX(42px); } to { opacity: 1; transform: none; } }
     @keyframes cookSlideFromLeft { from { opacity: 0.2; transform: translateX(-42px); } to { opacity: 1; transform: none; } }
@@ -1539,7 +1551,7 @@
     }
 
     @media print {
-      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .app-toast, .steps-hint { display: none !important; }
+      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .app-toast, .steps-hint, .btn-finish-bottom { display: none !important; }
       .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
       .modal { box-shadow: none; max-width: none; }
       .modal-body { display: block; padding: 12px 0; }
@@ -1633,14 +1645,14 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
       </div>
 
       <div class="search-bar">
-        <div class="search-input-wrap">
+        <form class="search-input-wrap" id="searchForm" role="search" action="#">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient…" autocomplete="off" />
-          <button id="clearSearch" title="Effacer" aria-label="Effacer la recherche">&times;</button>
-        </div>
+          <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient…" autocomplete="off" enterkeyhint="search" />
+          <button id="clearSearch" type="button" title="Effacer" aria-label="Effacer la recherche">&times;</button>
+        </form>
 
         <select id="statusFilter" class="filter-select" aria-label="Filtrer par statut">
           <option value="all">Tous les statuts</option>
@@ -2485,6 +2497,12 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
             ${issuesHtml}
             ${ingHtml}
             ${stepsHtml}
+            <button class="btn btn-finish-bottom" id="btnFinishCookingBottom" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Recette terminée</span>
+            </button>
             ${notesHtml}
             ${r.tags && r.tags.length ? `<div class="tags-row">${r.tags.map(t => `<span class="tag">#${esc(t)}</span>`).join("")}</div>` : ""}
           </div>
@@ -2495,6 +2513,7 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
       document.getElementById("btnClose").addEventListener("click", () => closeModal());
       document.getElementById("btnPrint").addEventListener("click", () => window.print());
       document.getElementById("btnFinishCooking").addEventListener("click", () => finishCooking(r.slug));
+      document.getElementById("btnFinishCookingBottom").addEventListener("click", () => finishCooking(r.slug));
       document.getElementById("btnEditRecipe").addEventListener("click", () => {
         openChat();
         document.getElementById("chatInput").focus();
@@ -3032,6 +3051,23 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
       clearSearch.style.display = state.query ? "block" : "none";
       renderGrid();
     });
+
+    // Les résultats sont filtrés en direct : valider referme le clavier du téléphone
+    // et amène aux résultats s'ils sont repoussés en bas d'écran par les filtres
+    document.getElementById("searchForm").addEventListener("submit", e => {
+      e.preventDefault();
+      searchInput.blur();
+      const results = document.querySelector(".results-meta");
+      if (state.query.trim() && results.getBoundingClientRect().top > window.innerHeight / 2) {
+        const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        results.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      }
+    });
+
+    // Faire défiler la page au doigt referme aussi le clavier (sauf geste dans le champ lui-même)
+    document.addEventListener("touchmove", e => {
+      if (document.activeElement === searchInput && !e.target.closest("#searchForm")) searchInput.blur();
+    }, { passive: true });
 
     clearSearch.addEventListener("click", () => {
       searchInput.value = "";
