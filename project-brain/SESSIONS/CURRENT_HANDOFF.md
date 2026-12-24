@@ -2,6 +2,7 @@
 
 - **Mealie abandonné** et retiré de Home Assistant (`ADR-011`).
 - **Piste du mode cuisine vocal** (`ADR-012`) : page `docs/essai-ecoute.html` publiée et essayée sur la tablette Lenovo. Elle fonctionne, mais reste à améliorer.
+- **Piste de l'assistant élargi** (`ADR-013`) : évolution de l'assistant du carnet, avec les crédits API de l'abonnement Google AI Pro. Trois réponses attendues de l'utilisateur (titulaire, stockage, confirmation).
 - **Prochaines étapes** : obtenir les défauts constatés (bouton « Copier le résultat » de la page), les corriger, puis intégrer le bouton « Cuisiner » dans `scripts/build_site.py`. Choisir ensuite la solution de liste de courses.
 
 ---

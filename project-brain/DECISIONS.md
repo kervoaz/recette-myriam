@@ -277,3 +277,32 @@ Page d'essai temporaire : `docs/essai-ecoute.html` (recette d'exemple, non liée
 - À préciser : bips à chaque relance du micro, distance, bruit de hotte, déclenchements involontaires, qualité de la voix.
 - Pour les recettes `a_verifier`, le signaler à voix haute avant de commencer.
 - Supprimer `docs/essai-ecoute.html` une fois le mode cuisine intégré.
+
+---
+
+## [ADR-013] Assistant élargi dans le carnet, financé par l'abonnement Gemini (piste)
+- **Date** : 2026-12-24
+- **Statut** : Proposé. Rien n'est construit, points ouverts ci-dessous
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+L'utilisateur veut un assistant de plus haut niveau, capable d'utiliser le carnet, de gérer la liste de courses et de répondre à des questions générales, en s'appuyant sur son abonnement Google AI **Pro**.
+
+### 2. Piste proposée
+Faire évoluer l'assistant existant (`api/chat.js`, outils de `api/_lib/tools.js`) plutôt que d'en créer un autre. Ordre envisagé :
+1. Liste de courses partagée dans le carnet, avec un petit stockage en ligne.
+2. Rôle élargi : courses, menus, questions générales avec recherche Google.
+3. Lien avec le mode cuisine vocal (`ADR-012`).
+
+**Financement** : les abonnements Pro et Ultra donnent des crédits mensuels utilisables pour l'API Gemini ([annonce Google, 2026-11-13](https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/)). Conditions : titulaire de l'abonnement seulement, profil Developer Program, facturation Cloud, prépaiement minimum de 5 $. Montant pour Pro : 10 $ par mois selon [un site tiers](https://enjoy.dev/blog/google-ai-pro-ultra-api-credits/), à confirmer sur le compte. Prévoir un plafond de dépense.
+
+### 3. Alternatives étudiées
+- **Carnet branché dans l'application Gemini** via `/api/mcp` : pas possible en France pour l'instant. Les applications personnalisées sont réservées aux [États-Unis, en anglais](https://support.google.com/gemini/answer/17209137?hl=en) (relevé le 2026-12-24). À revérifier plus tard.
+- **Agent tiers (Hermes...) connecté avec le compte Gemini** : à éviter, des utilisateurs rapportent des suspensions d'accès.
+- **Application Gemini + Google Keep** : utilisable dès maintenant pour la liste de courses et les questions générales, mais sans accès aux recettes. Solution d'attente.
+
+### 4. Points ouverts
+- L'abonnement est-il au nom de la personne qui réclamera les crédits ? La clé `GEMINI_API_KEY` actuelle devra dépendre du projet qui les reçoit.
+- Accepter un stockage en ligne pour la seule liste de courses (exception à « tout dans Git », `ADR-007`) ?
+- Modifier la liste sans confirmation, avec un bouton Annuler (conseillé) ?
+- Vérifier que le modèle utilisé accepte ensemble la recherche Google et les outils du carnet.
