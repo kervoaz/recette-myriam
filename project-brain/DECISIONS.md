@@ -199,3 +199,32 @@ Myriam souhaite pouvoir enrichir son carnet non seulement à partir de fiches ma
 ### 4. Conséquences & Impacts
 - ADR-004 reste la règle par défaut pour les imports et l'assistant Gemini ; cette exception ne concerne que ces 20 recettes.
 - Myriam peut corriger toute étape via l'assistant (annulation en 1 clic).
+
+---
+
+## [ADR-010] Recettes en cours : barre « En cuisine » persistante + swipe entre fiches
+- **Date** : 2026-12-24
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+Myriam réalise souvent plusieurs recettes en parallèle (typiquement un plat et un dessert). Après avoir ouvert une fiche puis lancé une autre recherche, il fallait tout rechercher à nouveau et la progression (ingrédients cochés) était perdue à chaque fermeture.
+
+### 2. Décision Prise
+- Toute fiche ouverte devient « en cours » (max 4, éviction de la moins récemment consultée, expiration après 12 h d'inactivité). État stocké en `localStorage` (`myriam_carnet_cooking_v1`) : ingrédients cochés, étapes faites, photo affichée, position de lecture. Progression remise à zéro si le nombre d'ingrédients ou d'étapes de la recette a changé.
+- **Barre « En cuisine »** fixe en bas d'écran, visible sur la grille et sur la fiche : un onglet par recette (titre + « Étape 3/9 »), onglet actif en couleur d'accent, bouton `+` (sur la fiche) qui ferme la fiche et place le curseur dans la recherche.
+- **Swipe horizontal** sur la fiche (et flèches ← → au clavier) pour passer d'une recette en cours à l'autre, avec animation de glissement ; astuce affichée une seule fois sur écran tactile.
+- **Étapes cochables** (toucher une étape faite) : l'étape suivante est surlignée pour reprendre d'un coup d'œil.
+- Bouton **Terminé** sur la fiche pour retirer une recette (bascule sur l'autre recette en cours), avec toast « Annuler ». Le × ferme la fiche sans la retirer.
+- Changer de recette utilise `history.replaceState` : le bouton retour referme la fiche au lieu de remonter tout l'historique des bascules.
+- Styles des nouveaux éléments blindés (`!important`, sélecteurs à 2 classes) contre le CSS personnalisable du site, qui repeint tous les `button` et `li`.
+
+### 3. Alternatives Rejetées
+- **Onglets en haut de la fiche seulement** : invisibles depuis la grille, donc ne résolvent pas le retour après une nouvelle recherche.
+- **Swipe seul** : non découvrable et inutilisable sur ordinateur ; gardé comme raccourci en plus des onglets.
+- **Ajout explicite « Je cuisine cette recette »** : une étape de plus ; l'utilisateur a demandé qu'ouvrir une fiche suffise.
+- **Écran partagé plat/dessert** : illisible sur téléphone.
+
+### 4. Conséquences & Impacts
+- Aucun changement backend ni de données ; tout est local à l'appareil.
+- Consulter une fiche « pour voir » l'ajoute aussi aux recettes en cours (plafond de 4 et expiration 12 h pour limiter l'encombrement).

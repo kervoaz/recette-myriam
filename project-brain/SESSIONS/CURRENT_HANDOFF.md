@@ -1,3 +1,13 @@
+# Session du 2026-12-24 : recettes en cours en parallèle (`ADR-010`)
+
+- Barre « En cuisine » persistante (onglets par recette, progression « Étape n/N », bouton `+`), swipe et flèches ← → entre fiches, étapes cochables avec surlignage de l'étape suivante, bouton « Terminé » avec annulation, progression mémorisée en `localStorage`.
+- Code : `scripts/build_site.py` (CSS + HTML + JS) ; régénéré `docs/index.html` ; cache SW passé en `v4` (`docs/sw.js`).
+- Vérifié en headless (Chromium, mobile 390 px + ordinateur 1280 px) : ouverture, `+` puis recherche, swipe, restauration des cases cochées, Terminé/Annuler, persistance après rechargement, aucune erreur JS.
+- Repéré mais hors périmètre : avec le thème sombre actuel, l'encadré « Points à vérifier » (fond clair + texte forcé en blanc par le CSS perso) est illisible.
+- Suite : test terrain par Myriam sur téléphone.
+
+---
+
 # Session du 2026-12-17 : complétion des recettes incomplètes
 
 - Les 20 recettes `incomplete` ont été complétées (étapes, quantités manquantes, temps, cuissons) et passées en `complete`, à la demande de l'utilisateur (exception à ADR-004, voir `ADR-009`). Note de traçabilité ajoutée sur chaque fiche.

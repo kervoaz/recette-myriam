@@ -6,7 +6,7 @@
 
 ## 📌 Phase Actuelle
 **Jalon actuel** : Passe 4 terminée — La PWA **Carnet de Recettes de Myriam** permet désormais d'**ajouter des recettes depuis 1 à 4 photos ou depuis un lien URL (page web/texte, image, PDF ou vidéo YouTube / Shorts / TikTok / Instagram)** ainsi que via le menu **Partager** du téléphone (`ADR-008`).  
-**Date de dernière mise à jour** : 2026-12-17
+**Date de dernière mise à jour** : 2026-12-24
 
 ---
 
@@ -20,7 +20,8 @@
    - Extracteur sécurisé `api/_lib/url_importer.js` + outil `extract_recipe_from_url` (sites/blogs `schema.org/Recipe` + texte + fallback `url_context`, images, PDF, vidéos YouTube/TikTok/Instagram/MP4).
    - Envoi multi-photos (jusqu'à 4 pages), bouton **Ajouter une recette** en en-tête, `share_target` PWA et lien cliquable vers la source d'origine sur les fiches.
 5. [x] **Publication sur `origin/main`** : commit et push sur `kervoaz/recette-myriam` (déclenche le déploiement automatique Vercel).
-6. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
+6. [x] **Recettes en cours en parallèle (`ADR-010`)** : barre « En cuisine », swipe entre fiches, étapes cochables, progression mémorisée.
+7. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
 
 ---
 

@@ -1341,8 +1341,237 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       font-size: 0.9rem;
     }
 
+    /* ---------------- Recettes en cours (barre "En cuisine") ---------------- */
+    .cooking-bar {
+      position: fixed;
+      left: 50%;
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      gap: 8px;
+      max-width: min(760px, calc(100vw - 24px));
+      padding: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    body.has-cooking .cooking-bar { display: flex; }
+
+    .cooking-bar-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 4px 0 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .cooking-bar-label svg { width: 16px; height: 16px; color: var(--accent); }
+
+    .cooking-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: x proximity;
+      min-width: 0;
+    }
+
+    .cooking-tabs::-webkit-scrollbar { display: none; }
+
+    .cooking-tab {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      min-height: 44px;
+      max-width: 13.5em;
+      padding: 5px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      scroll-snap-align: start;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .cooking-tab:hover { border-color: var(--accent); }
+
+    .cooking-tab .ct-title {
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .cooking-tab .ct-progress {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      line-height: 1.2;
+    }
+
+    .cooking-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .cooking-tab.active .ct-progress { color: rgba(255, 255, 255, 0.85); }
+
+    .cooking-add {
+      flex: 0 0 auto;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      border: 1px dashed var(--ink-muted);
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+    }
+
+    .cooking-add:hover { color: var(--accent); border-color: var(--accent); }
+    body.detail-open .cooking-add { display: inline-block; }
+
+    body.has-cooking main { padding-bottom: 150px; }
+    body.has-cooking .modal-backdrop { padding-bottom: 150px; }
+    body.has-cooking .chat-fab { bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+
+    .card.is-cooking { border-color: var(--accent); }
+    .cooking-flag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    /* Étapes cochables pour reprendre là où on en était */
+    .steps-hint {
+      margin: -6px 0 12px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .steps-list li {
+      cursor: pointer;
+      border-radius: 8px;
+      padding: 4px 8px;
+      margin-left: -8px;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .steps-list li:hover { background: var(--surface-soft); }
+    .steps-list li.done {
+      opacity: 0.5;
+      text-decoration: line-through;
+    }
+    .steps-list li.current {
+      background: var(--surface-soft);
+      box-shadow: inset 3px 0 0 var(--accent);
+    }
+
+    /* Transition lors du passage d'une recette en cours à l'autre */
+    @keyframes cookSlideFromRight { from { opacity: 0.2; transform: translateX(42px); } to { opacity: 1; transform: none; } }
+    @keyframes cookSlideFromLeft { from { opacity: 0.2; transform: translateX(-42px); } to { opacity: 1; transform: none; } }
+    .modal.slide-from-right { animation: cookSlideFromRight 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
+    .modal.slide-from-left { animation: cookSlideFromLeft 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
+
+    .app-toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(150px + env(safe-area-inset-bottom, 0px));
+      transform: translate(-50%, 12px);
+      z-index: 2600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: max-content;
+      max-width: min(520px, calc(100vw - 24px));
+      padding: 11px 14px 11px 16px;
+      background: var(--ink);
+      color: var(--bg);
+      border-radius: 12px;
+      box-shadow: var(--shadow-lg);
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .app-toast.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+
+    .app-toast button {
+      border: none;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 6px 4px;
+      white-space: nowrap;
+    }
+
+    /* Garde-fous : le CSS personnalisable du site peut repeindre tous les boutons ;
+       l'onglet actif doit rester distinguable des autres quel que soit le thème. */
+    .cooking-bar .cooking-tab {
+      background: var(--surface-soft) !important;
+      color: var(--ink) !important;
+      border: 1px solid var(--border) !important;
+    }
+    .cooking-bar .cooking-tab .ct-title { color: inherit !important; font-weight: 600 !important; }
+    .cooking-bar .cooking-tab .ct-progress { color: var(--ink-muted) !important; font-weight: 400 !important; }
+    .cooking-bar .cooking-tab.active {
+      background: var(--accent) !important;
+      border-color: var(--accent) !important;
+      color: #FFFFFF !important;
+    }
+    .cooking-bar .cooking-tab.active .ct-progress { color: rgba(255, 255, 255, 0.85) !important; }
+    .cooking-bar .cooking-add {
+      background: transparent !important;
+      color: var(--ink-muted) !important;
+      border: 1px dashed var(--ink-muted) !important;
+    }
+    .app-toast .app-toast-action {
+      background: transparent !important;
+      color: inherit !important;
+      border: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .cooking-bar {
+        left: 8px;
+        right: 8px;
+        transform: none;
+        max-width: none;
+      }
+      .cooking-bar-label span { display: none; }
+      .cooking-bar-label { padding: 0 2px 0 6px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .modal.slide-from-right, .modal.slide-from-left { animation: none; }
+    }
+
     @media print {
-      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer { display: none !important; }
+      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .app-toast, .steps-hint { display: none !important; }
       .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
       .modal { box-shadow: none; max-width: none; }
       .modal-body { display: block; padding: 12px 0; }
@@ -1420,6 +1649,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   </div>
 
   <div class="lightbox" id="lightbox" title="Toucher pour fermer"></div>
+
+  <!-- Recettes en cours : barre persistante pour passer d'une recette à l'autre -->
+  <nav class="cooking-bar" id="cookingBar" aria-label="Recettes en cours">
+    <div class="cooking-bar-label" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 11h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"></path>
+        <path d="M2 11h20"></path>
+        <path d="M9 7c0-1.5 1-2 1-3.5M14 7c0-1.5 1-2 1-3.5"></path>
+      </svg>
+      <span>En cuisine</span>
+    </div>
+    <div class="cooking-tabs" id="cookingTabs" role="tablist"></div>
+    <button class="cooking-add" id="cookingAddBtn" type="button" title="Démarrer une autre recette" aria-label="Démarrer une autre recette">+</button>
+  </nav>
+
+  <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
   <!-- Floating Chat Button -->
   <button class="chat-fab" id="chatFab" type="button" aria-label="Ouvrir l'assistant du carnet">
@@ -1556,6 +1801,239 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       pendingImages: [], // Array<{ mimeType, dataBase64, previewUrl }>
       history: []
     };
+
+    /* ---------------- Recettes en cours ("En cuisine") ----------------
+       Toute recette ouverte devient "en cours" : on mémorise sa progression
+       (ingrédients cochés, étapes faites, photo affichée, position de lecture)
+       pour pouvoir y revenir d'un geste, même après une autre recherche. */
+    const COOKING_STORAGE_KEY = "myriam_carnet_cooking_v1";
+    const SWIPE_HINT_KEY = "myriam_carnet_swipe_hint_v1";
+    const COOKING_MAX = 4;
+    const COOKING_TTL_MS = 12 * 60 * 60 * 1000; // le repas d'hier ne reste pas affiché
+
+    const cooking = {
+      list: [], // Array<{ slug, ing: number[], steps: number[], photoIdx, scroll, nIng, nSteps, lastSeen }>
+      load() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(COOKING_STORAGE_KEY) || "[]");
+          const now = Date.now();
+          this.list = Array.isArray(raw)
+            ? raw.filter(e => e && typeof e.slug === "string" && now - (e.lastSeen || 0) < COOKING_TTL_MS)
+            : [];
+        } catch {
+          this.list = [];
+        }
+      },
+      save() {
+        try { localStorage.setItem(COOKING_STORAGE_KEY, JSON.stringify(this.list)); } catch { /* quota / mode privé */ }
+      },
+      get(slug) {
+        return this.list.find(e => e.slug === slug) || null;
+      },
+      prune() {
+        const before = this.list.length;
+        this.list = this.list.filter(e => RECIPES.some(r => r.slug === e.slug));
+        if (this.list.length !== before) this.save();
+      },
+      // Remet à zéro la progression si la recette a été modifiée entre-temps (indices devenus faux).
+      sync(recipe) {
+        const e = this.get(recipe.slug);
+        if (!e) return null;
+        const nIng = (recipe.ingredients || []).length;
+        const nSteps = (recipe.steps || []).length;
+        if (e.nIng !== nIng || e.nSteps !== nSteps) {
+          e.ing = [];
+          e.steps = [];
+          e.nIng = nIng;
+          e.nSteps = nSteps;
+          this.save();
+        }
+        return e;
+      },
+      touch(recipe) {
+        let e = this.sync(recipe);
+        const isNew = !e;
+        if (isNew) {
+          e = {
+            slug: recipe.slug,
+            ing: [],
+            steps: [],
+            photoIdx: 0,
+            scroll: 0,
+            nIng: (recipe.ingredients || []).length,
+            nSteps: (recipe.steps || []).length,
+            lastSeen: Date.now()
+          };
+          this.list.push(e); // ordre d'ouverture conservé : le plat, puis le dessert
+          if (this.list.length > COOKING_MAX) {
+            const victim = this.list.filter(x => x !== e).sort((a, b) => a.lastSeen - b.lastSeen)[0];
+            this.list = this.list.filter(x => x !== victim);
+          }
+        }
+        e.lastSeen = Date.now();
+        this.save();
+        return { entry: e, isNew };
+      },
+      remove(slug) {
+        const index = this.list.findIndex(e => e.slug === slug);
+        if (index < 0) return null;
+        const [entry] = this.list.splice(index, 1);
+        this.save();
+        return { entry, index };
+      },
+      restore({ entry, index }) {
+        if (this.get(entry.slug)) return;
+        entry.lastSeen = Date.now();
+        this.list.splice(Math.min(index, this.list.length), 0, entry);
+        this.save();
+      }
+    };
+
+    function cookingProgressLabel(r, e) {
+      const nSteps = (r.steps || []).length;
+      const stepsDone = e.steps.length;
+      if (nSteps) {
+        if (stepsDone >= nSteps) return "Toutes les étapes faites";
+        if (!stepsDone && !e.ing.length) return "Pas commencée";
+        return `Étape ${Math.min(stepsDone + 1, nSteps)}/${nSteps}`;
+      }
+      const nIng = (r.ingredients || []).filter(i => !i.startsWith("## ")).length;
+      return nIng ? `${e.ing.length}/${nIng} ingr.` : "En cours";
+    }
+
+    function renderCookingBar() {
+      const tabs = document.getElementById("cookingTabs");
+      const activeSlug = state.activeRecipe ? state.activeRecipe.slug : null;
+      const items = cooking.list
+        .map(e => ({ e, r: RECIPES.find(x => x.slug === e.slug) }))
+        .filter(x => x.r);
+      document.body.classList.toggle("has-cooking", items.length > 0);
+
+      tabs.innerHTML = items.map(({ e, r }) => {
+        const isActive = r.slug === activeSlug;
+        return `
+          <button class="cooking-tab ${isActive ? "active" : ""}" type="button" role="tab"
+                  aria-selected="${isActive}" data-slug="${esc(r.slug)}" title="${esc(r.title)}">
+            <span class="ct-title">${esc(r.title)}</span>
+            <span class="ct-progress">${esc(cookingProgressLabel(r, e))}</span>
+          </button>
+        `;
+      }).join("");
+
+      tabs.querySelectorAll(".cooking-tab").forEach(btn => {
+        btn.addEventListener("click", () => switchToCooking(btn.dataset.slug));
+      });
+
+      const act = tabs.querySelector(".cooking-tab.active");
+      if (act && (act.offsetLeft < tabs.scrollLeft || act.offsetLeft + act.offsetWidth > tabs.scrollLeft + tabs.clientWidth)) {
+        tabs.scrollLeft = act.offsetLeft - 8;
+      }
+    }
+
+    function saveActiveCookingView() {
+      const r = state.activeRecipe;
+      if (!r) return;
+      const e = cooking.get(r.slug);
+      if (!e) return;
+      e.scroll = document.getElementById("modalBackdrop").scrollTop;
+      e.photoIdx = state.activePhotoIdx;
+      e.lastSeen = Date.now();
+      cooking.save();
+    }
+
+    function animateModalSwitch(dir) {
+      if (!dir) return;
+      const m = document.getElementById("modalContent");
+      m.classList.remove("slide-from-right", "slide-from-left");
+      void m.offsetWidth; // relance l'animation
+      m.classList.add(dir > 0 ? "slide-from-right" : "slide-from-left");
+    }
+
+    function switchToCooking(slug, dir = 0) {
+      if (state.activeRecipe && state.activeRecipe.slug === slug) return;
+      if (!state.activeRecipe) {
+        openRecipeBySlug(slug);
+        return;
+      }
+      if (!dir) {
+        const from = cooking.list.findIndex(e => e.slug === state.activeRecipe.slug);
+        const to = cooking.list.findIndex(e => e.slug === slug);
+        dir = to >= from ? 1 : -1;
+      }
+      openRecipeBySlug(slug, false);
+      // Changer de recette en cours ne doit pas empiler l'historique : "retour" referme la fiche.
+      history.replaceState(null, "", "#" + slug);
+      animateModalSwitch(dir);
+    }
+
+    function cycleCooking(dir) {
+      if (!state.activeRecipe || cooking.list.length < 2) return;
+      const idx = cooking.list.findIndex(e => e.slug === state.activeRecipe.slug);
+      const n = cooking.list.length;
+      const next = cooking.list[((idx < 0 ? 0 : idx) + dir + n) % n];
+      if (next) switchToCooking(next.slug, dir);
+    }
+
+    function finishCooking(slug) {
+      const r = RECIPES.find(x => x.slug === slug);
+      const idx = cooking.list.findIndex(e => e.slug === slug);
+      if (!r || idx < 0) return;
+      const isOpen = state.activeRecipe && state.activeRecipe.slug === slug;
+      const removed = cooking.remove(slug);
+      if (isOpen) {
+        const next = cooking.list[idx] || cooking.list[idx - 1];
+        if (next) {
+          openRecipeBySlug(next.slug, false);
+          history.replaceState(null, "", "#" + next.slug);
+          animateModalSwitch(1);
+        } else {
+          closeModal();
+        }
+      }
+      renderCookingBar();
+      renderGrid();
+      showToast(`« ${r.title} » n'est plus en cours`, "Annuler", () => {
+        cooking.restore(removed);
+        renderCookingBar();
+        renderGrid();
+      });
+    }
+
+    function startAnotherRecipe() {
+      closeModal();
+      window.scrollTo({ top: 0 });
+      const input = document.getElementById("searchInput");
+      input.focus();
+      input.select();
+    }
+
+    function maybeShowSwipeHint() {
+      if (cooking.list.length < 2) return;
+      if (!window.matchMedia("(pointer: coarse)").matches) return;
+      try {
+        if (localStorage.getItem(SWIPE_HINT_KEY)) return;
+        localStorage.setItem(SWIPE_HINT_KEY, "1");
+      } catch {
+        return;
+      }
+      showToast("Astuce : faites glisser la fiche vers la gauche ou la droite pour passer d'une recette en cours à l'autre.", null, null, 6500);
+    }
+
+    let toastTimer = null;
+    function showToast(message, actionLabel = null, onAction = null, duration = 5000) {
+      const el = document.getElementById("appToast");
+      el.innerHTML = `<span>${esc(message)}</span>${actionLabel ? `<button class="app-toast-action" type="button">${esc(actionLabel)}</button>` : ""}`;
+      if (actionLabel) {
+        el.querySelector("button").addEventListener("click", () => {
+          el.classList.remove("show");
+          clearTimeout(toastTimer);
+          if (onAction) onAction();
+        });
+      }
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), duration);
+    }
 
     function norm(str) {
       return (str || "")
@@ -1752,11 +2230,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           pagesLabel = "photo";
         }
 
+        const isCooking = !!cooking.get(r.slug);
+
         return `
-          <article class="card" data-slug="${esc(r.slug)}" tabindex="0">
+          <article class="card ${isCooking ? "is-cooking" : ""}" data-slug="${esc(r.slug)}" tabindex="0">
             <div class="card-top">
               <span class="cat-label">${esc(r.category)}</span>
-              <span class="badge ${esc(r.status)}">${esc(STATUS_LABELS[r.status] || r.status)}</span>
+              <span style="display:inline-flex; gap:8px; align-items:center;">
+                ${isCooking ? `<span class="cooking-flag">En cuisine</span>` : ""}
+                <span class="badge ${esc(r.status)}">${esc(STATUS_LABELS[r.status] || r.status)}</span>
+              </span>
             </div>
             <h2>${esc(r.title)}</h2>
             ${metaBits.length ? `<div class="card-meta">${metaBits.map(m => `<span>${m}</span>`).join("")}</div>` : ""}
@@ -1781,21 +2264,33 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     function openRecipeBySlug(slug, pushHash = true) {
       const r = RECIPES.find(x => x.slug === slug);
       if (!r) return;
+      const wasOpen = !!state.activeRecipe;
+      if (wasOpen && state.activeRecipe.slug !== slug) saveActiveCookingView();
+      const { entry, isNew } = cooking.touch(r);
       state.activeRecipe = r;
-      state.activePhotoIdx = 0;
+      state.activePhotoIdx = Math.min(entry.photoIdx || 0, Math.max(0, (r.source_pages || []).length - 1));
       if (pushHash && location.hash !== "#" + slug) {
         history.pushState(null, "", "#" + slug);
       }
       renderModal();
-      document.getElementById("modalBackdrop").classList.add("open");
+      const backdrop = document.getElementById("modalBackdrop");
+      backdrop.classList.add("open");
+      backdrop.scrollTop = entry.scroll || 0; // reprendre là où on en était
       document.body.style.overflow = "hidden";
+      document.body.classList.add("detail-open");
+      if (isNew) renderGrid();
+      renderCookingBar();
       updateChatContextUI();
+      maybeShowSwipeHint();
     }
 
     function closeModal(pushHash = true) {
+      saveActiveCookingView();
       document.getElementById("modalBackdrop").classList.remove("open");
       document.body.style.overflow = "";
+      document.body.classList.remove("detail-open");
       state.activeRecipe = null;
+      renderCookingBar();
       if (pushHash && location.hash) {
         history.pushState(null, "", location.pathname + location.search);
       }
@@ -1805,6 +2300,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     function renderModal() {
       const r = state.activeRecipe;
       if (!r) return;
+      const cookEntry = cooking.sync(r);
+      const ingDone = new Set(cookEntry ? cookEntry.ing : []);
+      const stepsDone = new Set(cookEntry ? cookEntry.steps : []);
 
       const meta = [];
       if (r.servings) meta.push(["Portions", r.servings]);
@@ -1867,8 +2365,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             if (item.startsWith("## ")) {
               return `<li class="subhead">${esc(item.slice(3))}</li>`;
             }
-            return `<li>
-              <input type="checkbox" id="ing-${idx}" />
+            const checked = ingDone.has(idx);
+            return `<li class="${checked ? "checked" : ""}">
+              <input type="checkbox" id="ing-${idx}" data-iidx="${idx}" ${checked ? "checked" : ""} />
               <label for="ing-${idx}"><span>${esc(item)}</span></label>
             </li>`;
           }).join("")}
@@ -1877,8 +2376,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       const stepsHtml = (r.steps && r.steps.length) ? `
         <h3 class="section-title">Préparation</h3>
+        <p class="steps-hint">Touchez une étape une fois faite pour retrouver où vous en êtes.</p>
         <ol class="steps-list">
-          ${r.steps.map(s => `<li>${esc(s)}</li>`).join("")}
+          ${r.steps.map((s, idx) => `<li data-sidx="${idx}" tabindex="0" role="checkbox" aria-checked="${stepsDone.has(idx)}">${esc(s)}</li>`).join("")}
         </ol>
       ` : `<p style="color:var(--ink-muted); font-style:italic;">Aucune étape de préparation n'est encore renseignée.</p>`;
 
@@ -1941,8 +2441,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               </svg>
               <span>Modifier</span>
             </button>
+            <button class="btn" id="btnFinishCooking" type="button" title="Retirer des recettes en cours">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Terminé</span>
+            </button>
             <button class="btn" id="btnPrint" type="button" title="Imprimer cette recette">Imprimer</button>
-            <button class="btn btn-close" id="btnClose" type="button" title="Fermer">&times;</button>
+            <button class="btn btn-close" id="btnClose" type="button" title="Fermer (la recette reste en cours)" aria-label="Fermer la fiche">&times;</button>
           </div>
         </div>
         <div class="modal-body ${hasPhotos ? "" : "single-col"}">
@@ -1961,6 +2467,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       document.getElementById("btnClose").addEventListener("click", () => closeModal());
       document.getElementById("btnPrint").addEventListener("click", () => window.print());
+      document.getElementById("btnFinishCooking").addEventListener("click", () => finishCooking(r.slug));
       document.getElementById("btnEditRecipe").addEventListener("click", () => {
         openChat();
         document.getElementById("chatInput").focus();
@@ -1976,12 +2483,49 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       document.querySelectorAll(".ingredients-list input[type='checkbox']").forEach(cb => {
         cb.addEventListener("change", () => {
           cb.closest("li").classList.toggle("checked", cb.checked);
+          const e = cooking.get(r.slug);
+          if (e) {
+            const i = Number(cb.dataset.iidx);
+            e.ing = cb.checked ? [...new Set([...e.ing, i])] : e.ing.filter(x => x !== i);
+            cooking.save();
+            renderCookingBar();
+          }
         });
       });
+
+      const refreshSteps = () => {
+        const e = cooking.get(r.slug);
+        const done = new Set(e ? e.steps : []);
+        const items = [...document.querySelectorAll(".steps-list li")];
+        const current = done.size ? items.find(li => !done.has(Number(li.dataset.sidx))) : null;
+        items.forEach(li => {
+          const isDone = done.has(Number(li.dataset.sidx));
+          li.classList.toggle("done", isDone);
+          li.classList.toggle("current", li === current);
+          li.setAttribute("aria-checked", String(isDone));
+        });
+      };
+      document.querySelectorAll(".steps-list li").forEach(li => {
+        const toggle = () => {
+          const e = cooking.get(r.slug);
+          if (!e) return;
+          const i = Number(li.dataset.sidx);
+          e.steps = e.steps.includes(i) ? e.steps.filter(x => x !== i) : [...e.steps, i];
+          cooking.save();
+          refreshSteps();
+          renderCookingBar();
+        };
+        li.addEventListener("click", toggle);
+        li.addEventListener("keydown", ev => {
+          if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggle(); }
+        });
+      });
+      refreshSteps();
 
       document.querySelectorAll(".photo-tabs .pill").forEach(btn => {
         btn.addEventListener("click", () => {
           state.activePhotoIdx = Number(btn.dataset.pidx);
+          saveActiveCookingView();
           renderModal();
         });
       });
@@ -2000,6 +2544,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     function applyFreshData({ recipes, siteConfig, canUndo, focusRecipeSlug }) {
       if (Array.isArray(recipes)) {
         RECIPES = recipes;
+        cooking.prune();
         indexRecipes();
         initFilters();
         renderGrid();
@@ -2018,6 +2563,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           }
         }
       }
+      if (Array.isArray(recipes)) renderCookingBar();
       if (siteConfig) {
         applySiteConfig(siteConfig);
       }
@@ -2613,7 +3159,37 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           closeChat();
         }
       }
+      if ((e.key === "ArrowLeft" || e.key === "ArrowRight") && state.activeRecipe
+          && !e.altKey && !e.ctrlKey && !e.metaKey
+          && !document.getElementById("lightbox").classList.contains("open")
+          && !e.target.closest("input[type='text'], input[type='url'], input[type='password'], textarea, select")) {
+        cycleCooking(e.key === "ArrowRight" ? 1 : -1);
+      }
     });
+
+    // Swipe horizontal sur la fiche : passer d'une recette en cours à l'autre
+    (function initCookingSwipe() {
+      const backdrop = document.getElementById("modalBackdrop");
+      let start = null;
+      backdrop.addEventListener("touchstart", ev => {
+        if (ev.touches.length !== 1 || cooking.list.length < 2) { start = null; return; }
+        const t = ev.touches[0];
+        start = { x: t.clientX, y: t.clientY, time: Date.now() };
+      }, { passive: true });
+      backdrop.addEventListener("touchend", ev => {
+        if (!start) return;
+        const t = ev.changedTouches[0];
+        const dx = t.clientX - start.x;
+        const dy = t.clientY - start.y;
+        const dt = Date.now() - start.time;
+        start = null;
+        if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.8 && dt < 700) {
+          cycleCooking(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    })();
+
+    document.getElementById("cookingAddBtn").addEventListener("click", startAnotherRecipe);
 
     window.addEventListener("popstate", () => {
       const slug = location.hash.replace(/^#/, "");
@@ -2622,10 +3198,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     });
 
     // Boot
+    cooking.load();
+    cooking.prune();
     indexRecipes();
     applySiteConfig(SITE_CONFIG);
     initFilters();
     renderGrid();
+    renderCookingBar();
     updateChatContextUI();
 
     if (location.hash) {
