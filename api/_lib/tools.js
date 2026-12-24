@@ -99,6 +99,7 @@ function norm(str) {
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[\u2018\u2019\u02bc\u00b4`]/g, "'") // apostrophes typographiques (claviers de téléphone)
     .replace(/œ/g, "oe")
     .replace(/æ/g, "ae")
     .trim();

@@ -4,6 +4,8 @@
 - Code : `scripts/build_site.py` (CSS + HTML + JS) ; régénéré `docs/index.html` ; cache SW passé en `v4` (`docs/sw.js`).
 - Vérifié en headless (Chromium, mobile 390 px + ordinateur 1280 px) : ouverture, `+` puis recherche, swipe, restauration des cases cochées, Terminé/Annuler, persistance après rechargement, aucune erreur JS.
 - Repéré mais hors périmètre : avec le thème sombre actuel, l'encadré « Points à vérifier » (fond clair + texte forcé en blanc par le CSS perso) est illisible.
+- Recherche sur mobile : le champ est maintenant dans un `<form>` (`enterkeyhint="search"`). Valider referme le clavier et défile jusqu'aux résultats (repoussés sous l'écran par les filtres) ; défiler au doigt referme aussi le clavier. Vérifié en headless mobile, reste à confirmer sur un vrai Android.
+- Recherche : les accents étaient déjà ignorés (`norm()`), mais l'apostrophe typographique des claviers de téléphone (« d’amande ») ne donnait aucun résultat. `norm()` unifie maintenant les apostrophes, côté site et côté assistant (`api/_lib/tools.js`). Pas de recherche floue, volontairement (faux positifs).
 - Suite : test terrain par Myriam sur téléphone.
 
 ---
