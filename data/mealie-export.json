@@ -6598,7 +6598,7 @@
     "name": "Pompe à huile de Marie-Laure",
     "recipeCategory": "Pâtes, Brioches & Pains",
     "keywords": "pompe à huile, provençale, 13 desserts, brioche, tradition",
-    "recipeYield": "3 pompes (12 à 15 personnes)",
+    "recipeYield": "2 pompes (12 à 15 personnes)",
     "prepTime": "20 min",
     "cookTime": "25-30 min",
     "recipeIngredient": [
@@ -6630,11 +6630,11 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en trois pâtons."
+        "text": "Étape 4 (Jour J) : Le jour J, sortir la pâte du réfrigérateur pour qu'elle remonte à température ambiante et la diviser en deux pâtons."
       },
       {
         "@type": "HowToStep",
-        "text": "Étape 5 : Sur une feuille de papier sulfurisé posée sur la plaque du four, aplatir à la main chaque pâton et façonner 3 entailles dans la pâte. Étirer la pâte à la main pour agrandir le diamètre."
+        "text": "Étape 5 : Sur une feuille de papier sulfurisé posée sur la plaque du four, aplatir à la main chaque pâton et façonner les entailles dans la pâte. Étirer la pâte à la main pour agrandir le diamètre."
       },
       {
         "@type": "HowToStep",
@@ -6649,7 +6649,7 @@
         "text": "Étape 8 : Dès la sortie du four, badigeonner délicatement la pompe encore chaude d'un filet d'huile d'olive au pinceau, puis saupoudrer d'un voile de sucre en poudre pour lui donner tout son brillant et son moelleux."
       }
     ],
-    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Secrets de réussite : ne pas oublier la pincée de sel qui sublime tous les arômes, et le badigeonnage d'huile d'olive + sucre dès la sortie du four pour le brillant et le moelleux. | Variante express (le jour même, sans nuit au frais) : après le pétrissage, laisser lever la pâte 2 h à 2 h 30 dans une pièce tempérée jusqu'à ce qu'elle double de volume. Façonner ensuite les 3 pompes, laisser regonfler 1 h 30 à 2 h sous un torchon, puis enfourner à 160°C pendant 25 à 30 min. | Température : 160°C | Appareil : Four",
+    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Secrets de réussite : ne pas oublier la pincée de sel qui sublime tous les arômes, et le badigeonnage d'huile d'olive + sucre dès la sortie du four pour le brillant et le moelleux. | Variante express (le jour même, sans nuit au frais) : après le pétrissage, laisser lever la pâte 2 h à 2 h 30 dans une pièce tempérée jusqu'à ce qu'elle double de volume. Façonner ensuite les 2 pompes, laisser regonfler 1 h 30 à 2 h sous un torchon, puis enfourner à 160°C pendant 25 à 30 min. | Température : 160°C | Appareil : Four",
     "image": [
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
