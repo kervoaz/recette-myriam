@@ -6609,7 +6609,11 @@
       "100 g d'eau de source",
       "60 g d'eau de fleur d'oranger",
       "170 g de sucre",
-      "140 g d'huile d'olive AOC Provence"
+      "140 g d'huile d'olive AOC Provence",
+      "5 à 6 g de sel fin (1 bonne pincée)",
+      "Zeste râpé d'une demi-orange non traitée",
+      "Un filet d'huile d'olive (au pinceau)",
+      "Un voile de sucre en poudre"
     ],
     "recipeInstructions": [
       {
@@ -6618,7 +6622,7 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Étape 2 (J-1) : Lorsque le levain est bien monté, le recouvrir avec la farine tamisée, façonner un puits. Ajouter le sucre, l'eau, la fleur d'oranger et l'huile d'olive."
+        "text": "Étape 2 (J-1) : Lorsque le levain est bien monté, le recouvrir avec la farine tamisée, façonner un puits. Ajouter le sucre, le sel, le zeste d'orange, l'eau, la fleur d'oranger et l'huile d'olive."
       },
       {
         "@type": "HowToStep",
@@ -6639,9 +6643,13 @@
       {
         "@type": "HowToStep",
         "text": "Étape 7 : Enfourner dans un four à 160°C pendant 25 à 30 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étape 8 : Dès la sortie du four, badigeonner délicatement la pompe encore chaude d'un filet d'huile d'olive au pinceau, puis saupoudrer d'un voile de sucre en poudre pour lui donner tout son brillant et son moelleux."
       }
     ],
-    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Température : 160°C | Appareil : Four",
+    "description": "Recette traditionnelle provençale de Marie-Laure (l'un des 13 desserts). Recommandée par Gérald Passédat. | Secrets de réussite : ne pas oublier la pincée de sel qui sublime tous les arômes, et le badigeonnage d'huile d'olive + sucre dès la sortie du four pour le brillant et le moelleux. | Température : 160°C | Appareil : Four",
     "image": [
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-1.jpg",
       "images/ajout-pompe-a-huile-de-marie-laure-mxrv2x5l-2.jpg",
