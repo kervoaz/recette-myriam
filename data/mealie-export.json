@@ -7815,5 +7815,91 @@
     ],
     "description": "Sortir impérativement le chapon du réfrigérateur au moins 1 heure avant la cuisson pour éviter un choc thermique qui durcirait la chair. | Pour une viande ultra-fondante : cuire 45 min sur une cuisse, 45 min sur l'autre, puis finir sur le dos. Arroser très régulièrement avec le jus du plat (toutes les 20 min). | Laisser reposer le chapon 15 à 20 minutes sous une feuille de papier cuisson avant le découpage pour que les jus se diffusent bien dans toute la chair. | Température : 160°C | Appareil : Four",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-162",
+    "name": "Pandoro",
+    "recipeCategory": "Pâtes, Brioches & Pains",
+    "keywords": "pandoro, brioche, italie, noël, boulange",
+    "recipeYield": "6 portions",
+    "prepTime": "1 h",
+    "cookTime": "1 h 05 min",
+    "recipeIngredient": [
+      "450 g de farine",
+      "3 œufs",
+      "1 jaune d'œuf",
+      "140 g de sucre",
+      "170 g de beurre (30 g froid + 140 g mou + un peu pour le dessus)",
+      "100 ml de lait",
+      "1 gousse de vanille",
+      "1 pincée de sel",
+      "20 g de levure de boulanger",
+      "Sucre glace (pour saupoudrer)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Faire tiédir le lait (il ne doit pas être bouillant)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Prélever environ 5 g de levure et la dissoudre dans un bol avec la majorité du lait tiède (en réservant environ 3 cuillères à soupe de lait)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Une fois la levure dissoute, ajouter le jaune d'œuf et 1 cuillère à soupe de sucre. Bien mélanger et incorporer 50 g de farine."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir et laisser lever au chaud (environ 30°C) pendant 1 heure ou jusqu'à ce que la pâte double de volume."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Dissoudre la levure restante dans les 3 cuillères à soupe de lait réservées. L'ajouter au levain précédent avec 1 œuf et 100 g de sucre. Bien mélanger, ajouter environ 2 tasses de farine et mélanger (à la main ou au robot). Quand une boule se forme, incorporer 30 g de beurre froid et le reste de farine, puis pétrir à nouveau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir et laisser reposer 1 heure à environ 30°C jusqu'à doublement du volume."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Reprendre la pâte, incorporer les œufs restants, la pincée de sel et les graines de la gousse de vanille. Bien mélanger, placer dans un saladier couvert et laisser reposer au réfrigérateur pendant une nuit (environ 10 heures)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Le lendemain, étaler la pâte au rouleau sur le plan de travail pour former un carré. Déposer au centre 140 g de beurre mou, rabattre chaque coin vers le centre pour reformer un carré."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Étaler délicatement au rouleau en un rectangle sans faire sortir le beurre. Plier le rectangle en trois (tour portefeuille). Envelopper dans du film alimentaire et réserver 20 minutes au réfrigérateur. Répéter cette opération de tourage encore 2 fois (3 tours au total)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Former une boule avec la pâte et la déposer dans le moule à pandoro (bords d'environ 20 cm). Beurrer le dessus et laisser lever jusqu'à ce que la pâte atteigne le haut du moule."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Préchauffer le four à 170°C en plaçant une casserole d'eau au fond pour créer de la buée."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Enfourner à 170°C pendant 15 minutes, puis baisser à 160°C et poursuivre la cuisson pendant 50 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser refroidir complètement puis saupoudrer généreusement de sucre glace."
+      }
+    ],
+    "description": "La durée de préparation ne compte pas les temps de pousse. Il est conseillé de commencer la préparation la veille. | Prévoir un moule à pandoro avec des bords d'environ 20 cm de haut. | Température : 170°C puis 160°C | Appareil : Four",
+    "image": [
+      "images/ajout-pandoro-my1ows05-1.jpg",
+      "images/ajout-pandoro-my1ows05-2.jpg",
+      "images/ajout-pandoro-my1ows05-3.jpg",
+      "images/ajout-pandoro-my1ows05-4.jpg"
+    ],
+    "isBasedOn": "https://cuisine-et-mets.com",
+    "orgURL": "https://cuisine-et-mets.com"
   }
 ]
