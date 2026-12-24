@@ -8357,5 +8357,62 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-161",
+    "slug": "chapon-roti-aux-marrons",
+    "title": "Chapon rôti aux marrons",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [
+      "chapon",
+      "marrons",
+      "fêtes",
+      "noël",
+      "volaille",
+      "rôti"
+    ],
+    "appliance": "Four",
+    "servings": "8 personnes",
+    "prep_time": "30 min",
+    "cook_time": "2 h 30 min",
+    "rest_time": "20 min",
+    "temperature": "160°C",
+    "ingredients": [
+      "1 chapon prêt à cuire d'environ 3 à 3,5 kg (sorti du réfrigérateur 1 h avant)",
+      "50 g de beurre mou",
+      "25 cl de bouillon de volaille tiède",
+      "1 petit verre de vin blanc sec (ou eau)",
+      "Sel fin et poivre du moulin",
+      "## Pour la farce",
+      "250 g de marrons cuits (en bocal ou sous vide), concassés grossièrement",
+      "250 g de chair à saucisse (ou mélange porc et veau)",
+      "100 g de foies de volaille hachés",
+      "1 échalote finement ciselée",
+      "1 gousse d'ail finement hachée",
+      "1 tranche de pain de mie trempée dans un peu de lait et essorée",
+      "1 œuf entier",
+      "2 c. à soupe de persil plat haché",
+      "2 c. à soupe de Cognac ou d'Armagnac",
+      "1 pincée de noix de muscade râpée",
+      "## Pour la garniture autour",
+      "500 g de marrons entiers cuits"
+    ],
+    "steps": [
+      "Préparer la farce : faire suer l'échalote et l'ail dans une noisette de beurre sans coloration. Dans un grand saladier, réunir la chair à saucisse, les foies de volaille hachés, le pain de mie essoré, l'œuf, le persil, le cognac, la muscade, du sel et du poivre. Bien mélanger, puis incorporer délicatement les 250 g de marrons concassés.",
+      "Farcir la volaille : assaisonner l'intérieur du chapon de sel et de poivre, puis le garnir de farce sans trop tasser. Fermer l'ouverture avec des piques en bois et de la ficelle de cuisine, puis brider les pattes.",
+      "Préparer la cuisson : préchauffer le four à 160 °C. Enduire l'ensemble du chapon avec le beurre mou, saler et poivrer généreusement. Déposer la volaille dans un grand plat à rôtir et verser le vin blanc et un fond de bouillon dans le plat.",
+      "Cuisson : enfourner pour environ 2h30 à 3h à 160 °C. Faire cuire 45 minutes sur une cuisse, 45 minutes sur l'autre cuisse, puis remettre sur le dos pour la fin de cuisson. Arroser toutes les 20 minutes avec le jus du plat en rajoutant un peu de bouillon tiède si nécessaire.",
+      "Ajout des marrons : 30 minutes avant la fin de la cuisson, disposer les 500 g de marrons entiers tout autour du chapon dans le jus pour qu'ils s'en imprègnent et réchauffent doucement.",
+      "Repos et service : sortir le chapon, le déposer sur un grand plat de service chaud, le couvrir d'une feuille de papier cuisson et laisser reposer 15 à 20 minutes avant la découpe. Servir avec la farce, les marrons confits et le jus dégraissé en saucière."
+    ],
+    "notes": [
+      "Sortir impérativement le chapon du réfrigérateur au moins 1 heure avant la cuisson pour éviter un choc thermique qui durcirait la chair.",
+      "Pour une viande ultra-fondante : cuire 45 min sur une cuisse, 45 min sur l'autre, puis finir sur le dos. Arroser très régulièrement avec le jus du plat (toutes les 20 min).",
+      "Laisser reposer le chapon 15 à 20 minutes sous une feuille de papier cuisson avant le découpage pour que les jus se diffusent bien dans toute la chair."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
