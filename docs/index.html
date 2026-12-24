@@ -204,7 +204,7 @@
 
     #searchInput {
       width: 100%;
-      padding: 12px 38px 12px 42px;
+      padding: 12px 80px 12px 42px;
       border: 1.5px solid var(--border);
       border-radius: 999px;
       background: var(--surface);
@@ -226,7 +226,7 @@
 
     #clearSearch {
       position: absolute;
-      right: 10px;
+      right: 46px;
       top: 50%;
       transform: translateY(-50%);
       border: none;
@@ -236,6 +236,43 @@
       cursor: pointer;
       padding: 4px 8px;
       display: none;
+    }
+
+    .search-input-wrap .search-voice-btn {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50% !important;
+      border: 1px solid var(--border) !important;
+      background: var(--surface-soft) !important;
+      color: var(--accent) !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 !important;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .search-input-wrap .search-voice-btn:hover,
+    .search-input-wrap .search-voice-btn.active {
+      background: var(--accent) !important;
+      border-color: var(--accent) !important;
+      color: #FFFFFF !important;
+    }
+
+    .search-input-wrap .search-voice-btn svg {
+      position: static;
+      left: auto;
+      top: auto;
+      transform: none;
+      width: 17px;
+      height: 17px;
+      color: currentColor;
+      pointer-events: none;
     }
 
     select.filter-select {
@@ -1550,8 +1587,203 @@
       .modal.slide-from-right, .modal.slide-from-left { animation: none; }
     }
 
+    /* === Assistant vocal Gemini Live (blindé contre customSiteCss) === */
+    .voice-dock {
+      position: fixed;
+      left: 50%;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      width: min(680px, calc(100vw - 24px));
+      z-index: 120;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: #1B1512 !important;
+      color: #FAF3EC !important;
+      border: 1.5px solid #4A3B33 !important;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42);
+      font-family: var(--font-sans);
+    }
+
+    .voice-dock.open { display: flex; }
+
+    body.has-cooking .voice-dock {
+      bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    }
+
+    body.has-voice-dock main { padding-bottom: 220px; }
+    body.has-voice-dock .modal-backdrop { padding-bottom: 220px; }
+    body.has-voice-dock .chat-fab { display: none; }
+
+    .voice-dock .vd-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .voice-dock .vd-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: #FAF3EC !important;
+      line-height: 1.35;
+    }
+
+    .voice-dock .vd-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #CBB9AA;
+      flex-shrink: 0;
+    }
+
+    .voice-dock.listen .vd-dot { background: #67D994; }
+    .voice-dock.speak .vd-dot { background: #82BDFB; }
+    .voice-dock.paused .vd-dot { background: #F4BE5E; }
+    .voice-dock.error .vd-dot { background: #F7827E; }
+
+    .voice-dock .vd-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .voice-dock .vd-select {
+      font: inherit;
+      font-size: 0.84rem;
+      padding: 6px 10px;
+      border-radius: 10px !important;
+      border: 1px solid #4A3B33 !important;
+      background: #2A211D !important;
+      color: #FAF3EC !important;
+      max-width: 150px;
+    }
+
+    .voice-dock .vd-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 650;
+      line-height: 1.3;
+      padding: 7px 13px !important;
+      border-radius: 10px !important;
+      border: 1px solid #4A3B33 !important;
+      background: #2E2520 !important;
+      color: #FAF3EC !important;
+      cursor: pointer;
+    }
+
+    .voice-dock .vd-btn:hover:not(:disabled) {
+      background: #3D312B !important;
+      color: #FAF3EC !important;
+    }
+
+    .voice-dock .vd-btn.vd-danger {
+      background: #421E1E !important;
+      border-color: #B94743 !important;
+      color: #FFE2E1 !important;
+    }
+
+    .voice-dock .vd-btn.vd-danger:hover:not(:disabled) {
+      background: #572727 !important;
+    }
+
+    .voice-dock .vd-btn.vd-resume {
+      width: 100%;
+      padding: 13px 16px !important;
+      font-size: 1rem;
+      background: #E4AE4C !important;
+      border-color: #E4AE4C !important;
+      color: #1B1306 !important;
+    }
+
+    .voice-dock .vd-btn.vd-resume:hover:not(:disabled) {
+      background: #F0BE62 !important;
+      color: #1B1306 !important;
+    }
+
+    .voice-dock .vd-btn.vd-resume[hidden] { display: none; }
+
+    .voice-dock .vd-transcript {
+      font-size: 0.92rem;
+      line-height: 1.4;
+      color: #D7C6B8 !important;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .voice-dock .vd-timers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .voice-dock .vd-timers:empty { display: none; }
+
+    .voice-dock .vd-timer-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 11px;
+      border-radius: 10px;
+      background: #2A211D;
+      border: 1px solid #D96B4B;
+      color: #FAF3EC;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .voice-dock .vd-timer-chip.ringing {
+      background: #473314;
+      border-color: #F4BE5E;
+      color: #FFF4DC;
+    }
+
+    .voice-dock .vd-timer-chip button {
+      padding: 2px 8px !important;
+      font-size: 0.8rem;
+      border-radius: 7px !important;
+      border: 1px solid #5B493F !important;
+      background: #3A2E28 !important;
+      color: #FAF3EC !important;
+      cursor: pointer;
+    }
+
+    .voice-dock .vd-pin-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .voice-dock .vd-pin-form[hidden] { display: none; }
+
+    .voice-dock .vd-pin-input {
+      flex: 1 1 140px;
+      font: inherit;
+      font-size: 0.92rem;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid #4A3B33;
+      background: #120E0C;
+      color: #FAF3EC;
+    }
+
     @media print {
-      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .app-toast, .steps-hint, .btn-finish-bottom { display: none !important; }
+      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .voice-dock, .app-toast, .steps-hint, .btn-finish-bottom { display: none !important; }
       .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
       .modal { box-shadow: none; max-width: none; }
       .modal-body { display: block; padding: 12px 0; }
@@ -1628,6 +1860,14 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
           <div class="subtitle" id="headerStats"></div>
         </div>
         <div class="header-actions">
+          <button class="btn-secondary-pill" id="headerVoiceBtn" type="button" title="Chercher ou cuisiner à la voix">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="22"></line>
+            </svg>
+            <span>Parler</span>
+          </button>
           <button class="btn-secondary-pill" id="headerAddBtn" type="button">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="12" y1="5" x2="12" y2="19"></line>
@@ -1652,6 +1892,13 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
           </svg>
           <input type="text" id="searchInput" placeholder="Rechercher une recette, un ingrédient…" autocomplete="off" enterkeyhint="search" />
           <button id="clearSearch" type="button" title="Effacer" aria-label="Effacer la recherche">&times;</button>
+          <button class="search-voice-btn" id="searchVoiceBtn" type="button" title="Rechercher ou cuisiner à la voix" aria-label="Rechercher à la voix">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="22"></line>
+            </svg>
+          </button>
         </form>
 
         <select id="statusFilter" class="filter-select" aria-label="Filtrer par statut">
@@ -1702,6 +1949,36 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
     <div class="cooking-tabs" id="cookingTabs" role="tablist"></div>
     <button class="cooking-add" id="cookingAddBtn" type="button" title="Démarrer une autre recette" aria-label="Démarrer une autre recette">+</button>
   </nav>
+
+  <!-- Assistant vocal Gemini Live (recherche vocale + mode cuisine mains libres) -->
+  <aside class="voice-dock" id="voiceDock" aria-label="Assistant vocal de cuisine">
+    <div class="vd-top">
+      <div class="vd-status" role="status" aria-live="polite">
+        <span class="vd-dot" aria-hidden="true"></span>
+        <span id="vdStatusText">Prêt</span>
+      </div>
+      <div class="vd-actions">
+        <select id="vdVoiceSelect" class="vd-select" aria-label="Voix de l'assistant">
+          <option value="Aoede">Voix Aoede</option>
+          <option value="Sulafat">Voix Sulafat</option>
+          <option value="Achird">Voix Achird</option>
+          <option value="Kore">Voix Kore</option>
+          <option value="Puck">Voix Puck</option>
+          <option value="Charon">Voix Charon</option>
+        </select>
+        <button class="vd-btn" id="vdPauseBtn" type="button">Pause</button>
+        <button class="vd-btn vd-danger" id="vdStopBtn" type="button">Arrêter</button>
+      </div>
+    </div>
+    <form class="vd-pin-form" id="vdPinForm" hidden>
+      <input class="vd-pin-input" type="password" id="vdPinInput" placeholder="Code du carnet pour activer la voix" autocomplete="current-password" required />
+      <button class="vd-btn" type="submit" id="vdPinSubmit">Valider</button>
+    </form>
+    <p class="vd-transcript" id="vdTranscript">Parle librement : « cherche un gâteau au chocolat », « étape suivante », « lance un minuteur de 10 minutes »…</p>
+    <button class="vd-btn vd-resume" id="vdResumeBtn" type="button" hidden>En veille (0 crédit) : toucher ici pour reprendre l'écoute</button>
+    <div class="vd-timers" id="vdTimers" aria-live="polite"></div>
+    <audio id="vdRemoteAudio" autoplay playsinline></audio>
+  </aside>
 
   <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
@@ -2474,6 +2751,14 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
             <h2>${esc(r.title)}</h2>
           </div>
           <div class="modal-actions">
+            <button class="btn btn-accent-soft" id="btnVoiceCook" type="button" title="Lancer la lecture et le guidage vocal sur cette recette">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="22"></line>
+              </svg>
+              <span>Cuisiner en vocal</span>
+            </button>
             <button class="btn btn-accent-soft" id="btnEditRecipe" type="button" title="Modifier cette recette en discutant">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 20h9"></path>
@@ -2515,6 +2800,7 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
       document.getElementById("btnPrint").addEventListener("click", () => window.print());
       document.getElementById("btnFinishCooking").addEventListener("click", () => finishCooking(r.slug));
       document.getElementById("btnFinishCookingBottom").addEventListener("click", () => finishCooking(r.slug));
+      document.getElementById("btnVoiceCook").addEventListener("click", () => voiceLive.startForRecipe(r));
       document.getElementById("btnEditRecipe").addEventListener("click", () => {
         openChat();
         document.getElementById("chatInput").focus();
@@ -3296,6 +3582,868 @@ button[class*="secondary"] *, button[class*="close"] *, button[class*="cancel"] 
           openChat(`Ajoute cette recette dans le carnet :\n${combined}`);
         }
       }
+    })();
+
+    // === Assistant vocal Gemini Live (WebRTC + bascule WebSocket auto) ===
+    const voiceLive = (() => {
+      const VOICE_KEY = "myriam_live_voice_v1";
+      const IDLE_MS = 3 * 60 * 1000;
+      const API_BASE = "https://generativelanguage.googleapis.com/v1beta";
+      const WS_URL = "wss://generativelanguage.googleapis.com/v1beta/interactions/live";
+
+      const v = {
+        mode: "stopped", // "stopped" | "connecting" | "active" | "paused" | "pin"
+        transport: "",
+        interactionId: null,
+        authToken: null,
+        voice: localStorage.getItem(VOICE_KEY) || "Aoede",
+        localStream: null,
+        pc: null,
+        dc: null,
+        ws: null,
+        wsMicSource: null,
+        wsMicProc: null,
+        wsMicZero: null,
+        wsSources: [],
+        wsNextPlay: 0,
+        audioCtx: null,
+        wakeLock: null,
+        lastActivityAt: 0,
+        reconnecting: false,
+        intentionalClose: false,
+        transcripts: new Map(),
+        timers: [],
+        nextTimerId: 1,
+        pendingRecipe: null,
+      };
+
+      const dock = document.getElementById("voiceDock");
+      const statusText = document.getElementById("vdStatusText");
+      const transcriptEl = document.getElementById("vdTranscript");
+      const voiceSel = document.getElementById("vdVoiceSelect");
+      const pauseBtn = document.getElementById("vdPauseBtn");
+      const stopBtn = document.getElementById("vdStopBtn");
+      const resumeBtn = document.getElementById("vdResumeBtn");
+      const timersEl = document.getElementById("vdTimers");
+      const remoteAudio = document.getElementById("vdRemoteAudio");
+      const pinForm = document.getElementById("vdPinForm");
+      const pinInput = document.getElementById("vdPinInput");
+      const pinSubmit = document.getElementById("vdPinSubmit");
+      const headerVoiceBtn = document.getElementById("headerVoiceBtn");
+      const searchVoiceBtn = document.getElementById("searchVoiceBtn");
+
+      if (voiceSel) voiceSel.value = v.voice;
+
+      function touch() { v.lastActivityAt = Date.now(); }
+
+      function setDockState(label, variant = "") {
+        statusText.textContent = label;
+        dock.className = `voice-dock open${variant ? " " + variant : ""}`;
+        document.body.classList.add("has-voice-dock");
+        if (searchVoiceBtn) searchVoiceBtn.classList.toggle("active", v.mode === "active");
+      }
+
+      function updateButtons() {
+        const isPaused = v.mode === "paused";
+        const isActive = v.mode === "active";
+        pauseBtn.hidden = v.mode === "pin";
+        pauseBtn.disabled = v.mode === "connecting";
+        pauseBtn.textContent = isPaused ? "Reprendre" : "Pause";
+        resumeBtn.hidden = !isPaused;
+        voiceSel.disabled = v.mode === "connecting";
+        pinForm.hidden = v.mode !== "pin";
+        if (searchVoiceBtn) searchVoiceBtn.classList.toggle("active", isActive);
+      }
+
+      function ensureAudioCtx() {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return null;
+        if (!v.audioCtx) v.audioCtx = new Ctx();
+        if (v.audioCtx.state === "suspended") v.audioCtx.resume().catch(() => {});
+        return v.audioCtx;
+      }
+
+      function playChime() {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.001, now + i * 0.15);
+          gain.gain.exponentialRampToValueAtTime(0.22, now + i * 0.15 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.15 + 0.42);
+          osc.connect(gain).connect(ctx.destination);
+          osc.start(now + i * 0.15);
+          osc.stop(now + i * 0.15 + 0.45);
+        });
+      }
+
+      function fmtClock(sec) {
+        const s = Math.max(0, Math.round(sec));
+        return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      }
+
+      function renderTimers() {
+        timersEl.innerHTML = "";
+        for (const t of v.timers) {
+          const chip = document.createElement("div");
+          chip.className = t.ringing ? "vd-timer-chip ringing" : "vd-timer-chip";
+          const span = document.createElement("span");
+          span.textContent = t.ringing ? `00:00 · ${t.label} (prêt !)` : `${fmtClock(t.remainingSec)} · ${t.label}`;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = t.ringing ? "OK" : "×";
+          btn.onclick = () => {
+            v.timers = v.timers.filter(x => x.id !== t.id);
+            renderTimers();
+          };
+          chip.append(span, btn);
+          timersEl.appendChild(chip);
+        }
+      }
+
+      async function acquireWake() {
+        if (!("wakeLock" in navigator) || v.wakeLock) return;
+        try {
+          const w = await navigator.wakeLock.request("screen");
+          if (v.mode === "stopped") { w.release().catch(() => {}); return; }
+          v.wakeLock = w;
+          w.addEventListener("release", () => { if (v.wakeLock === w) v.wakeLock = null; });
+        } catch {}
+      }
+
+      function releaseWake() {
+        if (v.wakeLock) { v.wakeLock.release().catch(() => {}); v.wakeLock = null; }
+      }
+
+      function sendEvent(payload) {
+        if (v.transport === "ws") {
+          if (!v.ws || v.ws.readyState !== WebSocket.OPEN) return false;
+          v.ws.send(JSON.stringify(payload));
+          return true;
+        }
+        if (!v.dc || v.dc.readyState !== "open") return false;
+        v.dc.send(JSON.stringify(payload));
+        return true;
+      }
+
+      function bytesToB64(bytes) {
+        let bin = "";
+        for (let i = 0; i < bytes.length; i += 0x8000) {
+          bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+        }
+        return btoa(bin);
+      }
+
+      function b64ToBytes(b64) {
+        const bin = atob(b64);
+        const out = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+        return out;
+      }
+
+      function downsample16k(float32, rate) {
+        if (rate <= 16000) {
+          const out = new Int16Array(float32.length);
+          for (let i = 0; i < float32.length; i++) {
+            const s = Math.max(-1, Math.min(1, float32[i]));
+            out[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+          }
+          return out;
+        }
+        const ratio = rate / 16000;
+        const len = Math.floor(float32.length / ratio);
+        const out = new Int16Array(len);
+        for (let i = 0; i < len; i++) {
+          const a = Math.floor(i * ratio);
+          const b = Math.min(float32.length, Math.floor((i + 1) * ratio));
+          let sum = 0, n = 0;
+          for (let j = a; j < b; j++) { sum += float32[j]; n++; }
+          const s = Math.max(-1, Math.min(1, n ? sum / n : 0));
+          out[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+        }
+        return out;
+      }
+
+      function stopWsAudio() {
+        for (const s of v.wsSources) { try { s.stop(); } catch {} }
+        v.wsSources = [];
+        v.wsNextPlay = 0;
+      }
+
+      function playWsPcm(b64) {
+        const ctx = ensureAudioCtx();
+        if (!ctx || !b64) return;
+        const bytes = b64ToBytes(b64);
+        const samples = Math.floor(bytes.byteLength / 2);
+        if (samples <= 0) return;
+        const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+        const f32 = new Float32Array(samples);
+        for (let i = 0; i < samples; i++) f32[i] = view.getInt16(i * 2, true) / 32768;
+        const buf = ctx.createBuffer(1, samples, 24000);
+        buf.copyToChannel(f32, 0);
+        const src = ctx.createBufferSource();
+        src.buffer = buf;
+        src.connect(ctx.destination);
+        const now = ctx.currentTime;
+        const t0 = Math.max(now + 0.02, v.wsNextPlay || now + 0.02);
+        v.wsNextPlay = t0 + buf.duration;
+        v.wsSources.push(src);
+        src.onended = () => { v.wsSources = v.wsSources.filter(x => x !== src); };
+        src.start(t0);
+      }
+
+      function closeTransportOnly() {
+        v.intentionalClose = true;
+        if (v.wsMicProc) { try { v.wsMicProc.disconnect(); } catch {} v.wsMicProc.onaudioprocess = null; v.wsMicProc = null; }
+        if (v.wsMicSource) { try { v.wsMicSource.disconnect(); } catch {} v.wsMicSource = null; }
+        if (v.wsMicZero) { try { v.wsMicZero.disconnect(); } catch {} v.wsMicZero = null; }
+        stopWsAudio();
+        if (v.ws) { try { v.ws.close(); } catch {} v.ws = null; }
+        if (v.dc) { try { v.dc.close(); } catch {} v.dc = null; }
+        if (v.pc) { try { v.pc.close(); } catch {} v.pc = null; }
+        if (remoteAudio.srcObject) remoteAudio.srcObject = null;
+      }
+
+      function decodeEvents(raw) {
+        const txt = raw instanceof ArrayBuffer ? new TextDecoder().decode(raw) : raw;
+        if (typeof txt !== "string") return [];
+        const obj = JSON.parse(txt);
+        return obj && Array.isArray(obj.events) ? obj.events : obj ? [obj] : [];
+      }
+
+      function findRecipeMatches({ query = "", category = "", appliance = "" }) {
+        const q = norm(query);
+        const words = q.split(/\s+/).filter(w => w.length > 1);
+        const catNorm = category && norm(category) !== "all" ? norm(category) : "";
+        const appNorm = appliance && norm(appliance) !== "all" ? norm(appliance) : "";
+
+        return RECIPES.map(r => {
+          if (catNorm && !norm(r.category || "").includes(catNorm)) return { r, score: 0 };
+          if (appNorm && !norm(r.appliance || "").includes(appNorm)) return { r, score: 0 };
+          if (!q) return { r, score: 1 };
+          const t = norm(r.title);
+          let score = 0;
+          if (t === q) score += 25;
+          else if (t.includes(q)) score += 12;
+          for (const w of words) {
+            if (t.includes(w)) score += 5;
+            else if (r._search.includes(w)) score += 2;
+          }
+          return { r, score };
+        }).filter(x => x.score > 0).sort((a, b) => b.score - a.score);
+      }
+
+      function serializeRecipeForVoice(r) {
+        const ings = (r.ingredients || []).filter(i => !i.startsWith("## "));
+        return {
+          slug: r.slug,
+          title: r.title,
+          category: r.category,
+          status: r.status,
+          appliance: r.appliance,
+          servings: r.servings,
+          prep_time: r.prep_time,
+          cook_time: r.cook_time,
+          rest_time: r.rest_time,
+          temperature: r.temperature,
+          ingredients: ings,
+          steps: r.steps || [],
+          notes: r.notes || [],
+          issues: r.issues || [],
+        };
+      }
+
+      function executeTool(name, args = {}) {
+        if (name === "search_and_filter_carnet") {
+          const query = String(args.query || "").trim();
+          const category = String(args.category || "").trim();
+          const appliance = String(args.appliance || "").trim();
+          const scored = findRecipeMatches({ query, category, appliance });
+
+          // Reflect filter visibly on the carnet screen
+          state.query = query;
+          const searchEl = document.getElementById("searchInput");
+          if (searchEl) searchEl.value = query;
+          const clearBtn = document.getElementById("clearSearch");
+          if (clearBtn) clearBtn.style.display = query ? "block" : "none";
+
+          if (category) {
+            const matchedCat = norm(category) === "all"
+              ? "all"
+              : ([...new Set(RECIPES.map(r => r.category))].find(c => norm(c).includes(norm(category))) || "all");
+            state.category = matchedCat;
+            renderCategories();
+          }
+          if (appliance) {
+            const appEl = document.getElementById("applianceFilter");
+            const matchedApp = norm(appliance) === "all"
+              ? "all"
+              : ([...new Set(RECIPES.map(r => r.appliance).filter(Boolean))].find(a => norm(a).includes(norm(appliance))) || "all");
+            state.appliance = matchedApp;
+            if (appEl) appEl.value = matchedApp;
+          }
+
+          renderGrid();
+
+          if (args.open_first_match && scored.length > 0) {
+            openRecipeBySlug(scored[0].r.slug);
+          } else if (state.activeRecipe && !args.open_first_match) {
+            closeModal();
+          }
+
+          if (scored.length === 0) {
+            return { found: 0, message: "Aucune recette ne correspond dans le carnet." };
+          }
+          return {
+            found: scored.length,
+            opened_first: Boolean(args.open_first_match),
+            top_matches: scored.slice(0, 5).map(({ r }, idx) =>
+              idx < 2
+                ? serializeRecipeForVoice(r)
+                : { slug: r.slug, title: r.title, category: r.category, appliance: r.appliance, cook_time: r.cook_time }
+            ),
+          };
+        }
+
+        if (name === "open_recipe") {
+          const target = String(args.slug_or_title || "").trim();
+          let match = RECIPES.find(r => r.slug === target || norm(r.title) === norm(target));
+          if (!match) {
+            const scored = findRecipeMatches({ query: target });
+            if (scored.length) match = scored[0].r;
+          }
+          if (!match) {
+            return { ok: false, error: `Recette « ${target} » introuvable dans le carnet.` };
+          }
+          openRecipeBySlug(match.slug);
+          return { ok: true, recipe: serializeRecipeForVoice(match) };
+        }
+
+        if (name === "go_to_step") {
+          const r = state.activeRecipe;
+          if (!r || !Array.isArray(r.steps) || !r.steps.length) {
+            return { ok: false, error: "Aucune fiche recette avec étapes n'est ouverte à l'écran." };
+          }
+          const num = Math.min(Math.max(1, Number(args.step_number) || 1), r.steps.length);
+          const idx = num - 1;
+          const entry = cooking.get(r.slug) || cooking.touch(r).entry;
+          if (args.mark_previous_done && idx > 0) {
+            for (let k = 0; k < idx; k++) {
+              if (!entry.steps.includes(k)) entry.steps.push(k);
+            }
+          }
+          // Ensure target step is unchecked so it highlights cleanly as current
+          entry.steps = entry.steps.filter(s => s < idx);
+          cooking.save();
+          renderModal();
+          renderCookingBar();
+          const li = document.querySelector(`.steps-list li[data-sidx="${idx}"]`);
+          if (li) {
+            li.classList.add("current");
+            li.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+          return {
+            ok: true,
+            step_number: num,
+            total_steps: r.steps.length,
+            step_text: r.steps[idx],
+            is_last_step: num === r.steps.length,
+          };
+        }
+
+        if (name === "toggle_ingredient") {
+          const r = state.activeRecipe;
+          if (!r || !Array.isArray(r.ingredients)) {
+            return { ok: false, error: "Aucune recette ouverte à l'écran." };
+          }
+          const realIndices = r.ingredients
+            .map((txt, origIdx) => ({ txt, origIdx }))
+            .filter(x => !x.txt.startsWith("## "));
+          const pick = realIndices[(Number(args.ingredient_number) || 1) - 1];
+          if (!pick) return { ok: false, error: "Numéro d'ingrédient hors liste." };
+          const checked = args.checked !== false;
+          const entry = cooking.get(r.slug) || cooking.touch(r).entry;
+          entry.ing = checked
+            ? [...new Set([...entry.ing, pick.origIdx])]
+            : entry.ing.filter(x => x !== pick.origIdx);
+          cooking.save();
+          renderModal();
+          renderCookingBar();
+          return { ok: true, ingredient: pick.txt, checked };
+        }
+
+        if (name === "manage_timer") {
+          const action = String(args.action || "start");
+          const label = String(args.label || "Minuteur").trim();
+          if (action === "start") {
+            const sec = Math.max(1, Math.round(Number(args.duration_seconds) || 60));
+            v.timers.push({ id: v.nextTimerId++, label, remainingSec: sec, paused: false, ringing: false });
+            renderTimers();
+            return { ok: true, status: "started", label, duration_seconds: sec };
+          }
+          const target = v.timers[v.timers.length - 1];
+          if (!target) return { ok: false, error: "Aucun minuteur actif." };
+          if (action === "pause") target.paused = true;
+          else if (action === "resume") target.paused = false;
+          else if (action === "cancel") v.timers = v.timers.filter(t => t.id !== target.id);
+          renderTimers();
+          return { ok: true, status: action, label: target.label };
+        }
+
+        if (name === "pause_voice_session") {
+          setTimeout(() => { if (v.mode === "active") pause(); }, 1300);
+          return { ok: true, status: "pausing" };
+        }
+
+        return { ok: false, error: `Outil inconnu : ${name}` };
+      }
+
+      function handleServerEvent(ev) {
+        if (!ev || typeof ev.event_type !== "string") return;
+        const t = ev.event_type;
+        if (t === "interaction.connected") {
+          setDockState("J'écoute", "listen");
+        } else if (t === "interaction.status_update") {
+          if (ev.status === "in_progress") setDockState("L'assistant répond…", "speak");
+          else if (ev.status === "idle" && v.mode === "active") setDockState("J'écoute", "listen");
+        } else if (t === "output.audio.start") {
+          touch();
+          setDockState("L'assistant parle…", "speak");
+        } else if (t === "output.audio.append" && ev.data) {
+          touch();
+          if (v.transport === "ws") {
+            setDockState("L'assistant parle…", "speak");
+            playWsPcm(ev.data);
+          }
+        } else if (t === "output.audio.stop") {
+          touch();
+          if (v.mode === "active") setDockState("J'écoute", "listen");
+        } else if (t === "output.interrupted") {
+          touch();
+          stopWsAudio();
+          setDockState("Je t'écoute", "listen");
+        } else if (t === "output.transcript.start") {
+          touch();
+          v.transcripts.set(ev.transcript_id, { src: ev.source || "model", fin: [], tmp: "" });
+        } else if (t === "output.transcript.delta") {
+          touch();
+          const e = v.transcripts.get(ev.transcript_id) || { src: ev.source || "model", fin: [], tmp: "" };
+          v.transcripts.set(ev.transcript_id, e);
+          if (ev.transcription_type === "interim") e.tmp = ev.text || "";
+          else if (ev.text) { e.fin.push(ev.text); e.tmp = ""; }
+          const txt = (e.fin.join("") + e.tmp).trim();
+          if (txt) transcriptEl.textContent = `${e.src === "user" ? "Toi : " : ""}${txt}`;
+        } else if (t === "output.transcript.stop") {
+          touch();
+          const e = v.transcripts.get(ev.transcript_id);
+          if (e) {
+            const txt = (e.fin.join("") + e.tmp).trim();
+            v.transcripts.delete(ev.transcript_id);
+            if (txt) transcriptEl.textContent = `${e.src === "user" ? "Toi : " : ""}${txt}`;
+          }
+        } else if (t === "function_call") {
+          touch();
+          let res, isErr = false;
+          try { res = executeTool(ev.name, ev.arguments || {}); }
+          catch (err) { isErr = true; res = { error: err.message }; }
+          sendEvent({ event_type: "function_result", call_id: ev.call_id, name: ev.name, is_error: isErr, result: res });
+        } else if (t === "interaction.requires_reconnection") {
+          reconnect();
+        } else if (t === "error") {
+          setDockState(ev.error?.message || "Erreur vocale", "error");
+        }
+      }
+
+      function waitIce(pc, ms = 2500) {
+        if (pc.iceGatheringState === "complete") return Promise.resolve();
+        return new Promise(resolve => {
+          const timer = setTimeout(() => { pc.removeEventListener("icegatheringstatechange", fn); resolve(); }, ms);
+          const fn = () => {
+            if (pc.iceGatheringState === "complete") {
+              clearTimeout(timer);
+              pc.removeEventListener("icegatheringstatechange", fn);
+              resolve();
+            }
+          };
+          pc.addEventListener("icegatheringstatechange", fn);
+        });
+      }
+
+      async function exchangeSdp(offerSdp) {
+        try {
+          const r = await fetch(`${API_BASE}/interactions/${encodeURIComponent(v.interactionId)}:webrtc`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "x-goog-api-key": v.authToken },
+            body: JSON.stringify({ offer_sdp: offerSdp }),
+          });
+          if (r.ok) {
+            const d = await r.json();
+            if (d?.answer_sdp) return d.answer_sdp;
+          }
+        } catch {}
+        const fb = await fetch("/api/live-token", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-edit-pin": state.pin },
+          body: JSON.stringify({ action: "webrtc_sdp", interactionId: v.interactionId, authToken: v.authToken, offerSdp }),
+        });
+        const j = await fb.json();
+        if (!fb.ok || !j?.answerSdp) throw new Error(j?.error || "Échec WebRTC");
+        return j.answerSdp;
+      }
+
+      async function ensureMic() {
+        if (!v.localStream || v.localStream.getAudioTracks().every(t => t.readyState === "ended")) {
+          v.localStream = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+          });
+        } else {
+          v.localStream.getAudioTracks().forEach(t => { t.enabled = true; });
+        }
+      }
+
+      async function connectWebRtc() {
+        closeTransportOnly();
+        v.intentionalClose = false;
+        v.transport = "webrtc";
+        await ensureMic();
+
+        const pc = new RTCPeerConnection({ iceServers: [{ urls: "stun:stun.l.google.com:19302" }] });
+        v.pc = pc;
+
+        const tracks = [];
+        pc.addEventListener("track", ev => {
+          if (v.pc !== pc) return;
+          if (ev.track?.kind === "audio" && !tracks.includes(ev.track)) tracks.push(ev.track);
+          const stream = tracks.length ? new MediaStream(tracks) : ev.streams?.[0];
+          if (stream) {
+            remoteAudio.srcObject = stream;
+            remoteAudio.play().catch(() => {});
+          }
+        });
+
+        let settled = false, resOpen, rejOpen;
+        const dcReady = new Promise((res, rej) => { resOpen = res; rejOpen = rej; });
+        const bindDc = ch => {
+          v.dc = ch;
+          ch.binaryType = "arraybuffer";
+          ch.onopen = () => { if (v.pc === pc && !settled) { settled = true; resOpen(); } };
+          ch.onmessage = e => {
+            if (v.pc !== pc) return;
+            try { for (const ev of decodeEvents(e.data)) handleServerEvent(ev); } catch {}
+          };
+          ch.onclose = () => {
+            if (v.pc === pc && !v.intentionalClose && !v.reconnecting && v.mode === "active") reconnect();
+          };
+          ch.onerror = () => { if (!settled) { settled = true; rejOpen(new Error("Canal WebRTC fermé")); } };
+        };
+        pc.addEventListener("datachannel", ev => {
+          if (ev.channel && (!ev.channel.label || ev.channel.label === "events")) bindDc(ev.channel);
+        });
+
+        v.localStream.getAudioTracks().forEach(t => pc.addTrack(t, v.localStream));
+        if (typeof pc.addTransceiver === "function") pc.addTransceiver("video", { direction: "recvonly" });
+        bindDc(pc.createDataChannel("events"));
+
+        const offer = await pc.createOffer();
+        await pc.setLocalDescription(offer);
+        await waitIce(pc, 2500);
+        const ans = await exchangeSdp(pc.localDescription?.sdp || offer.sdp);
+        await pc.setRemoteDescription({ type: "answer", sdp: ans });
+
+        await Promise.race([
+          dcReady,
+          new Promise((_, rej) => setTimeout(() => rej(new Error("Délai WebRTC dépassé")), 7500)),
+        ]);
+      }
+
+      async function connectWebSocket() {
+        closeTransportOnly();
+        v.intentionalClose = false;
+        v.transport = "ws";
+        await ensureMic();
+
+        const ws = new WebSocket(`${WS_URL}?auth_token=${encodeURIComponent(v.authToken)}`);
+        ws.binaryType = "arraybuffer";
+        v.ws = ws;
+
+        await new Promise((resolve, reject) => {
+          const timer = setTimeout(() => reject(new Error("Délai WebSocket dépassé")), 10000);
+          let ok = false;
+          ws.onopen = () => ws.send(JSON.stringify({ event_type: "interaction.connect", id: v.interactionId }));
+          ws.onmessage = e => {
+            if (v.ws !== ws) return;
+            try {
+              for (const ev of decodeEvents(e.data)) {
+                if (!ok && ev.event_type === "interaction.connected") { ok = true; clearTimeout(timer); resolve(); }
+                if (!ok && ev.event_type === "error") { clearTimeout(timer); reject(new Error(ev.error?.message || "Erreur WebSocket")); }
+                handleServerEvent(ev);
+              }
+            } catch {}
+          };
+          ws.onerror = () => { if (!ok) { clearTimeout(timer); reject(new Error("Connexion WebSocket refusée")); } };
+          ws.onclose = ev => {
+            if (!ok) { clearTimeout(timer); reject(new Error(`WebSocket fermé (${ev.code})`)); return; }
+            if (v.ws === ws && !v.intentionalClose && !v.reconnecting && v.mode === "active") reconnect();
+          };
+        });
+
+        const ctx = ensureAudioCtx();
+        const src = ctx.createMediaStreamSource(v.localStream);
+        const proc = ctx.createScriptProcessor(4096, 1, 1);
+        const zero = ctx.createGain();
+        zero.gain.value = 0;
+        let q = [], qLen = 0;
+        proc.onaudioprocess = ev => {
+          if (v.ws !== ws || ws.readyState !== WebSocket.OPEN || v.mode !== "active") return;
+          const down = downsample16k(ev.inputBuffer.getChannelData(0), ctx.sampleRate);
+          q.push(down); qLen += down.length;
+          if (qLen >= 1600) {
+            const merged = new Int16Array(qLen);
+            let off = 0;
+            for (const p of q) { merged.set(p, off); off += p.length; }
+            q = []; qLen = 0;
+            ws.send(JSON.stringify({ event_type: "input.audio.append", data: bytesToB64(new Uint8Array(merged.buffer)) }));
+          }
+        };
+        src.connect(proc);
+        proc.connect(zero);
+        zero.connect(ctx.destination);
+        v.wsMicSource = src; v.wsMicProc = proc; v.wsMicZero = zero;
+      }
+
+      async function connectBest() {
+        try { await connectWebRtc(); }
+        catch {
+          setDockState("Connexion WebSocket…", "");
+          await connectWebSocket();
+        }
+      }
+
+      function currentStepNumFor(r) {
+        if (!r || !Array.isArray(r.steps) || !r.steps.length) return 1;
+        const e = cooking.get(r.slug);
+        if (!e || !e.steps.length) return 1;
+        const done = new Set(e.steps);
+        const firstUndone = r.steps.findIndex((_, i) => !done.has(i));
+        return firstUndone >= 0 ? firstUndone + 1 : r.steps.length;
+      }
+
+      async function start(recipe = null) {
+        v.pendingRecipe = recipe;
+        if (!state.pin) {
+          v.mode = "pin";
+          setDockState("Code du carnet requis", "paused");
+          transcriptEl.textContent = "Entre le code secret du carnet une seule fois pour activer l'assistant vocal.";
+          updateButtons();
+          pinInput.focus();
+          return;
+        }
+
+        ensureAudioCtx();
+        v.mode = "connecting";
+        v.voice = voiceSel ? voiceSel.value : v.voice;
+        localStorage.setItem(VOICE_KEY, v.voice);
+        setDockState("Connexion vocale…", "");
+        transcriptEl.textContent = "Ouverture du micro (sans bip)…";
+        updateButtons();
+
+        try {
+          await ensureMic();
+          await acquireWake();
+          const stepNum = currentStepNumFor(recipe);
+          const res = await fetch("/api/live-token", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "x-edit-pin": state.pin },
+            body: JSON.stringify({
+              recipeSlug: recipe ? recipe.slug : null,
+              recipe: recipe || null,
+              currentStepNumber: stepNum,
+              cookingSlugs: cooking.list.map(e => e.slug),
+              voice: v.voice,
+            }),
+          });
+          const data = await res.json();
+          if (res.status === 401 || data?.authError) {
+            state.pin = "";
+            localStorage.removeItem(PIN_STORAGE_KEY);
+            v.mode = "pin";
+            setDockState("Code incorrect", "error");
+            transcriptEl.textContent = data?.error || "Code incorrect.";
+            updateButtons();
+            return;
+          }
+          if (!res.ok || !data?.ok) throw new Error(data?.detail || data?.error || "Erreur serveur");
+
+          v.interactionId = data.interactionId;
+          v.authToken = data.authToken;
+          await connectBest();
+
+          v.mode = "active";
+          touch();
+          setDockState("J'écoute", "listen");
+          updateButtons();
+
+          const kick = recipe
+            ? `On cuisine « ${recipe.title} » ! Salue brièvement en une phrase et lis l'étape ${stepNum}.`
+            : "Je suis sur l'accueil du carnet. Dis brièvement en une courte phrase que tu m'écoutes pour chercher ou ouvrir une recette.";
+          sendEvent({ event_type: "input", content: [{ type: "text", text: kick }] });
+        } catch (err) {
+          stop();
+          showToast(`Voix indisponible : ${err.message}`);
+        }
+      }
+
+      async function startForRecipe(r) {
+        if (v.mode === "active") {
+          const stepNum = currentStepNumFor(r);
+          sendEvent({
+            event_type: "input",
+            content: [{
+              type: "text",
+              text: `Je viens d'ouvrir la fiche « ${r.title} » (${JSON.stringify(serializeRecipeForVoice(r))}). Passe sur cette recette et lis l'étape ${stepNum}.`,
+            }],
+          });
+          return;
+        }
+        await start(r);
+      }
+
+      function pause() {
+        if (v.mode !== "active") return;
+        sendEvent({ event_type: "interaction.disconnect" });
+        closeTransportOnly();
+        if (v.localStream) v.localStream.getAudioTracks().forEach(t => { t.enabled = false; });
+        v.mode = "paused";
+        setDockState("En veille (0 crédit)", "paused");
+        updateButtons();
+      }
+
+      async function resume() {
+        if (v.mode !== "paused") return;
+        if (!v.interactionId || !v.authToken) return start(state.activeRecipe);
+        ensureAudioCtx();
+        v.mode = "connecting";
+        setDockState("Reprise de l'écoute…", "");
+        updateButtons();
+        try {
+          await connectBest();
+          v.mode = "active";
+          touch();
+          setDockState("J'écoute", "listen");
+          updateButtons();
+          sendEvent({ event_type: "input", content: [{ type: "text", text: "Je reprends l'écoute. Dis en 3 mots que tu es là." }] });
+        } catch {
+          await start(state.activeRecipe);
+        }
+      }
+
+      async function reconnect() {
+        if (v.reconnecting || v.mode !== "active") return;
+        v.reconnecting = true;
+        try { await connectBest(); }
+        catch { pause(); }
+        finally { v.reconnecting = false; }
+      }
+
+      function stop() {
+        sendEvent({ event_type: "interaction.complete" });
+        closeTransportOnly();
+        if (v.localStream) {
+          v.localStream.getTracks().forEach(t => t.stop());
+          v.localStream = null;
+        }
+        releaseWake();
+        v.mode = "stopped";
+        v.interactionId = null;
+        v.authToken = null;
+        dock.className = "voice-dock";
+        document.body.classList.remove("has-voice-dock");
+        if (searchVoiceBtn) searchVoiceBtn.classList.remove("active");
+      }
+
+      if (headerVoiceBtn) headerVoiceBtn.addEventListener("click", () => {
+        if (v.mode === "stopped") start(state.activeRecipe);
+        else if (v.mode === "paused") resume();
+        else pause();
+      });
+
+      if (searchVoiceBtn) searchVoiceBtn.addEventListener("click", () => {
+        if (v.mode === "stopped") start(null);
+        else if (v.mode === "paused") resume();
+        else pause();
+      });
+
+      pauseBtn.addEventListener("click", () => (v.mode === "paused" ? resume() : pause()));
+      resumeBtn.addEventListener("click", () => resume());
+      stopBtn.addEventListener("click", () => stop());
+
+      voiceSel.addEventListener("change", () => {
+        v.voice = voiceSel.value;
+        localStorage.setItem(VOICE_KEY, v.voice);
+        if (v.mode === "active" || v.mode === "paused") {
+          const r = state.activeRecipe;
+          stop();
+          start(r);
+        }
+      });
+
+      pinForm.addEventListener("submit", async e => {
+        e.preventDefault();
+        const cand = pinInput.value.trim();
+        if (!cand) return;
+        pinSubmit.disabled = true;
+        try {
+          const r = await fetch("/api/live-token", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "x-edit-pin": cand },
+            body: JSON.stringify({ action: "verify_pin" }),
+          });
+          const d = await r.json();
+          if (!r.ok || !d.ok) {
+            transcriptEl.textContent = d.error || "Code incorrect.";
+            return;
+          }
+          state.pin = cand;
+          localStorage.setItem(PIN_STORAGE_KEY, cand);
+          pinInput.value = "";
+          updateChatPinGate();
+          await start(v.pendingRecipe);
+        } catch (err) {
+          transcriptEl.textContent = `Erreur réseau : ${err.message}`;
+        } finally {
+          pinSubmit.disabled = false;
+        }
+      });
+
+      setInterval(() => {
+        if (v.mode === "active" && v.lastActivityAt > 0 && Date.now() - v.lastActivityAt >= IDLE_MS) {
+          pause();
+          showToast("Micro mis en veille après 3 min de silence (0 crédit).");
+        }
+        if (v.timers.length) {
+          let changed = false;
+          for (const t of v.timers) {
+            if (!t.paused && !t.ringing && t.remainingSec > 0) {
+              t.remainingSec--;
+              changed = true;
+              if (t.remainingSec === 0) { t.ringing = true; playChime(); }
+            } else if (t.ringing) {
+              playChime();
+            }
+          }
+          if (changed) renderTimers();
+        }
+      }, 1000);
+
+      document.addEventListener("visibilitychange", () => {
+        if (v.mode !== "stopped" && !v.wakeLock && document.visibilityState === "visible") acquireWake();
+      });
+
+      return { start, startForRecipe, pause, resume, stop };
     })();
 
     syncLiveState();

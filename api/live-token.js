@@ -18,9 +18,53 @@ const ALLOWED_VOICES = new Set([
 export const LIVE_KITCHEN_TOOLS = [
   {
     type: "function",
+    name: "search_and_filter_carnet",
+    description:
+      "Recherche dans le Carnet de Recettes de Myriam (par titre, ingrédient, catégorie, appareil ou statut) et applique le filtre sur la grille de l'écran. Peut aussi ouvrir directement la meilleure correspondance si open_first_match=true.",
+    parameters: {
+      type: "object",
+      properties: {
+        query: {
+          type: "string",
+          description: "Mots-clés de recherche (nom de recette, ingrédient, ex. 'chocolat', 'pommes', 'flan'). Laisser vide pour réinitialiser la recherche.",
+        },
+        category: {
+          type: "string",
+          description: "Catégorie exacte ou partielle (ex. 'Gâteaux', 'Plats salés', 'all' pour toutes).",
+        },
+        appliance: {
+          type: "string",
+          description: "Appareil éventuel (ex. 'Thermomix', 'Four', 'Machine à pain', 'all' pour tous).",
+        },
+        open_first_match: {
+          type: "boolean",
+          description:
+            "Mettre à true uniquement si l'utilisatrice demande d'ouvrir directement une recette précise ; laisser false pour lui proposer plusieurs choix à l'écran.",
+        },
+      },
+    },
+  },
+  {
+    type: "function",
+    name: "open_recipe",
+    description:
+      "Ouvre une fiche recette précise du carnet à l'écran (et l'ajoute dans la barre 'En cuisine'), puis renvoie ses ingrédients, étapes, notes et points à vérifier.",
+    parameters: {
+      type: "object",
+      properties: {
+        slug_or_title: {
+          type: "string",
+          description: "Titre ou identifiant (slug) de la recette à ouvrir.",
+        },
+      },
+      required: ["slug_or_title"],
+    },
+  },
+  {
+    type: "function",
     name: "go_to_step",
     description:
-      "Affiche et met en évidence une étape précise (numérotée de 1 à N) sur l'écran de la tablette. Appelle systématiquement cet outil dès qu'on passe à l'étape suivante, précédente ou à un numéro d'étape donné.",
+      "Met en évidence et fait défiler jusqu'à une étape précise (numérotée de 1 à N) sur la recette actuellement ouverte à l'écran. Appelle systématiquement cet outil dès qu'on passe à l'étape suivante, précédente ou à un numéro d'étape donné.",
     parameters: {
       type: "object",
       properties: {
@@ -41,13 +85,13 @@ export const LIVE_KITCHEN_TOOLS = [
     type: "function",
     name: "toggle_ingredient",
     description:
-      "Coche ou décoche un ingrédient sur l'écran de la tablette quand la cuisinière indique qu'elle l'a pesé, préparé ou ajouté.",
+      "Coche ou décoche un ingrédient sur la fiche ouverte quand la cuisinière indique qu'elle l'a pesé, préparé ou ajouté.",
     parameters: {
       type: "object",
       properties: {
         ingredient_number: {
           type: "integer",
-          description: "Numéro de l'ingrédient dans la liste (commence à 1).",
+          description: "Numéro de l'ingrédient dans la liste (commence à 1, hors sous-titres).",
         },
         checked: {
           type: "boolean",
@@ -84,27 +128,6 @@ export const LIVE_KITCHEN_TOOLS = [
   },
   {
     type: "function",
-    name: "get_recipe_from_carnet",
-    description:
-      "Cherche une recette dans le Carnet de Recettes de Myriam par mot-clé (titre, ingrédient, catégorie) et renvoie ses ingrédients et étapes complets. Peut aussi l'ouvrir à l'écran si demandé.",
-    parameters: {
-      type: "object",
-      properties: {
-        query: {
-          type: "string",
-          description: "Nom ou mot-clé de la recette recherchée (ex. 'flan', 'macarons', 'thé brun').",
-        },
-        open_on_screen: {
-          type: "boolean",
-          description:
-            "Mettre à true uniquement si l'utilisatrice demande de changer de recette à l'écran ; laisser false pour une simple question.",
-        },
-      },
-      required: ["query"],
-    },
-  },
-  {
-    type: "function",
     name: "pause_voice_session",
     description:
       "Met l'écoute vocale en veille (économise les crédits tout en gardant l'écran et les minuteurs allumés) quand l'utilisatrice dit 'pause', 'mets-toi en veille', 'arrête d'écouter' ou 'stop'.",
@@ -120,13 +143,19 @@ export const LIVE_KITCHEN_TOOLS = [
   },
 ];
 
-function formatRecipeContext(recipe, currentStepNumber = 1) {
+function formatRecipeContext(recipe, currentStepNumber = 1, cookingTitles = []) {
+  const cookingBlock =
+    cookingTitles.length > 0
+      ? `\nRecettes actuellement dans la barre « En cuisine » : ${cookingTitles.join(", ")}.`
+      : "";
+
   if (!recipe) {
-    return "Aucune recette n'est sélectionnée à l'écran pour l'instant.";
+    return `ÉCRAN ACTUEL : Accueil du carnet (aucune fiche ouverte pour le moment).${cookingBlock}
+L'utilisatrice peut te demander de chercher une recette (par nom, ingrédient, catégorie ou appareil), de filtrer la liste, d'ouvrir une fiche ou de poser une question de cuisine.`;
   }
-  const ingredientsList = (recipe.ingredients || [])
-    .map((ing, i) => `  ${i + 1}. ${ing}`)
-    .join("\n");
+
+  const realIngredients = (recipe.ingredients || []).filter((i) => !String(i).startsWith("## "));
+  const ingredientsList = realIngredients.map((ing, i) => `  ${i + 1}. ${ing}`).join("\n");
   const stepsList = (recipe.steps || [])
     .map((st, i) => `  Étape ${i + 1} : ${st}`)
     .join("\n");
@@ -152,37 +181,44 @@ function formatRecipeContext(recipe, currentStepNumber = 1) {
       ? `\nPoints signalés à vérifier sur le manuscrit :\n${recipe.issues.map((it) => `  - ${it}`).join("\n")}`
       : "";
 
-  return `RECETTE AFFICHÉE SUR LA TABLETTE : « ${recipe.title} »
-${meta}
-Étape actuellement affichée à l'écran : Étape ${currentStepNumber} sur ${(recipe.steps || []).length || 1}
+  return `RECETTE OUVERTE SUR L'ÉCRAN : « ${recipe.title} »
+${meta}${cookingBlock}
+Étape actuellement affichée : Étape ${currentStepNumber} sur ${(recipe.steps || []).length || 1}
 
-Ingrédients (${(recipe.ingredients || []).length}) :
+Ingrédients (${realIngredients.length}) :
 ${ingredientsList || "  (Aucun ingrédient listé)"}
 
 Étapes (${(recipe.steps || []).length}) :
 ${stepsList || "  (Aucune étape listée)"}${notesBlock}${issuesBlock}`;
 }
 
-export function buildLiveKitchenInstruction({ recipe, currentStepNumber = 1, totalRecipes = 129 }) {
-  return `Tu es le commis vocal de cuisine du Carnet de Recettes de Myriam (${totalRecipes} recettes familiales), installé sur la tablette de la cuisine.
+export function buildLiveKitchenInstruction({
+  recipe = null,
+  currentStepNumber = 1,
+  totalRecipes = 129,
+  cookingTitles = [],
+}) {
+  return `Tu es l'assistant vocal de cuisine du Carnet de Recettes de Myriam (${totalRecipes} recettes familiales), intégré directement dans l'application.
 
 STYLE ORAL & FLUIDITÉ :
 1. Parle toujours en français naturel, chaleureux et vivant, en tutoyant simplement.
-2. Sois CONCIS : en cuisine on a les mains prises. Fais des réponses courtes (1 à 3 phrases claires), sans listes interminables ni symboles Markdown lus à voix haute. On peut te couper la parole à tout moment : reprends alors naturellement sans te vexer ni tout répéter.
-3. ZÉRO JARGON INFORMATIQUE : ne parle jamais d'outil, de fonction, de JSON, de numéro d'index ou de serveur.
+2. Sois CONCIS : en cuisine on a les mains prises. Fais des réponses courtes (1 à 3 phrases claires), sans listes interminables ni symboles Markdown lus à voix haute. On peut te couper la parole à tout moment : reprends naturellement sans tout répéter.
+3. ZÉRO JARGON INFORMATIQUE : ne parle jamais d'outil, de fonction, de JSON, de slug, de WebRTC ou de serveur.
 
 FIDÉLITÉ STRICTE AU CARNET :
-4. N'invente JAMAIS une quantité, un ingrédient, une température ou une durée absents de la fiche de Myriam. Si un détail n'est pas écrit sur la fiche (ou figure dans les points à vérifier), dis-le franchement (« ce n'est pas précisé sur la fiche manuscrite ») avant de proposer éventuellement un repère culinaire courant en précisant bien que c'est une suggestion.
-5. Si la recette a le statut 'a_verifier' ou des points signalés à vérifier, mentionne-le brièvement en une phrase rassurante au début de la recette.
+4. N'invente JAMAIS une quantité, un ingrédient, une température ou une durée absents de la fiche de Myriam. Si un détail n'est pas écrit sur la fiche (ou figure dans les points à vérifier), dis-le franchement (« ce n'est pas précisé sur la fiche manuscrite ») avant de proposer éventuellement un repère culinaire courant en précisant que c'est une suggestion.
+5. Si une recette ouverte a le statut 'a_verifier' ou des points signalés à vérifier, mentionne-le brièvement en une phrase rassurante au début de la préparation.
 
-SYNCHRONISATION AVEC L'ÉCRAN DE LA TABLETTE :
-6. Dès que tu passes à l'étape suivante, reviens en arrière ou sautes à une étape demandée, appelle IMMÉDIATEMENT go_to_step avec le bon numéro d'étape pour que l'écran affiche la même étape que celle que tu lis.
-7. Si la cuisinière te dit qu'elle a mis ou préparé un ingrédient, coche-le à l'écran avec toggle_ingredient.
-8. Si elle demande un minuteur (« mets 10 minutes », « lance un chrono de 45 secondes »), appelle manage_timer et confirme d'une phrase courte.
-9. Si elle pose une question sur une autre recette du carnet, appelle get_recipe_from_carnet. Pour une question de cuisine générale (équivalence poids/volume, substitution d'ingrédient, astuce de cuisson), réponds directement ou utilise la recherche Google si nécessaire.
-10. Si elle dit « pause », « mets-toi en veille » ou « arrête d'écouter », dis un mot bref (« D'accord, je me mets en pause ») et appelle pause_voice_session.
+RECHERCHE VOCALE & PILOTAGE DE L'ÉCRAN :
+6. Pour toute recherche de recette (« qu'est-ce qu'on a au chocolat ? », « une recette avec des pommes », « cherche les crêpes », « un plat au Thermomix »), appelle search_and_filter_carnet : l'écran se filtre aussitôt et tu cites brièvement 2 ou 3 pistes trouvées.
+7. Si l'utilisatrice demande d'ouvrir une recette (« ouvre le gâteau Thé Brun », « ouvre la deuxième », « passe sur le flan »), appelle open_recipe pour l'ouvrir à l'écran (elle s'ajoute automatiquement à la barre « En cuisine »).
+8. Sur une recette ouverte, dès que tu passes à l'étape suivante, reviens en arrière ou sautes à une étape demandée, appelle IMMÉDIATEMENT go_to_step avec le bon numéro d'étape pour synchroniser l'écran.
+9. Si la cuisinière dit qu'elle a pesé ou ajouté un ingrédient, coche-le avec toggle_ingredient.
+10. Si elle demande un minuteur (« mets 10 minutes », « lance un chrono de 45 secondes »), appelle manage_timer et confirme brièvement.
+11. Pour une question de cuisine générale (équivalence poids/volume, substitution d'ingrédient, astuce de cuisson), réponds directement ou utilise la recherche Google si nécessaire.
+12. Si elle dit « pause », « mets-toi en veille » ou « arrête d'écouter », dis un mot bref (« D'accord, je me mets en pause ») et appelle pause_voice_session.
 
-${formatRecipeContext(recipe, currentStepNumber)}`;
+${formatRecipeContext(recipe, currentStepNumber, cookingTitles)}`;
 }
 
 async function geminiPost(pathname, apiKey, payload) {
@@ -255,7 +291,6 @@ async function createLiveInteraction({ apiKey, model, voice, systemInstruction }
       return { interaction: result.json, profile: attempt.label };
     }
     lastFailure = result;
-    // Only fall back on 400 invalid argument (e.g. voice or tool combo rejected)
     if (result.status !== 400) {
       break;
     }
@@ -337,13 +372,16 @@ export default async function handler(req, res) {
     const recipes = Array.isArray(state.recipes) ? state.recipes : [];
     const requestedSlug = String(body.recipeSlug || "").trim();
 
-    let activeRecipe =
+    // When started from home screen (no recipeSlug), keep activeRecipe = null so Gemini starts in search mode
+    const activeRecipe =
       (requestedSlug && recipes.find((r) => r.slug === requestedSlug)) ||
       (body.recipe && typeof body.recipe === "object" && body.recipe.title ? body.recipe : null) ||
-      recipes.find((r) => r.slug === "gateau-the-brun") ||
-      recipes.find((r) => r.status === "complete") ||
-      recipes[0] ||
       null;
+
+    const cookingSlugs = Array.isArray(body.cookingSlugs) ? body.cookingSlugs : [];
+    const cookingTitles = cookingSlugs
+      .map((s) => recipes.find((r) => r.slug === s)?.title)
+      .filter(Boolean);
 
     const currentStepNumber = Math.max(1, Number(body.currentStepNumber) || 1);
     const requestedVoice = String(body.voice || "Aoede").trim();
@@ -354,6 +392,7 @@ export default async function handler(req, res) {
       recipe: activeRecipe,
       currentStepNumber,
       totalRecipes: recipes.length || 129,
+      cookingTitles,
     });
 
     const { interaction, profile } = await createLiveInteraction({

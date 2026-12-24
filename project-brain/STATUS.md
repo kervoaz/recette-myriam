@@ -22,7 +22,7 @@
 5. [x] **Publication sur `origin/main`** : commit et push sur `kervoaz/recette-myriam` (déclenche le déploiement automatique Vercel).
 6. [x] **Recettes en cours en parallèle (`ADR-010`)** : barre « En cuisine », swipe entre fiches, étapes cochables, progression mémorisée.
 7. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
-8. [ ] **Mode cuisine vocal fluide (`ADR-012`, `ADR-014`, en essai)** : premier essai Web Speech (`docs/essai-ecoute.html`) gêné par les bips Android, la voix robotique et les commandes limitées. Nouvelle page d'essai **Gemini Live WebRTC** (`docs/essai-live.html` + `api/live-token.js`) prête à tester sur la tablette Lenovo (financée par les 10 $/mois de crédits API Google AI Pro confirmés), avant intégration dans les fiches.
+8. [x] **Mode cuisine & recherche vocale fluide (`ADR-014`)** : essai validé sur la tablette Lenovo, intégré directement dans le carnet (bouton « Parler » en en-tête, micro dans la recherche, bouton « Cuisiner en vocal » sur chaque fiche, barre vocale flottante avec minuteurs et veille auto 3 min à 0 crédit, pages d'essai supprimées, SW `v5`).
 9. [ ] **Liste de courses** : solution à choisir depuis l'abandon de Mealie (`ADR-011`) : dans le carnet, Bring! ou Home Assistant. Piste privilégiée : dans le carnet (`ADR-013`).
 10. [ ] **Assistant élargi (`ADR-013`, piste)** : courses, menus et questions générales, payé par les 10 $/mois de crédits API Google AI Pro (confirmés). Points restants à trancher : stockage de la liste de courses et modification directe avec bouton Annuler.
 

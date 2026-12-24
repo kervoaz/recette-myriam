@@ -1,4 +1,4 @@
-const CACHE_NAME = "recettes-myriam-v4";
+const CACHE_NAME = "recettes-myriam-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",

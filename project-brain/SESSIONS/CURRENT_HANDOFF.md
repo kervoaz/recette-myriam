@@ -1,13 +1,12 @@
-# CURRENT HANDOFF : Session du 2026-12-24 (essai vocal fluide Gemini Live — `ADR-014`)
+# CURRENT HANDOFF : Session du 2026-12-24 (intégration vocale Gemini Live — `ADR-014`)
 
-- **Bilan du 1er essai vocal (`docs/essai-ecoute.html`)** : 3 défauts relevés sur la tablette Lenovo : **bips Android** à la relance du micro, **limitation aux commandes fixes** (impossible de poser de vraies questions) et **voix robotique**.
-- **Piste wrapper `agy` écartée (`ADR-014`)** : `agy` CLI est 100 % texte, ajoute 5 à 8 s de latence de harnais agent par tour, et présente une fragilité OAuth/CGU (tandis que le SDK Python `google-antigravity` requiert une `GEMINI_API_KEY`).
-- **Crédits Google AI Pro confirmés** : l'utilisateur dispose bien des **10 $/mois de crédits API** inclus dans son abonnement Pro.
-- **Prototype Gemini Live WebRTC construit (`ADR-014`)** :
-  - `api/live-token.js` (+ route locale dans `scripts/dev_server.mjs`) : authentification `EDIT_PIN`, création d'interaction `gemini-live-1` (`fr-FR`, 6 voix studio au choix, 5 outils cuisine + `google_search`) et émission d'un jeton éphémère `auth_tokens/...` + relais SDP de secours.
-  - `docs/essai-live.html` : flux audio WebRTC natif (`getUserMedia` sans bip Android, annulation d'écho, interruption *barge-in*), recettes réelles du carnet, cochage d'ingrédients/étapes et minuteurs pilotés à la voix, veille automatique après 3 min de silence (0 crédit consommé pendant les cuissons) et bouton « Copier le bilan ».
-  - Tests automatisés Node + audit UI `impeccable detect --json docs/essai-live.html` validés.
-- **Prochaines étapes** : publier sur Vercel (si validé par l'utilisateur) et tester `/essai-live.html` sur la tablette Lenovo (voix préférée, absence de bip, réactivité en cuisine), puis intégrer le mode vocal directement aux fiches du carnet.
+- **Essai Gemini Live validé sur la tablette Lenovo** (après ajout attente ICE WebRTC + bascule auto WebSocket PCM 16 kHz / 24 kHz) : zéro bip Android, voix naturelle, conversation fluide.
+- **Intégration complète dans le carnet (`ADR-014`)** :
+  - `api/live-token.js` enrichi : gère à la fois le démarrage depuis l'accueil (recherche vocale) et depuis une fiche recette (avec contexte barre « En cuisine »), 6 outils (`search_and_filter_carnet`, `open_recipe`, `go_to_step`, `toggle_ingredient`, `manage_timer`, `pause_voice_session`) + `google_search`.
+  - `scripts/build_site.py` → `docs/index.html` régénéré (162 recettes) : bouton **« Parler »** en en-tête, bouton micro dans la barre de recherche, bouton **« Cuisiner en vocal »** sur chaque fiche, barre vocale flottante `#voiceDock` (blindée `!important` contre le CSS perso, transcription live, choix de voix, minuteurs visuels/sonores, veille auto 3 min à 0 crédit).
+  - Nettoyage : `docs/essai-ecoute.html` et `docs/essai-live.html` supprimés ; `docs/sw.js` passé en `recettes-myriam-v5`.
+  - Vérifications : syntaxe JS inline `docs/index.html`, tests Node sur `api/live-token.js` (accueil + recette), `impeccable detect --json docs/index.html` (0 avertissement sur le code ajouté).
+- **Prochaines étapes** : tester en conditions réelles dans le carnet principal sur la tablette Lenovo (recherche vocale + ouverture de recette + guidage pas à pas + minuteur), puis trancher la solution de liste de courses (`ADR-013`).
 
 ---
 
