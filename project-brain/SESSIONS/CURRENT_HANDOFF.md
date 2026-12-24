@@ -1,4 +1,17 @@
-# CURRENT HANDOFF : Session du 2026-12-24 (assistant de cuisine)
+# CURRENT HANDOFF : Session du 2026-12-24 (essai vocal fluide Gemini Live — `ADR-014`)
+
+- **Bilan du 1er essai vocal (`docs/essai-ecoute.html`)** : 3 défauts relevés sur la tablette Lenovo : **bips Android** à la relance du micro, **limitation aux commandes fixes** (impossible de poser de vraies questions) et **voix robotique**.
+- **Piste wrapper `agy` écartée (`ADR-014`)** : `agy` CLI est 100 % texte, ajoute 5 à 8 s de latence de harnais agent par tour, et présente une fragilité OAuth/CGU (tandis que le SDK Python `google-antigravity` requiert une `GEMINI_API_KEY`).
+- **Crédits Google AI Pro confirmés** : l'utilisateur dispose bien des **10 $/mois de crédits API** inclus dans son abonnement Pro.
+- **Prototype Gemini Live WebRTC construit (`ADR-014`)** :
+  - `api/live-token.js` (+ route locale dans `scripts/dev_server.mjs`) : authentification `EDIT_PIN`, création d'interaction `gemini-live-1` (`fr-FR`, 6 voix studio au choix, 5 outils cuisine + `google_search`) et émission d'un jeton éphémère `auth_tokens/...` + relais SDP de secours.
+  - `docs/essai-live.html` : flux audio WebRTC natif (`getUserMedia` sans bip Android, annulation d'écho, interruption *barge-in*), recettes réelles du carnet, cochage d'ingrédients/étapes et minuteurs pilotés à la voix, veille automatique après 3 min de silence (0 crédit consommé pendant les cuissons) et bouton « Copier le bilan ».
+  - Tests automatisés Node + audit UI `impeccable detect --json docs/essai-live.html` validés.
+- **Prochaines étapes** : publier sur Vercel (si validé par l'utilisateur) et tester `/essai-live.html` sur la tablette Lenovo (voix préférée, absence de bip, réactivité en cuisine), puis intégrer le mode vocal directement aux fiches du carnet.
+
+---
+
+# Session du 2026-12-24 (assistant de cuisine)
 
 - **Mealie abandonné** et retiré de Home Assistant (`ADR-011`).
 - **Piste du mode cuisine vocal** (`ADR-012`) : page `docs/essai-ecoute.html` publiée et essayée sur la tablette Lenovo. Elle fonctionne, mais reste à améliorer.

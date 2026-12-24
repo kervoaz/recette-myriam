@@ -302,7 +302,38 @@ Faire évoluer l'assistant existant (`api/chat.js`, outils de `api/_lib/tools.js
 - **Application Gemini + Google Keep** : utilisable dès maintenant pour la liste de courses et les questions générales, mais sans accès aux recettes. Solution d'attente.
 
 ### 4. Points ouverts
-- L'abonnement est-il au nom de la personne qui réclamera les crédits ? La clé `GEMINI_API_KEY` actuelle devra dépendre du projet qui les reçoit.
+- L'abonnement est-il au nom de la personne qui réclamera les crédits ? La clé `GEMINI_API_KEY` actuelle devra dépendre du projet qui les reçoit. *(Confirmé le 2026-12-24 : les 10 $/mois de crédits Google AI Pro sont bien disponibles sur le compte.)*
 - Accepter un stockage en ligne pour la seule liste de courses (exception à « tout dans Git », `ADR-007`) ?
 - Modifier la liste sans confirmation, avec un bouton Annuler (conseillé) ?
 - Vérifier que le modèle utilisé accepte ensemble la recherche Google et les outils du carnet.
+
+---
+
+## [ADR-014] Mode cuisine vocal fluide via Gemini Live API (WebRTC + jeton éphémère) plutôt que Web Speech API ou wrapper `agy`
+- **Date** : 2026-12-24
+- **Statut** : En essai (`docs/essai-live.html` + `api/live-token.js`) avant intégration dans le carnet
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Retour du premier essai (`ADR-012`)
+Le retour terrain de l'utilisateur sur `docs/essai-ecoute.html` (tablette Lenovo Tab M10 FHD Plus) a mis en évidence 3 défauts rédhibitoires des API vocales natives du navigateur (`webkitSpeechRecognition` + `speechSynthesis`) :
+1. **Bips système Android** à chaque relance de `SpeechRecognition` ;
+2. **Limitation des informations** (reconnaissance bornée à 4 mots-clés rigides, impossible de poser une vraie question sur les quantités, une autre recette ou une astuce) ;
+3. **Voix robotique** de la synthèse Android.
+
+Par ailleurs, l'utilisateur a confirmé disposer des **10 $/mois de crédits API** inclus dans son abonnement **Google AI Pro**, et a interrogé la pertinence d'un **wrapper d'`agy` (Antigravity CLI)**.
+
+### 2. Décision Prise (Prototype à l'essai)
+Tester une session vocale **audio-vers-audio native** dans le navigateur via la **Gemini Live Interactions API** (`gemini-live-1`, transport **WebRTC** natif + `RTCDataChannel` `"events"`) :
+- **Backend (`POST /api/live-token`, `api/live-token.js`)** : protégé par `EDIT_PIN`, charge la recette réelle du carnet, crée une interaction Live (`store: false`, `thinking_level: "low"`, voix studio sélectionnable en `fr-FR`, 5 outils cuisine + `google_search`) et émet un **jeton éphémère** (`auth_tokens/...`, TTL 1 h) sans jamais exposer `GEMINI_API_KEY` au navigateur. Inclut un relais de secours SDP (`action: "webrtc_sdp"`) si un navigateur ancien bloque l'appel CORS direct à `:webrtc`.
+- **Page d'essai (`docs/essai-live.html`)** :
+  - Utilise `getUserMedia` continu avec annulation d'écho matérielle WebRTC (`echoCancellation`, `noiseSuppression`) → **zéro bip Android** et **interruption naturelle (*barge-in*)**.
+  - Pilote l'écran en temps réel par la voix : navigation/surlignage des étapes (`go_to_step`), cochage d'ingrédients (`toggle_ingredient`), minuteurs visuels et sonores (`manage_timer`), consultation des 129 recettes du carnet (`get_recipe_from_carnet`) et mise en veille vocale (`pause_voice_session`).
+  - **Sobriété des crédits (10 $/mois Pro)** : à ~0,005 $/min en entrée audio et ~0,018 $/min en sortie audio sur `gemini-live-1`, complété par une **mise en veille automatique après 3 minutes de silence** (`interaction.disconnect` : 0 crédit consommé pendant les cuissons tout en gardant `wakeLock`, les minuteurs et la mémoire serveur conservée jusqu'à 1 h pour reprise en 1 clic).
+
+### 3. Alternatives Rejetées
+- **Wrapper d'`agy` CLI (`agy -p` / `agy acp`) sur LXC Proxmox** : Rejeté. Bien qu'`agy` CLI s'authentifie en OAuth sur l'abonnement Google AI Pro (contrairement au SDK Python `google-antigravity` qui exige `GEMINI_API_KEY`), il est 100 % texte (obligeant à conserver une chaîne `STT → Texte → Agent → Texte → TTS`), embarque un harnais d'agent de code lourd (~10k tokens système, 5 à 8 s de latence par tour incompatible avec la cuisine) et présente une fragilité OAuth / zone grise CGU en usage backend partagé.
+- **Conserver uniquement `webkitSpeechRecognition` + `speechSynthesis` (`ADR-012`)** : Insuffisant face aux bips Android, à la voix robotique et à l'absence de compréhension libre.
+
+### 4. Prochaines étapes après test sur la Lenovo
+- Valider sur la tablette Lenovo : absence de bips, qualité des 6 voix proposées (`Aoede`, `Sulafat`, `Achird`, `Kore`, `Puck`, `Charon`), réactivité à distance / bruit de cuisine et minuteurs.
+- Intégrer le bouton « Cuisiner en vocal » directement dans `scripts/build_site.py` (connecté à la barre « En cuisine » d'`ADR-010`), puis supprimer `docs/essai-ecoute.html` et `docs/essai-live.html`.

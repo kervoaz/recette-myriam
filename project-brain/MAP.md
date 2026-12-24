@@ -14,7 +14,8 @@
 | `docs/index.html` | Application web / PWA générée (données initiales embarquées + synchro live `/api/state` + assistant Gemini intégré) |
 | `docs/manifest.webmanifest` | Manifeste PWA pour installation plein écran + `share_target` pour partage direct de liens depuis le téléphone |
 | `docs/sw.js` | Service Worker PWA (consultation hors-ligne des recettes et photos, réseau-d'abord sur `/api/*`) |
-| `docs/essai-ecoute.html` | Page d'essai temporaire de l'écoute continue (`ADR-012`), non liée depuis le carnet, à supprimer ensuite |
+| `docs/essai-ecoute.html` | Page d'essai temporaire de l'écoute continue Web Speech (`ADR-012`), non liée depuis le carnet, à supprimer ensuite |
+| `docs/essai-live.html` | Page d'essai temporaire du mode cuisine vocal fluide via Gemini Live WebRTC (`ADR-014`), non liée depuis le carnet |
 | `docs/icons/` | Icônes d'application PWA (SVG / PNG 192 & 512 + Apple Touch Icon) |
 | `docs/images/page-001.jpg` … `page-115.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées/importées via le chat |
 | `data/recipes.json` | **Source de vérité des recettes** : les 128 recettes consolidées + nouvelles recettes importées (photo / URL texte, image, vidéo) |
@@ -27,6 +28,7 @@
 | `api/_lib/tools.js` | Définition et exécution des 10 outils métier (recettes, multi-photos, import URL, apparence du site, annulation) partagés entre Chat et MCP |
 | `api/state.js` | `GET /api/state` : renvoie la dernière version de `recipes.json` + `site-config.json` en direct depuis GitHub |
 | `api/chat.js` | `POST /api/chat` : authentification par `EDIT_PIN` + boucle *Function Calling* Gemini (`gemini-2.5-flash`, texte & vision) |
+| `api/live-token.js` | `POST /api/live-token` : authentification par `EDIT_PIN` + création de session vocale WebRTC `gemini-live-1` et jeton éphémère (`ADR-014`) |
 | `api/mcp.js` | `POST /api/mcp` : serveur MCP *Streamable HTTP* exposant les mêmes outils pour intégration future Gemini Custom Apps |
 | `vercel.json` | Configuration Vercel (`outputDirectory: "docs"`, fonctions serverless `api/*.js`) |
 | `scripts/consolidate.py` | Script initial de consolidation des 5 lots OCR vers `data/recipes.json` |
