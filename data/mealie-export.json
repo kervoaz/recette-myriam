@@ -7777,8 +7777,7 @@
       "1 petit verre de vin blanc sec (ou eau)",
       "Sel fin et poivre du moulin",
       "250 g de marrons cuits (en bocal ou sous vide), concassés grossièrement",
-      "250 g de chair à saucisse (ou mélange porc et veau)",
-      "100 g de foies de volaille hachés",
+      "350 g de chair à saucisse (ou mélange porc et veau)",
       "1 échalote finement ciselée",
       "1 gousse d'ail finement hachée",
       "1 tranche de pain de mie trempée dans un peu de lait et essorée",
@@ -7791,7 +7790,7 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Préparer la farce : faire suer l'échalote et l'ail dans une noisette de beurre sans coloration. Dans un grand saladier, réunir la chair à saucisse, les foies de volaille hachés, le pain de mie essoré, l'œuf, le persil, le cognac, la muscade, du sel et du poivre. Bien mélanger, puis incorporer délicatement les 250 g de marrons concassés."
+        "text": "Préparer la farce : faire suer l'échalote et l'ail dans une noisette de beurre sans coloration. Dans un grand saladier, réunir la chair à saucisse, le pain de mie essoré, l'œuf, le persil, le cognac, la muscade, du sel et du poivre. Bien mélanger, puis incorporer délicatement les 250 g de marrons concassés."
       },
       {
         "@type": "HowToStep",
