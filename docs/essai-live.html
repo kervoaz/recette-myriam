@@ -610,7 +610,7 @@
       <select id="recipeSelect"></select>
     </label>
 
-    <label class="field" for="voiceSelect" style="max-width: 260px;">
+    <label class="field" for="voiceSelect" style="max-width: 240px;">
       <span>Voix de l'assistant</span>
       <select id="voiceSelect">
         <option value="Aoede">Aoede (naturelle et fluide)</option>
@@ -619,6 +619,15 @@
         <option value="Kore">Kore (claire et posée)</option>
         <option value="Puck">Puck (dynamique)</option>
         <option value="Charon">Charon (calme, voix grave)</option>
+      </select>
+    </label>
+
+    <label class="field" for="transportSelect" style="max-width: 220px;">
+      <span>Connexion audio</span>
+      <select id="transportSelect">
+        <option value="auto">Auto (WebRTC puis WS)</option>
+        <option value="ws">WebSocket direct</option>
+        <option value="webrtc">WebRTC uniquement</option>
       </select>
     </label>
 
@@ -727,8 +736,10 @@
 <script>
 const PIN_STORAGE_KEY = "myriam_carnet_pin_v1";
 const VOICE_STORAGE_KEY = "myriam_live_voice_v1";
+const TRANSPORT_STORAGE_KEY = "myriam_live_transport_v1";
 const IDLE_PAUSE_MS = 3 * 60 * 1000;
 const GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta";
+const GEMINI_WS_LIVE_URL = "wss://generativelanguage.googleapis.com/v1beta/interactions/live";
 
 const FALLBACK_RECIPE = {
   slug: "gateau-the-brun",
@@ -776,6 +787,8 @@ const state = {
 
   // Live session lifecycle
   mode: "stopped", // "stopped" | "connecting" | "active" | "paused"
+  transportPref: localStorage.getItem(TRANSPORT_STORAGE_KEY) || "auto",
+  activeTransport: "", // "webrtc" | "ws"
   interactionId: null,
   authToken: null,
   activeModel: "",
@@ -783,6 +796,12 @@ const state = {
   localStream: null,
   pc: null,
   dc: null,
+  ws: null,
+  wsMicSource: null,
+  wsMicProc: null,
+  wsMicZeroGain: null,
+  wsActiveSources: [],
+  wsNextPlayTime: 0,
   wakeLock: null,
   audioCtx: null,
   lastActivityAt: 0,
@@ -988,6 +1007,7 @@ function renderControls() {
 
   $("recipeSelect").disabled = state.mode === "connecting";
   $("voiceSelect").disabled = state.mode !== "stopped";
+  $("transportSelect").disabled = state.mode !== "stopped";
 }
 
 function renderMetrics() {
@@ -1220,9 +1240,92 @@ function executeKitchenTool(name, args = {}) {
 }
 
 function sendDataChannelEvent(payload) {
+  if (state.activeTransport === "ws") {
+    if (!state.ws || state.ws.readyState !== WebSocket.OPEN) return false;
+    state.ws.send(JSON.stringify(payload));
+    return true;
+  }
   if (!state.dc || state.dc.readyState !== "open") return false;
   state.dc.send(JSON.stringify(payload));
   return true;
+}
+
+function bytesToBase64(bytes) {
+  let bin = "";
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+  }
+  return btoa(bin);
+}
+
+function base64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+function downsampleTo16kPcm(float32, inputRate) {
+  const targetRate = 16000;
+  if (inputRate <= targetRate) {
+    const out = new Int16Array(float32.length);
+    for (let i = 0; i < float32.length; i++) {
+      const s = Math.max(-1, Math.min(1, float32[i]));
+      out[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+    }
+    return out;
+  }
+  const ratio = inputRate / targetRate;
+  const outLen = Math.floor(float32.length / ratio);
+  const out = new Int16Array(outLen);
+  for (let i = 0; i < outLen; i++) {
+    const start = Math.floor(i * ratio);
+    const end = Math.min(float32.length, Math.floor((i + 1) * ratio));
+    let sum = 0;
+    let count = 0;
+    for (let j = start; j < end; j++) {
+      sum += float32[j];
+      count++;
+    }
+    const s = Math.max(-1, Math.min(1, count ? sum / count : 0));
+    out[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+  }
+  return out;
+}
+
+function stopWsPlayback() {
+  for (const src of state.wsActiveSources) {
+    try { src.stop(); } catch {}
+  }
+  state.wsActiveSources = [];
+  state.wsNextPlayTime = 0;
+}
+
+function playWsPcm24k(base64Pcm) {
+  const ctx = ensureAudioContext();
+  if (!ctx || !base64Pcm) return;
+  const bytes = base64ToBytes(base64Pcm);
+  const samples = Math.floor(bytes.byteLength / 2);
+  if (samples <= 0) return;
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  const float32 = new Float32Array(samples);
+  for (let i = 0; i < samples; i++) {
+    float32[i] = view.getInt16(i * 2, true) / 32768;
+  }
+  const buffer = ctx.createBuffer(1, samples, 24000);
+  buffer.copyToChannel(float32, 0);
+  const src = ctx.createBufferSource();
+  src.buffer = buffer;
+  src.connect(ctx.destination);
+  const now = ctx.currentTime;
+  const startAt = Math.max(now + 0.02, state.wsNextPlayTime || now + 0.02);
+  state.wsNextPlayTime = startAt + buffer.duration;
+  state.wsActiveSources.push(src);
+  src.onended = () => {
+    state.wsActiveSources = state.wsActiveSources.filter((s) => s !== src);
+  };
+  src.start(startAt);
 }
 
 function decodeServerEvents(raw) {
@@ -1261,6 +1364,15 @@ function handleServerEvent(ev) {
     return;
   }
 
+  if (type === "output.audio.append" && ev.data) {
+    touchActivity();
+    if (state.activeTransport === "ws") {
+      setStatus("L'assistant parle…", "speak");
+      playWsPcm24k(ev.data);
+    }
+    return;
+  }
+
   if (type === "output.audio.stop") {
     touchActivity();
     if (state.mode === "active") setStatus("J'écoute (sans bip)", "listen");
@@ -1269,6 +1381,7 @@ function handleServerEvent(ev) {
 
   if (type === "output.interrupted") {
     touchActivity();
+    stopWsPlayback();
     state.metrics.bargeIns++;
     setStatus("Interrompu — je t'écoute", "listen");
     log("Interruption naturelle (barge-in) détectée.");
@@ -1404,6 +1517,24 @@ async function exchangeWebRtcSdp(interactionId, authToken, offerSdp) {
 
 function closePeerConnectionOnly() {
   state.intentionalClose = true;
+  if (state.wsMicProc) {
+    try { state.wsMicProc.disconnect(); } catch {}
+    state.wsMicProc.onaudioprocess = null;
+    state.wsMicProc = null;
+  }
+  if (state.wsMicSource) {
+    try { state.wsMicSource.disconnect(); } catch {}
+    state.wsMicSource = null;
+  }
+  if (state.wsMicZeroGain) {
+    try { state.wsMicZeroGain.disconnect(); } catch {}
+    state.wsMicZeroGain = null;
+  }
+  stopWsPlayback();
+  if (state.ws) {
+    try { state.ws.close(); } catch {}
+    state.ws = null;
+  }
   if (state.dc) {
     try { state.dc.close(); } catch {}
     state.dc = null;
@@ -1418,9 +1549,28 @@ function closePeerConnectionOnly() {
   }
 }
 
+function waitForIceGathering(pc, maxWaitMs = 2500) {
+  if (pc.iceGatheringState === "complete") return Promise.resolve();
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => {
+      pc.removeEventListener("icegatheringstatechange", onState);
+      resolve();
+    }, maxWaitMs);
+    const onState = () => {
+      if (pc.iceGatheringState === "complete") {
+        clearTimeout(timer);
+        pc.removeEventListener("icegatheringstatechange", onState);
+        resolve();
+      }
+    };
+    pc.addEventListener("icegatheringstatechange", onState);
+  });
+}
+
 async function attachWebRtcTransport({ sendGreeting = false } = {}) {
   closePeerConnectionOnly();
   state.intentionalClose = false;
+  state.activeTransport = "webrtc";
 
   if (!state.localStream || state.localStream.getAudioTracks().every((t) => t.readyState === "ended")) {
     state.localStream = await navigator.mediaDevices.getUserMedia({
@@ -1438,6 +1588,13 @@ async function attachWebRtcTransport({ sendGreeting = false } = {}) {
     iceServers: [{ urls: "stun:stun.l.google.com:19302" }],
   });
   state.pc = pc;
+
+  pc.addEventListener("iceconnectionstatechange", () => {
+    if (state.pc === pc) log(`WebRTC ICE : ${pc.iceConnectionState}`);
+  });
+  pc.addEventListener("connectionstatechange", () => {
+    if (state.pc === pc) log(`WebRTC état : ${pc.connectionState}`);
+  });
 
   const remoteTracks = [];
   pc.addEventListener("track", (event) => {
@@ -1513,29 +1670,171 @@ async function attachWebRtcTransport({ sendGreeting = false } = {}) {
 
   const offer = await pc.createOffer();
   await pc.setLocalDescription(offer);
+  await waitForIceGathering(pc, 2500);
   const offerSdp = pc.localDescription?.sdp || offer.sdp;
+  const candCount = (offerSdp.match(/a=candidate:/g) || []).length;
+  log(`Offre SDP prête (${candCount} candidats ICE).`);
 
   const answerSdp = await exchangeWebRtcSdp(state.interactionId, state.authToken, offerSdp);
   await pc.setRemoteDescription({ type: "answer", sdp: answerSdp });
+  log("Réponse SDP appliquée, ouverture du canal audio…");
 
   await Promise.race([
     dcOpenPromise,
-    new Promise((_, rej) => setTimeout(() => rej(new Error("Délai WebRTC dépassé (15 s).")), 15000)),
+    new Promise((_, rej) => setTimeout(() => rej(new Error("Délai WebRTC dépassé (8 s).")), 8000)),
   ]);
 
   touchActivity();
 
   if (sendGreeting) {
-    const stepNum = state.stepIdx + 1;
-    sendDataChannelEvent({
-      event_type: "input",
-      content: [
-        {
-          type: "text",
-          text: `On démarre en cuisine sur la tablette ! Salue-moi chaleureusement en une courte phrase et lis directement l'étape ${stepNum} de « ${state.recipe.title} ».`,
-        },
-      ],
+    sendInitialGreeting();
+  }
+}
+
+function sendInitialGreeting() {
+  const stepNum = state.stepIdx + 1;
+  sendDataChannelEvent({
+    event_type: "input",
+    content: [
+      {
+        type: "text",
+        text: `On démarre en cuisine sur la tablette ! Salue-moi chaleureusement en une courte phrase et lis directement l'étape ${stepNum} de « ${state.recipe.title} ».`,
+      },
+    ],
+  });
+}
+
+async function attachWebSocketTransport({ sendGreeting = false } = {}) {
+  closePeerConnectionOnly();
+  state.intentionalClose = false;
+  state.activeTransport = "ws";
+
+  if (!state.localStream || state.localStream.getAudioTracks().every((t) => t.readyState === "ended")) {
+    state.localStream = await navigator.mediaDevices.getUserMedia({
+      audio: {
+        echoCancellation: true,
+        noiseSuppression: true,
+        autoGainControl: true,
+      },
     });
+  } else {
+    for (const t of state.localStream.getAudioTracks()) t.enabled = true;
+  }
+
+  const wsUrl = `${GEMINI_WS_LIVE_URL}?auth_token=${encodeURIComponent(state.authToken)}`;
+  const ws = new WebSocket(wsUrl);
+  ws.binaryType = "arraybuffer";
+  state.ws = ws;
+
+  await new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("Délai WebSocket dépassé (10 s).")), 10000);
+    let connected = false;
+
+    ws.onopen = () => {
+      ws.send(JSON.stringify({ event_type: "interaction.connect", id: state.interactionId }));
+    };
+
+    ws.onmessage = (e) => {
+      if (state.ws !== ws) return;
+      try {
+        for (const ev of decodeServerEvents(e.data)) {
+          if (!connected && ev.event_type === "interaction.connected") {
+            connected = true;
+            clearTimeout(timer);
+            resolve();
+          }
+          if (!connected && ev.event_type === "error") {
+            clearTimeout(timer);
+            reject(new Error(ev.error?.message || "Erreur WebSocket Gemini Live"));
+          }
+          handleServerEvent(ev);
+        }
+      } catch (err) {
+        log(`Trame WS ignorée : ${err.message}`);
+      }
+    };
+
+    ws.onerror = () => {
+      if (!connected) {
+        clearTimeout(timer);
+        reject(new Error("Connexion WebSocket refusée."));
+      }
+    };
+
+    ws.onclose = (ev) => {
+      if (!connected) {
+        clearTimeout(timer);
+        reject(new Error(`WebSocket fermé (${ev.code}).`));
+        return;
+      }
+      if (state.ws !== ws || state.intentionalClose || state.reconnecting) return;
+      if (state.mode === "active") {
+        log(`WebSocket fermé (${ev.code}), tentative de reprise…`);
+        reconnectActiveInteraction();
+      }
+    };
+  });
+
+  // Stream 16 kHz mono Int16 PCM from microphone over WebSocket
+  const ctx = ensureAudioContext();
+  const source = ctx.createMediaStreamSource(state.localStream);
+  const proc = ctx.createScriptProcessor(4096, 1, 1);
+  const zeroGain = ctx.createGain();
+  zeroGain.gain.value = 0;
+
+  let pcmQueue = [];
+  let pcmLen = 0;
+  const CHUNK_SAMPLES = 1600; // 100 ms @ 16 kHz
+
+  proc.onaudioprocess = (ev) => {
+    if (state.ws !== ws || ws.readyState !== WebSocket.OPEN || state.mode !== "active") return;
+    const input = ev.inputBuffer.getChannelData(0);
+    const down = downsampleTo16kPcm(input, ctx.sampleRate);
+    pcmQueue.push(down);
+    pcmLen += down.length;
+    if (pcmLen >= CHUNK_SAMPLES) {
+      const merged = new Int16Array(pcmLen);
+      let off = 0;
+      for (const part of pcmQueue) {
+        merged.set(part, off);
+        off += part.length;
+      }
+      pcmQueue = [];
+      pcmLen = 0;
+      const bytes = new Uint8Array(merged.buffer);
+      ws.send(JSON.stringify({ event_type: "input.audio.append", data: bytesToBase64(bytes) }));
+    }
+  };
+
+  source.connect(proc);
+  proc.connect(zeroGain);
+  zeroGain.connect(ctx.destination);
+  state.wsMicSource = source;
+  state.wsMicProc = proc;
+  state.wsMicZeroGain = zeroGain;
+
+  log("Flux vocal WebSocket actif (PCM 16 kHz / 24 kHz).");
+  touchActivity();
+
+  if (sendGreeting) {
+    sendInitialGreeting();
+  }
+}
+
+async function attachBestTransport({ sendGreeting = false } = {}) {
+  const pref = state.transportPref || "auto";
+  if (pref === "ws") {
+    return attachWebSocketTransport({ sendGreeting });
+  }
+  if (pref === "webrtc") {
+    return attachWebRtcTransport({ sendGreeting });
+  }
+  try {
+    return await attachWebRtcTransport({ sendGreeting });
+  } catch (err) {
+    log(`WebRTC indisponible (${err.message}) → bascule automatique en WebSocket…`);
+    setStatus("Bascule en WebSocket…", "");
+    return attachWebSocketTransport({ sendGreeting });
   }
 }
 
@@ -1598,7 +1897,7 @@ async function startLiveSession() {
     state.activeModel = tokenJson.model;
     log(`Session créée (${tokenJson.model}, voix ${tokenJson.voice}, profil ${tokenJson.profile}).`);
 
-    await attachWebRtcTransport({ sendGreeting: true });
+    await attachBestTransport({ sendGreeting: true });
 
     state.mode = "active";
     state.metrics.lastTickAt = Date.now();
@@ -1637,7 +1936,7 @@ async function resumeFromStandby() {
   setStatus("Reprise de l'écoute…", "");
   renderControls();
   try {
-    await attachWebRtcTransport({ sendGreeting: false });
+    await attachBestTransport({ sendGreeting: false });
     state.mode = "active";
     touchActivity();
     setStatus("J'écoute (sans bip)", "listen");
@@ -1664,8 +1963,8 @@ async function reconnectActiveInteraction() {
   state.metrics.reconnects++;
   renderMetrics();
   try {
-    await attachWebRtcTransport({ sendGreeting: false });
-    log("Flux WebRTC reconnecté sans coupure de contexte.");
+    await attachBestTransport({ sendGreeting: false });
+    log("Flux vocal reconnecté sans coupure de contexte.");
   } catch (err) {
     state.metrics.errors++;
     log(`Échec reconnexion : ${err.message}`);
@@ -1773,6 +2072,12 @@ $("voiceSelect").onchange = () => {
   localStorage.setItem(VOICE_STORAGE_KEY, state.activeVoice);
 };
 
+$("transportSelect").value = state.transportPref;
+$("transportSelect").onchange = () => {
+  state.transportPref = $("transportSelect").value;
+  localStorage.setItem(TRANSPORT_STORAGE_KEY, state.transportPref);
+};
+
 $("recipeSelect").onchange = () => {
   const chosen = state.recipes.find((r) => r.slug === $("recipeSelect").value);
   if (!chosen) return;
@@ -1827,7 +2132,7 @@ $("nextBtn").onclick = () => {
 
 $("copyBtn").onclick = async () => {
   const report = [
-    `Essai Gemini Live (${state.activeModel || "non démarré"}, voix ${state.activeVoice})`,
+    `Essai Gemini Live (${state.activeModel || "non démarré"}, voix ${state.activeVoice}, transport ${state.activeTransport || state.transportPref})`,
     `Recette : ${state.recipe.title}`,
     `Écoute active : ${Math.round(state.metrics.activeMs / 1000)} s | Veille : ${Math.round(state.metrics.pausedMs / 1000)} s`,
     `Échanges : ${state.metrics.turns} | Interruptions (barge-in) : ${state.metrics.bargeIns} | Actions écran : ${state.metrics.toolCalls} | Reconnexions : ${state.metrics.reconnects} | Erreurs : ${state.metrics.errors}`,
