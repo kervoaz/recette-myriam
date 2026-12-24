@@ -8413,5 +8413,87 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-162",
+    "slug": "pandoro",
+    "title": "Pandoro",
+    "title_inferred": false,
+    "category": "Pâtes, Brioches & Pains",
+    "tags": [
+      "pandoro",
+      "brioche",
+      "italie",
+      "noël",
+      "boulange"
+    ],
+    "appliance": "Four",
+    "servings": "6 portions",
+    "prep_time": "1 h",
+    "cook_time": "1 h 05 min",
+    "rest_time": "1 nuit + poussess",
+    "temperature": "170°C puis 160°C",
+    "ingredients": [
+      "450 g de farine",
+      "3 œufs",
+      "1 jaune d'œuf",
+      "140 g de sucre",
+      "170 g de beurre (30 g froid + 140 g mou + un peu pour le dessus)",
+      "100 ml de lait",
+      "1 gousse de vanille",
+      "1 pincée de sel",
+      "20 g de levure de boulanger",
+      "Sucre glace (pour saupoudrer)"
+    ],
+    "steps": [
+      "Faire tiédir le lait (il ne doit pas être bouillant).",
+      "Prélever environ 5 g de levure et la dissoudre dans un bol avec la majorité du lait tiède (en réservant environ 3 cuillères à soupe de lait).",
+      "Une fois la levure dissoute, ajouter le jaune d'œuf et 1 cuillère à soupe de sucre. Bien mélanger et incorporer 50 g de farine.",
+      "Couvrir et laisser lever au chaud (environ 30°C) pendant 1 heure ou jusqu'à ce que la pâte double de volume.",
+      "Dissoudre la levure restante dans les 3 cuillères à soupe de lait réservées. L'ajouter au levain précédent avec 1 œuf et 100 g de sucre. Bien mélanger, ajouter environ 2 tasses de farine et mélanger (à la main ou au robot). Quand une boule se forme, incorporer 30 g de beurre froid et le reste de farine, puis pétrir à nouveau.",
+      "Couvrir et laisser reposer 1 heure à environ 30°C jusqu'à doublement du volume.",
+      "Reprendre la pâte, incorporer les œufs restants, la pincée de sel et les graines de la gousse de vanille. Bien mélanger, placer dans un saladier couvert et laisser reposer au réfrigérateur pendant une nuit (environ 10 heures).",
+      "Le lendemain, étaler la pâte au rouleau sur le plan de travail pour former un carré. Déposer au centre 140 g de beurre mou, rabattre chaque coin vers le centre pour reformer un carré.",
+      "Étaler délicatement au rouleau en un rectangle sans faire sortir le beurre. Plier le rectangle en trois (tour portefeuille). Envelopper dans du film alimentaire et réserver 20 minutes au réfrigérateur. Répéter cette opération de tourage encore 2 fois (3 tours au total).",
+      "Former une boule avec la pâte et la déposer dans le moule à pandoro (bords d'environ 20 cm). Beurrer le dessus et laisser lever jusqu'à ce que la pâte atteigne le haut du moule.",
+      "Préchauffer le four à 170°C en plaçant une casserole d'eau au fond pour créer de la buée.",
+      "Enfourner à 170°C pendant 15 minutes, puis baisser à 160°C et poursuivre la cuisson pendant 50 minutes.",
+      "Laisser refroidir complètement puis saupoudrer généreusement de sucre glace."
+    ],
+    "notes": [
+      "La durée de préparation ne compte pas les temps de pousse. Il est conseillé de commencer la préparation la veille.",
+      "Prévoir un moule à pandoro avec des bords d'environ 20 cm de haut."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": [
+      {
+        "page": 149,
+        "image": "images/ajout-pandoro-my1ows05-1.jpg",
+        "original_file": "ajout-pandoro-my1ows05-1.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 149,
+        "image": "images/ajout-pandoro-my1ows05-2.jpg",
+        "original_file": "ajout-pandoro-my1ows05-2.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 149,
+        "image": "images/ajout-pandoro-my1ows05-3.jpg",
+        "original_file": "ajout-pandoro-my1ows05-3.jpg",
+        "kind": "imported"
+      },
+      {
+        "page": 149,
+        "image": "images/ajout-pandoro-my1ows05-4.jpg",
+        "original_file": "ajout-pandoro-my1ows05-4.jpg",
+        "kind": "imported"
+      }
+    ],
+    "source_url": "https://cuisine-et-mets.com",
+    "source_type": "photo",
+    "source_title": "Cuisine et Mets"
   }
 ]
