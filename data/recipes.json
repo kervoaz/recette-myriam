@@ -8496,5 +8496,44 @@
     "source_url": "https://cuisine-et-mets.com",
     "source_type": "photo",
     "source_title": "Cuisine et Mets"
+  },
+  {
+    "id": "r-163",
+    "slug": "poudre-pour-lave-vaisselle-maison",
+    "title": "Poudre pour lave-vaisselle maison",
+    "title_inferred": false,
+    "category": "Ménager",
+    "tags": [
+      "lave-vaisselle",
+      "ménager",
+      "maison",
+      "écologique",
+      "zéro déchet"
+    ],
+    "appliance": "Sans cuisson",
+    "servings": "30 à 40 lavages",
+    "prep_time": "5 min",
+    "cook_time": null,
+    "rest_time": null,
+    "temperature": null,
+    "ingredients": [
+      "150 g de cristaux de soude",
+      "150 g d'acide citrique",
+      "150 g de bicarbonate de soude",
+      "150 g de gros sel (ou sel fin)"
+    ],
+    "steps": [
+      "Dans un saladier bien sec, verser les cristaux de soude, l'acide citrique, le bicarbonate et le sel.",
+      "Mélanger soigneusement à l'aide d'une cuillère pour bien homogénéiser les poudres.",
+      "Transvaser la préparation dans un bocal en verre bien hermétique."
+    ],
+    "notes": [
+      "Dosage : mettre 1 cuillère à soupe de poudre directement dans le bac à produit du lave-vaisselle.",
+      "Rinçage : verser du vinaigre blanc dans le compartiment de liquide de rinçage pour faire briller la vaisselle.",
+      "Anti-humidité : bien conserver le bocal hermétiquement fermé à l'abri de l'humidité (tu peux glisser un petit sachet de silice ou quelques grains de riz dans le pot pour éviter les blocs)."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
