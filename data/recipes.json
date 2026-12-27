@@ -8574,5 +8574,47 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-165",
+    "slug": "shampoing-solide-dejaunissant-pour-cheveux-blancs-et-gris",
+    "title": "Shampoing solide déjaunissant pour cheveux blancs et gris",
+    "title_inferred": false,
+    "category": "Autre",
+    "tags": [
+      "cosmétique",
+      "shampoing solide",
+      "cheveux blancs",
+      "cheveux gris",
+      "déjaunissant"
+    ],
+    "appliance": null,
+    "servings": "1 galet de 100 g",
+    "prep_time": "15 min",
+    "cook_time": null,
+    "rest_time": "48 h",
+    "temperature": null,
+    "ingredients": [
+      "50 g de tensioactif SCI (Sodium Cocoyl Isethionate)",
+      "10 ml d'hydrolat de bleuet",
+      "15 g d'huile végétale de ricin ou de camélia",
+      "10 g de beurre de mangue ou de karité",
+      "10 g de poudre de guimauve",
+      "0,5 à 1 g de poudre d'indigo (ou une pointe de couteau de mica violet naturel)",
+      "15 gouttes d'huile essentielle de lavande fine ou de géranium rosat (optionnel)"
+    ],
+    "steps": [
+      "Au bain-marie, fais fondre doucement le SCI avec l'hydrolat de bleuet, le beurre végétal et l'huile. Mélange et écrase à la spatule pour former une pâte collante et uniforme.",
+      "Hors du feu, incorpore la poudre de guimauve et la poudre d'indigo (ou le mica violet). Mélange bien pour répartir la couleur bleue/violette de manière homogène. Ajoute l'huile essentielle si désiré.",
+      "Tasse fermement la préparation encore tiède dans un petit moule en silicone.",
+      "Place le moule 15 à 20 minutes au congélateur pour que le galet durcisse, puis démoule-le délicatement.",
+      "Laisse sécher le shampoing à l'air libre pendant au moins 48 heures avant la première utilisation."
+    ],
+    "notes": [
+      "À utiliser 1 fois par semaine ou tous les 10 jours en alternance avec un shampoing doux, pour neutraliser les reflets jaunes sans surcharger en pigments. Laisser poser la mousse 2 à 3 minutes avant de rincer."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
