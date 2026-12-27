@@ -8535,5 +8535,44 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-164",
+    "slug": "shampoing-solide-doux-et-nourrissant",
+    "title": "Shampoing solide doux et nourrissant",
+    "title_inferred": false,
+    "category": "Autre",
+    "tags": [
+      "Cosmétique",
+      "Shampoing",
+      "Cheveux"
+    ],
+    "appliance": "Casserole / Poêle",
+    "servings": "1 galet (100 g)",
+    "prep_time": "15 min",
+    "cook_time": null,
+    "rest_time": "48 h",
+    "temperature": null,
+    "ingredients": [
+      "50 g de tensioactif SCI (Sodium Cocoyl Isethionate)",
+      "15 g d'huile végétale de jojoba ou d'argan",
+      "10 g de beurre de karité",
+      "15 g de poudre de guimauve ou d'argile blanche",
+      "10 ml d'eau ou d'hydrolat (rose, fleur d'oranger ou romarin)",
+      "15 à 20 gouttes d'huile essentielle (orange douce, lavande vraie ou ylang-ylang, optionnel)"
+    ],
+    "steps": [
+      "Au bain-marie, faire chauffer doucement le tensioactif SCI avec l'eau (ou l'hydrolat), le beurre de karité et l'huile végétale. Écraser à la cuillère ou au pilon jusqu'à obtenir une pâte homogène et collante.",
+      "Hors du feu, incorporer la poudre de guimauve (ou d'argile) et bien mélanger. Ajouter l'huile essentielle si désiré.",
+      "Tasser fermement la préparation encore tiède dans un petit moule en silicone pour chasser les bulles d'air.",
+      "Placer le moule 15 à 20 minutes au congélateur pour que le galet durcisse, puis le démouler.",
+      "Laisser sécher le galet à l'air libre pendant au moins 48 heures avant la première utilisation."
+    ],
+    "notes": [
+      "Catégorie : Cosmétique maison. Bien laisser sécher 48 h avant la première utilisation."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
