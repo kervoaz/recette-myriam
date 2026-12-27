@@ -25,7 +25,6 @@
 8. [x] **Mode cuisine & recherche vocale fluide (`ADR-014`)** : essai validé sur la tablette Lenovo, intégré directement dans le carnet (bouton « Parler » en en-tête, micro dans la recherche, bouton « Cuisiner en vocal » sur chaque fiche, barre vocale flottante avec minuteurs et veille auto 3 min à 0 crédit, pages d'essai supprimées, SW `v5`).
 9. [ ] **Liste de courses (`ADR-015`)** : service séparé `../liste-courses` en ligne (https://liste-courses-omega.vercel.app), carnet raccordé. Reste l'essai réel : chat, voix et téléphones du foyer.
 10. [ ] **Assistant élargi (`ADR-013`, piste)** : menus et questions générales, payé par les 10 $/mois de crédits API Google AI Pro (confirmés). La partie courses est traitée par `ADR-015`.
-11. [ ] **Bug à corriger** : la recherche vocale avec une catégorie appelle `renderCategories()`, qui n'existe pas dans `scripts/build_site.py` (sans doute `initFilters()`).
 
 ---
 

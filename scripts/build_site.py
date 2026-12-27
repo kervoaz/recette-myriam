@@ -3957,7 +3957,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               ? "all"
               : ([...new Set(RECIPES.map(r => r.category))].find(c => norm(c).includes(norm(category))) || "all");
             state.category = matchedCat;
-            renderCategories();
+            initFilters();
           }
           if (appliance) {
             const appEl = document.getElementById("applianceFilter");
