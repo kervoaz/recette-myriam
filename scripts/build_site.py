@@ -28,6 +28,8 @@ DEFAULT_SITE_CONFIG = {
     },
     "custom_css": "",
     "assistant_name": "Assistant du Carnet",
+    # Adresse du service séparé « liste-courses ». Vide : fonction masquée.
+    "courses_url": "",
 }
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
@@ -1566,6 +1568,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     .app-toast.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
 
+    .btn-courses { margin: 0 0 12px; }
+
     .app-toast button {
       border: none;
       background: transparent;
@@ -1815,7 +1819,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     @media print {
-      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .voice-dock, .app-toast, .steps-hint, .btn-finish-bottom { display: none !important; }
+      header, main, .modal-actions, .photo-panel, .lightbox, .chat-fab, .chat-drawer, .cooking-bar, .voice-dock, .app-toast, .steps-hint, .btn-courses, .btn-finish-bottom { display: none !important; }
       .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
       .modal { box-shadow: none; max-width: none; }
       .modal-body { display: block; padding: 12px 0; }
@@ -2324,6 +2328,94 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       toastTimer = setTimeout(() => el.classList.remove("show"), duration);
     }
 
+    /* ---------------- Liste de courses (service séparé, ADR-015) ----------------
+       Le jeton relie cet appareil à une personne, donc à son foyer. Il ne permet que
+       de lire la liste et d'y ajouter : cocher et terminer se font dans l'appli de courses. */
+    const COURSES_TOKEN_KEY = "myriam_carnet_courses_v1";
+    const COURSES_RETURN_KEY = "myriam_carnet_courses_retour_v1";
+    const courses = {
+      token: localStorage.getItem(COURSES_TOKEN_KEY) || "",
+      get url() {
+        const u = String(SITE_CONFIG.courses_url || "").trim().replace(/\/+$/, "");
+        return /^https:\/\/[^/]+$/.test(u) || /^http:\/\/(127\.0\.0\.1|localhost):\d+$/.test(u) ? u : "";
+      },
+      setToken(token) {
+        this.token = token;
+        if (token) localStorage.setItem(COURSES_TOKEN_KEY, token);
+        else localStorage.removeItem(COURSES_TOKEN_KEY);
+      },
+      async call(path, body = null, auth = true) {
+        try {
+          const res = await fetch(`${this.url}/api/${path}`, {
+            method: body ? "POST" : "GET",
+            headers: {
+              ...(body ? { "Content-Type": "application/json" } : {}),
+              ...(auth ? { Authorization: `Bearer ${this.token}` } : {})
+            },
+            body: body ? JSON.stringify(body) : undefined
+          });
+          const data = await res.json();
+          if (res.status === 401) this.setToken("");
+          return data;
+        } catch {
+          return { ok: false, error: "La liste de courses ne répond pas. Vérifie la connexion." };
+        }
+      },
+      notLinked: { ok: false, error: "Le carnet n'est pas relié à la liste de courses sur cet appareil. Il faut ouvrir une recette et toucher « Ajouter aux courses »." },
+      async addItems(labels) {
+        if (!this.token) return this.notLinked;
+        return this.call("items", { action: "add", items: labels.map(label => ({ label })) });
+      },
+      async addRecipe(r, force = false) {
+        if (!this.token) return this.notLinked;
+        const items = (r.ingredients || []).filter(i => !i.startsWith("## ")).map(label => ({ label }));
+        if (!items.length) return { ok: false, error: "Cette fiche n'a aucun ingrédient." };
+        return this.call("items", { action: "add", items, recipe: { slug: r.slug, title: r.title }, force });
+      },
+      showAdded(r, out) {
+        if (!out.ok) return showToast(out.error);
+        if (out.already_added) {
+          return showToast("Cette recette est déjà dans la liste de courses", "Ajouter encore", async () => {
+            this.showAdded(r, await this.addRecipe(r, true));
+          }, 8000);
+        }
+        showToast(`${out.added} ingrédient${out.added > 1 ? "s ajoutés" : " ajouté"} aux courses`, "Annuler", async () => {
+          const undone = await this.call("items", { action: "undo_batch", batch_id: out.batch_id });
+          showToast(undone.ok ? "Ajout annulé" : undone.error);
+        }, 8000);
+      },
+      // Pas encore relié : l'appli de courses renvoie ici avec un code à usage unique (#courses=...).
+      startLink(r) {
+        sessionStorage.setItem(COURSES_RETURN_KEY, r.slug);
+        location.href = `${this.url}/#relier`;
+      },
+      async handleTap(r, btn) {
+        if (!this.token) return this.startLink(r);
+        btn.disabled = true;
+        const out = await this.addRecipe(r);
+        btn.disabled = false;
+        if (!out.ok && !this.token) return showToast(out.error, "Relier", () => this.startLink(r), 8000);
+        this.showAdded(r, out);
+      },
+      async finishLink(code) {
+        const slug = sessionStorage.getItem(COURSES_RETURN_KEY);
+        sessionStorage.removeItem(COURSES_RETURN_KEY);
+        history.replaceState(null, "", location.pathname);
+        if (slug) openRecipeBySlug(slug, true);
+        if (!this.url) return;
+        const info = await this.call("join", { token: code, preview: true }, false);
+        if (!info.ok) return showToast(info.error);
+        if (info.scope !== "carnet") return showToast("Ce lien est destiné à l'application de courses.");
+        // Confirmation explicite : un lien reçu d'ailleurs ne doit pas détourner les courses vers un autre foyer.
+        showToast(`Relier ce carnet aux courses du foyer « ${info.household.name} », au nom de ${info.me.name} ?`, "Relier", async () => {
+          const joined = await this.call("join", { token: code, label: /Android|iPhone|iPad/.test(navigator.userAgent) ? "Mobile" : "Ordinateur" }, false);
+          if (!joined.ok) return showToast(joined.error);
+          this.setToken(joined.device_token);
+          showToast("Carnet relié à la liste de courses");
+        }, 60000);
+      }
+    };
+
     function norm(str) {
       return (str || "")
         .toLowerCase()
@@ -2650,6 +2742,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       const ingHtml = (r.ingredients && r.ingredients.length) ? `
         <h3 class="section-title">Ingrédients</h3>
+        ${courses.url ? `<button class="btn btn-accent-soft btn-courses" id="btnCourses" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle>
+            <path d="M2 3h3l2.6 12.4h11L21 7H6"></path>
+          </svg>
+          <span>Ajouter aux courses</span>
+        </button>` : ""}
         <ul class="ingredients-list">
           ${r.ingredients.map((item, idx) => {
             if (item.startsWith("## ")) {
@@ -2779,6 +2878,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         document.getElementById("chatInput").focus();
       });
 
+      const btnCourses = document.getElementById("btnCourses");
+      if (btnCourses) btnCourses.addEventListener("click", () => courses.handleTap(r, btnCourses));
+
       const btnReviewThis = document.getElementById("btnReviewThis");
       if (btnReviewThis) {
         btnReviewThis.addEventListener("click", () => {
@@ -2871,7 +2973,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       }
       if (Array.isArray(recipes)) renderCookingBar();
       if (siteConfig) {
+        const hadCourses = courses.url;
         applySiteConfig(siteConfig);
+        if (state.activeRecipe && courses.url !== hadCourses) renderModal();
       }
       if (typeof canUndo === "boolean") {
         state.canUndo = canUndo;
@@ -3077,6 +3181,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             message: text,
             history: priorHistory,
             activeRecipeSlug: state.activeRecipe ? state.activeRecipe.slug : null,
+            coursesToken: courses.token,
             images: cleanImages,
             image: cleanImages[0] || null
           })
@@ -3516,7 +3621,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     window.addEventListener("popstate", () => {
       const slug = location.hash.replace(/^#/, "");
-      if (slug) openRecipeBySlug(slug, false);
+      if (slug.startsWith("courses=")) courses.finishLink(slug.slice(8));
+      else if (slug) openRecipeBySlug(slug, false);
       else closeModal(false);
     });
 
@@ -3530,7 +3636,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     renderCookingBar();
     updateChatContextUI();
 
-    if (location.hash) {
+    if (location.hash.startsWith("#courses=")) {
+      courses.finishLink(location.hash.slice(9));
+    } else if (location.hash) {
       openRecipeBySlug(location.hash.replace(/^#/, ""), false);
     }
 
@@ -3967,6 +4075,30 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           return { ok: true, status: action, label: target.label };
         }
 
+        if (name === "add_recipe_to_shopping_list") {
+          const target = String(args.slug_or_title || "").trim();
+          const r = RECIPES.find(x => x.slug === target || norm(x.title) === norm(target))
+            || (target ? findRecipeMatches({ query: target })[0]?.r : state.activeRecipe);
+          if (!r) return { ok: false, error: "Recette introuvable dans le carnet." };
+          return courses.addRecipe(r, args.add_again === true).then(out => {
+            if (out.ok && !out.already_added) courses.showAdded(r, out);
+            return { ...out, recipe: r.title };
+          });
+        }
+
+        if (name === "add_shopping_items") {
+          return courses.addItems((Array.isArray(args.items) ? args.items : []).map(String));
+        }
+
+        if (name === "get_shopping_list") {
+          if (!courses.token) return courses.notLinked;
+          return courses.call("list").then(out => !out.ok ? out : {
+            ok: true,
+            a_acheter: out.items.filter(i => !i.checked).map(i => i.label),
+            dans_le_chariot: out.items.filter(i => i.checked).map(i => i.label)
+          });
+        }
+
         if (name === "pause_voice_session") {
           setTimeout(() => { if (v.mode === "active") pause(); }, 1300);
           return { ok: true, status: "pausing" };
@@ -4020,10 +4152,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           }
         } else if (t === "function_call") {
           touch();
-          let res, isErr = false;
-          try { res = executeTool(ev.name, ev.arguments || {}); }
-          catch (err) { isErr = true; res = { error: err.message }; }
-          sendEvent({ event_type: "function_result", call_id: ev.call_id, name: ev.name, is_error: isErr, result: res });
+          const reply = (result, isErr) =>
+            sendEvent({ event_type: "function_result", call_id: ev.call_id, name: ev.name, is_error: isErr, result });
+          // Les outils du carnet répondent tout de suite, ceux des courses passent par le réseau.
+          try {
+            const out = executeTool(ev.name, ev.arguments || {});
+            if (out instanceof Promise) out.then(r => reply(r, false), err => reply({ error: err.message }, true));
+            else reply(out, false);
+          } catch (err) {
+            reply({ error: err.message }, true);
+          }
         } else if (t === "interaction.requires_reconnection") {
           reconnect();
         } else if (t === "error") {

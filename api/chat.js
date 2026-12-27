@@ -1,5 +1,6 @@
 import { loadRepoState, verifyPin } from "./_lib/github.js";
-import { createToolSession, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
+import { COURSES_FUNCTION_DECLARATIONS, COURSES_INSTRUCTION, coursesUrl, createCoursesTools } from "./_lib/courses.js";
+import { createToolSession, findRecipe, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
 
 const DEFAULT_GEMINI_MODEL = "gemini-flash-latest";
 const MAX_UPLOADED_IMAGES = 4;
@@ -52,7 +53,7 @@ RÈGLES ABSOLUES :
 - ${activeBlock}`;
 }
 
-async function callGemini({ apiKey, model, systemInstruction, contents }) {
+async function callGemini({ apiKey, model, systemInstruction, contents, declarations }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model
   )}:generateContent?key=${encodeURIComponent(apiKey)}`;
@@ -65,7 +66,7 @@ async function callGemini({ apiKey, model, systemInstruction, contents }) {
         parts: [{ text: systemInstruction }],
       },
       contents,
-      tools: [{ function_declarations: GEMINI_FUNCTION_DECLARATIONS }],
+      tools: [{ function_declarations: declarations }],
       generationConfig: {
         temperature: 0.25,
       },
@@ -157,7 +158,19 @@ export default async function handler(req, res) {
     const uploadedImages = extractUploadedImages(body);
 
     const toolSession = createToolSession(state, uploadedImages, { apiKey, model });
-    const systemInstruction = buildSystemInstruction(state, body.activeRecipeSlug || null);
+    const courses = coursesUrl(state.siteConfig);
+    const coursesTools = courses
+      ? createCoursesTools({
+          url: courses,
+          token: typeof body.coursesToken === "string" ? body.coursesToken : "",
+          findRecipe: (q) => findRecipe(toolSession.session.recipes, q),
+        })
+      : null;
+    const declarations = coursesTools
+      ? [...GEMINI_FUNCTION_DECLARATIONS, ...COURSES_FUNCTION_DECLARATIONS]
+      : GEMINI_FUNCTION_DECLARATIONS;
+    const systemInstruction =
+      buildSystemInstruction(state, body.activeRecipeSlug || null) + (coursesTools ? `\n\n${COURSES_INSTRUCTION}` : "");
 
     // Convert UI message history (last 16 messages max) to Gemini contents format
     const rawHistory = Array.isArray(body.history) ? body.history.slice(-16) : [];
@@ -200,7 +213,7 @@ export default async function handler(req, res) {
 
     // Up to 6 tool-calling rounds per turn (e.g. extract_recipe_from_url -> add_recipe -> reply)
     for (let step = 0; step < 6; step++) {
-      const data = await callGemini({ apiKey, model, systemInstruction, contents });
+      const data = await callGemini({ apiKey, model, systemInstruction, contents, declarations });
       const candidate = data.candidates?.[0];
       const modelContent = candidate?.content;
       if (!modelContent || !Array.isArray(modelContent.parts)) {
@@ -223,7 +236,9 @@ export default async function handler(req, res) {
         const { name, args } = part.functionCall;
         let result;
         try {
-          result = await toolSession.executeTool(name, args || {});
+          result = coursesTools?.handles(name)
+            ? await coursesTools.executeTool(name, args || {})
+            : await toolSession.executeTool(name, args || {});
         } catch (toolErr) {
           result = { error: toolErr.message };
         }

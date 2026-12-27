@@ -13,7 +13,7 @@
 | :--- | :--- |
 | `docs/index.html` | Application web / PWA générée (données embarquées + synchro live `/api/state` + assistant texte + assistant vocal Gemini Live `ADR-014`) |
 | `docs/manifest.webmanifest` | Manifeste PWA pour installation plein écran + `share_target` pour partage direct de liens depuis le téléphone |
-| `docs/sw.js` | Service Worker PWA (`v5`, consultation hors-ligne des recettes et photos, réseau-d'abord sur `/api/*`) |
+| `docs/sw.js` | Service Worker PWA (`v6`, consultation hors-ligne des recettes et photos, réseau-d'abord sur `/api/*`) |
 | `docs/icons/` | Icônes d'application PWA (SVG / PNG 192 & 512 + Apple Touch Icon) |
 | `docs/images/page-001.jpg` … `page-115.jpg` | Copies redressées et optimisées web (max 1600 px, qualité 82) + photos ajoutées/importées via le chat |
 | `data/recipes.json` | **Source de vérité des recettes** : les 128 recettes consolidées + nouvelles recettes importées (photo / URL texte, image, vidéo) |
@@ -24,6 +24,7 @@
 | `api/_lib/github.js` | Client GitHub API atomique (lecture, commits multi-fichiers via Git Data API, rollback du dernier commit assistant) |
 | `api/_lib/url_importer.js` | Extracteur multimodal sécurisé (anti-SSRF) pour liens URL : pages web (`schema.org/Recipe` + texte + fallback `url_context`), images, PDF et vidéos (YouTube natif, TikTok, Instagram, vidéo directe) |
 | `api/_lib/tools.js` | Définition et exécution des 10 outils métier (recettes, multi-photos, import URL, apparence du site, annulation) partagés entre Chat et MCP |
+| `api/_lib/courses.js` | Outils « liste de courses » du chat et de la voix : pont vers le service séparé `../liste-courses` (`ADR-015`) |
 | `api/state.js` | `GET /api/state` : renvoie la dernière version de `recipes.json` + `site-config.json` en direct depuis GitHub |
 | `api/chat.js` | `POST /api/chat` : authentification par `EDIT_PIN` + boucle *Function Calling* Gemini (`gemini-2.5-flash`, texte & vision) |
 | `api/live-token.js` | `POST /api/live-token` : authentification par `EDIT_PIN` + création de session vocale WebRTC `gemini-live-1` et jeton éphémère (`ADR-014`) |

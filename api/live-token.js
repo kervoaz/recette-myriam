@@ -1,3 +1,4 @@
+import { COURSES_FUNCTION_DECLARATIONS, COURSES_INSTRUCTION, coursesUrl } from "./_lib/courses.js";
 import { loadRepoState, verifyPin } from "./_lib/github.js";
 
 const DEFAULT_LIVE_MODEL = "gemini-live-1";
@@ -143,6 +144,17 @@ export const LIVE_KITCHEN_TOOLS = [
   },
 ];
 
+// Mêmes outils de courses que le chat, au format Live (types JSON Schema en minuscules).
+// Ils sont exécutés par le navigateur, avec le jeton de l'appareil.
+const lowerTypes = (schema) =>
+  JSON.parse(JSON.stringify(schema), (key, value) => (key === "type" && typeof value === "string" ? value.toLowerCase() : value));
+
+const LIVE_COURSES_TOOLS = COURSES_FUNCTION_DECLARATIONS.map((d) => ({
+  type: "function",
+  ...d,
+  parameters: lowerTypes(d.parameters),
+}));
+
 function formatRecipeContext(recipe, currentStepNumber = 1, cookingTitles = []) {
   const cookingBlock =
     cookingTitles.length > 0
@@ -197,6 +209,7 @@ export function buildLiveKitchenInstruction({
   currentStepNumber = 1,
   totalRecipes = 129,
   cookingTitles = [],
+  withCourses = false,
 }) {
   return `Tu es l'assistant vocal de cuisine du Carnet de Recettes de Myriam (${totalRecipes} recettes familiales), intégré directement dans l'application.
 
@@ -217,7 +230,7 @@ RECHERCHE VOCALE & PILOTAGE DE L'ÉCRAN :
 10. Si elle demande un minuteur (« mets 10 minutes », « lance un chrono de 45 secondes »), appelle manage_timer et confirme brièvement.
 11. Pour une question de cuisine générale (équivalence poids/volume, substitution d'ingrédient, astuce de cuisson), réponds directement ou utilise la recherche Google si nécessaire.
 12. Si elle dit « pause », « mets-toi en veille » ou « arrête d'écouter », dis un mot bref (« D'accord, je me mets en pause ») et appelle pause_voice_session.
-
+${withCourses ? `\n${COURSES_INSTRUCTION}\n` : ""}
 ${formatRecipeContext(recipe, currentStepNumber, cookingTitles)}`;
 }
 
@@ -240,7 +253,7 @@ async function geminiPost(pathname, apiKey, payload) {
   return { ok: res.ok, status: res.status, json, text };
 }
 
-async function createLiveInteraction({ apiKey, model, voice, systemInstruction }) {
+async function createLiveInteraction({ apiKey, model, voice, systemInstruction, tools }) {
   const speechConfig = voice ? [{ voice, language: "fr-FR" }] : [{ language: "fr-FR" }];
 
   const attempts = [
@@ -250,7 +263,7 @@ async function createLiveInteraction({ apiKey, model, voice, systemInstruction }
         model,
         store: false,
         system_instruction: systemInstruction,
-        tools: [...LIVE_KITCHEN_TOOLS, { type: "google_search" }],
+        tools: [...tools, { type: "google_search" }],
         generation_config: {
           thinking_level: "low",
           speech_config: speechConfig,
@@ -263,7 +276,7 @@ async function createLiveInteraction({ apiKey, model, voice, systemInstruction }
         model,
         store: false,
         system_instruction: systemInstruction,
-        tools: LIVE_KITCHEN_TOOLS,
+        tools,
         generation_config: {
           thinking_level: "low",
           speech_config: speechConfig,
@@ -276,7 +289,7 @@ async function createLiveInteraction({ apiKey, model, voice, systemInstruction }
         model,
         store: false,
         system_instruction: systemInstruction,
-        tools: LIVE_KITCHEN_TOOLS,
+        tools,
         generation_config: {
           thinking_level: "low",
         },
@@ -388,11 +401,13 @@ export default async function handler(req, res) {
     const voice = ALLOWED_VOICES.has(requestedVoice) ? requestedVoice : "Aoede";
     const model = process.env.GEMINI_LIVE_MODEL || DEFAULT_LIVE_MODEL;
 
+    const withCourses = Boolean(coursesUrl(state.siteConfig));
     const systemInstruction = buildLiveKitchenInstruction({
       recipe: activeRecipe,
       currentStepNumber,
       totalRecipes: recipes.length || 129,
       cookingTitles,
+      withCourses,
     });
 
     const { interaction, profile } = await createLiveInteraction({
@@ -400,6 +415,7 @@ export default async function handler(req, res) {
       model,
       voice,
       systemInstruction,
+      tools: withCourses ? [...LIVE_KITCHEN_TOOLS, ...LIVE_COURSES_TOOLS] : LIVE_KITCHEN_TOOLS,
     });
 
     const expireTime = new Date(Date.now() + 60 * 60 * 1000).toISOString();

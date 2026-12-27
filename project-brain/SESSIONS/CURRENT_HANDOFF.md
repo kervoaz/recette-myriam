@@ -1,4 +1,14 @@
-# CURRENT HANDOFF : Session du 2026-12-24 (intégration vocale Gemini Live — `ADR-014`)
+# CURRENT HANDOFF : Session du 2026-12-24 (liste de courses, `ADR-015`)
+
+- **Nouveau service `../liste-courses`** : API + application PWA, Postgres, foyers et personnes, lien d'invitation, une seule liste courante, utilisable sans réseau.
+- **Carnet raccordé** : bouton « Ajouter aux courses » sur chaque fiche, 3 outils dans le chat et la voix, SW `v6`.
+- **Vérifié en local** : 19 tests d'API (dont l'étanchéité entre foyers) et parcours complet dans Chrome avec les deux services. Gemini était simulé, le vrai chat et la vraie voix restent à essayer.
+- **Mise en ligne** : service déployé sur https://liste-courses-omega.vercel.app, base Neon à Francfort, premier foyer créé, `courses_url` renseignée.
+- **Prochaines étapes** : essai réel du bouton, du chat et de la voix avec Myriam.
+
+---
+
+# Session du 2026-12-24 (intégration vocale Gemini Live — `ADR-014`)
 
 - **Essai Gemini Live validé sur la tablette Lenovo** (après ajout attente ICE WebRTC + bascule auto WebSocket PCM 16 kHz / 24 kHz) : zéro bip Android, voix naturelle, conversation fluide.
 - **Intégration complète dans le carnet (`ADR-014`)** :

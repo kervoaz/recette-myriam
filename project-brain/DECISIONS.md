@@ -335,3 +335,34 @@ Intégrer une session vocale **audio-vers-audio native** directement dans la PWA
 ### 3. Alternatives Rejetées
 - **Wrapper d'`agy` CLI (`agy -p` / `agy acp`) sur LXC Proxmox** : Rejeté. Bien qu'`agy` CLI s'authentifie en OAuth sur l'abonnement Google AI Pro (contrairement au SDK Python `google-antigravity` qui exige `GEMINI_API_KEY`), il est 100 % texte (obligeant à conserver une chaîne `STT → Texte → Agent → Texte → TTS`), embarque un harnais d'agent de code lourd (~10k tokens système, 5 à 8 s de latence par tour incompatible avec la cuisine) et présente une fragilité OAuth / zone grise CGU en usage backend partagé.
 - **Conserver uniquement `webkitSpeechRecognition` + `speechSynthesis` (`ADR-012`)** : Insuffisant face aux bips Android, à la voix robotique et à l'absence de compréhension libre.
+
+---
+
+## [ADR-015] Liste de courses : service séparé, par foyer, relié au carnet
+- **Date** : 2026-12-24
+- **Statut** : Accepté. Service en ligne (https://liste-courses-omega.vercel.app), carnet raccordé
+- **Dépôts impactés** : `recette-myriam`, `liste-courses` (nouveau, `../liste-courses`)
+
+### 1. Contexte & Problème
+Depuis l'abandon de Mealie (`ADR-011`), la liste de courses n'a plus de support. Elle doit être partagée par les personnes du foyer, alimentée depuis le carnet (« ajoute tous les ingrédients de la recette X »), avec une seule liste courante. Plus tard, un second foyer utilisera aussi l'application, avec sa propre liste. Le carnet n'a qu'un `EDIT_PIN` commun, qui ne distingue ni les personnes ni les foyers.
+
+### 2. Décisions Prises (choix de l'utilisateur)
+- **Service séparé** : projet Vercel distinct + base Postgres. Exception à « tout dans Git » (`ADR-007`), limitée aux courses.
+- **Foyers et personnes dès le départ**, dans ce service. Connexion par **lien d'invitation** personnel à usage unique, sans mot de passe ni email.
+- **Recettes** : l'autre foyer consulte le même carnet en lecture seule. Le PIN de modification reste à Myriam.
+
+### 3. Choix techniques
+- Le carnet se relie depuis l'appareil d'une personne (`#courses=<code>` à usage unique, 10 min, avec confirmation) et garde un jeton à droits réduits : lire, ajouter, annuler son ajout.
+- Trois outils (`add_recipe_to_shopping_list`, `add_shopping_items`, `get_shopping_list`) communs au chat (exécutés par `api/chat.js`) et à la voix (exécutés par le navigateur). Absents de `/api/mcp`, où personne n'est identifié.
+- Redemander une recette déjà présente ne double pas la liste : l'assistant demande confirmation.
+- Les quantités ne sont pas additionnées : les ingrédients sont du texte libre, et une somme fausse serait contraire à `ADR-004`.
+- `courses_url` dans `data/site-config.json` active la fonction ; vide, rien ne s'affiche.
+
+### 4. Alternatives Rejetées
+- **Proxmox à la maison** : rien n'est exposé sur internet, il faudrait un VPN par téléphone, y compris dans l'autre foyer.
+- **Compte Google** ou **code par foyer** : configuration plus lourde pour l'un, pas d'identité ni de révocation individuelle pour l'autre.
+- **Stocker la liste dans Git** : un commit par article coché, conflits entre personnes, dépôt public.
+
+### 5. Limites connues
+- L'assistant (chat et voix) demande toujours le PIN de modification. Sans PIN, l'autre foyer pourra utiliser le bouton « Ajouter aux courses », pas la voix. À traiter quand sa participation se précisera.
+- La tablette de cuisine est reliée au nom d'une seule personne : ses ajouts portent ce prénom.

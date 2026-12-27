@@ -23,8 +23,9 @@
 6. [x] **Recettes en cours en parallèle (`ADR-010`)** : barre « En cuisine », swipe entre fiches, étapes cochables, progression mémorisée.
 7. [ ] **Test terrain & relecture autonome par Myriam** sur son téléphone (bouton *Ajouter une recette*, photos multiples, liens texte/image/vidéo et menu *Partager → Recettes Myriam*).
 8. [x] **Mode cuisine & recherche vocale fluide (`ADR-014`)** : essai validé sur la tablette Lenovo, intégré directement dans le carnet (bouton « Parler » en en-tête, micro dans la recherche, bouton « Cuisiner en vocal » sur chaque fiche, barre vocale flottante avec minuteurs et veille auto 3 min à 0 crédit, pages d'essai supprimées, SW `v5`).
-9. [ ] **Liste de courses** : solution à choisir depuis l'abandon de Mealie (`ADR-011`) : dans le carnet, Bring! ou Home Assistant. Piste privilégiée : dans le carnet (`ADR-013`).
-10. [ ] **Assistant élargi (`ADR-013`, piste)** : courses, menus et questions générales, payé par les 10 $/mois de crédits API Google AI Pro (confirmés). Points restants à trancher : stockage de la liste de courses et modification directe avec bouton Annuler.
+9. [ ] **Liste de courses (`ADR-015`)** : service séparé `../liste-courses` en ligne (https://liste-courses-omega.vercel.app), carnet raccordé. Reste l'essai réel : chat, voix et téléphones du foyer.
+10. [ ] **Assistant élargi (`ADR-013`, piste)** : menus et questions générales, payé par les 10 $/mois de crédits API Google AI Pro (confirmés). La partie courses est traitée par `ADR-015`.
+11. [ ] **Bug à corriger** : la recherche vocale avec une catégorie appelle `renderCategories()`, qui n'existe pas dans `scripts/build_site.py` (sans doute `initFilters()`).
 
 ---
 

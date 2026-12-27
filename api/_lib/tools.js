@@ -149,7 +149,7 @@ function normalizeCategory(rawCat, existingRecipes = []) {
   return String(rawCat).trim();
 }
 
-function findRecipe(recipes, query) {
+export function findRecipe(recipes, query) {
   if (!query) return null;
   const q = norm(query);
   return (
