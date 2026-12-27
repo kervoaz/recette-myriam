@@ -7934,5 +7934,48 @@
     ],
     "description": "Dosage : mettre 1 cuillère à soupe de poudre directement dans le bac à produit du lave-vaisselle. | Rinçage : verser du vinaigre blanc dans le compartiment de liquide de rinçage pour faire briller la vaisselle. | Anti-humidité : bien conserver le bocal hermétiquement fermé à l'abri de l'humidité (tu peux glisser un petit sachet de silice ou quelques grains de riz dans le pot pour éviter les blocs). | Appareil : Sans cuisson",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-164",
+    "name": "Shampoing solide doux et nourrissant",
+    "recipeCategory": "Autre",
+    "keywords": "Cosmétique, Shampoing, Cheveux",
+    "recipeYield": "1 galet (100 g)",
+    "prepTime": "15 min",
+    "cookTime": "",
+    "recipeIngredient": [
+      "50 g de tensioactif SCI (Sodium Cocoyl Isethionate)",
+      "15 g d'huile végétale de jojoba ou d'argan",
+      "10 g de beurre de karité",
+      "15 g de poudre de guimauve ou d'argile blanche",
+      "10 ml d'eau ou d'hydrolat (rose, fleur d'oranger ou romarin)",
+      "15 à 20 gouttes d'huile essentielle (orange douce, lavande vraie ou ylang-ylang, optionnel)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Au bain-marie, faire chauffer doucement le tensioactif SCI avec l'eau (ou l'hydrolat), le beurre de karité et l'huile végétale. Écraser à la cuillère ou au pilon jusqu'à obtenir une pâte homogène et collante."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Hors du feu, incorporer la poudre de guimauve (ou d'argile) et bien mélanger. Ajouter l'huile essentielle si désiré."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Tasser fermement la préparation encore tiède dans un petit moule en silicone pour chasser les bulles d'air."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Placer le moule 15 à 20 minutes au congélateur pour que le galet durcisse, puis le démouler."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Laisser sécher le galet à l'air libre pendant au moins 48 heures avant la première utilisation."
+      }
+    ],
+    "description": "Catégorie : Cosmétique maison. Bien laisser sécher 48 h avant la première utilisation. | Appareil : Casserole / Poêle",
+    "image": []
   }
 ]
