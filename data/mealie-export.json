@@ -4732,7 +4732,7 @@
     "keywords": "fricot, artichauts, petit salé, pommes de terre, cocotte, mijoté",
     "recipeYield": "4 personnes",
     "prepTime": "30 min",
-    "cookTime": "45 min",
+    "cookTime": "15 min",
     "recipeIngredient": [
       "8 petits artichauts violets",
       "Eau vinaigrée (1 c. à s. de vinaigre par litre)",
@@ -4750,22 +4750,22 @@
       },
       {
         "@type": "HowToStep",
-        "text": "Faire revenir les oignons émincés et le petit salé dans l'huile d'olive."
+        "text": "Faire revenir les oignons émincés et le petit salé dans l'huile d'olive directement au fond de la cocotte-minute."
       },
       {
         "@type": "HowToStep",
-        "text": "Ajouter les artichauts égouttés et les pommes de terre en dés."
+        "text": "Ajouter les artichauts égouttés et les pommes de terre en morceaux."
       },
       {
         "@type": "HowToStep",
-        "text": "Faire cuire un peu puis ajouter de l'eau à hauteur, des herbes de Provence, du sel et du poivre."
+        "text": "Faire revenir quelques instants, puis mouiller avec de l'eau à mi-hauteur (la cocotte-minute réduisant peu l'eau), ajouter les herbes de Provence, le sel et le poivre."
       },
       {
         "@type": "HowToStep",
-        "text": "Cuire en cocotte à couvert et à feu doux pendant 45 min (ou 15 min en cocotte-minute après le chuchotement de la soupape), jusqu'à ce que les artichauts soient fondants."
+        "text": "Fermer la cocotte-minute. Dès que la soupape chuchote, baisser le feu et laisser cuire 15 minutes. Éteindre et laisser retomber la pression avant d'ouvrir."
       }
     ],
-    "description": "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette. | La fiche ne donnait pas de liste d'ingrédients : quantités ajoutées pour 4 personnes. | Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam. | Appareil : Cocotte",
+    "description": "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette. | La fiche ne donnait pas de liste d'ingrédients : quantités ajoutées pour 4 personnes. | Étapes, temps et cuissons complétés le 17/12/2026 (absents de la fiche manuscrite) : à ajuster selon l'habitude de Myriam. | Appareil : Cocotte-minute",
     "image": [
       "images/page-091.jpg"
     ]
