@@ -5062,10 +5062,10 @@
       "cocotte",
       "mijoté"
     ],
-    "appliance": "Cocotte",
+    "appliance": "Cocotte-minute",
     "servings": "4 personnes",
     "prep_time": "30 min",
-    "cook_time": "45 min",
+    "cook_time": "15 min",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -5080,10 +5080,10 @@
     ],
     "steps": [
       "Trier les artichauts (retirer les feuilles dures et couper en quartiers) et les tremper dans l'eau vinaigrée.",
-      "Faire revenir les oignons émincés et le petit salé dans l'huile d'olive.",
-      "Ajouter les artichauts égouttés et les pommes de terre en dés.",
-      "Faire cuire un peu puis ajouter de l'eau à hauteur, des herbes de Provence, du sel et du poivre.",
-      "Cuire en cocotte à couvert et à feu doux pendant 45 min (ou 15 min en cocotte-minute après le chuchotement de la soupape), jusqu'à ce que les artichauts soient fondants."
+      "Faire revenir les oignons émincés et le petit salé dans l'huile d'olive directement au fond de la cocotte-minute.",
+      "Ajouter les artichauts égouttés et les pommes de terre en morceaux.",
+      "Faire revenir quelques instants, puis mouiller avec de l'eau à mi-hauteur (la cocotte-minute réduisant peu l'eau), ajouter les herbes de Provence, le sel et le poivre.",
+      "Fermer la cocotte-minute. Dès que la soupape chuchote, baisser le feu et laisser cuire 15 minutes. Éteindre et laisser retomber la pression avant d'ouvrir."
     ],
     "notes": [
       "Mention « cuire cocotte » ajoutée au crayon gris en bas de la recette.",
