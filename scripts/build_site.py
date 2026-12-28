@@ -1,5 +1,8 @@
+import base64
+import hashlib
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, "data", "recipes.json")
@@ -36,6 +39,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="fr" data-font-scale="normal" data-heading-style="serif">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="__CSP__" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="__THEME_ACCENT__" id="metaThemeColor" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -2699,7 +2703,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const allImportedPhotos = hasPhotos && r.source_pages.every(p => p.kind === "imported");
 
       let sourceLinkHtml = "";
-      if (r.source_url) {
+      if (/^https?:\/\//i.test(r.source_url || "")) {
         let hostLabel = "";
         try {
           hostLabel = new URL(r.source_url).hostname.replace(/^www\./, "");
@@ -4521,7 +4525,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           state.pin = cand;
           localStorage.setItem(PIN_STORAGE_KEY, cand);
           pinInput.value = "";
-          updateChatPinGate();
+          refreshAuthGateUI();
           await start(v.pendingRecipe);
         } catch (err) {
           transcriptEl.textContent = `Erreur réseau : ${err.message}`;
@@ -4626,14 +4630,38 @@ def build_manifest(site_config: dict) -> dict:
     }
 
 
+def build_csp(html, site_config):
+    """N'autorise que le script de cette page, par son empreinte : du code injecté ne s'exécute pas."""
+    scripts = re.findall(r"<script>(.*?)</script>", html, re.S)
+    if len(scripts) != 1:
+        raise ValueError(f"Un seul script attendu dans la page, {len(scripts)} trouvé(s).")
+    digest = base64.b64encode(hashlib.sha256(scripts[0].encode("utf-8")).digest()).decode()
+    connect = ["'self'", "https://generativelanguage.googleapis.com", "wss://generativelanguage.googleapis.com"]
+    courses = str(site_config.get("courses_url") or "").strip().rstrip("/")
+    if re.fullmatch(r"https://[A-Za-z0-9.-]+|http://(127\.0\.0\.1|localhost):\d+", courses):
+        connect.append(courses)
+    return "; ".join([
+        "default-src 'self'",
+        f"script-src 'sha256-{digest}'",
+        "style-src 'unsafe-inline'",
+        "img-src 'self' data:",
+        f"connect-src {' '.join(connect)}",
+        "worker-src 'self'",
+        "object-src 'none'",
+        "base-uri 'none'",
+        "form-action 'self'",
+    ])
+
+
 def main():
     with open(DATA_PATH, encoding="utf-8") as f:
         recipes = json.load(f)
 
     site_config = load_site_config()
 
-    recipes_json = json.dumps(recipes, ensure_ascii=False).replace("</", "<\\/")
-    config_json = json.dumps(site_config, ensure_ascii=False).replace("</", "<\\/")
+    # Aucun « < » dans les données : ni </script> ni <!-- ne peuvent perturber la page.
+    recipes_json = json.dumps(recipes, ensure_ascii=False).replace("<", "\\u003c")
+    config_json = json.dumps(site_config, ensure_ascii=False).replace("<", "\\u003c")
 
     title_esc = (
         str(site_config.get("title") or DEFAULT_SITE_CONFIG["title"])
@@ -4647,16 +4675,20 @@ def main():
         .replace('"', "&quot;")
     )
     accent = (site_config.get("colors") or {}).get("accent", "#B8533A")
-    custom_css = str(site_config.get("custom_css") or "").replace("</style", "/* style */")
+    # « <\/ » reste du CSS valide mais ne peut plus fermer la balise <style>, quelle que soit la casse.
+    custom_css = str(site_config.get("custom_css") or "").replace("</", "<\\/")
 
-    html = (
-        HTML_TEMPLATE.replace("__RECIPES_JSON__", recipes_json)
-        .replace("__SITE_CONFIG_JSON__", config_json)
-        .replace("__PAGE_TITLE__", title_esc)
-        .replace("__SHORT_TITLE__", short_esc)
-        .replace("__THEME_ACCENT__", accent)
-        .replace("__CUSTOM_CSS__", custom_css)
-    )
+    values = {
+        "__RECIPES_JSON__": recipes_json,
+        "__SITE_CONFIG_JSON__": config_json,
+        "__PAGE_TITLE__": title_esc,
+        "__SHORT_TITLE__": short_esc,
+        "__THEME_ACCENT__": accent,
+        "__CUSTOM_CSS__": custom_css,
+    }
+    # En une seule passe : un texte de recette contenant l'un de ces repères n'est pas remplacé à son tour.
+    html = re.sub("|".join(values), lambda m: values[m[0]], HTML_TEMPLATE)
+    html = html.replace("__CSP__", build_csp(html, site_config), 1)
 
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:

@@ -1,4 +1,4 @@
-import { loadRepoState, verifyPin } from "./_lib/github.js";
+import { loadRepoState, authorizePin } from "./_lib/github.js";
 import { COURSES_FUNCTION_DECLARATIONS, COURSES_INSTRUCTION, coursesUrl, createCoursesTools } from "./_lib/courses.js";
 import { createToolSession, findRecipe, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
 
@@ -104,10 +104,10 @@ export default async function handler(req, res) {
 
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const pin = req.headers["x-edit-pin"] || body.pin || "";
-  const pinCheck = verifyPin(pin);
+  const pinCheck = authorizePin(req, pin);
 
   if (!pinCheck.ok) {
-    return res.status(401).json({ ok: false, authError: true, error: pinCheck.reason });
+    return res.status(pinCheck.status).json(pinCheck.body);
   }
 
   // Quick PIN verification handshake from the UI

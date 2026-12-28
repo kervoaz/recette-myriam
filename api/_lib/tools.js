@@ -149,6 +149,8 @@ function normalizeCategory(rawCat, existingRecipes = []) {
   return String(rawCat).trim();
 }
 
+const isWebUrl = (value) => /^https?:\/\//i.test(String(value || ""));
+
 export function findRecipe(recipes, query) {
   if (!query) return null;
   const q = norm(query);
@@ -649,6 +651,7 @@ export function createToolSession(initialState, uploadedInput = null, options = 
           "source_title",
         ];
         for (const f of scalarFields) {
+          if (f === "source_url" && args[f] && !isWebUrl(args[f])) continue;
           if (args[f] !== undefined) {
             target[f] = args[f] === "" ? null : args[f];
           }
@@ -702,7 +705,7 @@ export function createToolSession(initialState, uploadedInput = null, options = 
         }
 
         const resolvedSourceUrl =
-          args.source_url || session.lastFetchedSource?.url || null;
+          (isWebUrl(args.source_url) && args.source_url) || session.lastFetchedSource?.url || null;
         const resolvedSourceType =
           args.source_type ||
           session.lastFetchedSource?.type ||
@@ -800,6 +803,9 @@ export function createToolSession(initialState, uploadedInput = null, options = 
           cfg.colors.bg = args.bg_color.trim();
         }
         if (args.custom_css !== undefined) {
+          if (String(args.custom_css).includes("<")) {
+            return { error: "Le CSS ne peut pas contenir de balise." };
+          }
           cfg.custom_css = args.custom_css;
         }
 

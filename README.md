@@ -9,9 +9,10 @@ Application web progressive (**PWA**) du carnet de recettes manuscrites de Myria
 3. Dans **Environment Variables**, ajoute ces **3 variables** :
    - `GEMINI_API_KEY` : ta clé API Google AI Studio ([aistudio.google.com/apikey](https://aistudio.google.com/apikey)).
    - `GITHUB_TOKEN` : un *Fine-grained Personal Access Token* GitHub ([github.com/settings/personal-access-tokens/new](https://github.com/settings/personal-access-tokens/new)) limité au seul dépôt `kervoaz/recette-myriam` avec la permission **Repository permissions → Contents : Read and write**.
-   - `EDIT_PIN` : le petit code secret choisi pour Myriam (ex. `2580` ou un mot simple).
+   - `EDIT_PIN` : le code secret de modification. Choisis 4 ou 5 mots au hasard, sans accent : il n'est saisi qu'une fois par appareil, et un code court se devine.
    *(Variables optionnelles : `GITHUB_OWNER=kervoaz`, `GITHUB_REPO=recette-myriam`, `GITHUB_BRANCH=main`, `GEMINI_MODEL=gemini-2.5-flash`.)*
 4. Clique sur **Deploy**.
+5. Dans **Firewall → Configure → New Rule**, limite les essais du code : *If* `Request Path` *Matches expression* `^/api/(chat|live-token|mcp)`, *Then* `Rate Limit`, fenêtre fixe de `600` secondes, `60` requêtes, clé `IP Address`, réponse `429`. Le serveur bloque déjà une adresse après 8 codes faux, mais son compteur repart à zéro avec chaque instance.
 
 ## Installation sur le téléphone de Myriam (30 secondes)
 

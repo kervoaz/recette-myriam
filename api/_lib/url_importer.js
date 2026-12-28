@@ -23,12 +23,6 @@ export function isPrivateIp(ip) {
     return true;
   }
 
-  // IPv4-mapped IPv6 (e.g. ::ffff:127.0.0.1)
-  if (normalized.startsWith("::ffff:")) {
-    const v4 = normalized.slice(7);
-    if (net.isIPv4(v4)) return isPrivateIp(v4);
-  }
-
   if (net.isIPv4(normalized)) {
     const parts = normalized.split(".").map(Number);
     const [a, b] = parts;
@@ -42,16 +36,9 @@ export function isPrivateIp(ip) {
   }
 
   if (net.isIPv6(normalized)) {
-    if (normalized.startsWith("fc") || normalized.startsWith("fd")) return true; // ULA fc00::/7
-    if (
-      normalized.startsWith("fe8") ||
-      normalized.startsWith("fe9") ||
-      normalized.startsWith("fea") ||
-      normalized.startsWith("feb")
-    ) {
-      return true; // fe80::/10 link-local
-    }
-    return false;
+    // Seul 2000::/3 est public. Tout le reste (boucle locale, ULA, IPv4 encapsulée quelle que soit
+    // son écriture) est refusé, ainsi que Teredo (2001:0::/32) et 6to4 (2002::/16) qui cachent une IPv4.
+    return !/^[23][0-9a-f]{3}:/.test(normalized) || /^(2002:|2001:(0{1,4}:|:))/.test(normalized);
   }
 
   return true;

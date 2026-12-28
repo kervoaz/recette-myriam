@@ -24,12 +24,40 @@ export function verifyPin(providedPin) {
   if (!candidate) {
     return { ok: false, reason: "Code requis." };
   }
-  const a = Buffer.from(candidate, "utf8");
-  const b = Buffer.from(expected, "utf8");
-  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
+  const digest = (s) => crypto.createHash("sha256").update(s).digest();
+  if (!crypto.timingSafeEqual(digest(candidate), digest(expected))) {
     return { ok: false, reason: "Code incorrect." };
   }
   return { ok: true };
+}
+
+const PIN_WINDOW_MS = 10 * 60 * 1000;
+const PIN_MAX_FAILURES = 8;
+const pinFailures = new Map(); // ip -> { count, until }
+
+/**
+ * Vérifie le code et bloque une adresse après trop d'essais faux.
+ * Le compteur vit dans l'instance Vercel : il freine, la règle du pare-feu Vercel complète (README).
+ * Renvoie { ok: true } ou { ok: false, status, body }.
+ */
+export function authorizePin(req, pin) {
+  const now = Date.now();
+  // Vercel écrase cet en-tête : le client ne peut pas le falsifier.
+  const ip = String(req.headers["x-real-ip"] || "local");
+  for (const [key, f] of pinFailures) if (f.until <= now) pinFailures.delete(key);
+
+  if ((pinFailures.get(ip)?.count || 0) >= PIN_MAX_FAILURES) {
+    return { ok: false, status: 429, body: { ok: false, error: "Trop d'essais avec un mauvais code. Réessaie dans 10 minutes." } };
+  }
+  const check = verifyPin(pin);
+  if (check.ok) {
+    pinFailures.delete(ip);
+    return check;
+  }
+  if (String(pin || "").trim()) {
+    pinFailures.set(ip, { count: (pinFailures.get(ip)?.count || 0) + 1, until: now + PIN_WINDOW_MS });
+  }
+  return { ok: false, status: 401, body: { ok: false, authError: true, error: check.reason } };
 }
 
 async function ghFetch(endpoint, { method = "GET", token, body, accept } = {}) {

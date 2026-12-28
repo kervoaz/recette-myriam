@@ -1,10 +1,11 @@
-import { loadRepoState, verifyPin } from "./_lib/github.js";
+import { loadRepoState, authorizePin } from "./_lib/github.js";
 import { createToolSession, GEMINI_FUNCTION_DECLARATIONS } from "./_lib/tools.js";
 
 /**
  * MCP Streamable HTTP endpoint (JSON-RPC 2.0 over POST /api/mcp).
  * Ready for future connection to Gemini Custom Apps / Claude / ChatGPT MCP clients.
- * Authenticate via `Authorization: Bearer <EDIT_PIN>` or `?pin=<EDIT_PIN>`.
+ * Authenticate via `Authorization: Bearer <EDIT_PIN>`.
+ * Jamais dans l'adresse : elle finit dans les journaux.
  */
 function toJsonSchemaType(t) {
   return String(t || "string").toLowerCase();
@@ -47,12 +48,12 @@ export default async function handler(req, res) {
 
   const authHeader = req.headers.authorization || "";
   const bearer = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
-  const pin = bearer || req.headers["x-edit-pin"] || req.query?.pin || "";
-  const pinCheck = verifyPin(pin);
+  const pin = bearer || req.headers["x-edit-pin"] || "";
+  const pinCheck = authorizePin(req, pin);
   if (!pinCheck.ok) {
-    return res.status(401).json({
+    return res.status(pinCheck.status).json({
       jsonrpc: "2.0",
-      error: { code: -32001, message: pinCheck.reason },
+      error: { code: -32001, message: pinCheck.body.error },
       id: null,
     });
   }

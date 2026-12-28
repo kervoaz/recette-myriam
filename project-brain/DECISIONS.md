@@ -366,3 +366,11 @@ Depuis l'abandon de Mealie (`ADR-011`), la liste de courses n'a plus de support.
 ### 5. Limites connues
 - L'assistant (chat et voix) demande toujours le PIN de modification. Sans PIN, l'autre foyer pourra utiliser le bouton « Ajouter aux courses », pas la voix. À traiter quand sa participation se précisera.
 - La tablette de cuisine est reliée au nom d'une seule personne : ses ajouts portent ce prénom.
+
+---
+
+## ADR-016 : Protections du carnet (2026-12-28)
+
+- **Code de modification** : contrôle unique `authorizePin()` pour chat, voix et MCP, blocage d'une adresse 10 minutes après 8 codes faux. Le compteur vit dans l'instance ; une règle du pare-feu Vercel le complète (README). Le code n'est jamais accepté dans une adresse.
+- **CSP** : `scripts/build_site.py` place l'empreinte de l'unique script dans la page. Conséquences : pas de deuxième `<script>`, pas d'attribut `onclick=`, et tout nouveau domaine appelé doit être ajouté dans `build_csp()`. Ne jamais modifier `docs/index.html` à la main : l'empreinte ne correspondrait plus et la page resterait vide.
+- **Limite connue** : l'import par lien vérifie l'adresse avant de télécharger, sans figer la résolution DNS entre les deux.
