@@ -31,6 +31,14 @@ Lire dans l'ordre :
 - Ne **jamais inventer** d'ingrédient, quantité ou étape manquante lors d'une mise à jour de recette : toute correction doit venir de Myriam ou d'une relecture vérifiée de la photo originale.
 - Après modification de `data/recipes.json` ou `scripts/build_site.py`, toujours régénérer le site statique via `python scripts/build_site.py` (et `python scripts/sync_exports.py` si nécessaire).
 
+### Commits
+Règle immuable (demande de l'utilisateur, 2026-12-28) : tout commit fait depuis un poste, ici comme dans `liste-courses`, est signé `kervoaz`. À régler une fois dans chaque nouveau clone :
+
+```
+git config user.name kervoaz
+git config user.email 5457410+kervoaz@users.noreply.github.com
+```
+
 ### Fin de session
 1. Mettre à jour `SESSIONS/CURRENT_HANDOFF.md`.
 2. Mettre à jour `STATUS.md`.
