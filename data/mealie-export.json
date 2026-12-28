@@ -7990,7 +7990,7 @@
     "cookTime": "",
     "recipeIngredient": [
       "50 g de tensioactif SCI (Sodium Cocoyl Isethionate)",
-      "10 ml d'hydrolat de bleuet",
+      "10 ml d'eau de rose (hydrolat de rose)",
       "15 g d'huile végétale de ricin ou de camélia",
       "10 g de beurre de mangue ou de karité",
       "10 g de poudre de guimauve",
@@ -8000,7 +8000,7 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Au bain-marie, fais fondre doucement le SCI avec l'hydrolat de bleuet, le beurre végétal et l'huile. Mélange et écrase à la spatule pour former une pâte collante et uniforme."
+        "text": "Au bain-marie, fais fondre doucement le SCI avec l'eau de rose, le beurre végétal et l'huile. Mélange et écrase à la spatule pour former une pâte collante et uniforme."
       },
       {
         "@type": "HowToStep",
