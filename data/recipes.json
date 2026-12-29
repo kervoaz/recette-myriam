@@ -8616,5 +8616,42 @@
     "status": "complete",
     "issues": [],
     "source_pages": []
+  },
+  {
+    "id": "r-166",
+    "slug": "marrons-grilles-au-four",
+    "title": "Marrons grillés au four",
+    "title_inferred": false,
+    "category": "Biscuits & Goûters",
+    "tags": [
+      "marrons",
+      "châtaignes",
+      "four",
+      "automne",
+      "goûter"
+    ],
+    "appliance": "Four",
+    "servings": "4 personnes",
+    "prep_time": "10 min",
+    "cook_time": "25 min",
+    "rest_time": "15 min",
+    "temperature": "210°C",
+    "ingredients": [
+      "500 g de marrons ou châtaignes fraîches",
+      "Eau tiède (pour le trempage)"
+    ],
+    "steps": [
+      "Inciser : avec un petit couteau pointu, fendre la partie bombée de chaque marron d'une croix ou d'une fente d'un bord à l'autre, en perçant bien les deux peaux sans trop couper la chair.",
+      "Trempage : plonger les marrons 10 à 15 minutes dans un saladier d'eau tiède, puis bien les égoutter et les sécher dans un torchon.",
+      "Cuisson : préchauffer le four à 210 °C. Déposer les marrons entaille vers le haut sur une plaque de cuisson (sans les chevaucher). Enfourner 20 à 25 minutes, jusqu'à ce que l'entaille soit bien écartée et la chair tendre.",
+      "Épluchage facile : dès la sortie du four, enfermer les marrons 5 minutes dans un torchon propre replié. La vapeur va décoller la fine peau. Éplucher et savourer bien chaud !"
+    ],
+    "notes": [
+      "L'entaille est indispensable pour éviter que les marrons n'éclatent à la cuisson.",
+      "Le petit bain d'eau tiède et le temps passé dans le torchon à la sortie du four sont les deux secrets pour décoller la seconde peau facilement."
+    ],
+    "status": "complete",
+    "issues": [],
+    "source_pages": []
   }
 ]
