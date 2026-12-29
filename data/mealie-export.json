@@ -8021,5 +8021,40 @@
     ],
     "description": "À utiliser 1 fois par semaine ou tous les 10 jours en alternance avec un shampoing doux, pour neutraliser les reflets jaunes sans surcharger en pigments. Laisser poser la mousse 2 à 3 minutes avant de rincer.",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-166",
+    "name": "Marrons grillés au four",
+    "recipeCategory": "Biscuits & Goûters",
+    "keywords": "marrons, châtaignes, four, automne, goûter",
+    "recipeYield": "4 personnes",
+    "prepTime": "10 min",
+    "cookTime": "25 min",
+    "recipeIngredient": [
+      "500 g de marrons ou châtaignes fraîches",
+      "Eau tiède (pour le trempage)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Inciser : avec un petit couteau pointu, fendre la partie bombée de chaque marron d'une croix ou d'une fente d'un bord à l'autre, en perçant bien les deux peaux sans trop couper la chair."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Trempage : plonger les marrons 10 à 15 minutes dans un saladier d'eau tiède, puis bien les égoutter et les sécher dans un torchon."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cuisson : préchauffer le four à 210 °C. Déposer les marrons entaille vers le haut sur une plaque de cuisson (sans les chevaucher). Enfourner 20 à 25 minutes, jusqu'à ce que l'entaille soit bien écartée et la chair tendre."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Épluchage facile : dès la sortie du four, enfermer les marrons 5 minutes dans un torchon propre replié. La vapeur va décoller la fine peau. Éplucher et savourer bien chaud !"
+      }
+    ],
+    "description": "L'entaille est indispensable pour éviter que les marrons n'éclatent à la cuisson. | Le petit bain d'eau tiède et le temps passé dans le torchon à la sortie du four sont les deux secrets pour décoller la seconde peau facilement. | Température : 210°C | Appareil : Four",
+    "image": []
   }
 ]
