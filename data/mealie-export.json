@@ -8056,5 +8056,72 @@
     ],
     "description": "L'entaille est indispensable pour éviter que les marrons n'éclatent à la cuisson. | Le petit bain d'eau tiède et le temps passé dans le torchon à la sortie du four sont les deux secrets pour décoller la seconde peau facilement. | Température : 210°C | Appareil : Four",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-167",
+    "name": "Savon douceur miel, mangue et amande (sans coco)",
+    "recipeCategory": "Autre",
+    "keywords": "savon, saponification à froid, miel, amande douce, beurre de mangue, karité, sans coco",
+    "recipeYield": "5 à 6 savons",
+    "prepTime": "25 min",
+    "cookTime": "0 min",
+    "recipeIngredient": [
+      "300 g d'huile d'olive",
+      "100 g de beurre de mangue",
+      "50 g de beurre de karité",
+      "50 g d'huile d'amande douce",
+      "204 g de lessive de soude liquide à 30 % ou 30,5 % (prête à l'emploi)",
+      "1 c. à soupe rase de miel (environ 15 g)"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "S'équiper impérativement de gants, de lunettes de protection et de vêtements longs."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Peser précisément au gramme près les huiles et beurres dans un grand récipient (en inox ou plastique résistant, jamais d'aluminium)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Faire fondre doucement le beurre de mangue et le beurre de karité à feu très doux ou au bain-marie. Ajouter l'huile d'olive et l'huile d'amande douce, puis laisser tiédir l'ensemble autour de 35-40°C (tiède au toucher)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Prélever 1 cuillère à soupe de ce mélange d'huiles tièdes dans une tasse, y ajouter la cuillère de miel et bien délayer pour le fluidifier. Réserver."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Peser avec précision les 204 g de lessive de soude liquide."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser délicatement la lessive de soude dans les huiles tièdes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Plonger le mixeur plongeant au fond. Mixer par petites impulsions de 15 à 20 secondes en alternant avec des tours manuels jusqu'à obtenir une trace légère (consistance d'une crème anglaise fluide)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Verser le miel délayé et donner quelques coups de fouet manuel ou de mixeur très brefs pour bien l'incorporer de manière homogène."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couler sans attendre la pâte à savon dans des moules individuels en silicone."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ne pas couvrir les moules (le miel fait naturellement chauffer la pâte) et placer dans un endroit frais pendant 24 à 48 heures."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Démouler délicatement les savons et les poser sur une clayette ou du papier sulfurisé dans un endroit sec et aéré. Laisser sécher pendant 4 semaines minimum (la cure) avant de les utiliser."
+      }
+    ],
+    "description": "Formule sans huile de coco : le beurre de mangue apporte fermeté et velouté au savon, tandis que l'amande douce procure une mousse crémeuse très douce pour la peau. | Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi (ne pas confondre avec les perles de soude pure). | Surgras d'environ 8 % pour un savon doux et protecteur. | Sécurité indispensable : gants, lunettes de protection et manches longues. | Le sucre du miel fait naturellement chauffer la pâte : ne pas couvrir les moules et laisser prendre dans un endroit frais. | Cure de séchage : respecter impérativement 4 semaines de repos avant la première utilisation. | Température : non précisée | Appareil : Mixeur plongeant",
+    "image": []
   }
 ]
