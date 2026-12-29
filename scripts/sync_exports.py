@@ -12,6 +12,8 @@ def format_recipe_origin(r: dict) -> str:
     if notebook_pages:
         return ", ".join(f"p.{p['page']:03d}" for p in notebook_pages)
     stype = r.get("source_type") or ""
+    if stype == "gemini":
+        return "exportée depuis Gemini"
     if stype == "video":
         return "importée depuis une vidéo"
     if stype in ("web", "pdf"):

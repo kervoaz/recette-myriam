@@ -12,6 +12,7 @@ import stateHandler from "../api/state.js";
 import chatHandler from "../api/chat.js";
 import mcpHandler from "../api/mcp.js";
 import liveTokenHandler from "../api/live-token.js";
+import shareTargetHandler from "../api/share-target.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.dirname(__dirname);
@@ -76,6 +77,9 @@ const server = http.createServer(async (req, res) => {
   if (url.pathname === "/api/live-token") {
     req.body = await readBody(req);
     return liveTokenHandler(req, res);
+  }
+  if (url.pathname === "/share-target" || url.pathname === "/api/share-target") {
+    return shareTargetHandler(req, res);
   }
 
   let relPath = decodeURIComponent(url.pathname);

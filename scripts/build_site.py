@@ -1149,8 +1149,39 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       background: var(--surface);
     }
 
+    .import-paste-cta {
+      width: 100%;
+      min-height: 44px;
+      border: 1.5px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+
+    .import-paste-cta:hover {
+      filter: brightness(0.95);
+    }
+
+    .import-paste-cta svg {
+      width: 18px;
+      height: 18px;
+      color: currentColor;
+      flex-shrink: 0;
+    }
+
     .import-photo-cta {
       width: 100%;
+      min-height: 44px;
       border: 1.5px dashed var(--accent);
       background: var(--surface);
       color: var(--ink);
@@ -1181,12 +1212,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .import-url-form {
       display: flex;
       gap: 7px;
-      align-items: center;
+      align-items: flex-end;
     }
 
-    .import-url-form input {
+    .import-url-form textarea {
       flex: 1;
       min-width: 0;
+      resize: none;
+      max-height: 112px;
       padding: 9px 12px;
       border: 1.5px solid var(--border);
       border-radius: 11px;
@@ -1194,19 +1227,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       color: var(--ink);
       font-family: var(--font-body);
       font-size: 0.88rem;
+      line-height: 1.38;
       outline: none;
     }
 
-    .import-url-form input::placeholder {
+    .import-url-form textarea::placeholder {
       color: var(--ink-muted);
       opacity: 0.88;
     }
 
-    .import-url-form input:focus {
+    .import-url-form textarea:focus {
       border-color: var(--accent);
     }
 
     .import-url-submit {
+      min-height: 42px;
       border: 1px solid var(--accent);
       background: var(--accent);
       color: #FFFFFF;
@@ -2014,21 +2049,29 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       <div class="import-tray" id="importTray">
         <div class="import-tray-head">
-          <strong>Ajouter depuis une photo ou un lien</strong>
+          <strong>Ajouter une recette (Gemini, photo ou lien)</strong>
           <button class="import-tray-close" type="button" id="closeImportTrayBtn">Fermer</button>
         </div>
-        <button class="import-photo-cta" type="button" id="trayPhotoBtn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <button class="import-paste-cta" type="button" id="trayPasteBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="2" width="6" height="4" rx="1"></rect>
+            <path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"></path>
+            <polyline points="9 14 11.2 16.2 15.5 11.8"></polyline>
+          </svg>
+          <span>Coller depuis Gemini (texte ou lien copié)</span>
+        </button>
+        <button class="import-photo-cta import-secondary-btn" type="button" id="trayPhotoBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
             <circle cx="12" cy="13" r="4"></circle>
           </svg>
           <span>Prendre ou choisir des photos (1 à 4 pages)</span>
         </button>
         <form class="import-url-form" id="urlImportForm">
-          <input type="url" id="urlImportInput" placeholder="Coller un lien (site, photo ou vidéo)…" autocomplete="off" />
-          <button class="import-url-submit" type="submit">Importer</button>
+          <textarea id="urlImportInput" rows="2" placeholder="Ou coller ici la recette Gemini ou un lien (site, vidéo)…"></textarea>
+          <button class="import-url-submit" type="submit">Ajouter</button>
         </form>
-        <p class="import-tray-hint">Fonctionne avec les sites de cuisine, blogs, images, PDF et vidéos (YouTube, TikTok, Instagram…).</p>
+        <p class="import-tray-hint">Dans Gemini : touche « Copier » sous la recette (ou « Partager » vers Recettes Myriam), puis « Coller depuis Gemini ».</p>
       </div>
 
       <div class="photo-preview-bar" id="photoPreviewBar">
@@ -2608,6 +2651,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         let pagesLabel = "ajoutée";
         if (notebookPages.length) {
           pagesLabel = notebookPages.map(p => `p.${String(p.page).padStart(2, "0")}`).join(", ");
+        } else if (r.source_type === "gemini") {
+          pagesLabel = "Gemini";
         } else if (r.source_type === "video") {
           pagesLabel = "vidéo";
         } else if (r.source_type === "web" || r.source_type === "pdf") {
@@ -2712,11 +2757,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         }
         const isVideo = r.source_type === "video";
         const isImg = r.source_type === "image";
+        const isGemini = r.source_type === "gemini";
         const ctaText = isVideo
           ? "Voir la vidéo d'origine"
           : isImg
             ? "Voir l'image d'origine"
-            : "Voir la recette d'origine";
+            : isGemini
+              ? "Voir la discussion Gemini"
+              : "Voir la recette d'origine";
         const iconSvg = isVideo
           ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>`
           : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`;
@@ -3022,7 +3070,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             { label: "Ajouter photo ou lien", action: "toggle_import" }
           ]
         : [
-            { label: "Photo ou lien (site / vidéo)", action: "toggle_import" },
+            { label: "Exporter depuis Gemini / photo / lien", action: "toggle_import" },
             { label: "Revoir une recette à compléter", prompt: "On regarde ensemble la prochaine recette incomplète ?" },
             { label: "Personnaliser le site", prompt: "Je voudrais changer les couleurs ou la présentation du site." }
           ];
@@ -3046,7 +3094,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       state.importTrayOpen = typeof forceState === "boolean" ? forceState : !state.importTrayOpen;
       document.getElementById("importTray").classList.toggle("visible", state.importTrayOpen);
       document.getElementById("linkBtn").classList.toggle("active-tray", state.importTrayOpen);
-      if (state.importTrayOpen) {
+      if (state.importTrayOpen && window.innerWidth > 640) {
         setTimeout(() => document.getElementById("urlImportInput").focus(), 60);
       }
     }
@@ -3057,7 +3105,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const ver = RECIPES.filter(r => r.status === "a_verifier").length;
       const greeting =
         `Bonjour Myriam ! Dis-moi simplement ce que tu veux faire :\n` +
-        `• ajouter une recette depuis une photo ou un lien (site de cuisine, photo ou vidéo YouTube / TikTok / Instagram),\n` +
+        `• importer une recette cherchée sur Gemini (touche « Copier » dans Gemini puis « Coller depuis Gemini » ici, ou partage le lien),\n` +
+        `• ajouter une recette depuis une photo ou un lien (site de cuisine, YouTube, TikTok, Instagram),\n` +
         `• compléter ou corriger une recette (il reste ${inc} recettes incomplètes et ${ver} à vérifier),\n` +
         `• ou changer les couleurs, la taille d'écriture et le titre du site.`;
       appendMessageUI("assistant", greeting, false);
@@ -3158,15 +3207,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       state.chatBusy = true;
       document.getElementById("sendBtn").disabled = true;
 
-      const hasUrl = /https?:\/\/\S+/i.test(text);
+      const isGeminiTextExport = text.startsWith("Ajoute cette recette issue de Gemini");
+      const isGeminiUrl = !isGeminiTextExport && /https?:\/\/(?:www\.)?(?:gemini\.google\.com|g\.co\/gemini)\//i.test(text);
+      const hasUrl = !isGeminiTextExport && /https?:\/\/\S+/i.test(text);
       const box = document.getElementById("chatMessages");
       const loader = document.createElement("div");
       loader.className = "msg assistant typing-status";
-      loader.textContent = hasUrl
-        ? "Lecture du lien en cours (page, image ou vidéo)…"
-        : imagesPayload.length > 0
-          ? "Lecture de la photo en cours…"
-          : "L'assistant réfléchit…";
+      loader.textContent = isGeminiUrl
+        ? "Lecture de ta discussion Gemini en cours…"
+        : isGeminiTextExport
+          ? "Enregistrement de ta recette Gemini dans le carnet…"
+          : hasUrl
+            ? "Lecture du lien en cours (page, image ou vidéo)…"
+            : imagesPayload.length > 0
+              ? "Lecture de la photo en cours…"
+              : "L'assistant réfléchit…";
       box.appendChild(loader);
       box.scrollTop = box.scrollHeight;
 
@@ -3508,17 +3563,83 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       }
     });
 
+    function buildImportPromptFromPayload({ text = "", title = "", url = "" } = {}) {
+      let cleanText = String(text || "").trim();
+      const cleanTitle = String(title || "").trim();
+      let cleanUrl = String(url || "").trim();
+
+      if (!cleanUrl && cleanText && !/\s/.test(cleanText) && /^(?:[\w-]+\.)+[a-z]{2,}\/\S+/i.test(cleanText)) {
+        cleanText = "https://" + cleanText;
+      }
+
+      if (cleanUrl && !cleanText) {
+        return `Ajoute la recette depuis ce lien : ${cleanUrl}`;
+      }
+
+      const candidateForUrl = cleanUrl || cleanText;
+      const rawUrlMatch = candidateForUrl.match(/https?:\/\/\S+/i)?.[0] || "";
+      const strippedUrl = rawUrlMatch.replace(/[)>.,;!?'"»]+$/, "");
+      if (strippedUrl) {
+        const textWithoutUrl = cleanText.replace(rawUrlMatch, "").trim();
+        const lineCount = textWithoutUrl ? textWithoutUrl.split(/\r?\n/).filter(Boolean).length : 0;
+        // Pure link or short share sentence (e.g. "Regarde cette discussion Gemini https://g.co/gemini/share/...")
+        if (textWithoutUrl.length < 160 && lineCount <= 2) {
+          return `Ajoute la recette depuis ce lien : ${strippedUrl}`;
+        }
+      }
+
+      const combined = [cleanTitle, cleanText].filter(Boolean).join("\n\n").trim();
+      if (!combined) return "";
+      return `Ajoute cette recette issue de Gemini dans le carnet :\n\n${combined}`;
+    }
+
+    function submitImportedTextOrUrl(rawValue) {
+      const prompt = buildImportPromptFromPayload({ text: rawValue });
+      if (!prompt) return false;
+      const urlInput = document.getElementById("urlImportInput");
+      urlInput.value = "";
+      urlInput.style.height = "auto";
+      toggleImportTray(false);
+      sendChatMessage(prompt);
+      return true;
+    }
+
+    document.getElementById("trayPasteBtn").addEventListener("click", async () => {
+      const urlInput = document.getElementById("urlImportInput");
+      if (!navigator.clipboard || typeof navigator.clipboard.readText !== "function") {
+        urlInput.focus();
+        showToast("Maintiens le doigt dans la case puis touche « Coller ».");
+        return;
+      }
+      try {
+        const clipText = (await navigator.clipboard.readText()) || "";
+        if (!clipText.trim()) {
+          urlInput.focus();
+          showToast("Rien à coller : touche d'abord « Copier » sous la recette dans Gemini.");
+          return;
+        }
+        submitImportedTextOrUrl(clipText);
+      } catch {
+        urlInput.focus();
+        showToast("Maintiens le doigt dans la case ci-dessous puis touche « Coller ».");
+      }
+    });
+
+    const urlImportInputEl = document.getElementById("urlImportInput");
+    urlImportInputEl.addEventListener("input", () => {
+      urlImportInputEl.style.height = "auto";
+      urlImportInputEl.style.height = Math.min(urlImportInputEl.scrollHeight, 112) + "px";
+    });
+    urlImportInputEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && !/\n/.test(urlImportInputEl.value) && window.innerWidth > 640) {
+        e.preventDefault();
+        submitImportedTextOrUrl(urlImportInputEl.value);
+      }
+    });
+
     document.getElementById("urlImportForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const urlInput = document.getElementById("urlImportInput");
-      let raw = urlInput.value.trim();
-      if (!raw) return;
-      if (!/^https?:\/\//i.test(raw) && /^[\w.-]+\.[a-z]{2,}\//i.test(raw)) {
-        raw = "https://" + raw;
-      }
-      urlInput.value = "";
-      toggleImportTray(false);
-      sendChatMessage(`Ajoute la recette depuis ce lien : ${raw}`);
+      submitImportedTextOrUrl(urlImportInputEl.value);
     });
 
     document.getElementById("removePhotoBtn").addEventListener("click", () => clearPendingPhoto());
@@ -3646,26 +3767,69 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       openRecipeBySlug(location.hash.replace(/^#/, ""), false);
     }
 
-    // Handle Android/PWA Share Target (?share_url=...&share_text=...)
-    (function handleIncomingShare() {
+    // Handle Android/PWA Share Target:
+    // - Primary: POST /share-target stored in Cache Storage by sw.js -> ?shared=1 (unlimited text + up to 4 images)
+    // - Fallback: GET /?share_url=...&share_text=... (cold SW fallback or legacy install)
+    (async function handleIncomingShare() {
       if (!location.search) return;
       const params = new URLSearchParams(location.search);
-      const sharedUrl = params.get("share_url") || "";
-      const sharedText = params.get("share_text") || "";
-      const sharedTitle = params.get("share_title") || "";
-      if (!sharedUrl && !sharedText && !sharedTitle) return;
+      const isSwPostShare = params.get("shared") === "1";
+      let sharedUrl = params.get("share_url") || "";
+      let sharedText = params.get("share_text") || "";
+      let sharedTitle = params.get("share_title") || "";
+
+      if (!isSwPostShare && !sharedUrl && !sharedText && !sharedTitle) return;
 
       const cleanPath = location.pathname + (location.hash || "");
       history.replaceState(null, "", cleanPath);
 
-      const urlInText = (sharedUrl || sharedText).match(/https?:\/\/\S+/i)?.[0] || "";
-      if (urlInText) {
-        openChat(`Ajoute la recette depuis ce lien : ${urlInText}`);
-      } else {
-        const combined = [sharedTitle, sharedText].filter(Boolean).join(" — ").trim();
-        if (combined) {
-          openChat(`Ajoute cette recette dans le carnet :\n${combined}`);
+      let attachedSharedPhotos = 0;
+
+      if (isSwPostShare && "caches" in window) {
+        const SHARE_CACHE_NAME = "recettes-myriam-share-inbox-v1";
+        try {
+          const baseDir = new URL("./", location.href).toString();
+          const shareCache = await caches.open(SHARE_CACHE_NAME);
+          const metaRes = await shareCache.match(new URL("__shared_payload__.json", baseDir).toString());
+          if (metaRes) {
+            const payload = await metaRes.json();
+            sharedTitle = payload.title || "";
+            sharedText = payload.text || "";
+            sharedUrl = payload.url || "";
+            const fileCount = Math.min(MAX_PENDING_PHOTOS, Number(payload.fileCount || 0));
+            for (let i = 0; i < fileCount; i++) {
+              const fRes = await shareCache.match(new URL(`__shared_file_${i}__`, baseDir).toString());
+              if (!fRes) continue;
+              const blob = await fRes.blob();
+              const compressed = await compressImageFile(blob);
+              state.pendingImages.push(compressed);
+              attachedSharedPhotos++;
+            }
+            if (attachedSharedPhotos > 0) {
+              renderPendingPhotos();
+            }
+          }
+        } catch {
+          // Ignore cache read error
+        } finally {
+          caches.delete(SHARE_CACHE_NAME).catch(() => {});
         }
+      }
+
+      const prompt = buildImportPromptFromPayload({
+        text: sharedText,
+        title: sharedTitle,
+        url: sharedUrl
+      });
+
+      if (prompt) {
+        openChat(prompt);
+      } else if (attachedSharedPhotos > 0) {
+        openChat(
+          attachedSharedPhotos > 1
+            ? `Voici ${attachedSharedPhotos} captures d'écran ou photos d'une recette à ajouter dans le carnet.`
+            : "Voici une capture d'écran ou photo d'une recette à ajouter dans le carnet."
+        );
       }
     })();
 
@@ -4600,12 +4764,29 @@ def build_manifest(site_config: dict) -> dict:
         "background_color": colors.get("bg", "#FAF6F0"),
         "theme_color": colors.get("accent", "#B8533A"),
         "share_target": {
-            "action": "./",
-            "method": "GET",
+            "action": "./share-target",
+            "method": "POST",
+            "enctype": "multipart/form-data",
             "params": {
                 "title": "share_title",
                 "text": "share_text",
                 "url": "share_url",
+                "files": [
+                    {
+                        "name": "share_files",
+                        "accept": [
+                            "image/jpeg",
+                            "image/png",
+                            "image/webp",
+                            "image/gif",
+                            ".jpg",
+                            ".jpeg",
+                            ".png",
+                            ".webp",
+                            ".gif",
+                        ],
+                    }
+                ],
             },
         },
         "icons": [

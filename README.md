@@ -25,6 +25,10 @@ Application web progressive (**PWA**) du carnet de recettes manuscrites de Myria
 
 - **Compléter / corriger les recettes** : *« On passe en revue les recettes incomplètes ? »*, *« Sur la glace fraise, c'est 50 secondes et une brique de 20 cl, passe-la en complète »*.
 - **Ajouter une recette depuis une ou plusieurs photos** : toucher **Ajouter une recette** (ou l'icône appareil photo) pour photographier une fiche manuscrite, les pages d'un livre/magazine (jusqu'à 4 pages d'un coup) ou envoyer une capture d'écran.
+- **Exporter une recette cherchée avec Gemini** : après avoir discuté et mis au point une recette dans l'application **Gemini** sur Android (ou le site web) :
+  1. Toucher **Partager** dans Gemini (texte de la réponse, lien public `g.co/gemini/share/…` ou même capture d'écran) → choisir **Recettes Myriam** : le carnet relit l'échange et enregistre la recette finale avec les ajustements de Myriam, **sans jamais enregistrer l'URL de sa conversation Gemini** dans le dépôt public ;
+  2. Ou toucher l'icône **Copier** sous la réponse Gemini, puis dans le carnet **Ajouter une recette → Coller depuis Gemini**.
+  *(Note Android : si l'application avait été installée avant le passage du partage en `POST`, la désinstaller puis refaire **⋮ → Installer l'application** dans Chrome met immédiatement à jour la feuille de partage Android.)*
 - **Importer depuis un lien URL (texte, image, PDF ou vidéo)** : coller un lien (site de cuisine type Marmiton/750g, blog, lien d'image, fiche PDF ou vidéo **YouTube / Shorts / TikTok / Instagram Reel**) — ou utiliser directement **Partager → Recettes Myriam** sur Android.
 - **Personnaliser le site** : *« Mets le site en vert sauge »* (thèmes `terracotta`, `sauge`, `ardoise`, `prune`, `miel`, `chocolat` ou couleurs sur mesure), *« Agrandis l'écriture »*, *« Change le titre en… »*.
 - **Annuler** : bouton **Annuler** en haut de la discussion (ou dire *« Annule ta dernière modification »*).

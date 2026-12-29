@@ -374,3 +374,34 @@ Depuis l'abandon de Mealie (`ADR-011`), la liste de courses n'a plus de support.
 - **Code de modification** : contrôle unique `authorizePin()` pour chat, voix et MCP, blocage d'une adresse 10 minutes après 8 codes faux. Le compteur vit dans l'instance ; une règle du pare-feu Vercel le complète (README). Le code n'est jamais accepté dans une adresse.
 - **CSP** : `scripts/build_site.py` place l'empreinte de l'unique script dans la page. Conséquences : pas de deuxième `<script>`, pas d'attribut `onclick=`, et tout nouveau domaine appelé doit être ajouté dans `build_csp()`. Ne jamais modifier `docs/index.html` à la main : l'empreinte ne correspondrait plus et la page resterait vide.
 - **Limite connue** : l'import par lien vérifie l'adresse avant de télécharger, sans figer la résolution DNS entre les deux.
+
+---
+
+## [ADR-017] Export de recettes depuis l'application / site Gemini vers le carnet (lien de partage & presse-papiers 1 touche)
+- **Date** : 2026-12-29
+- **Statut** : Accepté
+- **Dépôts impactés** : `recette-myriam`
+
+### 1. Contexte & Problème
+Myriam utilise l'application / site **Gemini** pour discuter, explorer des idées et ajuster des recettes, puis souhaite exporter la recette retenue dans son carnet. Trois blocages empêchaient jusque-là un parcours fluide :
+1. Les liens publics de discussion Gemini (`g.co/gemini/share/<id>` et `gemini.google.com/share/<id>`) renvoient une coquille HTML/JS vide (« Sign in » + vignette générique Gemini) que `url_importer.js` ne pouvait pas lire.
+2. Le tiroir **Ajouter une recette** utilisait un champ `<input type="url">` refusant tout texte de recette copié depuis le bouton **Copier** de Gemini (pourtant la méthode la plus directe sur iPhone comme sur Android/PC, sans créer de lien public).
+3. Le `share_target` Android (`handleIncomingShare`) jetait tout le texte d'une recette partagée dès qu'une URL source était citée au milieu du texte.
+
+### 2. Décision Prise
+Couvrir les deux gestes natifs de Gemini sur tous les appareils (Android, iPhone, tablette, PC) sans aucun réglage dans Gemini :
+- **Décodage natif des discussions partagées Gemini (`api/_lib/url_importer.js`)** :
+  - Détection de `g.co/gemini/share/<id>` et `gemini.google.com/(u/N/)?share/<id>` (y compris après redirection) et récupération côté serveur de la conversation complète via l'endpoint public `batchexecute` (`rpcids=ujx1Bf`), incluant tous les tours chronologiques, le candidat retenu (`rc_...`) et les éventuelles fiches **Gemini Canvas** (`cand[30]`), avec repli automatique `url_context` si le format interne évolue.
+  - Message d'aide clair sans jargon si Myriam colle par erreur l'URL privée de la barre d'adresse (`gemini.google.com/app/...` ou `/gem/...`) ou un lien expiré.
+  - Synthèse fidèle de la **version finale retenue** (intégrant tous les ajustements demandés au fil des échanges), typée `source_type: "gemini"` (`source_title: "Gemini"`), sans jamais attacher l'icône générique de Gemini comme photo de plat.
+  - **Confidentialité (choix validé par l'utilisateur)** : le dépôt GitHub et le site étant publics, **aucune URL `gemini.google.com` ou `g.co/gemini` n'est enregistrée** dans `source_url` ni dans `notes` (`api/_lib/url_importer.js` + filtrage défensif dans `api/_lib/tools.js`). La conversation complète de Myriam ne devient jamais accessible depuis le site ou GitHub.
+- **`share_target` PWA passé en `POST` (`multipart/form-data`) (`scripts/build_site.py`, `docs/sw.js` `v7`, `api/share-target.js`, `vercel.json`)** :
+  - Suppression de toute limite de longueur d'URL (14 Ko en `GET` sur Vercel) lors du partage direct de longs textes depuis Gemini Android, et ouverture du partage direct de 1 à 4 captures d'écran / photos (`image/*` + extensions explicites) depuis Android vers *Recettes Myriam*.
+  - Interception locale dans `docs/sw.js` (stockage éphémère dans `Cache Storage` puis redirection `303` vers `./?shared=1`), doublée d'un filet serveur sans état (`api/share-target.js`) si le partage survient à froid juste après l'installation avant activation du Service Worker, tout en conservant la compatibilité `GET ?share_text=…`.
+- **Import en 1 touche par presse-papiers et texte complet (`scripts/build_site.py`, `api/chat.js`)** :
+  - Nouveau bouton **« Coller depuis Gemini (texte ou lien copié) »** (`navigator.clipboard.readText()`) en tête du tiroir *Ajouter une recette*, complété par une zone `<textarea>` souple acceptant aussi bien un texte complet multi-lignes qu'un lien URL.
+  - Correction de `buildImportPromptFromPayload` / `handleIncomingShare` et des consignes de `api/chat.js` pour qu'une recette collée ou partagée contenant un lien cité conserve l'intégralité du texte personnalisé par Myriam au lieu d'écraser ses quantités par la page citée.
+
+### 3. Alternatives Rejetées
+- **Connexion MCP directe dans l'app Gemini grand public (`/api/mcp`) comme unique voie** : toujours indisponible en France / en français sur les comptes personnels (`ADR-013`) ; `/api/mcp` reste prêt et expose déjà le nouveau `source_type: "gemini"`.
+- **Lien Markdown cliquable généré par un Gem (`?import=...`)** : fragile (troncature des longues URLs dans l'interface Gemini Web/Mobile et limite de taille pour une recette complète) et oblige à utiliser un Gem spécifique au lieu du chat Gemini habituel.

@@ -470,6 +470,186 @@ function parseInstagramShortcode(rawUrl) {
   }
 }
 
+/**
+ * Detect public Gemini shared conversation URLs (`gemini.google.com/share/<id>` or `g.co/gemini/share/<id>`)
+ * as well as private non-shared Gemini chat URLs (`gemini.google.com/app/...` or `/gem/...`).
+ */
+export function parseGeminiUrlInfo(rawUrl) {
+  try {
+    const u = new URL(rawUrl);
+    const host = u.hostname.toLowerCase().replace(/^www\./, "");
+    if (host === "g.co") {
+      const m = /^\/gemini\/share\/([A-Za-z0-9_-]{8,64})(?:\/|$)/.exec(u.pathname);
+      if (m) {
+        return {
+          kind: "share",
+          shareId: m[1],
+          canonicalUrl: `https://gemini.google.com/share/${m[1]}`,
+        };
+      }
+    }
+    if (host === "gemini.google.com" || host === "bard.google.com") {
+      const shareMatch = /^\/(?:u\/\d+\/)?share\/([A-Za-z0-9_-]{8,64})(?:\/|$)/.exec(u.pathname);
+      if (shareMatch) {
+        return {
+          kind: "share",
+          shareId: shareMatch[1],
+          canonicalUrl: `https://gemini.google.com/share/${shareMatch[1]}`,
+        };
+      }
+      if (/^\/(?:u\/\d+\/)?(?:app|gem|gems)(?:\/|$)/.test(u.pathname)) {
+        return {
+          kind: "private_app",
+          shareId: null,
+          canonicalUrl: u.toString(),
+        };
+      }
+    }
+  } catch {
+    // ignore invalid URL
+  }
+  return null;
+}
+
+/**
+ * Parse Google's `batchexecute` (`rpcids=ujx1Bf`) payload for a shared Gemini conversation
+ * into a clean chronological transcript (user requests, Gemini answers, and any Canvas document).
+ */
+export function parseGeminiShareRpcPayload(rpcBody) {
+  const cleaned = String(rpcBody || "").replace(/^\)\]\}'\s*/, "");
+  let inner = null;
+
+  for (const line of cleaned.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith("[")) continue;
+    try {
+      const parsed = JSON.parse(trimmed);
+      if (!Array.isArray(parsed)) continue;
+      const entry = parsed.find((x) => Array.isArray(x) && x[0] === "wrb.fr" && x[1] === "ujx1Bf");
+      if (!entry) continue;
+      if (typeof entry[2] === "string") {
+        inner = JSON.parse(entry[2]);
+        break;
+      }
+      if (entry[2] == null && Array.isArray(entry[5])) {
+        return { notFound: true, title: "", turnCount: 0, transcript: "" };
+      }
+    } catch {
+      // ignore non-JSON chunk length lines
+    }
+  }
+
+  if (!inner || !Array.isArray(inner[0])) return null;
+  const root = inner[0];
+  const rawTurns = Array.isArray(root[1]) ? root[1] : [];
+  const title = typeof root[2]?.[1] === "string" ? root[2][1].trim() : "";
+
+  const formattedTurns = [];
+  rawTurns.forEach((turn, idx) => {
+    if (!Array.isArray(turn)) return;
+    const userParts = Array.isArray(turn[2]?.[0])
+      ? turn[2][0].filter((x) => typeof x === "string" && x.trim())
+      : [];
+    const userText = userParts.join("\n").trim();
+
+    const candidates = Array.isArray(turn[3]?.[0]) ? turn[3][0] : [];
+    const chosenId = typeof turn[1]?.[2] === "string" ? turn[1][2] : null;
+    const cand =
+      (chosenId && candidates.find((c) => Array.isArray(c) && c[0] === chosenId)) ||
+      candidates[0] ||
+      null;
+
+    let modelText = "";
+    if (Array.isArray(cand)) {
+      const textParts = Array.isArray(cand[1])
+        ? cand[1].filter((x) => typeof x === "string" && x.trim())
+        : [];
+      modelText = textParts.join("\n").trim();
+
+      // Extract Gemini Canvas / Immersive artifact document if present
+      const canvasDocs = Array.isArray(cand[30]) ? cand[30] : [];
+      for (const doc of canvasDocs) {
+        const docBody =
+          (typeof doc?.[4] === "string" && doc[4].trim()) ||
+          (typeof doc?.[14]?.[0] === "string" && doc[14][0].trim()) ||
+          "";
+        if (!docBody) continue;
+        if (/^(?:```html\s*)?<!doctype|<html/i.test(docBody)) {
+          const stripped = decodeHtmlEntities(
+            docBody
+              .replace(/^```html\s*|```$/gi, "")
+              .replace(/<(script|style|svg|noscript)[^>]*>[\s\S]*?<\/\1>/gi, " ")
+              .replace(/<\/(p|div|li|h[1-6]|tr|section|article|br)>/gi, "\n")
+              .replace(/<[^>]+>/g, " ")
+              .replace(/[ \t]+/g, " ")
+              .replace(/\n{3,}/g, "\n\n")
+              .trim()
+          );
+          if (stripped) modelText += `\n\n[Fiche Gemini Canvas]\n${stripped.slice(0, 14_000)}`;
+        } else {
+          modelText += `\n\n[Fiche Gemini Canvas]\n${docBody.slice(0, 18_000)}`;
+        }
+      }
+    }
+
+    if (userText || modelText) {
+      formattedTurns.push(
+        `--- Échange ${idx + 1} ---\n` +
+          (userText ? `Demande de Myriam :\n${userText}\n\n` : "") +
+          (modelText ? `Réponse de Gemini :\n${modelText}` : "")
+      );
+    }
+  });
+
+  if (formattedTurns.length === 0) return null;
+
+  // Keep recent turns intact if the discussion is very long (the final retained recipe is at the end)
+  let transcript = formattedTurns.join("\n\n");
+  const MAX_TRANSCRIPT_CHARS = 36_000;
+  if (transcript.length > MAX_TRANSCRIPT_CHARS) {
+    const head = formattedTurns[0].slice(0, 4_000);
+    const tail = transcript.slice(-(MAX_TRANSCRIPT_CHARS - head.length - 120));
+    transcript = `${head}\n\n[... échanges intermédiaires abrégés ...]\n\n${tail}`;
+  }
+
+  return {
+    notFound: false,
+    title,
+    turnCount: formattedTurns.length,
+    transcript,
+  };
+}
+
+async function fetchGeminiSharedConversation(shareId) {
+  const freq = JSON.stringify([[["ujx1Bf", JSON.stringify([null, shareId, [4]]), null, "generic"]]]);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  try {
+    const res = await fetch(
+      `https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=ujx1Bf&source-path=${encodeURIComponent(
+        `/share/${shareId}`
+      )}&hl=fr&rt=c`,
+      {
+        method: "POST",
+        signal: controller.signal,
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+          "User-Agent": BROWSER_UA,
+          "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
+        },
+        body: `f.req=${encodeURIComponent(freq)}&`,
+      }
+    );
+    if (!res.ok) return null;
+    const text = await res.text();
+    return parseGeminiShareRpcPayload(text);
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function fetchOptionalImage(imageUrl) {
   if (!imageUrl) return null;
   try {
@@ -823,8 +1003,119 @@ async function runGeminiExtractionCall({ apiKey, model, parts, useUrlContext = f
   return parseJsonFromModelText(text);
 }
 
+const GEMINI_CONVERSATION_PROMPT_ADDON = `
+CONTEXTE PARTICULIER — DISCUSSION PARTAGÉE GEMINI :
+Cette source est une discussion entre Myriam et Gemini pour chercher et mettre au point une recette.
+1. Lis les échanges dans l'ordre chronologique du début à la fin : retiens la VERSION FINALE de la recette choisie par Myriam, en intégrant fidèlement tous les ajustements validés au fil de la discussion (changement de quantités, nombre de personnes, remplacement d'un ingrédient, mode ou durée de cuisson).
+2. Ignore les formules de politesse et le bavardage (« Bien sûr ! », « Veux-tu une autre idée ? »), mais conserve les vraies astuces culinaires utiles dans "notes".
+3. Si toutes les quantités et étapes de la recette finale figurent dans la discussion Gemini, mets "status": "complete" et "issues": [].
+4. Si d'autres recettes distinctes ont aussi été proposées ou détaillées dans la même discussion, ajoute un champ optionnel "other_recipes_mentioned": ["Titre autre recette 1", ...] (mets [] s'il n'y en a qu'une).`;
+
+async function extractFromGeminiUrlInfo(geminiInfo, { apiKey, model }) {
+  if (geminiInfo.kind === "private_app") {
+    return {
+      source_url: null,
+      source_type: "gemini",
+      source_platform: "Gemini",
+      source_title: "Gemini",
+      extracted_recipe: {
+        found_recipe: false,
+        reason_if_not_found:
+          "Ce lien pointe vers ta fenêtre privée Gemini. Touche plutôt le bouton « Copier » en bas de la réponse de Gemini (puis « Coller depuis Gemini » ici), ou utilise « Partager » dans l'application Gemini.",
+      },
+      fetchedImage: null,
+    };
+  }
+
+  const convo = await fetchGeminiSharedConversation(geminiInfo.shareId);
+  if (convo?.notFound) {
+    return {
+      source_url: null,
+      source_type: "gemini",
+      source_platform: "Gemini",
+      source_title: "Gemini",
+      extracted_recipe: {
+        found_recipe: false,
+        reason_if_not_found:
+          "Ce lien de partage Gemini n'est plus actif (ou a été supprimé). Tu peux simplement toucher « Copier » sous la recette dans Gemini puis « Coller depuis Gemini » ici !",
+      },
+      fetchedImage: null,
+    };
+  }
+
+  if (convo?.transcript) {
+    const extracted = await runGeminiExtractionCall({
+      apiKey,
+      model,
+      parts: [
+        {
+          text: [
+            EXTRACTION_PROMPT,
+            GEMINI_CONVERSATION_PROMPT_ADDON,
+            "\nSOURCE : Discussion Gemini partagée",
+            convo.title ? `Titre de la discussion : ${convo.title}` : "",
+            `Nombre d'échanges : ${convo.turnCount}`,
+            `\nTRANSCRIPTION COMPLÈTE DE LA DISCUSSION :\n${convo.transcript}`,
+          ]
+            .filter(Boolean)
+            .join("\n"),
+        },
+      ],
+    });
+
+    // Privacy by design: never persist the shared conversation URL in public recipes.json
+    return {
+      source_url: null,
+      source_type: "gemini",
+      source_platform: "Gemini",
+      source_title: "Gemini",
+      extracted_recipe: extracted,
+      fetchedImage: null,
+    };
+  }
+
+  // Fallback if Google ever changes the batchexecute RPC format
+  try {
+    const viaUrlContext = await runGeminiExtractionCall({
+      apiKey,
+      model,
+      useUrlContext: true,
+      parts: [
+        {
+          text: `${EXTRACTION_PROMPT}\n${GEMINI_CONVERSATION_PROMPT_ADDON}\n\nLis cette discussion partagée Gemini et extrais la recette retenue : ${geminiInfo.canonicalUrl}`,
+        },
+      ],
+    });
+    if (viaUrlContext?.found_recipe) {
+      return {
+        source_url: null,
+        source_type: "gemini",
+        source_platform: "Gemini",
+        source_title: "Gemini",
+        extracted_recipe: viaUrlContext,
+        fetchedImage: null,
+      };
+    }
+  } catch {
+    // fall through to clear user guidance
+  }
+
+  return {
+    source_url: null,
+    source_type: "gemini",
+    source_platform: "Gemini",
+    source_title: "Gemini",
+    extracted_recipe: {
+      found_recipe: false,
+      reason_if_not_found:
+        "Je n'ai pas pu lire ce lien Gemini directement. Touche simplement l'icône « Copier » en bas de la réponse dans Gemini, puis le bouton « Coller depuis Gemini » dans le carnet !",
+    },
+    fetchedImage: null,
+  };
+}
+
 /**
- * Main entry point: inspect a public URL (web text/blog, direct image, PDF, YouTube, TikTok, Instagram, or direct video)
+ * Main entry point: inspect a public URL (Gemini shared chat, web text/blog, direct image, PDF, YouTube, TikTok, Instagram, or direct video)
  * and extract a faithful structured recipe + optional storable image.
  */
 export async function extractRecipeFromUrl(rawUrl, { apiKey, model = "gemini-flash-latest" } = {}) {
@@ -834,6 +1125,12 @@ export async function extractRecipeFromUrl(rawUrl, { apiKey, model = "gemini-fla
 
   const parsedUrl = await assertSafePublicUrl(rawUrl);
   const cleanInputUrl = parsedUrl.toString();
+
+  // 0. Google Gemini shared conversation (`g.co/gemini/share/...` or `gemini.google.com/share/...`)
+  const geminiInfo = parseGeminiUrlInfo(cleanInputUrl);
+  if (geminiInfo) {
+    return extractFromGeminiUrlInfo(geminiInfo, { apiKey, model });
+  }
 
   // 1. YouTube & YouTube Shorts (native Gemini video understanding + full description metadata)
   const ytId = parseYouTubeVideoId(cleanInputUrl);
@@ -1075,6 +1372,12 @@ export async function extractRecipeFromUrl(rawUrl, { apiKey, model = "gemini-fla
 
   const ct = response.contentType.split(";")[0].trim();
   const finalUrl = response.finalUrl;
+
+  // Catch shortened links that redirected to a Gemini share / app URL
+  const redirectedGeminiInfo = parseGeminiUrlInfo(finalUrl);
+  if (redirectedGeminiInfo) {
+    return extractFromGeminiUrlInfo(redirectedGeminiInfo, { apiKey, model });
+  }
 
   // 4a. Direct Image URL
   if (ct.startsWith("image/") || /\.(jpe?g|png|webp|gif)(\?|$)/i.test(finalUrl)) {

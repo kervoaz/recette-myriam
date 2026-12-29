@@ -1,4 +1,19 @@
-# CURRENT HANDOFF : Session du 2026-12-24 (liste de courses, `ADR-015`)
+# CURRENT HANDOFF : Session du 2026-12-29 (export de recettes depuis Gemini vers le carnet — `ADR-017`)
+
+- **Décodage natif & confidentiel des discussions partagées Gemini (`api/_lib/url_importer.js`, `api/_lib/tools.js`)** :
+  - Prise en charge des liens `g.co/gemini/share/<id>` et `gemini.google.com/share/<id>` (et liens courts redirigés) via `batchexecute` (`rpcids=ujx1Bf`), incluant les conversations multi-tours, le candidat choisi et les fiches **Gemini Canvas**, avec repli `url_context`.
+  - Consolidation de la **version finale retenue** avec tous les ajustements demandés par Myriam au fil de la discussion (`source_type: "gemini"`, `source_title: "Gemini"`).
+  - **Confidentialité** : blocage complet de l'enregistrement des URLs `gemini.google.com` / `g.co/gemini` dans `source_url` et `notes` pour ne jamais exposer ses conversations sur le dépôt public.
+- **`share_target` PWA en `POST` + import rapide 1 touche (`scripts/build_site.py`, `docs/sw.js` `v7`, `api/share-target.js`, `vercel.json`, `api/chat.js`)** :
+  - Passage de `manifest.webmanifest` `share_target` en `POST multipart/form-data` (`./share-target`) intercepté localement par `docs/sw.js` (texte sans limite de taille + jusqu'à 4 captures d'écran / photos partagées depuis Android), avec filet serveur `api/share-target.js` et rétrocompatibilité `GET`.
+  - Nouveau bouton **« Coller depuis Gemini (texte ou lien copié) »** dans *Ajouter une recette* + `<textarea>` souple acceptant texte complet ou lien.
+  - Correction de `handleIncomingShare` / `buildImportPromptFromPayload` et du prompt `api/chat.js` pour ne jamais écraser un texte de recette personnalisé par une URL source citée au milieu du texte.
+- **Vérifications** : régénération `sync_exports.py` + `build_site.py` (CSP SHA-256 vérifiée), tests automatisés Node (`POST multipart/form-data`, non-persistance des URLs Gemini, manifeste, syntaxe JS/SW) et `impeccable detect --json docs/index.html` passés.
+- **Prochaines étapes** : commit/push (signé `kervoaz`) sur `main` pour déployer sur Vercel, puis réinstaller l'icône PWA sur le téléphone Android de Myriam (*Chrome → ⋮ → Installer l'application*) pour activer immédiatement le nouveau `share_target` en `POST`.
+
+---
+
+# Session du 2026-12-24 (liste de courses, `ADR-015`)
 
 - **Nouveau service `../liste-courses`** : API + application PWA, Postgres, foyers et personnes, lien d'invitation, une seule liste courante, utilisable sans réseau.
 - **Carnet raccordé** : bouton « Ajouter aux courses » sur chaque fiche, 3 outils dans le chat et la voix, SW `v6`.

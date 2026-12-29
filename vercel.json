@@ -7,6 +7,12 @@
       "maxDuration": 60
     }
   },
+  "rewrites": [
+    {
+      "source": "/share-target",
+      "destination": "/api/share-target"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

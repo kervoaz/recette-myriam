@@ -1,5 +1,5 @@
 import { commitFilesAtomically, revertLastAssistantCommit } from "./github.js";
-import { extractRecipeFromUrl } from "./url_importer.js";
+import { extractRecipeFromUrl, parseGeminiUrlInfo } from "./url_importer.js";
 
 export const THEME_PRESETS = {
   terracotta: {
@@ -150,6 +150,19 @@ function normalizeCategory(rawCat, existingRecipes = []) {
 }
 
 const isWebUrl = (value) => /^https?:\/\//i.test(String(value || ""));
+const isStorableSourceUrl = (value) => Boolean(isWebUrl(value) && !parseGeminiUrlInfo(value));
+
+function sanitizeNotesAgainstGeminiLinks(notes) {
+  if (!Array.isArray(notes)) return [];
+  return notes
+    .map((n) =>
+      String(n || "")
+        .replace(/https?:\/\/(?:www\.)?(?:gemini\.google\.com|bard\.google\.com|g\.co\/gemini)\/\S+/gi, "")
+        .replace(/\s{2,}/g, " ")
+        .trim()
+    )
+    .filter(Boolean);
+}
 
 export function findRecipe(recipes, query) {
   if (!query) return null;
@@ -217,7 +230,7 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
   {
     name: "extract_recipe_from_url",
     description:
-      "Lit et extrait fidèlement une recette depuis un lien internet (URL) : page web / blog / site de cuisine (texte), lien vers une image ou fiche PDF, ou lien vers une vidéo (YouTube, Shorts, TikTok, Instagram Reel, vidéo directe). À appeler dès que Myriam envoie un lien http:// ou https://.",
+      "Lit et extrait fidèlement une recette depuis un lien internet (URL) : lien de discussion partagée Gemini (g.co/gemini/share/... ou gemini.google.com/share/...), page web / blog / site de cuisine (texte), lien vers une image ou fiche PDF, ou lien vers une vidéo (YouTube, Shorts, TikTok, Instagram Reel, vidéo directe). À appeler quand Myriam envoie un lien URL à importer.",
     parameters: {
       type: "OBJECT",
       properties: {
@@ -291,11 +304,11 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
         },
         source_type: {
           type: "STRING",
-          description: "Type de source : 'photo', 'web', 'image', 'video' ou 'pdf'.",
+          description: "Type de source : 'photo', 'web', 'image', 'video', 'pdf' ou 'gemini'.",
         },
         source_title: {
           type: "STRING",
-          description: "Nom court de la source (ex: 'Vidéo YouTube', 'Marmiton').",
+          description: "Nom court de la source (ex: 'Discussion Gemini', 'Vidéo YouTube', 'Marmiton').",
         },
         attach_uploaded_photo: {
           type: "BOOLEAN",
@@ -349,11 +362,11 @@ export const GEMINI_FUNCTION_DECLARATIONS = [
         },
         source_type: {
           type: "STRING",
-          description: "Type de source : 'photo', 'web', 'image', 'video' ou 'pdf'.",
+          description: "Type de source : 'photo', 'web', 'image', 'video', 'pdf' ou 'gemini'.",
         },
         source_title: {
           type: "STRING",
-          description: "Nom court de la source (ex: 'Vidéo YouTube', 'Blog cuisine').",
+          description: "Nom court de la source (ex: 'Discussion Gemini', 'Vidéo YouTube', 'Blog cuisine').",
         },
         attach_uploaded_photo: {
           type: "BOOLEAN",
@@ -651,14 +664,20 @@ export function createToolSession(initialState, uploadedInput = null, options = 
           "source_title",
         ];
         for (const f of scalarFields) {
-          if (f === "source_url" && args[f] && !isWebUrl(args[f])) continue;
+          if (f === "source_url" && args[f] && !isStorableSourceUrl(args[f])) {
+            if (parseGeminiUrlInfo(args[f]) && !args.source_type && !target.source_type) {
+              target.source_type = "gemini";
+              target.source_title = target.source_title || "Gemini";
+            }
+            continue;
+          }
           if (args[f] !== undefined) {
             target[f] = args[f] === "" ? null : args[f];
           }
         }
         if (Array.isArray(args.ingredients)) target.ingredients = args.ingredients;
         if (Array.isArray(args.steps)) target.steps = args.steps;
-        if (Array.isArray(args.notes)) target.notes = args.notes;
+        if (Array.isArray(args.notes)) target.notes = sanitizeNotesAgainstGeminiLinks(args.notes);
         if (Array.isArray(args.tags)) target.tags = args.tags;
 
         if (args.status && ["complete", "a_verifier", "incomplete"].includes(args.status)) {
@@ -704,14 +723,24 @@ export function createToolSession(initialState, uploadedInput = null, options = 
           slug = `${baseSlug}-${n++}`;
         }
 
-        const resolvedSourceUrl =
-          (isWebUrl(args.source_url) && args.source_url) || session.lastFetchedSource?.url || null;
-        const resolvedSourceType =
-          args.source_type ||
-          session.lastFetchedSource?.type ||
-          (session.uploadedImages.length > 0 ? "photo" : null);
-        const resolvedSourceTitle =
-          args.source_title || session.lastFetchedSource?.title || null;
+        const isGeminiSource =
+          args.source_type === "gemini" ||
+          session.lastFetchedSource?.type === "gemini" ||
+          Boolean(args.source_url && parseGeminiUrlInfo(args.source_url));
+
+        const resolvedSourceUrl = isGeminiSource
+          ? null
+          : (isStorableSourceUrl(args.source_url) && args.source_url) ||
+            (isStorableSourceUrl(session.lastFetchedSource?.url) && session.lastFetchedSource.url) ||
+            null;
+        const resolvedSourceType = isGeminiSource
+          ? "gemini"
+          : args.source_type ||
+            session.lastFetchedSource?.type ||
+            (session.uploadedImages.length > 0 ? "photo" : null);
+        const resolvedSourceTitle = isGeminiSource
+          ? "Gemini"
+          : args.source_title || session.lastFetchedSource?.title || null;
 
         const newRecipe = {
           id: newId,
@@ -728,7 +757,7 @@ export function createToolSession(initialState, uploadedInput = null, options = 
           temperature: args.temperature || null,
           ingredients: Array.isArray(args.ingredients) ? args.ingredients : [],
           steps: Array.isArray(args.steps) ? args.steps : [],
-          notes: Array.isArray(args.notes) ? args.notes : [],
+          notes: sanitizeNotesAgainstGeminiLinks(args.notes),
           status: args.status || "complete",
           issues: Array.isArray(args.issues) ? args.issues : [],
           source_pages: [],

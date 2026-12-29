@@ -5,8 +5,8 @@
 ---
 
 ## 📌 Phase Actuelle
-**Jalon actuel** : Passe 4 terminée — La PWA **Carnet de Recettes de Myriam** permet désormais d'**ajouter des recettes depuis 1 à 4 photos ou depuis un lien URL (page web/texte, image, PDF ou vidéo YouTube / Shorts / TikTok / Instagram)** ainsi que via le menu **Partager** du téléphone (`ADR-008`).  
-**Date de dernière mise à jour** : 2026-12-24
+**Jalon actuel** : Export fluide depuis **Gemini** vers le carnet (`ADR-017`) intégré — Myriam peut discuter et chercher ses recettes dans Gemini puis les envoyer au carnet en 1 geste (**Copier → Coller depuis Gemini** ou **Partager → Recettes Myriam** avec lecture complète des discussions `g.co/gemini/share/…` et `gemini.google.com/share/…`).  
+**Date de dernière mise à jour** : 2026-12-29
 
 ---
 
@@ -25,10 +25,11 @@
 8. [x] **Mode cuisine & recherche vocale fluide (`ADR-014`)** : essai validé sur la tablette Lenovo, intégré directement dans le carnet (bouton « Parler » en en-tête, micro dans la recherche, bouton « Cuisiner en vocal » sur chaque fiche, barre vocale flottante avec minuteurs et veille auto 3 min à 0 crédit, pages d'essai supprimées, SW `v5`).
 9. [ ] **Liste de courses (`ADR-015`)** : service séparé `../liste-courses` en ligne (https://liste-courses-omega.vercel.app), carnet raccordé. Reste l'essai réel : chat, voix et téléphones du foyer.
 10. [ ] **Assistant élargi (`ADR-013`, piste)** : menus et questions générales, payé par les 10 $/mois de crédits API Google AI Pro (confirmés). La partie courses est traitée par `ADR-015`.
+11. [x] **Export depuis l'application Gemini Android vers le carnet (`ADR-017`)** : `share_target` PWA passé en `POST multipart/form-data` (texte long sans limite, liens et captures d'écran via `sw.js` `v7` + filet `api/share-target.js`), décodage natif des discussions partagées Gemini sans jamais stocker l'URL de la conversation sur GitHub, et bouton « Coller depuis Gemini » en 1 touche.
 
 ---
 
-## 📊 État du corpus (129 recettes / 115 pages)
+## 📊 État du corpus (167 recettes / 115 pages manuscrites + imports)
 - 🟢 **Complètes** : 59 (dont 20 complétées le 2026-12-17, `ADR-009`)
 - 🟠 **À vérifier** : 70
 - 🔴 **Incomplètes** : 0
