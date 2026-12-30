@@ -1,13 +1,18 @@
 # Recettes à vérifier ou compléter avec Myriam
 
-Sur **167 recettes** extraites :
+Sur **168 recettes** extraites :
 - 🟢 **96 complètes** (prêtes à l'emploi)
 - 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🔴 **1 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
+
+### [ ] Potée de chou (ajoutée via assistant) — *Plats salés*
+- Étapes de préparation à ajouter
+- Préciser la quantité de lardons, d'oignons, de pommes de terre et de vin blanc
+- Préciser le temps de cuisson
 
 ---
 

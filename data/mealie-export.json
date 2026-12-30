@@ -8123,5 +8123,36 @@
     ],
     "description": "Formule sans huile de coco : le beurre de mangue apporte fermeté et velouté au savon, tandis que l'amande douce procure une mousse crémeuse très douce pour la peau. | Lessive de soude liquide du commerce à 30 % ou 30,5 % prête à l'emploi (ne pas confondre avec les perles de soude pure). | Surgras d'environ 8 % pour un savon doux et protecteur. | Sécurité indispensable : gants, lunettes de protection et manches longues. | Le sucre du miel fait naturellement chauffer la pâte : ne pas couvrir les moules et laisser prendre dans un endroit frais. | Cure de séchage : respecter impérativement 4 semaines de repos avant la première utilisation. | Température : non précisée | Appareil : Mixeur plongeant",
     "image": []
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Recipe",
+    "identifier": "r-168",
+    "name": "Potée de chou",
+    "recipeCategory": "Plats salés",
+    "keywords": "",
+    "recipeYield": "",
+    "prepTime": "",
+    "cookTime": "",
+    "recipeIngredient": [
+      "1 chou vert",
+      "Lardons",
+      "Huile d'olive",
+      "Oignons",
+      "4 saucisses fumées",
+      "Pommes de terre",
+      "Herbes de Provence",
+      "Sel",
+      "Poivre",
+      "Vin blanc"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Étapes de préparation à renseigner."
+      }
+    ],
+    "description": "",
+    "image": []
   }
 ]
