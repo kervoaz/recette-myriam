@@ -392,5 +392,4 @@ Sur **168 recettes** extraites :
 - Temps et température de cuisson à confirmer (classiquement 15 à 18 min à 170°C).
 
 ### [ ] Potée de chou (ajoutée via assistant) — *Plats salés*
-- Préciser à quel moment ajouter les pommes de terre (et leur quantité)
-- Préciser la quantité de lardons, d'oignons et de vin blanc
+- Préciser la quantité de pommes de terre, de lardons, d'oignons et de vin blanc (optionnel)
