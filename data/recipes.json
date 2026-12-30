@@ -8730,15 +8730,15 @@
     "temperature": null,
     "ingredients": [
       "1 chou vert",
-      "Lardons",
-      "Huile d'olive",
-      "Oignons",
       "4 saucisses fumées",
-      "Pommes de terre",
+      "4 à 6 pommes de terre",
+      "2 oignons",
+      "Lardons (au goût)",
+      "Huile d'olive",
+      "Vin blanc",
       "Herbes de Provence",
       "Sel",
-      "Poivre",
-      "Vin blanc"
+      "Poivre"
     ],
     "steps": [
       "Dans la cocotte avec un filet d'huile d'olive, faire revenir les oignons avec les lardons.",
@@ -8749,10 +8749,8 @@
       "Couvrir et laisser cuire dans la cocotte pendant 30 minutes."
     ],
     "notes": [],
-    "status": "a_verifier",
-    "issues": [
-      "Préciser la quantité de pommes de terre, de lardons, d'oignons et de vin blanc (optionnel)"
-    ],
+    "status": "complete",
+    "issues": [],
     "source_pages": []
   }
 ]
