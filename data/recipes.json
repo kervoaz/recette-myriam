@@ -8743,6 +8743,7 @@
     "steps": [
       "Dans la cocotte avec un filet d'huile d'olive, faire revenir les oignons avec les lardons.",
       "Ajouter les saucisses coupées en morceaux et les faire revenir un peu.",
+      "Ajouter les pommes de terre et les faire revenir un peu avant de déglacer.",
       "Déglacer avec le vin blanc.",
       "Ajouter le chou, les herbes de Provence, le sel, le poivre et un peu d'eau.",
       "Couvrir et laisser cuire dans la cocotte pendant 30 minutes."
@@ -8750,8 +8751,7 @@
     "notes": [],
     "status": "a_verifier",
     "issues": [
-      "Préciser à quel moment ajouter les pommes de terre (et leur quantité)",
-      "Préciser la quantité de lardons, d'oignons et de vin blanc"
+      "Préciser la quantité de pommes de terre, de lardons, d'oignons et de vin blanc (optionnel)"
     ],
     "source_pages": []
   }
