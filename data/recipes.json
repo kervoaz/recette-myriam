@@ -8714,5 +8714,42 @@
     "source_pages": [],
     "source_type": "web",
     "source_title": "Adaptation sur mesure"
+  },
+  {
+    "id": "r-168",
+    "slug": "potee-de-chou",
+    "title": "Potée de chou",
+    "title_inferred": false,
+    "category": "Plats salés",
+    "tags": [],
+    "appliance": null,
+    "servings": null,
+    "prep_time": null,
+    "cook_time": null,
+    "rest_time": null,
+    "temperature": null,
+    "ingredients": [
+      "1 chou vert",
+      "Lardons",
+      "Huile d'olive",
+      "Oignons",
+      "4 saucisses fumées",
+      "Pommes de terre",
+      "Herbes de Provence",
+      "Sel",
+      "Poivre",
+      "Vin blanc"
+    ],
+    "steps": [
+      "Étapes de préparation à renseigner."
+    ],
+    "notes": [],
+    "status": "incomplete",
+    "issues": [
+      "Étapes de préparation à ajouter",
+      "Préciser la quantité de lardons, d'oignons, de pommes de terre et de vin blanc",
+      "Préciser le temps de cuisson"
+    ],
+    "source_pages": []
   }
 ]
