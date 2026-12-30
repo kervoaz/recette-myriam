@@ -2,17 +2,12 @@
 
 Sur **168 recettes** extraites :
 - 🟢 **96 complètes** (prêtes à l'emploi)
-- 🟠 **71 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
-- 🔴 **1 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
+- 🟠 **72 à vérifier** (petit doute de lecture, quantité imprécise ou titre déduit)
+- 🔴 **0 incomplètes** (étapes manquantes, fin coupée ou simple liste d'ingrédients)
 
 ---
 
 ## 🔴 Recettes incomplètes (prioritaires)
-
-### [ ] Potée de chou (ajoutée via assistant) — *Plats salés*
-- Étapes de préparation à ajouter
-- Préciser la quantité de lardons, d'oignons, de pommes de terre et de vin blanc
-- Préciser le temps de cuisson
 
 ---
 
@@ -395,3 +390,7 @@ Sur **168 recettes** extraites :
 
 ### [ ] Sablés diamants au Thermomix (ajoutée depuis une photo) — *Biscuits & Goûters*
 - Temps et température de cuisson à confirmer (classiquement 15 à 18 min à 170°C).
+
+### [ ] Potée de chou (ajoutée via assistant) — *Plats salés*
+- Préciser à quel moment ajouter les pommes de terre (et leur quantité)
+- Préciser la quantité de lardons, d'oignons et de vin blanc

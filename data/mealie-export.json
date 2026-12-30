@@ -8133,7 +8133,7 @@
     "keywords": "",
     "recipeYield": "",
     "prepTime": "",
-    "cookTime": "",
+    "cookTime": "30 min",
     "recipeIngredient": [
       "1 chou vert",
       "Lardons",
@@ -8149,10 +8149,26 @@
     "recipeInstructions": [
       {
         "@type": "HowToStep",
-        "text": "Étapes de préparation à renseigner."
+        "text": "Dans la cocotte avec un filet d'huile d'olive, faire revenir les oignons avec les lardons."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter les saucisses coupées en morceaux et les faire revenir un peu."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Déglacer avec le vin blanc."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Ajouter le chou, les herbes de Provence, le sel, le poivre et un peu d'eau."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Couvrir et laisser cuire dans la cocotte pendant 30 minutes."
       }
     ],
-    "description": "",
+    "description": "Appareil : Cocotte",
     "image": []
   }
 ]
