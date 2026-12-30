@@ -8722,10 +8722,10 @@
     "title_inferred": false,
     "category": "Plats salés",
     "tags": [],
-    "appliance": null,
+    "appliance": "Cocotte",
     "servings": null,
     "prep_time": null,
-    "cook_time": null,
+    "cook_time": "30 min",
     "rest_time": null,
     "temperature": null,
     "ingredients": [
@@ -8741,14 +8741,17 @@
       "Vin blanc"
     ],
     "steps": [
-      "Étapes de préparation à renseigner."
+      "Dans la cocotte avec un filet d'huile d'olive, faire revenir les oignons avec les lardons.",
+      "Ajouter les saucisses coupées en morceaux et les faire revenir un peu.",
+      "Déglacer avec le vin blanc.",
+      "Ajouter le chou, les herbes de Provence, le sel, le poivre et un peu d'eau.",
+      "Couvrir et laisser cuire dans la cocotte pendant 30 minutes."
     ],
     "notes": [],
-    "status": "incomplete",
+    "status": "a_verifier",
     "issues": [
-      "Étapes de préparation à ajouter",
-      "Préciser la quantité de lardons, d'oignons, de pommes de terre et de vin blanc",
-      "Préciser le temps de cuisson"
+      "Préciser à quel moment ajouter les pommes de terre (et leur quantité)",
+      "Préciser la quantité de lardons, d'oignons et de vin blanc"
     ],
     "source_pages": []
   }
